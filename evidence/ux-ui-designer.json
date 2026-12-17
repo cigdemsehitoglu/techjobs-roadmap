@@ -1,0 +1,2287 @@
+{
+  "schema_version": 1,
+  "roadmap": "ux-ui-designer",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 50,
+  "companies": 35,
+  "jobs_by_seniority": {
+    "intern_fresher": 2,
+    "junior": 3,
+    "mid": 0,
+    "senior": 16,
+    "lead_plus": 9,
+    "unknown": 20
+  },
+  "jobs_by_role": {
+    "Product Designer": 15,
+    "UX/UI Designer": 30,
+    "UX Researcher": 5
+  },
+  "topics": {
+    "ux-design": {
+      "skills": [
+        "ux-design"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 0,
+        "jobs_any": 21,
+        "pct_must": 0.42,
+        "pct_any": 0.42,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 11,
+          "lead_plus": 4,
+          "unknown": 5
+        },
+        "by_role": {
+          "Product Designer": 5,
+          "UX/UI Designer": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Apply UX principles and research to improve usability and overall user experience."
+        },
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Phân bổ công việc, định hướng tư duy thiết kế, review và đảm bảo chất lượng đầu ra của toàn bộ UI/UX team."
+        },
+        {
+          "job_id": 1843713,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1108",
+          "title": "Product Design Manager/ Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1108",
+          "apply_url": "https://careers.onemount.com/jobs/1108",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "8+ years in Product / UX Design , with experience leading complex products, design streams or teams."
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "We’re looking for a visually-driven UX/UI Designer who blends a passion for aesthetics with a strong foundation in user-centered design."
+        },
+        {
+          "job_id": 1614644,
+          "company_slug": "incepit",
+          "company_name": "Incepit",
+          "external_id": "itviec-5616",
+          "title": "UI/UX Designer",
+          "url": "https://techjobs.vn/companies/incepit/jobs/itviec-5616",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-incepit-5616",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "We are looking for a passionate UI/UX Designer to create engaging, intuitive, and visually polished experiences for our applications/games."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "We are looking for a UX/UI Designer with Business Analysis capabilities to design intuitive, user-centered digital experiences."
+        }
+      ]
+    },
+    "design-thinking": {
+      "skills": [
+        "design-thinking"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.14,
+        "pct_any": 0.14,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Designer": 3,
+          "UX/UI Designer": 3,
+          "UX Researcher": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with design thinking process"
+        },
+        {
+          "job_id": 2527390,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55864",
+          "title": "TMO - GĐ Nghiên Cứu Trải Nghiệm Người Dùng",
+          "url": "https://techjobs.vn/companies/acb/jobs/55864",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-gd-nghien-cuu-trai-nghiem-nguoi-dung-55864",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Thành thạo Customer Journey Mapping, Persona Development, Design Thinking và các phương pháp nghiên cứu định tính, định lượng."
+        },
+        {
+          "job_id": 1388570,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-3847",
+          "title": "Product Designer (UI-UX) - Domain ERP",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-3847",
+          "apply_url": "https://itviec.com/viec-lam-it/product-designer-ui-ux-domain-erp-gon-tech-3847",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Solid understanding and practical application of Design Thinking, User Flows, and User Journey Mapping."
+        },
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Mindset – A solid grasp of human-centred design (HCD) applying customer-centric and design thinking to create outstanding customer and banker experiences. Have a growth mindset striving for personal and organisational growth."
+        },
+        {
+          "job_id": 831022,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-1854",
+          "title": "[Da Nang] UI/UX Designer",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-1854",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-ui-ux-designer-one-tech-stop-vietnam-company-ltd-1854",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Minimum of 2 years of relevant experience in design-thinking/UX including working on projects with cross-functional teams."
+        },
+        {
+          "job_id": 411824,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000089234360",
+          "title": "[SO] Senior UX Designer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000089234360",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000089234360",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2025-10-22",
+          "quote": "Conduct user research (interviews, usability testing) and facilitate design thinking workshops."
+        }
+      ]
+    },
+    "user-research": {
+      "skills": [
+        "user-research"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 28,
+        "jobs_nice": 2,
+        "jobs_any": 30,
+        "pct_must": 0.56,
+        "pct_any": 0.6,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 0,
+          "senior": 13,
+          "lead_plus": 6,
+          "unknown": 7
+        },
+        "by_role": {
+          "Product Designer": 6,
+          "UX/UI Designer": 19,
+          "UX Researcher": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 19
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Provide guidance & support for UX research and usability test"
+        },
+        {
+          "job_id": 2527390,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55864",
+          "title": "TMO - GĐ Nghiên Cứu Trải Nghiệm Người Dùng",
+          "url": "https://techjobs.vn/companies/acb/jobs/55864",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-gd-nghien-cuu-trai-nghiem-nguoi-dung-55864",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Thực hiện và dẫn dắt các hoạt động nghiên cứu khách hàng: interview, focus group, survey, usability testing, customer observation."
+        },
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Champion user research and advocate for a data-driven design approach."
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of User-Centered Design, User Research, User Flows, Wireframing, Responsive Design, and Design Systems."
+        },
+        {
+          "job_id": 2173126,
+          "company_slug": "cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig",
+          "company_name": "Cong Ty Co Phan Tap Doan Cong Nghe Quang Ich Qig",
+          "external_id": "itviec-3931",
+          "title": "UI/UX Designer (Mobile & WebApp)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig/jobs/itviec-3931",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-mobile-webapp-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3931",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Ứng dụng AI: Thành thạo việc tích hợp các công cụ AI (Midjourney, ChatGPT, Claude, v.v.) vào quy trình làm việc nhằm tăng tốc sáng tạo ý tưởng, nghiên cứu người dùng và tối ưu hóa năng suất công việc (Productivity)."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Carry out user research activities, usability evaluations, benchmark studies, and insight analysis to guide design choices."
+        }
+      ]
+    },
+    "usability-testing": {
+      "skills": [
+        "usability-testing"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 2,
+        "jobs_any": 21,
+        "pct_must": 0.38,
+        "pct_any": 0.42,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Designer": 5,
+          "UX Researcher": 4,
+          "UX/UI Designer": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Provide guidance & support for UX research and usability test"
+        },
+        {
+          "job_id": 2527390,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55864",
+          "title": "TMO - GĐ Nghiên Cứu Trải Nghiệm Người Dùng",
+          "url": "https://techjobs.vn/companies/acb/jobs/55864",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-gd-nghien-cuu-trai-nghiem-nguoi-dung-55864",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Thực hiện và dẫn dắt các hoạt động nghiên cứu khách hàng: interview, focus group, survey, usability testing, customer observation."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Carry out user research activities, usability evaluations, benchmark studies, and insight analysis to guide design choices."
+        },
+        {
+          "job_id": 1843713,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1108",
+          "title": "Product Design Manager/ Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1108",
+          "apply_url": "https://careers.onemount.com/jobs/1108",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Able to consume and apply research, segmentation and persona insights; comfortable conducting validation/usability testing when required."
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "Strong command of the end-to-end design process: research, prototyping, usability testing, and iteration."
+        },
+        {
+          "job_id": 1741963,
+          "company_slug": "simple-tech-investment",
+          "company_name": "Simple Tech Investment",
+          "external_id": "itviec-4432",
+          "title": "User and Growth Researcher",
+          "url": "https://techjobs.vn/companies/simple-tech-investment/jobs/itviec-4432",
+          "apply_url": "https://itviec.com/viec-lam-it/user-and-growth-researcher-simple-tech-investment-4432",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Research Execution: Lead qualitative and quantitative research projects (usability studies, cohort analysis, in-depth interviews, and targeted surveys) to decode user behavior."
+        }
+      ]
+    },
+    "information-architecture": {
+      "skills": [
+        "information-architecture"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 0,
+        "jobs_any": 15,
+        "pct_must": 0.3,
+        "pct_any": 0.3,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Designer": 5,
+          "UX/UI Designer": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Deep understanding of information architecture and interaction design"
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Strong command of interaction design, information architecture, visual hierarchy, responsive design, and interface consistency."
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thông thạo UX research cơ bản, information architecture, wireframe, prototype và visual design."
+        },
+        {
+          "job_id": 1843713,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1108",
+          "title": "Product Design Manager/ Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1108",
+          "apply_url": "https://careers.onemount.com/jobs/1108",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Strong capability in interaction design, information architecture, prototyping and complex user flows ."
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "A portfolio showcasing complex UX solutions, strong visual design, and thoughtful information architecture."
+        },
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Good understanding of UX patterns, Visual Design, Information Architecture and its impact on front-end development."
+        }
+      ]
+    },
+    "interaction-design": {
+      "skills": [
+        "interaction-design"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.38,
+        "pct_any": 0.38,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 4,
+          "unknown": 7
+        },
+        "by_role": {
+          "Product Designer": 7,
+          "UX/UI Designer": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Deep understanding of information architecture and interaction design"
+        },
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong understanding of design principles, including user experience (UX) research, interaction design, and visual design."
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of User-Centered Design, User Research, User Flows, Wireframing, Responsive Design, and Design Systems."
+        },
+        {
+          "job_id": 2173126,
+          "company_slug": "cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig",
+          "company_name": "Cong Ty Co Phan Tap Doan Cong Nghe Quang Ich Qig",
+          "external_id": "itviec-3931",
+          "title": "UI/UX Designer (Mobile & WebApp)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig/jobs/itviec-3931",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-mobile-webapp-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3931",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Quy trình UI/UX toàn diện: Xây dựng User Journey, Kịch bản trải nghiệm (User Scenario), Wireframe, User Flow và Prototype từ mức độ thấp đến cao (Low-fi đến High-fi)."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Strong command of interaction design, information architecture, visual hierarchy, responsive design, and interface consistency."
+        },
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Chủ trì thiết kế UI/UX cho các ứng dụng di động (iOS & Android) từ giai đoạn ý tưởng, User Flow, Wireframe đến High-fidelity Prototype."
+        }
+      ]
+    },
+    "wireframing": {
+      "skills": [
+        "wireframing"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 0,
+        "jobs_any": 27,
+        "pct_must": 0.54,
+        "pct_any": 0.54,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 10,
+          "lead_plus": 6,
+          "unknown": 10
+        },
+        "by_role": {
+          "Product Designer": 6,
+          "UX/UI Designer": 21
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Bonus: know one of the prototype tools like After Effects, Protopie, Principle, Flinto, etc."
+        },
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Develop high-fidelity mockups, prototypes, and user interface (UI) design elements."
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Figma and common design/prototyping tools."
+        },
+        {
+          "job_id": 2173126,
+          "company_slug": "cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig",
+          "company_name": "Cong Ty Co Phan Tap Doan Cong Nghe Quang Ich Qig",
+          "external_id": "itviec-3931",
+          "title": "UI/UX Designer (Mobile & WebApp)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig/jobs/itviec-3931",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-mobile-webapp-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3931",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Nắm vững Design Process toàn diện: Research → Ideate → Prototype → Test → Iterate."
+        },
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Chủ trì thiết kế UI/UX cho các ứng dụng di động (iOS & Android) từ giai đoạn ý tưởng, User Flow, Wireframe đến High-fidelity Prototype."
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thông thạo UX research cơ bản, information architecture, wireframe, prototype và visual design."
+        }
+      ]
+    },
+    "ui-design": {
+      "skills": [
+        "ui-design"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 1,
+        "jobs_any": 18,
+        "pct_must": 0.34,
+        "pct_any": 0.36,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 7
+        },
+        "by_role": {
+          "Product Designer": 5,
+          "UX/UI Designer": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Stay up-to-date on the latest trends and best practices in user interface (UI) and user experience (UX) design."
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "6+ years of experience as a UI/UX Designer, Product Designer, or Web/App Designer."
+        },
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Phân bổ công việc, định hướng tư duy thiết kế, review và đảm bảo chất lượng đầu ra của toàn bộ UI/UX team."
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thông thạo UX research cơ bản, information architecture, wireframe, prototype và visual design."
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "We’re looking for a visually-driven UX/UI Designer who blends a passion for aesthetics with a strong foundation in user-centered design."
+        },
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Master knowledge of design, including: layout, color scheme, font, image processing..."
+        }
+      ]
+    },
+    "figma": {
+      "skills": [
+        "figma"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 0,
+        "jobs_any": 21,
+        "pct_must": 0.42,
+        "pct_any": 0.42,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Product Designer": 4,
+          "UX/UI Designer": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Proficient in Figma and Adobe Creative Suite (Illustrator, InDesign and Photoshop), Sketch, etc"
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Figma and common design/prototyping tools."
+        },
+        {
+          "job_id": 2173126,
+          "company_slug": "cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig",
+          "company_name": "Cong Ty Co Phan Tap Doan Cong Nghe Quang Ich Qig",
+          "external_id": "itviec-3931",
+          "title": "UI/UX Designer (Mobile & WebApp)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig/jobs/itviec-3931",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-mobile-webapp-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3931",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Sử dụng thành thạo các công cụ thiết kế hàng đầu: Figma, FigJam, Adobe Creative Suite..."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Advanced proficiency in Figma and modern prototyping tools; knowledge of FigJam, Adobe Creative Suite, or equivalent tools is a plus."
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thành thạo Figma."
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "Proficiency with Figma, Adobe Creative Suite, and prototyping tools."
+        }
+      ]
+    },
+    "design-systems": {
+      "skills": [
+        "design-systems"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 0,
+        "jobs_any": 22,
+        "pct_must": 0.44,
+        "pct_any": 0.44,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 10,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Product Designer": 7,
+          "UX/UI Designer": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong understanding of design systems and front-end fundamentals (HTML/React) to bridge design and engineering."
+        },
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of User-Centered Design, User Research, User Flows, Wireframing, Responsive Design, and Design Systems."
+        },
+        {
+          "job_id": 2173126,
+          "company_slug": "cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig",
+          "company_name": "Cong Ty Co Phan Tap Doan Cong Nghe Quang Ich Qig",
+          "external_id": "itviec-3931",
+          "title": "UI/UX Designer (Mobile & WebApp)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig/jobs/itviec-3931",
+          "apply_url": "https://itviec.com/viec-lam-it/ui-ux-designer-mobile-webapp-cong-ty-co-phan-tap-doan-cong-nghe-quang-ich-qig-3931",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Thiết kế hệ thống: Xây dựng, duy trì và mở rộng Design System, quy chuẩn hóa Typography, Color Palette, Iconography để đảm bảo tính đồng nhất trên các nền tảng (Cross-platform)."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience working with or developing design systems, component libraries, and product documentation."
+        },
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Xây dựng & Chuẩn hóa Design System:"
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Có kinh nghiệm xây dựng và duy trì Design System với component/variant/token."
+        }
+      ]
+    },
+    "adobe-creative-suite": {
+      "skills": [
+        "adobe-creative-suite"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 1,
+        "jobs_any": 9,
+        "pct_must": 0.16,
+        "pct_any": 0.18,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Product Designer": 4,
+          "UX/UI Designer": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Proficient in Figma and Adobe Creative Suite (Illustrator, InDesign and Photoshop), Sketch, etc"
+        },
+        {
+          "job_id": 1790758,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6503d63ca04daa74fb12c3c2",
+          "title": "Senior UX/UI Designer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6503d63ca04daa74fb12c3c2",
+          "apply_url": "https://jobs.everfit.vn/jobs/6503d63ca04daa74fb12c3c2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "Proficiency with Figma, Adobe Creative Suite, and prototyping tools."
+        },
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Knowledge in wireframing/prototyping for quick concepts using Figma/Sketch/Photoshop..."
+        },
+        {
+          "job_id": 1388570,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-3847",
+          "title": "Product Designer (UI-UX) - Domain ERP",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-3847",
+          "apply_url": "https://itviec.com/viec-lam-it/product-designer-ui-ux-domain-erp-gon-tech-3847",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Proficient in Figma, Photoshop, and Adobe tools ."
+        },
+        {
+          "job_id": 1323277,
+          "company_slug": "eastagile",
+          "company_name": "East Agile",
+          "external_id": "position1",
+          "title": "Senior UX-Ui Designer",
+          "url": "https://techjobs.vn/companies/eastagile/jobs/position1",
+          "apply_url": "https://www.eastagile.com/careers#position1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "In-depth knowledge of Photoshop, InDesign, XD, Illustrator, and Microsoft Office; Experience with Sketch and Zeplin are a must."
+        },
+        {
+          "job_id": 1992,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR102887",
+          "title": "Senior Product Designer - HCM",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR102887",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---7-month-contractor-_JR102887",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-25",
+          "quote": "Proven experience using design processes and tools to digitise experiences including the use of Figma, Optimal Workshop and Adobe Creative Suite."
+        }
+      ]
+    },
+    "motion-design": {
+      "skills": [
+        "motion-design"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 2,
+        "jobs_any": 4,
+        "pct_must": 0.04,
+        "pct_any": 0.08,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "UX/UI Designer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 954769,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-ui-ux-designer-zalo",
+          "title": "Senior UI/UX Designer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-ui-ux-designer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-ui-ux-designer-zalo-n-pH8nRVM_40uAcnTJ",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-28",
+          "quote": "Prototyping & Motion: Ability to build high-fidelity prototypes that mimic real-life interactions (motion, transition) to prove a concept to Developers;"
+        },
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Bonus: know one of the prototype tools like After Effects, Protopie, Principle, Flinto, etc."
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Lợi thế: hiểu biết về kỹ thuật lập trình frontend, motion design."
+        }
+      ]
+    },
+    "responsive-design": {
+      "skills": [
+        "responsive-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.18,
+        "pct_any": 0.18,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Designer": 3,
+          "UX/UI Designer": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2396649,
+          "company_slug": "softflex-llc-co-ltd",
+          "company_name": "Softflex Llc Co Ltd",
+          "external_id": "itviec-0021",
+          "title": "Senior UIX Designer",
+          "url": "https://techjobs.vn/companies/softflex-llc-co-ltd/jobs/itviec-0021",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-uix-designer-softflex-llc-co-ltd-0021",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of User-Centered Design, User Research, User Flows, Wireframing, Responsive Design, and Design Systems."
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Strong command of interaction design, information architecture, visual hierarchy, responsive design, and interface consistency."
+        },
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Implement responsive design for web and mobile platforms."
+        },
+        {
+          "job_id": 1388570,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-3847",
+          "title": "Product Designer (UI-UX) - Domain ERP",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-3847",
+          "apply_url": "https://itviec.com/viec-lam-it/product-designer-ui-ux-domain-erp-gon-tech-3847",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Multi-Platform Design : Create responsive designs for mobile, web, and cross-platform solutions."
+        },
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Design System and Digital Layout – Experience with design systems including creating component design & specification and experience patterns. Experience creating digital layouts and responsive design."
+        },
+        {
+          "job_id": 1877628,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "ddc3d225-aff7-4390-966d-175cff9975cc",
+          "title": "Mobile UI Designer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/ddc3d225-aff7-4390-966d-175cff9975cc",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/ddc3d225-aff7-4390-966d-175cff9975cc",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-22",
+          "quote": "This role is for someone who loves designing mobile interfaces that feel effortless, responsive and visually refined. You'll work alongside engineers and product managers to create experiences used daily by millions of users."
+        }
+      ]
+    },
+    "accessibility": {
+      "skills": [
+        "accessibility"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 1,
+        "jobs_any": 7,
+        "pct_must": 0.12,
+        "pct_any": 0.14,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Designer": 3,
+          "UX/UI Designer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Accessibility – Experience applying accessibility guidelines to create inclusive design."
+        },
+        {
+          "job_id": 102975,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1083",
+          "title": "Lead Product Designer",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1083",
+          "apply_url": "https://careers.qualgo.net/jobs/lead-product-designer-en-1083",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-02",
+          "quote": "Review major product flows to ensure usability, clarity, visual quality, accessibility, and consistency."
+        },
+        {
+          "job_id": 1877628,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "ddc3d225-aff7-4390-966d-175cff9975cc",
+          "title": "Mobile UI Designer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/ddc3d225-aff7-4390-966d-175cff9975cc",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/ddc3d225-aff7-4390-966d-175cff9975cc",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-22",
+          "quote": "Optimize interfaces for usability, accessibility and platform guidelines."
+        },
+        {
+          "job_id": 2195753,
+          "company_slug": "citics",
+          "company_name": "Citics",
+          "external_id": "4507",
+          "title": "User Experience (UX)",
+          "url": "https://techjobs.vn/companies/citics/jobs/4507",
+          "apply_url": "https://citics.vn/chi-tiet-tuyen-dung/4507",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-11-11",
+          "quote": "Understands accessibility standards and provides guidance on element labels."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Familiarity with design systems and accessibility standards ."
+        },
+        {
+          "job_id": 1992,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR102887",
+          "title": "Senior Product Designer - HCM",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR102887",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---7-month-contractor-_JR102887",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-25",
+          "quote": "Accessibility – Experience applying accessibility guidelines to create inclusive design"
+        }
+      ]
+    },
+    "html": {
+      "skills": [
+        "html"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 3,
+        "jobs_any": 7,
+        "pct_must": 0.08,
+        "pct_any": 0.14,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Product Designer": 4,
+          "UX/UI Designer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2476895,
+          "company_slug": "bioturing",
+          "company_name": "BioTuring",
+          "external_id": "1102",
+          "title": "Product Designer",
+          "url": "https://techjobs.vn/companies/bioturing/jobs/1102",
+          "apply_url": "https://bioturing.com/careers/product-designer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong understanding of design systems and front-end fundamentals (HTML/React) to bridge design and engineering."
+        },
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Knowledge in HTML/CSS markups."
+        },
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong understanding of HTML/CSS"
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Familiarity with front-end technologies such as HTML, CSS, React, or similar frameworks is a plus."
+        },
+        {
+          "job_id": 1388570,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-3847",
+          "title": "Product Designer (UI-UX) - Domain ERP",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-3847",
+          "apply_url": "https://itviec.com/viec-lam-it/product-designer-ui-ux-domain-erp-gon-tech-3847",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Experience in front-end development ( HTML/CSS )."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Basic understanding of front-end technologies (HTML/CSS/JS) ."
+        }
+      ]
+    },
+    "css": {
+      "skills": [
+        "css"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 3,
+        "jobs_any": 6,
+        "pct_must": 0.06,
+        "pct_any": 0.12,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Designer": 3,
+          "UX/UI Designer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1736947,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145669519",
+          "title": "[SX/EIT-MM] UI/UX Designer Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145669519",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145669519",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-26",
+          "quote": "Knowledge in HTML/CSS markups."
+        },
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong understanding of HTML/CSS"
+        },
+        {
+          "job_id": 2195567,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44920",
+          "title": "UX/UI Designer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44920",
+          "apply_url": "https://careers.amaris.com/jobs/44920",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Familiarity with front-end technologies such as HTML, CSS, React, or similar frameworks is a plus."
+        },
+        {
+          "job_id": 1388570,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-3847",
+          "title": "Product Designer (UI-UX) - Domain ERP",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-3847",
+          "apply_url": "https://itviec.com/viec-lam-it/product-designer-ui-ux-domain-erp-gon-tech-3847",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Experience in front-end development ( HTML/CSS )."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Basic understanding of front-end technologies (HTML/CSS/JS) ."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.14,
+        "pct_any": 0.14,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Designer": 2,
+          "UX/UI Designer": 4,
+          "UX Researcher": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Experience working in an agile tech-driven environment"
+        },
+        {
+          "job_id": 2040187,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "uxui-designer",
+          "title": "UXUI Designer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/uxui-designer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/uxui-designer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Nắm vững quy trình thiết kế sản phẩm và cách phối hợp trong mô hình Agile/Scrum."
+        },
+        {
+          "job_id": 1741963,
+          "company_slug": "simple-tech-investment",
+          "company_name": "Simple Tech Investment",
+          "external_id": "itviec-4432",
+          "title": "User and Growth Researcher",
+          "url": "https://techjobs.vn/companies/simple-tech-investment/jobs/itviec-4432",
+          "apply_url": "https://itviec.com/viec-lam-it/user-and-growth-researcher-simple-tech-investment-4432",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Mindset: Self-driven, adaptive, and comfortable collaborating within Agile/Scrum product frameworks."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Experience working in Agile environments ."
+        },
+        {
+          "job_id": 1183303,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120100",
+          "title": "Senior Product Designer - Personal Everyday Banking",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120100",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Product-Designer---Personal-Everyday-Banking_JR120100",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Excellent working knowledge of the design process, experience design methodologies and principles and demonstrated experience working in Agile, using agile tools & methods."
+        },
+        {
+          "job_id": 831022,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-1854",
+          "title": "[Da Nang] UI/UX Designer",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-1854",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-ui-ux-designer-one-tech-stop-vietnam-company-ltd-1854",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Good knowledge of Agile working principles"
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.18,
+        "pct_any": 0.18,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "Product Designer": 2,
+          "UX/UI Designer": 6,
+          "UX Researcher": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2582520,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465670068",
+          "title": "Senior/Lead Product Design",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465670068",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465670068",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Ability to manage internal stakeholders across seniorities and functions"
+        },
+        {
+          "job_id": 2527390,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55864",
+          "title": "TMO - GĐ Nghiên Cứu Trải Nghiệm Người Dùng",
+          "url": "https://techjobs.vn/companies/acb/jobs/55864",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-gd-nghien-cuu-trai-nghiem-nguoi-dung-55864",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Kỹ năng phân tích, storytelling và stakeholder management tốt."
+        },
+        {
+          "job_id": 1843713,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1108",
+          "title": "Product Design Manager/ Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1108",
+          "apply_url": "https://careers.onemount.com/jobs/1108",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Strong systems thinking and ability to design experiences spanning multiple products, channels and stakeholders."
+        },
+        {
+          "job_id": 1393857,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144498539",
+          "title": "[SO] UX/UI – BA Expert ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144498539",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144498539",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Strong communication and stakeholder management skills."
+        },
+        {
+          "job_id": 1092121,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000018337751",
+          "title": "HMI UX Lead Designer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000018337751",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000018337751",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "UX Skills Ability to translate business goals, user problems, and stakeholder needs into clear UX strategies and experience concepts."
+        },
+        {
+          "job_id": 102975,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1083",
+          "title": "Lead Product Designer",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1083",
+          "apply_url": "https://careers.qualgo.net/jobs/lead-product-designer-en-1083",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-02",
+          "quote": "Good communication and stakeholder management skills."
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.14,
+        "pct_any": 0.14,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "UX Researcher": 2,
+          "Product Designer": 2,
+          "UX/UI Designer": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1417948,
+          "company_slug": "dnse",
+          "company_name": "DNSE",
+          "external_id": "196",
+          "title": "UX Research Intern",
+          "url": "https://techjobs.vn/companies/dnse/jobs/196",
+          "apply_url": "https://talent.dnse.com.vn/co-hoi-viec-lam/u-x-intern2025",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-21",
+          "quote": "Giao tiếp tự tin, ưu tiên trong việc tương tác và phỏng vấn người dùng."
+        },
+        {
+          "job_id": 1462544,
+          "company_slug": "varmeta",
+          "company_name": "Varmeta",
+          "external_id": "79",
+          "title": "Senior UI/UX Designer (Mobile App with IAA,IAP)",
+          "url": "https://techjobs.vn/companies/varmeta/jobs/79",
+          "apply_url": "https://www.var-meta.com/careers/senior-ui-ux-designer-mobile-app-with-iaa-iap",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-10",
+          "quote": "Strong communication and collaboration skills with Product Owners, Developers, and Marketing teams."
+        },
+        {
+          "job_id": 1092121,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000018337751",
+          "title": "HMI UX Lead Designer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000018337751",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000018337751",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "Tools & Communication Proficient in design and prototyping tools such as Figma, Protopie."
+        },
+        {
+          "job_id": 102972,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "433",
+          "title": "UX Research",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/433",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-ux-research-en-433",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-02",
+          "quote": "Clear, evidence-based written and verbal communication skills"
+        },
+        {
+          "job_id": 411824,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000089234360",
+          "title": "[SO] Senior UX Designer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000089234360",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000089234360",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2025-10-22",
+          "quote": "Strong analytical, communication, and stakeholder management skills."
+        },
+        {
+          "job_id": 102975,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1083",
+          "title": "Lead Product Designer",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1083",
+          "apply_url": "https://careers.qualgo.net/jobs/lead-product-designer-en-1083",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-02",
+          "quote": "Define clear UX principles, experience standards, and interaction patterns for chat, messaging, communication, and community-related features."
+        }
+      ]
+    },
+    "ab-testing": {
+      "skills": [
+        "ab-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.1,
+        "pct_any": 0.1,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "UX/UI Designer": 3,
+          "UX Researcher": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2195695,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "title": "LEADER UI/UX DESIGNER",
+          "url": "https://techjobs.vn/companies/lutech/jobs/8e26afce-dd7c-4b51-8898-66989f45bf61",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Nghiên cứu hành vi người dùng, phân tích insight và dữ liệu đo lường (A/B testing, funnel drop-off, retention) để tối ưu hóa trải nghiệm sản phẩm."
+        },
+        {
+          "job_id": 1741963,
+          "company_slug": "simple-tech-investment",
+          "company_name": "Simple Tech Investment",
+          "external_id": "itviec-4432",
+          "title": "User and Growth Researcher",
+          "url": "https://techjobs.vn/companies/simple-tech-investment/jobs/itviec-4432",
+          "apply_url": "https://itviec.com/viec-lam-it/user-and-growth-researcher-simple-tech-investment-4432",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Skillset: Solid knowledge of user research methodologies, A/B testing frameworks, and product analytics platforms (e.g., Mixpanel, Google Analytics, Hotjar, or similar tools)."
+        },
+        {
+          "job_id": 1092121,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000018337751",
+          "title": "HMI UX Lead Designer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000018337751",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000018337751",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "…interactive prototypes Skilled in user research methods and experience validation, including: Usability testing, A/B testing, eye-tracking, driver distraction testing, and simulated/real driving scenarios Applying UX heuristics and…"
+        },
+        {
+          "job_id": 68112,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "23410144",
+          "title": "Thiết kế UI/UX - Chuyên viên Thiết kế UI/UX (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/23410144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Thi%E1%BA%BFt-k%E1%BA%BF-UIUX-Chuy%C3%AAn-vi%C3%AAn-Thi%E1%BA%BFt-k%E1%BA%BF-UIUX/23410144/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-01",
+          "quote": "Có kĩ năng tổ chức kiểm tra test lại bản thiết kế prototypes trên người dùng bằng các công cụ như A/B Testing, Interviews, Survey khách hàng"
+        },
+        {
+          "job_id": 110806,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "13616",
+          "title": "Senior Product Insights Analyst/ UX Researcher",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/13616",
+          "apply_url": "https://galaxyholdings.co/en/job/senior-product-insights-analyst-ux-researcher/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-02-05",
+          "quote": "Familiarity with experimentation concepts (A/B testing basics, interpreting results, limitations)."
+        }
+      ]
+    }
+  }
+}

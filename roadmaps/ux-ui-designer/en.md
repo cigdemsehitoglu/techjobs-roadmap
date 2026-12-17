@@ -1,0 +1,1 @@
+A roadmap for UX/UI and Product Designers in Vietnam, built from the jobs open on techjobs.vn. Prototyping, Figma, design systems, wireframes and usability testing are the most common requirements; user research and information architecture separate UX designers from those who only draw screens.

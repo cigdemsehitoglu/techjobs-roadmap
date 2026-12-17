@@ -1,0 +1,54 @@
+# TechJobs Roadmap
+
+Career roadmaps for tech jobs in Vietnam, built from real job descriptions.
+
+Lộ trình nghề IT tại Việt Nam, dựng từ mô tả công việc thật: mỗi chủ đề ghi rõ bao nhiêu job đang tuyển yêu cầu nó và trích nguyên văn câu trong JD.
+
+Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike roadmap.sh, every topic carries evidence from open jobs on [techjobs.vn](https://techjobs.vn), which collects jobs from Vietnamese companies' own career pages:
+
+- **Demand:** how many open jobs in the role list the topic as a requirement or a plus, split by seniority.
+- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand.
+- **Citations:** up to 6 postings per topic, each with the company, the job title, the JD line that asks for the skill and a link to the posting.
+
+Signed-in users on techjobs.vn can compare their CV with a roadmap and see which topics they still lack, ranked by how many jobs ask for them.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `roles.json` | One entry per roadmap: titles, family and the job roles it is built from |
+| `taxonomy/skills.json` | Skill slugs with labels, aliases (spellings searched in JDs and CVs), category and parents |
+| `topics/<topic>/{vi,en}.md` | Topic text, shared by every roadmap that uses the topic |
+| `roadmaps/<slug>/roadmap.json` | Sections and topics of one roadmap, with the skill slugs each topic stands for |
+| `roadmaps/<slug>/{vi,en}.md` | Roadmap intro |
+| `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
+| `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
+| `scripts/` | Generators and checks (Node, no dependencies) |
+| `src/` | The static website (Astro) |
+
+## Commands
+
+Node 22.23 or later. The scripts need no `npm install`; the website does.
+
+```bash
+npm run propose -- --db path/to/job-hub.db --role backend   # skill demand for a role, to draft a roadmap
+npm run evidence -- --db path/to/job-hub.db                 # regenerate evidence/*.json from a jobs snapshot
+npm run bundle                                              # write dist/roadmaps.json
+npm run validate                                            # every topic has content and citations
+npm run check-links                                         # every resource link answers
+npm test
+
+npm install
+npm run dev                                                 # website on http://localhost:4321
+npm run build                                               # static site in site-dist/
+```
+
+The jobs database is a SQLite snapshot of techjobs.vn (tables `jobs`, `job_profiles`, `companies`). It is opened read-only and is not part of this repository. Generated evidence is committed, so the site builds without it.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Topic text is welcome in pull requests; evidence files are regenerated, not edited by hand.
+
+## License
+
+Code and topic text: [MIT](LICENSE). Quoted lines belong to the job postings they come from and are cited with a link to the posting.

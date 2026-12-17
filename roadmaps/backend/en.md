@@ -1,0 +1,1 @@
+A roadmap for Backend Developers in Vietnam, built from the backend jobs open on techjobs.vn. Java and Spring Boot lead, followed by microservices, SQL, Docker and the cloud. Start with the fundamentals, pick one language and framework, then work through databases, APIs, architecture and operations.

@@ -1,0 +1,1 @@
+Lộ trình cho Backend Developer tại Việt Nam, dựng từ các job backend đang tuyển trên techjobs.vn. Java và Spring Boot dẫn đầu, theo sau là microservices, SQL, Docker và cloud. Bắt đầu từ nền tảng, chọn một ngôn ngữ và framework, rồi đi dần tới cơ sở dữ liệu, API, kiến trúc và vận hành.

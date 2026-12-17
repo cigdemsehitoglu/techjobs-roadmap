@@ -1,0 +1,224 @@
+{
+  "slug": "frontend",
+  "sections": [
+    {
+      "id": "web-basics",
+      "title": {
+        "vi": "Nền tảng web",
+        "en": "Web fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "html",
+          "skills": [
+            "html"
+          ]
+        },
+        {
+          "topic": "css",
+          "skills": [
+            "css"
+          ]
+        },
+        {
+          "topic": "javascript",
+          "skills": [
+            "javascript"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "title": {
+        "vi": "Ngôn ngữ có kiểu",
+        "en": "Typed language"
+      },
+      "topics": [
+        {
+          "topic": "typescript",
+          "skills": [
+            "typescript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "title": {
+        "vi": "Framework (chọn một)",
+        "en": "Framework (pick one)"
+      },
+      "topics": [
+        {
+          "topic": "react",
+          "skills": [
+            "react"
+          ]
+        },
+        {
+          "topic": "angular",
+          "skills": [
+            "angular"
+          ]
+        },
+        {
+          "topic": "vue",
+          "skills": [
+            "vue"
+          ]
+        },
+        {
+          "topic": "jquery",
+          "skills": [
+            "jquery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "app",
+      "title": {
+        "vi": "Xây ứng dụng",
+        "en": "Building the app"
+      },
+      "topics": [
+        {
+          "topic": "next-js",
+          "skills": [
+            "next-js"
+          ]
+        },
+        {
+          "topic": "state-management",
+          "skills": [
+            "redux"
+          ]
+        },
+        {
+          "topic": "build-tools",
+          "skills": [
+            "webpack"
+          ]
+        },
+        {
+          "topic": "rest-api",
+          "skills": [
+            "rest-api",
+            "api-design"
+          ]
+        },
+        {
+          "topic": "graphql",
+          "skills": [
+            "graphql"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui-quality",
+      "title": {
+        "vi": "Giao diện tốt",
+        "en": "A good interface"
+      },
+      "topics": [
+        {
+          "topic": "responsive-design",
+          "skills": [
+            "responsive-design"
+          ]
+        },
+        {
+          "topic": "accessibility",
+          "skills": [
+            "accessibility"
+          ]
+        },
+        {
+          "topic": "design-systems",
+          "skills": [
+            "design-systems",
+            "figma"
+          ]
+        },
+        {
+          "topic": "web-performance",
+          "skills": [
+            "web-performance",
+            "performance-optimization"
+          ]
+        },
+        {
+          "topic": "seo",
+          "skills": [
+            "seo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "title": {
+        "vi": "Kiểm thử và bảo mật",
+        "en": "Testing and security"
+      },
+      "topics": [
+        {
+          "topic": "frontend-testing",
+          "skills": [
+            "jest",
+            "unit-testing"
+          ]
+        },
+        {
+          "topic": "e2e-testing",
+          "skills": [
+            "playwright",
+            "cypress"
+          ]
+        },
+        {
+          "topic": "web-security",
+          "skills": [
+            "web-security"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ways-of-working",
+      "title": {
+        "vi": "Triển khai và cách làm việc",
+        "en": "Shipping and ways of working"
+      },
+      "topics": [
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        },
+        {
+          "topic": "ai-coding-tools",
+          "skills": [
+            "ai-coding-tools"
+          ]
+        }
+      ]
+    }
+  ]
+}

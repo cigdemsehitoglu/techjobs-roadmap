@@ -1,0 +1,1 @@
+Lộ trình cho DevOps và Cloud Engineer tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Kubernetes, Terraform, AWS và CI/CD là những yêu cầu xuất hiện nhiều nhất, trên nền Linux, mạng và scripting vững. Đi từ hệ điều hành và mạng, tới container, tự động hóa, cloud rồi giám sát và vận hành.

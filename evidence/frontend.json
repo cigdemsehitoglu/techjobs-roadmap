@@ -1,0 +1,2897 @@
+{
+  "schema_version": 1,
+  "roadmap": "frontend",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 61,
+  "companies": 39,
+  "jobs_by_seniority": {
+    "intern_fresher": 0,
+    "junior": 4,
+    "mid": 5,
+    "senior": 30,
+    "lead_plus": 3,
+    "unknown": 19
+  },
+  "jobs_by_role": {
+    "Frontend Developer": 59,
+    "Frontend": 2
+  },
+  "topics": {
+    "html": {
+      "skills": [
+        "html"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 39,
+        "jobs_nice": 0,
+        "jobs_any": 39,
+        "pct_must": 0.639,
+        "pct_any": 0.639,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 4,
+          "senior": 20,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Frontend Developer": 38,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid understanding of HTML5, CSS3, responsive design, and cross-browser compatibility."
+        },
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Expert in all areas of web development (HTML5, CSS3, Bootstrap, Foundation, JQuery, JSON) including accessibility and security concerns"
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with HTML / CSS."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo JavaScript/TypeScript, HTML5, CSS3, có kinh nghiệm làm việc với REST API."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Nắm vững JavaScript/TypeScript hiện đại, HTML5, CSS3 và responsive web."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS, Styled Components, TailwindCSS."
+        }
+      ]
+    },
+    "css": {
+      "skills": [
+        "css"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 40,
+        "jobs_nice": 0,
+        "jobs_any": 40,
+        "pct_must": 0.656,
+        "pct_any": 0.656,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 4,
+          "senior": 20,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Frontend Developer": 39,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid understanding of HTML5, CSS3, responsive design, and cross-browser compatibility."
+        },
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Expert in all areas of web development (HTML5, CSS3, Bootstrap, Foundation, JQuery, JSON) including accessibility and security concerns"
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with HTML / CSS."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo JavaScript/TypeScript, HTML5, CSS3, có kinh nghiệm làm việc với REST API."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Nắm vững JavaScript/TypeScript hiện đại, HTML5, CSS3 và responsive web."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS, Styled Components, TailwindCSS."
+        }
+      ]
+    },
+    "javascript": {
+      "skills": [
+        "javascript"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 41,
+        "jobs_nice": 0,
+        "jobs_any": 41,
+        "pct_must": 0.672,
+        "pct_any": 0.672,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 3,
+          "senior": 21,
+          "lead_plus": 2,
+          "unknown": 11
+        },
+        "by_role": {
+          "Frontend Developer": 40,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong proficiency in JavaScript/TypeScript and modern frameworks (React is strongly preferred)."
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with TypeScript / JavaScript."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo JavaScript/TypeScript, HTML5, CSS3, có kinh nghiệm làm việc với REST API."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Nắm vững JavaScript/TypeScript hiện đại, HTML5, CSS3 và responsive web."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS, Styled Components, TailwindCSS."
+        },
+        {
+          "job_id": 2485326,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617244",
+          "title": "Officer, Software Engineering (40001158) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617244",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Officer%2C-Software-Engineering-%2840001158%29/59617244/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm về các công cụ xây dựng JavaScript như grunt hoặc gulp"
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 0,
+        "jobs_any": 18,
+        "pct_must": 0.295,
+        "pct_any": 0.295,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Frontend Developer": 18
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with Git workflows and collaborative development."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm sử dụng Git, npm, ESLint, Prettier và viết unit test bằng Jest hoặc công cụ tương đương."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proficient with Git, CI/CD; Docker is a plus."
+        },
+        {
+          "job_id": 2485327,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617144",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/59617144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Experience working in a source control environment such as GIT or TFVC"
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Build & Deployment: Proficiency with Git-based workflows, and CI/CD (GitHub Actions/GitLab CI/Jenkins) with quality gates."
+        },
+        {
+          "job_id": 2352908,
+          "company_slug": "cong-ty-tnhh-nextedge",
+          "company_name": "Cong Ty Tnhh Nextedge",
+          "external_id": "itviec-1652",
+          "title": "[Cần Thơ] FrontEnd Developer",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/itviec-1652",
+          "apply_url": "https://itviec.com/viec-lam-it/can-tho-frontend-developer-cong-ty-tnhh-nextedge-1652",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Have basic knowledge of Git/SVN."
+        }
+      ]
+    },
+    "typescript": {
+      "skills": [
+        "typescript"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 32,
+        "jobs_nice": 3,
+        "jobs_any": 35,
+        "pct_must": 0.525,
+        "pct_any": 0.574,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 18,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Frontend Developer": 33,
+          "Frontend": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 23
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong proficiency in JavaScript/TypeScript and modern frameworks (React is strongly preferred)."
+        },
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "5+ years’ experience working in Software Development , solid experience in JavaScript ES6/TypeScript working with React.js"
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with TypeScript / JavaScript."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo JavaScript/TypeScript, HTML5, CSS3, có kinh nghiệm làm việc với REST API."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm phát triển ứng dụng web bằng Angular và TypeScript."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proficient in ReactJS or Vue.js (TypeScript preferred)."
+        }
+      ]
+    },
+    "react": {
+      "skills": [
+        "react"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 39,
+        "jobs_nice": 2,
+        "jobs_any": 41,
+        "pct_must": 0.639,
+        "pct_any": 0.672,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 4,
+          "senior": 22,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "by_role": {
+          "Frontend Developer": 41
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 25
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Develop reusable, maintainable frontend architecture using modern frameworks (React preferred)."
+        },
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "5+ years’ experience working in Software Development , solid experience in JavaScript ES6/TypeScript working with React.js"
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with Angular or React."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo ít nhất một trong các framework: Angular, ReactJS, Next.js"
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proficient in ReactJS or Vue.js (TypeScript preferred)."
+        },
+        {
+          "job_id": 2485327,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617144",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/59617144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "At least 5 years of front-end experience developing in at least 2 languages (HTML, CSS, JavaScript, React)"
+        }
+      ]
+    },
+    "angular": {
+      "skills": [
+        "angular"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 4,
+        "jobs_any": 29,
+        "pct_must": 0.41,
+        "pct_any": 0.475,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 3,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 7
+        },
+        "by_role": {
+          "Frontend Developer": 29
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with Angular or React."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo ít nhất một trong các framework: Angular, ReactJS, Next.js"
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm phát triển ứng dụng web bằng Angular và TypeScript."
+        },
+        {
+          "job_id": 2485326,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617244",
+          "title": "Officer, Software Engineering (40001158) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617244",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Officer%2C-Software-Engineering-%2840001158%29/59617244/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Tối thiểu 3 năm Kinh nghiệm với AngularJS"
+        },
+        {
+          "job_id": 2336504,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7944",
+          "title": "Senior Frontend Engineer (Angular, React)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7944",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Frontend-Engineer--Angular--React-_R7944",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "3+ years of experience with HTML, CSS/SCSS, TypeScript, and a modern component framework, preferably Angular v15+ or React ."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Frameworks: Extensive experience with React, Angular, or Vue.js, including state management (e.g., Redux, MobX). React proficiency building reusable, stateful components and hooks; strong command of state management."
+        }
+      ]
+    },
+    "vue": {
+      "skills": [
+        "vue"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 4,
+        "jobs_any": 23,
+        "pct_must": 0.311,
+        "pct_any": 0.377,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 14,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Frontend": 2,
+          "Frontend Developer": 21
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proficient in ReactJS or Vue.js (TypeScript preferred)."
+        },
+        {
+          "job_id": 2485327,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617144",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/59617144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Experience working with popular JavaScript frameworks and libraries (AngularJS, Vue, jQuery)"
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Frameworks: Extensive experience with React, Angular, or Vue.js, including state management (e.g., Redux, MobX). React proficiency building reusable, stateful components and hooks; strong command of state management."
+        },
+        {
+          "job_id": 1512840,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "senior-vue-js-developer-remote",
+          "title": "SENIOR VUE.JS DEVELOPER (Remote)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/senior-vue-js-developer-remote",
+          "apply_url": "https://hblab.vn/job/senior-vue-js-developer-remote",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm tốt với Vue.js và JavaScript ."
+        },
+        {
+          "job_id": 1374652,
+          "company_slug": "raksul-vietnam",
+          "company_name": "Raksul Vietnam",
+          "external_id": "itviec-4418",
+          "title": "Senior Frontend Engineer (Banking, Typescript)",
+          "url": "https://techjobs.vn/companies/raksul-vietnam/jobs/itviec-4418",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-frontend-engineer-banking-typescript-raksul-vietnam-4418",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Vue.js, Typescript for Frontend"
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Expert-level proficiency in JavaScript/TypeScript and modern frameworks (React, Vue.js, or Angular)"
+        }
+      ]
+    },
+    "jquery": {
+      "skills": [
+        "jquery"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 0,
+        "jobs_any": 10,
+        "pct_must": 0.164,
+        "pct_any": 0.164,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Frontend Developer": 10
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Expert in all areas of web development (HTML5, CSS3, Bootstrap, Foundation, JQuery, JSON) including accessibility and security concerns"
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm sử dụng jQuery để bảo trì hoặc phát triển các hệ thống hiện hữu (legacy)."
+        },
+        {
+          "job_id": 2485326,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617244",
+          "title": "Officer, Software Engineering (40001158) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617244",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Officer%2C-Software-Engineering-%2840001158%29/59617244/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo một trong các khung JavaScript MV-VM / MVC hiện đại (AngularJS, JQuery, NodeJS, GruntJS)"
+        },
+        {
+          "job_id": 2485327,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617144",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/59617144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Experience working with popular JavaScript frameworks and libraries (AngularJS, Vue, jQuery)"
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Expert in all areas of web development (HTML5, CSS3, Bootstrap, Foundation, JQuery , JSON) including accessibility and security concerns;"
+        },
+        {
+          "job_id": 3787,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "4373344",
+          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Expert in any one of the modern JavaScript MV-VM/MVC frameworks (AngularJS, JQuery, NodeJS, GruntJS)"
+        }
+      ]
+    },
+    "next-js": {
+      "skills": [
+        "next-js"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 3,
+        "jobs_any": 9,
+        "pct_must": 0.098,
+        "pct_any": 0.148,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Frontend Developer": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "can-tho",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo ít nhất một trong các framework: Angular, ReactJS, Next.js"
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Hands-on experience with Next.js (SSR/SSG) and modern data-fetching (React Query/SWR)."
+        },
+        {
+          "job_id": 1692966,
+          "company_slug": "anyaxis",
+          "company_name": "AnyAxis Labs",
+          "external_id": "anyaxis-software-engineer-nextjs-flutter",
+          "title": "Software Engineer — Next.js + Flutter",
+          "url": "https://techjobs.vn/companies/anyaxis/jobs/anyaxis-software-engineer-nextjs-flutter",
+          "apply_url": "https://www.anyax.is/careers/software-engineer-nextjs-flutter",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Create fast, trustworthy web and mobile experiences for ramping, payment rails, and partner-backed financial products with Next.js, TypeScript, Flutter, and Dart."
+        },
+        {
+          "job_id": 1723,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "154",
+          "title": "Senior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/cake/jobs/154",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Senior-Frontend-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-05-04",
+          "quote": "Practical experience with Next.js for frontend rendering and backend integration (not heavy backend engineering)."
+        },
+        {
+          "job_id": 2195754,
+          "company_slug": "citics",
+          "company_name": "Citics",
+          "external_id": "4504",
+          "title": "Middle Front-end Engineer",
+          "url": "https://techjobs.vn/companies/citics/jobs/4504",
+          "apply_url": "https://citics.vn/chi-tiet-tuyen-dung/4504",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2025-11-08",
+          "quote": "Strong expertise in React.js, Redux, and Next.js ."
+        },
+        {
+          "job_id": 424,
+          "company_slug": "naver-vietnam",
+          "company_name": "Naver Vietnam",
+          "external_id": "5349518004",
+          "title": "Frontend Engineer (ReactJS) - Naver Financial",
+          "url": "https://techjobs.vn/companies/naver-vietnam/jobs/5349518004",
+          "apply_url": "https://job-boards.greenhouse.io/navervietnam/jobs/5349518004",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2024-10-30",
+          "quote": "Development of the Next.js server for Naver’s stock service"
+        }
+      ]
+    },
+    "state-management": {
+      "skills": [
+        "redux"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 1,
+        "jobs_any": 17,
+        "pct_must": 0.262,
+        "pct_any": 0.279,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 6,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Frontend Developer": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with state management (Redux, Zustand, React Query, or similar)."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm làm việc với RxJS và mô hình lập trình reactive."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Technical strategy and architecture: Define the front-end architecture (React + TypeScript primary) including state management patterns, choosing frameworks and patterns that ensure scalability and maintainability."
+        },
+        {
+          "job_id": 2352908,
+          "company_slug": "cong-ty-tnhh-nextedge",
+          "company_name": "Cong Ty Tnhh Nextedge",
+          "external_id": "itviec-1652",
+          "title": "[Cần Thơ] FrontEnd Developer",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/itviec-1652",
+          "apply_url": "https://itviec.com/viec-lam-it/can-tho-frontend-developer-cong-ty-tnhh-nextedge-1652",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Have strong knowledge of Redux."
+        },
+        {
+          "job_id": 1728775,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23759749",
+          "title": "Frontend Developer (Angular)",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23759749",
+          "apply_url": "https://careers.dxc.com/job/23759749/frontend-developer-angular-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Experience in Angular, modern HTML5/CSS3 & JavaScript/TypeScript, and Responsive Web Design with modern CSS frameworks, along with state management libraries."
+        },
+        {
+          "job_id": 1692966,
+          "company_slug": "anyaxis",
+          "company_name": "AnyAxis Labs",
+          "external_id": "anyaxis-software-engineer-nextjs-flutter",
+          "title": "Software Engineer — Next.js + Flutter",
+          "url": "https://techjobs.vn/companies/anyaxis/jobs/anyaxis-software-engineer-nextjs-flutter",
+          "apply_url": "https://www.anyax.is/careers/software-engineer-nextjs-flutter",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Strong command of component architecture, state management, typed APIs, design systems, accessibility, and cross-platform performance."
+        }
+      ]
+    },
+    "build-tools": {
+      "skills": [
+        "webpack"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 4,
+        "jobs_any": 15,
+        "pct_must": 0.18,
+        "pct_any": 0.246,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Frontend Developer": 14,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with modern build tools (Vite, Webpack, etc.)."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Proficient with modern build tools (Git, Webpack/Vite) and testing frameworks (Jest, React Testing Library)."
+        },
+        {
+          "job_id": 102976,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "382",
+          "title": "Senior Software Engineer (Front-End) - React",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/382",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-software-engineer-reactjs-en-382",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Build Infrastructure (Senior Only): Customize and optimize the build pipeline (Vite, Webpack). Manage bundle efficiency, environment configurations, and the transpilation layer (e.g., Babel)."
+        },
+        {
+          "job_id": 3787,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "4373344",
+          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Experience in JavaScript build tools like grunt or gulp"
+        },
+        {
+          "job_id": 1447,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6699",
+          "title": "Software Engineer (Frontend), VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6699",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6699-software-engineer-frontend-vnggames-vi",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Experience using modern UI libraries such as Tailwind CSS, Shadcn UI, or Headless UI,… Familiarity with Git and common development tools (Chrome DevTools, bundlers such as Webpack/Vite)."
+        },
+        {
+          "job_id": 1833,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1780",
+          "title": "MT | Senior/ Medior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1780",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1780/mt-%7c-senior--medior-frontend-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Knowledge of common productivity tools such as Gulp/Webpack & GIT source control."
+        }
+      ]
+    },
+    "rest-api": {
+      "skills": [
+        "rest-api",
+        "api-design"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 6,
+        "jobs_any": 30,
+        "pct_must": 0.393,
+        "pct_any": 0.492,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 20,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Frontend Developer": 29,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience working with RESTful APIs and understanding backend integration."
+        },
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with REST API integration."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo JavaScript/TypeScript, HTML5, CSS3, có kinh nghiệm làm việc với REST API."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm tích hợp REST API và xử lý dữ liệu JSON."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Solid understanding of RESTful APIs, GraphQL, WebSocket."
+        },
+        {
+          "job_id": 2485326,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59617244",
+          "title": "Officer, Software Engineering (40001158) (TP. Ha Noi)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59617244",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Officer%2C-Software-Engineering-%2840001158%29/59617244/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Trải nghiệm với các dịch vụ RESTful"
+        }
+      ]
+    },
+    "graphql": {
+      "skills": [
+        "graphql"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 5,
+        "jobs_any": 7,
+        "pct_must": 0.033,
+        "pct_any": 0.115,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "by_role": {
+          "Frontend Developer": 6,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Solid understanding of RESTful APIs, GraphQL, WebSocket."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong understanding of RESTful and GraphQL APIs"
+        },
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Understanding of RESTful APIs design (GraphQL desirable) and Microservicesbased systems"
+        },
+        {
+          "job_id": 1374652,
+          "company_slug": "raksul-vietnam",
+          "company_name": "Raksul Vietnam",
+          "external_id": "itviec-4418",
+          "title": "Senior Frontend Engineer (Banking, Typescript)",
+          "url": "https://techjobs.vn/companies/raksul-vietnam/jobs/itviec-4418",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-frontend-engineer-banking-typescript-raksul-vietnam-4418",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Improving legacy code/system and working with REST API, GraphQL."
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong understanding of RESTful APIs design ( GraphQL desirable) and Microservices-based system;"
+        }
+      ]
+    },
+    "responsive-design": {
+      "skills": [
+        "responsive-design"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.262,
+        "pct_any": 0.262,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Frontend Developer": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid understanding of HTML5, CSS3, responsive design, and cross-browser compatibility."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kiến thức về Responsive Design và tối ưu hiệu năng giao diện."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Expert in HTML5, CSS3, Tailwind CSS, Responsive Design, and Accessibility/SEO."
+        },
+        {
+          "job_id": 1728775,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23759749",
+          "title": "Frontend Developer (Angular)",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23759749",
+          "apply_url": "https://careers.dxc.com/job/23759749/frontend-developer-angular-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Experience in Angular, modern HTML5/CSS3 & JavaScript/TypeScript, and Responsive Web Design with modern CSS frameworks, along with state management libraries."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Proficiency in responsive design, accessibility standards, and cross-browser compatibility"
+        },
+        {
+          "job_id": 1202848,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "frontend-engineer",
+          "title": "Frontend Engineer (HCMC)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/frontend-engineer",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/frontend-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Solid understanding of HTML5, CSS3 , and responsive design principles ."
+        }
+      ]
+    },
+    "accessibility": {
+      "skills": [
+        "accessibility"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 2,
+        "jobs_any": 16,
+        "pct_must": 0.23,
+        "pct_any": 0.262,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "Frontend Developer": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with Web performance and accessibility."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Deep understanding of Web Accessibility (WCAG) and SEO best practices."
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Expert in all areas of web development (HTML5, CSS3, Bootstrap, Foundation, JQuery , JSON) including accessibility and security concerns;"
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Expert in HTML5, CSS3, Tailwind CSS, Responsive Design, and Accessibility/SEO."
+        },
+        {
+          "job_id": 1692966,
+          "company_slug": "anyaxis",
+          "company_name": "AnyAxis Labs",
+          "external_id": "anyaxis-software-engineer-nextjs-flutter",
+          "title": "Software Engineer — Next.js + Flutter",
+          "url": "https://techjobs.vn/companies/anyaxis/jobs/anyaxis-software-engineer-nextjs-flutter",
+          "apply_url": "https://www.anyax.is/careers/software-engineer-nextjs-flutter",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Strong command of component architecture, state management, typed APIs, design systems, accessibility, and cross-platform performance."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Proficiency in responsive design, accessibility standards, and cross-browser compatibility"
+        }
+      ]
+    },
+    "design-systems": {
+      "skills": [
+        "design-systems",
+        "figma"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 3,
+        "jobs_any": 11,
+        "pct_must": 0.131,
+        "pct_any": 0.18,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "Frontend Developer": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Design System Management: Own and scale the Bosch Digital Design System and component library, ensuring pixel-perfect consistency across all regions and product modules. You will ensure Bosch Corporate Design is applied correctly."
+        },
+        {
+          "job_id": 1692966,
+          "company_slug": "anyaxis",
+          "company_name": "AnyAxis Labs",
+          "external_id": "anyaxis-software-engineer-nextjs-flutter",
+          "title": "Software Engineer — Next.js + Flutter",
+          "url": "https://techjobs.vn/companies/anyaxis/jobs/anyaxis-software-engineer-nextjs-flutter",
+          "apply_url": "https://www.anyax.is/careers/software-engineer-nextjs-flutter",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Strong command of component architecture, state management, typed APIs, design systems, accessibility, and cross-platform performance."
+        },
+        {
+          "job_id": 1186186,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "junior-and-senior-frontend-developer",
+          "title": "Junior & Senior Frontend Developer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/junior-and-senior-frontend-developer",
+          "apply_url": "https://vinrobotics.net/career/junior-and-senior-frontend-developer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with UI/UX design and proficiency using tools such as Figma."
+        },
+        {
+          "job_id": 288589,
+          "company_slug": "optimizely",
+          "company_name": "Optimizely",
+          "external_id": "1341173455",
+          "title": "Senior Frontend Engineer (Hanoi, VN)",
+          "url": "https://techjobs.vn/companies/optimizely/jobs/1341173455",
+          "apply_url": "https://careers.optimizely.com/job/Hanoi-Senior-Frontend-Engineer/1341173455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "You are used to working with design systems and implementing reusable components"
+        },
+        {
+          "job_id": 1824,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1943",
+          "title": "CW | Senior Frontend Engineer (AI-Assisted Development)",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1943",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1943/cw-%7c-senior-frontend-engineer-%28ai-assisted-development%29/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Storybook & UI consistency : Maintain and evolve our component libraries using tools like Storybook, ensuring reusability, accessibility, and design fidelity."
+        },
+        {
+          "job_id": 1753577,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840025",
+          "title": "Senior Software Engineer, Frontend",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840025",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840025-senior-software-engineer-frontend",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Build and maintain component libraries and design systems, ensuring consistency, accessibility, and reusability"
+        }
+      ]
+    },
+    "web-performance": {
+      "skills": [
+        "web-performance",
+        "performance-optimization"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 4,
+        "jobs_any": 17,
+        "pct_must": 0.213,
+        "pct_any": 0.279,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "by_role": {
+          "Frontend Developer": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2765896,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55885",
+          "title": "TMO - Software Engineer (Web Frontend/ Digital Banking)",
+          "url": "https://techjobs.vn/companies/acb/jobs/55885",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-software-engineer-web-frontend-digital-banking-55885",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge and hands-on experience with Web performance and accessibility."
+        },
+        {
+          "job_id": 2471245,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-4513-6ea4-1981-08def2cf3217",
+          "title": "Frontend Developer (Angular/React/Next.js)",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-4513-6ea4-1981-08def2cf3217",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/yvxWeR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kiến thức về Responsive Design và tối ưu hiệu năng giao diện."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience in frontend performance optimization and SEO."
+        },
+        {
+          "job_id": 2127980,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7894",
+          "title": "3D Web Engineer (Three.js, WebGL, WebGPU)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7894",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/XMLNAME-3D-Web-Engineer--Threejs--WebGL--WebGPU-_R7894",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Good understanding of frontend reliability, scalability, performance optimization, maintainability, and testing."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong background in state management, performance optimization, and code architecture"
+        },
+        {
+          "job_id": 1447,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6699",
+          "title": "Software Engineer (Frontend), VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6699",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6699-software-engineer-frontend-vnggames-vi",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Awareness of web performance optimization, Core Web Vitals, and browser rendering processes."
+        }
+      ]
+    },
+    "seo": {
+      "skills": [
+        "seo"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.082,
+        "pct_any": 0.082,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 0
+        },
+        "by_role": {
+          "Frontend Developer": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience in frontend performance optimization and SEO."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Deep understanding of Web Accessibility (WCAG) and SEO best practices."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Expert in HTML5, CSS3, Tailwind CSS, Responsive Design, and Accessibility/SEO."
+        },
+        {
+          "job_id": 2195754,
+          "company_slug": "citics",
+          "company_name": "Citics",
+          "external_id": "4504",
+          "title": "Middle Front-end Engineer",
+          "url": "https://techjobs.vn/companies/citics/jobs/4504",
+          "apply_url": "https://citics.vn/chi-tiet-tuyen-dung/4504",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2025-11-08",
+          "quote": "Experience in web performance optimization and SEO ."
+        }
+      ]
+    },
+    "frontend-testing": {
+      "skills": [
+        "jest",
+        "unit-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 4,
+        "jobs_any": 17,
+        "pct_must": 0.213,
+        "pct_any": 0.279,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "by_role": {
+          "Frontend Developer": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Understanding of frontend testing practices (Jest, React Testing Library, Cypress, etc.)."
+        },
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm sử dụng Git, npm, ESLint, Prettier và viết unit test bằng Jest hoặc công cụ tương đương."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Testing: Strong background in automated testing frameworks like Jest, Cypress, or Playwright."
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Experience in using front-end testing and test runners ( eg. Selenium, Mocha/Chai/Jest)."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Proficient with modern build tools (Git, Webpack/Vite) and testing frameworks (Jest, React Testing Library)."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with testing frameworks (Jest, Cypress, Playwright)"
+        }
+      ]
+    },
+    "e2e-testing": {
+      "skills": [
+        "playwright",
+        "cypress"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.115,
+        "pct_any": 0.148,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "Frontend Developer": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2747662,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465490647",
+          "title": "Senior Frontend Developer (ReactJS)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465490647",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465490647",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Understanding of frontend testing practices (Jest, React Testing Library, Cypress, etc.)."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Testing: Strong background in automated testing frameworks like Jest, Cypress, or Playwright."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with testing frameworks (Jest, Cypress, Playwright)"
+        },
+        {
+          "job_id": 1202848,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "frontend-engineer",
+          "title": "Frontend Engineer (HCMC)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/frontend-engineer",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/frontend-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Write unit tests and end-to-end tests to ensure stability and performance (e.g., using Jest, Cypress, Playwright, Open Web Components)."
+        },
+        {
+          "job_id": 1833,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1780",
+          "title": "MT | Senior/ Medior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1780",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1780/mt-%7c-senior--medior-frontend-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Strong experience using testing frameworks such as Jest and Cypress and integrating these with CI/CD"
+        },
+        {
+          "job_id": 1753577,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840025",
+          "title": "Senior Software Engineer, Frontend",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840025",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840025-senior-software-engineer-frontend",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Testing strategy across unit, integration, and end-to-end (Cypress or Playwright)."
+        }
+      ]
+    },
+    "web-security": {
+      "skills": [
+        "web-security"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 1,
+        "jobs_any": 9,
+        "pct_must": 0.131,
+        "pct_any": 0.148,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "Frontend Developer": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Security awareness (OWASP front-end risks, XSS/CSP, secure handling of untrusted content)."
+        },
+        {
+          "job_id": 1438,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6726",
+          "title": "Junior Frontend Engineer, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6726",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6726-frontend-engineer-vnggames",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-29",
+          "quote": "Solid understanding of frontend security best practices (e.g., XSS prevention, cookies, authentication)."
+        },
+        {
+          "job_id": 1824,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1943",
+          "title": "CW | Senior Frontend Engineer (AI-Assisted Development)",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1943",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1943/cw-%7c-senior-frontend-engineer-%28ai-assisted-development%29/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "You have a deep understanding of frontend security principles (e.g. XSS, CSRF, CSP, CORS, authentication flows) and how to mitigate them."
+        },
+        {
+          "job_id": 1723,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "154",
+          "title": "Senior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/cake/jobs/154",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Senior-Frontend-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-05-04",
+          "quote": "Good experienced in security awareness and solutions for client side such as JWT, XSS, Hashing, ..."
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": null
+        },
+        {
+          "job_id": 1698,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-frontend-engineer-reactjsvuejs-3562",
+          "title": "Principal Frontend Engineer (ReactJS/VueJS)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-frontend-engineer-reactjsvuejs-3562",
+          "apply_url": "https://andpad.vn/job/principal-frontend-engineer-reactjsvuejs-3562",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": null
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 6,
+        "jobs_any": 16,
+        "pct_must": 0.164,
+        "pct_any": 0.262,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 9,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "by_role": {
+          "Frontend Developer": 15,
+          "Frontend": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Design, build and manage continuous integration, build management and deployment scripts, systems, and any code as required."
+        },
+        {
+          "job_id": 2481638,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-2755",
+          "title": "Frontend Developer (ERP Focus, ReactJS, VueJS)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-2755",
+          "apply_url": "https://itviec.com/viec-lam-it/frontend-developer-erp-focus-reactjs-vuejs-gon-tech-2755",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proficient with Git, CI/CD; Docker is a plus."
+        },
+        {
+          "job_id": 2338737,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832189",
+          "title": "[SO] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832189",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832189",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Build & Deployment: Proficiency with Git-based workflows, and CI/CD (GitHub Actions/GitLab CI/Jenkins) with quality gates."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Work with delivery teams to achieve success through development using CI/CD and DevOps practices, processes, and tooling"
+        },
+        {
+          "job_id": 288589,
+          "company_slug": "optimizely",
+          "company_name": "Optimizely",
+          "external_id": "1341173455",
+          "title": "Senior Frontend Engineer (Hanoi, VN)",
+          "url": "https://techjobs.vn/companies/optimizely/jobs/1341173455",
+          "apply_url": "https://careers.optimizely.com/job/Hanoi-Senior-Frontend-Engineer/1341173455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "You have experience configuring or maintaining CI/CD tools"
+        },
+        {
+          "job_id": 1833,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1780",
+          "title": "MT | Senior/ Medior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1780",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1780/mt-%7c-senior--medior-frontend-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Strong experience using testing frameworks such as Jest and Cypress and integrating these with CI/CD"
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.098,
+        "pct_any": 0.098,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Frontend Developer": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2764635,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121672",
+          "title": "Senior Analyst, Engineer (React) - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121672",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--React----BEB_JR121672",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid experience in Agile (Scrum model) development environments"
+        },
+        {
+          "job_id": 2310721,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147691469",
+          "title": "[BD] Lead Front-end Developer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147691469",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147691469",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-06",
+          "quote": "Agile Mindset: Proven track record of delivering in fast-paced, sprint-based global environments."
+        },
+        {
+          "job_id": 2127556,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1110",
+          "title": "(HN) Senior Frontend Engineer (AI Platform)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1110",
+          "apply_url": "https://careers.onemount.com/jobs/1110",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong problem-solving skills and proven experience in Agile/Scrum environments."
+        },
+        {
+          "job_id": 1375716,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23736571",
+          "title": "Front-end Developer + Hybrid Mobile (Ionic/Cordova)",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23736571",
+          "apply_url": "https://careers.dxc.com/job/23736571/front-end-developer-hybrid-mobile-ionic-cordova-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-20",
+          "quote": "Familiar with Agile/SCRUM methodologies and tools such as JIRA ."
+        },
+        {
+          "job_id": 288589,
+          "company_slug": "optimizely",
+          "company_name": "Optimizely",
+          "external_id": "1341173455",
+          "title": "Senior Frontend Engineer (Hanoi, VN)",
+          "url": "https://techjobs.vn/companies/optimizely/jobs/1341173455",
+          "apply_url": "https://careers.optimizely.com/job/Hanoi-Senior-Frontend-Engineer/1341173455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "You are a team player with a profound practical experience in implementing large web applications in an agile, cross-functional environment"
+        },
+        {
+          "job_id": 2355799,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121537",
+          "title": "Senior Analyst, Engineer - Java",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121537",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer---Java_JR121537-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong understanding of standard Software Engineering processes, Testing, and Agile methodology ;"
+        }
+      ]
+    },
+    "ai-coding-tools": {
+      "skills": [
+        "ai-coding-tools"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 2,
+        "jobs_any": 5,
+        "pct_must": 0.049,
+        "pct_any": 0.082,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Frontend Developer": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471278,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-4670-08def3c144a1",
+          "title": "Frontend Developer (Angular) - HRM",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-4670-08def3c144a1",
+          "apply_url": "https://careers.fptis.com/vi/jobs/P9W0lq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm sử dụng các trợ lý AI phục vụ phát triển phần mềm như GitHub Copilot, ChatGPT, Claude, Codex hoặc công cụ tương đương."
+        },
+        {
+          "job_id": 1447,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6699",
+          "title": "Software Engineer (Frontend), VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6699",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6699-software-engineer-frontend-vnggames-vi",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Leverage AI-powered tools (e.g., Claude, Cursor) to accelerate development, improve code quality, and automate workflows."
+        },
+        {
+          "job_id": 1824,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1943",
+          "title": "CW | Senior Frontend Engineer (AI-Assisted Development)",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1943",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1943/cw-%7c-senior-frontend-engineer-%28ai-assisted-development%29/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "AI-assisted workflows : Act as an AI champion by driving the adoption of AI-assisted development workflows, leveraging tools like GitHub Copilot and AI integrations within Figma and Storybook to accelerate delivery and improve code quality."
+        },
+        {
+          "job_id": 2127980,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7894",
+          "title": "3D Web Engineer (Three.js, WebGL, WebGPU)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7894",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/XMLNAME-3D-Web-Engineer--Threejs--WebGL--WebGPU-_R7894",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Plus: Experience using AI-assisted development tools such as GitHub Copilot, Cursor, Windsurf, or similar tools."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "devops",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng hệ thống",
+        "en": "System foundations"
+      },
+      "topics": [
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "networking",
+          "skills": [
+            "networking",
+            "tcp-ip",
+            "dns-dhcp",
+            "routing-switching",
+            "load-balancing"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scripting",
+      "title": {
+        "vi": "Scripting",
+        "en": "Scripting"
+      },
+      "topics": [
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "go",
+          "skills": [
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "containers",
+      "title": {
+        "vi": "Container",
+        "en": "Containers"
+      },
+      "topics": [
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "helm",
+          "skills": [
+            "helm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cicd",
+      "title": {
+        "vi": "CI/CD",
+        "en": "CI/CD"
+      },
+      "topics": [
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "jenkins",
+          "skills": [
+            "jenkins"
+          ]
+        },
+        {
+          "topic": "gitlab-ci",
+          "skills": [
+            "gitlab-ci"
+          ]
+        },
+        {
+          "topic": "github-actions",
+          "skills": [
+            "github-actions"
+          ]
+        },
+        {
+          "topic": "gitops",
+          "skills": [
+            "argocd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iac",
+      "title": {
+        "vi": "Infrastructure as Code",
+        "en": "Infrastructure as Code"
+      },
+      "topics": [
+        {
+          "topic": "terraform",
+          "skills": [
+            "terraform"
+          ]
+        },
+        {
+          "topic": "ansible",
+          "skills": [
+            "ansible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Cloud",
+        "en": "Cloud"
+      },
+      "topics": [
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "aws-core-services",
+          "skills": [
+            "aws-core-services"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observability",
+      "title": {
+        "vi": "Giám sát",
+        "en": "Monitoring"
+      },
+      "topics": [
+        {
+          "topic": "prometheus-grafana",
+          "skills": [
+            "prometheus",
+            "monitoring"
+          ]
+        },
+        {
+          "topic": "logging",
+          "skills": [
+            "elk"
+          ]
+        },
+        {
+          "topic": "observability",
+          "skills": [
+            "observability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "vi": "Vận hành và bảo mật",
+        "en": "Operations and security"
+      },
+      "topics": [
+        {
+          "topic": "incident-management",
+          "skills": [
+            "incident-management",
+            "root-cause-analysis"
+          ]
+        },
+        {
+          "topic": "cloud-security",
+          "skills": [
+            "cloud-security",
+            "devsecops",
+            "iam"
+          ]
+        },
+        {
+          "topic": "microservices",
+          "skills": [
+            "microservices"
+          ]
+        }
+      ]
+    }
+  ]
+}

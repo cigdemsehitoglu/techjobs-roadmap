@@ -1,0 +1,1 @@
+A roadmap for DevOps and Cloud Engineers in Vietnam, built from the jobs open on techjobs.vn. Kubernetes, Terraform, AWS and CI/CD are the most frequent requirements, on top of solid Linux, networking and scripting. Go from the operating system and network, to containers, automation and the cloud, then monitoring and operations.

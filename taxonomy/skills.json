@@ -1,0 +1,4964 @@
+{
+  "skills": {
+    "ab-testing": {
+      "label": "A/B testing & experimentation",
+      "category": "data",
+      "same_as": [
+        "a-b-testing",
+        "experimentation"
+      ],
+      "aliases": [
+        "a/b test",
+        "a/b testing",
+        "ab test",
+        "experiment",
+        "experimentation"
+      ],
+      "parents": [
+        "statistics"
+      ]
+    },
+    "abap": {
+      "label": "ABAP",
+      "category": "language"
+    },
+    "accessibility": {
+      "label": "Accessibility (a11y)",
+      "category": "frontend",
+      "same_as": [
+        "web-accessibility",
+        "wcag"
+      ],
+      "aliases": [
+        "accessibility",
+        "a11y",
+        "wcag",
+        "aria"
+      ],
+      "parents": [
+        "html"
+      ]
+    },
+    "account-management": {
+      "label": "Account management",
+      "category": "business",
+      "same_as": [
+        "key-account-management",
+        "client-relationship-management",
+        "relationship-management",
+        "relationship-building",
+        "customer-success",
+        "partnership-management",
+        "partner-management",
+        "channel-partner-management"
+      ],
+      "aliases": [
+        "account management",
+        "key account",
+        "customer success",
+        "client relationship",
+        "partner"
+      ]
+    },
+    "active-directory": {
+      "label": "Active Directory & identity",
+      "category": "os",
+      "same_as": [
+        "group-policy",
+        "entra-id",
+        "azure-ad",
+        "ldap",
+        "intune"
+      ],
+      "aliases": [
+        "active directory",
+        "ad ds",
+        "group policy",
+        "gpo",
+        "entra id",
+        "azure ad",
+        "ldap",
+        "intune"
+      ],
+      "parents": [
+        "windows-server"
+      ]
+    },
+    "adobe-creative-suite": {
+      "label": "Adobe Creative Suite",
+      "category": "design",
+      "same_as": [
+        "photoshop",
+        "adobe-photoshop",
+        "illustrator",
+        "adobe-illustrator"
+      ],
+      "aliases": [
+        "photoshop",
+        "illustrator",
+        "adobe"
+      ]
+    },
+    "agile": {
+      "label": "Agile",
+      "category": "process",
+      "same_as": [
+        "agile-scrum",
+        "agile-methodologies"
+      ],
+      "aliases": [
+        "agile"
+      ]
+    },
+    "ai-agents": {
+      "label": "AI agents & tool calling",
+      "category": "ai",
+      "same_as": [
+        "agentic-ai",
+        "function-calling",
+        "multi-agent-systems",
+        "mcp",
+        "agentic-workflows",
+        "ai-agent"
+      ],
+      "aliases": [
+        "ai agent",
+        "ai agents",
+        "agentic",
+        "function calling",
+        "tool calling",
+        "mcp",
+        "multi-agent"
+      ],
+      "parents": [
+        "llm"
+      ]
+    },
+    "ai-assisted-testing": {
+      "label": "AI-assisted testing",
+      "category": "testing",
+      "same_as": [
+        "ai-testing"
+      ],
+      "aliases": [
+        "ai testing",
+        "ai-assisted testing"
+      ]
+    },
+    "ai-coding-tools": {
+      "label": "AI coding tools (Copilot, Cursor, Claude Code)",
+      "category": "tool",
+      "same_as": [
+        "github-copilot",
+        "cursor",
+        "claude-code",
+        "copilot",
+        "codex",
+        "ai-assisted-development",
+        "ai-tools",
+        "chatgpt"
+      ],
+      "aliases": [
+        "copilot",
+        "github copilot",
+        "cursor",
+        "claude code",
+        "codex",
+        "chatgpt",
+        "ai tools",
+        "ai-assisted"
+      ]
+    },
+    "ai-literacy": {
+      "label": "AI fundamentals",
+      "category": "ai",
+      "same_as": [
+        "ai",
+        "artificial-intelligence",
+        "ai-literacy",
+        "ai-applications"
+      ],
+      "aliases": [
+        "ai",
+        "artificial intelligence",
+        "trí tuệ nhân tạo"
+      ]
+    },
+    "airflow": {
+      "label": "Airflow & orchestration",
+      "category": "data",
+      "same_as": [
+        "prefect",
+        "dagster",
+        "workflow-orchestration",
+        "azure-data-factory"
+      ],
+      "aliases": [
+        "airflow",
+        "prefect",
+        "dagster",
+        "orchestration",
+        "data factory"
+      ],
+      "parents": [
+        "python"
+      ]
+    },
+    "aml-kyc": {
+      "label": "AML / KYC",
+      "category": "domain",
+      "same_as": [
+        "kyc",
+        "aml",
+        "customer-due-diligence",
+        "transaction-monitoring",
+        "fraud-detection"
+      ],
+      "aliases": [
+        "aml",
+        "kyc",
+        "anti-money laundering",
+        "due diligence",
+        "transaction monitoring"
+      ]
+    },
+    "android": {
+      "label": "Android",
+      "category": "mobile",
+      "same_as": [
+        "android-sdk",
+        "android-development",
+        "jetpack",
+        "android-jetpack",
+        "room",
+        "android-studio"
+      ],
+      "aliases": [
+        "android sdk",
+        "android studio",
+        "jetpack"
+      ],
+      "parents": [
+        "kotlin"
+      ]
+    },
+    "angular": {
+      "label": "Angular",
+      "category": "frontend",
+      "same_as": [
+        "angularjs"
+      ],
+      "aliases": [
+        "angularjs",
+        "angular.js"
+      ],
+      "parents": [
+        "typescript"
+      ]
+    },
+    "ansible": {
+      "label": "Ansible",
+      "category": "devops",
+      "same_as": [
+        "configuration-management"
+      ],
+      "aliases": [
+        "configuration management",
+        "ansible"
+      ]
+    },
+    "apex": {
+      "label": "Apex (Salesforce)",
+      "category": "language",
+      "aliases": [
+        "Apex"
+      ],
+      "parents": [
+        "salesforce"
+      ]
+    },
+    "api-design": {
+      "label": "API design",
+      "category": "practice",
+      "same_as": [
+        "openapi",
+        "swagger"
+      ],
+      "aliases": [
+        "openapi",
+        "swagger",
+        "api documentation"
+      ],
+      "parents": [
+        "rest-api"
+      ]
+    },
+    "api-gateway": {
+      "label": "API gateway",
+      "category": "devops",
+      "aliases": [
+        "kong",
+        "apigee"
+      ]
+    },
+    "api-testing": {
+      "label": "API testing",
+      "category": "testing",
+      "same_as": [
+        "postman",
+        "soapui",
+        "rest-assured"
+      ],
+      "aliases": [
+        "postman",
+        "soapui",
+        "rest assured",
+        "rest-assured",
+        "api testing",
+        "api test"
+      ],
+      "parents": [
+        "rest-api"
+      ]
+    },
+    "appium": {
+      "label": "Appium",
+      "category": "testing",
+      "parents": [
+        "mobile-testing"
+      ]
+    },
+    "application-security": {
+      "label": "Application security (SAST, DAST, SCA)",
+      "category": "security",
+      "same_as": [
+        "sast",
+        "dast",
+        "sca",
+        "secure-coding",
+        "web-application-security",
+        "api-security"
+      ],
+      "aliases": [
+        "sast",
+        "dast",
+        "sca",
+        "secure coding",
+        "appsec",
+        "application security"
+      ],
+      "parents": [
+        "web-security"
+      ]
+    },
+    "argocd": {
+      "label": "Argo CD",
+      "category": "devops",
+      "same_as": [
+        "gitops"
+      ],
+      "aliases": [
+        "argocd",
+        "argo cd",
+        "gitops",
+        "flux"
+      ],
+      "parents": [
+        "kubernetes"
+      ]
+    },
+    "asic-verification": {
+      "label": "Digital design & verification (UVM)",
+      "category": "hardware",
+      "same_as": [
+        "uvm",
+        "primetime",
+        "lvs",
+        "drc",
+        "physical-verification",
+        "timing-closure"
+      ],
+      "aliases": [
+        "uvm",
+        "primetime",
+        "lvs",
+        "drc",
+        "timing closure",
+        "sta"
+      ],
+      "parents": [
+        "systemverilog"
+      ]
+    },
+    "aspice": {
+      "label": "ASPICE & V-model",
+      "category": "process",
+      "same_as": [
+        "v-model",
+        "automotive-spice"
+      ],
+      "aliases": [
+        "aspice",
+        "automotive spice",
+        "v-model"
+      ]
+    },
+    "automotive-networks": {
+      "label": "Automotive networks (CAN, LIN, Ethernet)",
+      "category": "hardware",
+      "same_as": [
+        "can",
+        "lin",
+        "flexray",
+        "ethernet",
+        "automotive-ethernet",
+        "can-bus",
+        "some-ip"
+      ],
+      "aliases": [
+        "CAN bus",
+        "LIN",
+        "FlexRay",
+        "automotive ethernet",
+        "SOME/IP"
+      ],
+      "case_sensitive": true
+    },
+    "autosar": {
+      "label": "AUTOSAR",
+      "category": "hardware",
+      "case_sensitive": true,
+      "parents": [
+        "automotive-networks"
+      ]
+    },
+    "aws": {
+      "label": "AWS",
+      "category": "cloud",
+      "same_as": [
+        "amazon-web-services"
+      ],
+      "aliases": [
+        "amazon web services"
+      ]
+    },
+    "aws-core-services": {
+      "label": "AWS core services (EC2, S3, VPC, IAM)",
+      "category": "cloud",
+      "same_as": [
+        "ec2",
+        "s3",
+        "aws-s3",
+        "vpc",
+        "rds",
+        "aws-rds",
+        "lambda",
+        "aws-lambda",
+        "ecs",
+        "eks",
+        "sqs",
+        "sns",
+        "cloudwatch",
+        "cloudformation"
+      ],
+      "aliases": [
+        "EC2",
+        "S3",
+        "VPC",
+        "RDS",
+        "Lambda",
+        "ECS",
+        "EKS",
+        "SQS",
+        "SNS",
+        "CloudWatch",
+        "CloudFormation"
+      ],
+      "parents": [
+        "aws"
+      ]
+    },
+    "azure": {
+      "label": "Azure",
+      "category": "cloud",
+      "same_as": [
+        "microsoft-azure"
+      ],
+      "aliases": [
+        "microsoft azure"
+      ]
+    },
+    "azure-devops": {
+      "label": "Azure DevOps",
+      "category": "devops",
+      "aliases": [
+        "azure pipelines"
+      ],
+      "parents": [
+        "ci-cd"
+      ]
+    },
+    "b2b-sales": {
+      "label": "B2B & enterprise sales",
+      "category": "business",
+      "same_as": [
+        "enterprise-sales",
+        "sales",
+        "technical-sales-b2b",
+        "it-solution-sales",
+        "channel-sales",
+        "sales-forecasting",
+        "prospecting",
+        "pipeline-management"
+      ],
+      "aliases": [
+        "b2b",
+        "enterprise sales",
+        "sales",
+        "pipeline",
+        "prospecting",
+        "bán hàng"
+      ]
+    },
+    "backlog-management": {
+      "label": "Backlog management",
+      "category": "business",
+      "same_as": [
+        "product-backlog-management"
+      ],
+      "aliases": [
+        "backlog",
+        "product backlog",
+        "backlog refinement",
+        "grooming"
+      ],
+      "parents": [
+        "scrum"
+      ]
+    },
+    "backup-and-recovery": {
+      "label": "Backup & recovery",
+      "category": "database",
+      "same_as": [
+        "backup-restore",
+        "backup",
+        "recovery-testing"
+      ],
+      "aliases": [
+        "backup",
+        "restore",
+        "backup and recovery"
+      ]
+    },
+    "bash": {
+      "label": "Bash",
+      "category": "language",
+      "same_as": [
+        "shell-scripting",
+        "shell",
+        "scripting"
+      ],
+      "aliases": [
+        "shell script",
+        "shell scripting",
+        "bash scripting"
+      ],
+      "parents": [
+        "linux"
+      ]
+    },
+    "bdd": {
+      "label": "BDD (Cucumber)",
+      "category": "testing",
+      "same_as": [
+        "cucumber",
+        "gherkin"
+      ],
+      "aliases": [
+        "bdd",
+        "cucumber",
+        "gherkin"
+      ],
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "bi-tools": {
+      "label": "BI tools (Looker, Metabase, Superset)",
+      "category": "data",
+      "same_as": [
+        "looker",
+        "looker-studio",
+        "metabase",
+        "superset",
+        "qlik",
+        "bi"
+      ],
+      "aliases": [
+        "looker",
+        "looker studio",
+        "metabase",
+        "superset",
+        "qlik",
+        "BI tool"
+      ]
+    },
+    "budget-management": {
+      "label": "Budget & cost management",
+      "category": "business",
+      "same_as": [
+        "budgeting",
+        "cost-management",
+        "cost-estimation",
+        "resource-management"
+      ],
+      "aliases": [
+        "budget",
+        "cost",
+        "estimation",
+        "effort estimation",
+        "chi phí"
+      ],
+      "parents": [
+        "project-management"
+      ]
+    },
+    "bug-tracking": {
+      "label": "Bug tracking & reporting",
+      "category": "testing",
+      "same_as": [
+        "defect-tracking",
+        "bug-reporting",
+        "defect-management",
+        "redmine"
+      ],
+      "aliases": [
+        "bug report",
+        "bug tracking",
+        "defect",
+        "defects"
+      ]
+    },
+    "business-analysis": {
+      "label": "Business analysis",
+      "category": "business",
+      "same_as": [
+        "business-analysis-skills"
+      ],
+      "aliases": [
+        "business analysis",
+        "phân tích nghiệp vụ"
+      ]
+    },
+    "business-development": {
+      "label": "Business development",
+      "category": "business",
+      "same_as": [
+        "partnership-development"
+      ],
+      "aliases": [
+        "business development",
+        "bd"
+      ]
+    },
+    "c": {
+      "label": "C",
+      "category": "language",
+      "aliases": [
+        "C"
+      ],
+      "case_sensitive": true
+    },
+    "caching": {
+      "label": "Caching",
+      "category": "practice",
+      "aliases": [
+        "cache",
+        "caching"
+      ]
+    },
+    "capa": {
+      "label": "CAPA & quality control",
+      "category": "process",
+      "same_as": [
+        "quality-control",
+        "control-plans",
+        "control-plan",
+        "ppap",
+        "apqp"
+      ],
+      "aliases": [
+        "capa",
+        "corrective action",
+        "quality control",
+        "control plan",
+        "ppap",
+        "apqp"
+      ]
+    },
+    "capacity-planning": {
+      "label": "Capacity planning",
+      "category": "process",
+      "aliases": [
+        "capacity planning"
+      ]
+    },
+    "capl": {
+      "label": "CAPL",
+      "category": "language"
+    },
+    "cassandra": {
+      "label": "Cassandra",
+      "category": "database",
+      "parents": [
+        "nosql"
+      ]
+    },
+    "ci-cd": {
+      "label": "CI/CD",
+      "category": "devops",
+      "same_as": [
+        "continuous-integration",
+        "continuous-delivery",
+        "cicd"
+      ],
+      "aliases": [
+        "ci/cd",
+        "ci cd",
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment"
+      ],
+      "parents": [
+        "git"
+      ]
+    },
+    "clean-architecture": {
+      "label": "Clean architecture",
+      "category": "architecture",
+      "same_as": [
+        "hexagonal-architecture"
+      ],
+      "aliases": [
+        "hexagonal architecture",
+        "onion architecture"
+      ]
+    },
+    "clean-code": {
+      "label": "Clean code",
+      "category": "practice",
+      "aliases": [
+        "clean code"
+      ]
+    },
+    "clickhouse": {
+      "label": "ClickHouse",
+      "category": "database"
+    },
+    "cloud": {
+      "label": "Cloud computing",
+      "category": "cloud",
+      "same_as": [
+        "cloud-computing",
+        "cloud-platforms",
+        "public-cloud",
+        "cloud-infrastructure"
+      ],
+      "aliases": [
+        "cloud computing",
+        "cloud platform",
+        "điện toán đám mây"
+      ]
+    },
+    "cloud-data-warehouses": {
+      "label": "Cloud warehouses (BigQuery, Snowflake, Redshift)",
+      "category": "data",
+      "same_as": [
+        "bigquery",
+        "snowflake",
+        "redshift",
+        "synapse"
+      ],
+      "aliases": [
+        "bigquery",
+        "snowflake",
+        "redshift",
+        "synapse"
+      ],
+      "parents": [
+        "data-warehousing"
+      ]
+    },
+    "cloud-native": {
+      "label": "Cloud-native & open source infrastructure",
+      "category": "cloud",
+      "same_as": [
+        "open-source",
+        "cloud-native-architecture"
+      ],
+      "aliases": [
+        "open source",
+        "cloud native",
+        "cncf"
+      ],
+      "parents": [
+        "kubernetes"
+      ]
+    },
+    "cloud-security": {
+      "label": "Cloud security",
+      "category": "security",
+      "same_as": [
+        "container-security",
+        "cspm"
+      ],
+      "aliases": [
+        "cloud security",
+        "container security",
+        "cspm"
+      ],
+      "parents": [
+        "cloud"
+      ]
+    },
+    "code-review": {
+      "label": "Code review",
+      "category": "practice",
+      "same_as": [
+        "secure-code-review"
+      ],
+      "aliases": [
+        "code reviews",
+        "review code"
+      ]
+    },
+    "communication": {
+      "label": "Communication",
+      "category": "soft-skill",
+      "same_as": [
+        "communication-skills",
+        "english-communication",
+        "interpersonal-skills",
+        "active-listening"
+      ],
+      "aliases": [
+        "communication",
+        "communicate",
+        "giao tiếp"
+      ]
+    },
+    "compliance": {
+      "label": "Regulatory compliance",
+      "category": "business",
+      "same_as": [
+        "regulatory-compliance",
+        "legal-compliance",
+        "compliance-management",
+        "compliance-reporting",
+        "it-compliance"
+      ],
+      "aliases": [
+        "compliance",
+        "regulatory",
+        "tuân thủ"
+      ]
+    },
+    "computer-vision": {
+      "label": "Computer vision",
+      "category": "ai",
+      "same_as": [
+        "opencv",
+        "image-processing",
+        "ocr",
+        "object-detection"
+      ],
+      "aliases": [
+        "opencv",
+        "image processing",
+        "ocr",
+        "object detection",
+        "thị giác máy tính"
+      ],
+      "parents": [
+        "deep-learning"
+      ]
+    },
+    "concurrency": {
+      "label": "Concurrency & multithreading",
+      "category": "practice",
+      "same_as": [
+        "multithreading",
+        "asynchronous-programming",
+        "async-programming"
+      ],
+      "aliases": [
+        "multi-threading",
+        "multithread",
+        "concurrent programming",
+        "asynchronous",
+        "async/await"
+      ]
+    },
+    "control-systems": {
+      "label": "Control systems",
+      "category": "hardware",
+      "same_as": [
+        "control-theory",
+        "pid",
+        "optimal-control",
+        "mpc",
+        "impedance-control",
+        "whole-body-control",
+        "nonlinear-systems"
+      ],
+      "aliases": [
+        "control theory",
+        "pid",
+        "mpc",
+        "model predictive control",
+        "control system"
+      ]
+    },
+    "coroutines": {
+      "label": "Coroutines & Flow",
+      "category": "mobile",
+      "same_as": [
+        "kotlin-coroutines",
+        "kotlin-flow",
+        "swift-concurrency"
+      ],
+      "aliases": [
+        "coroutine",
+        "coroutines",
+        "kotlin flow",
+        "async await"
+      ],
+      "parents": [
+        "kotlin"
+      ]
+    },
+    "cpp": {
+      "label": "C++",
+      "category": "language",
+      "same_as": [
+        "c++"
+      ],
+      "aliases": [
+        "c++",
+        "cplusplus"
+      ]
+    },
+    "crm": {
+      "label": "CRM concepts",
+      "category": "platform",
+      "same_as": [
+        "hubspot",
+        "crm-systems"
+      ],
+      "aliases": [
+        "crm",
+        "hubspot"
+      ]
+    },
+    "cryptography": {
+      "label": "Cryptography & PKI",
+      "category": "security",
+      "same_as": [
+        "encryption",
+        "pki",
+        "tls"
+      ],
+      "aliases": [
+        "encryption",
+        "cryptography",
+        "pki",
+        "tls",
+        "ssl"
+      ]
+    },
+    "csharp": {
+      "label": "C#",
+      "category": "language",
+      "same_as": [
+        "c#"
+      ],
+      "aliases": [
+        "c#",
+        "c sharp"
+      ]
+    },
+    "css": {
+      "label": "CSS",
+      "category": "frontend",
+      "same_as": [
+        "css3",
+        "sass",
+        "scss",
+        "less",
+        "css-modules",
+        "tailwind",
+        "tailwindcss",
+        "bootstrap"
+      ],
+      "aliases": [
+        "css3",
+        "sass",
+        "scss",
+        "tailwind",
+        "bootstrap"
+      ],
+      "parents": [
+        "html"
+      ]
+    },
+    "customer-service": {
+      "label": "Customer service",
+      "category": "soft-skill",
+      "same_as": [
+        "customer-service-skills"
+      ],
+      "aliases": [
+        "customer service",
+        "customer-facing",
+        "chăm sóc khách hàng"
+      ]
+    },
+    "cypress": {
+      "label": "Cypress",
+      "category": "testing",
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "dart": {
+      "label": "Dart",
+      "category": "language"
+    },
+    "data-analysis": {
+      "label": "Data analysis",
+      "category": "data",
+      "same_as": [
+        "data-analytics",
+        "analytics",
+        "analytical-skills",
+        "data-driven-decision-making"
+      ],
+      "aliases": [
+        "data analysis",
+        "data analytics",
+        "phân tích dữ liệu"
+      ]
+    },
+    "data-protection": {
+      "label": "Data protection & privacy",
+      "category": "security",
+      "same_as": [
+        "gdpr",
+        "data-privacy",
+        "pdpd"
+      ],
+      "aliases": [
+        "gdpr",
+        "data privacy",
+        "data protection",
+        "nghị định 13",
+        "personal data"
+      ]
+    },
+    "data-quality": {
+      "label": "Data quality & governance",
+      "category": "data",
+      "same_as": [
+        "data-governance",
+        "data-lineage",
+        "metadata-management",
+        "data-catalog"
+      ],
+      "aliases": [
+        "data quality",
+        "data governance",
+        "data lineage",
+        "data catalog"
+      ]
+    },
+    "data-structures": {
+      "label": "Data structures & algorithms",
+      "category": "practice",
+      "same_as": [
+        "algorithms",
+        "data-structures-and-algorithms"
+      ],
+      "aliases": [
+        "data structure",
+        "algorithm",
+        "algorithms",
+        "dsa",
+        "cấu trúc dữ liệu",
+        "giải thuật"
+      ]
+    },
+    "data-visualization": {
+      "label": "Data visualization & dashboards",
+      "category": "data",
+      "same_as": [
+        "dashboarding",
+        "dashboards",
+        "reporting",
+        "data-storytelling"
+      ],
+      "aliases": [
+        "dashboard",
+        "dashboards",
+        "data visualization",
+        "visualisation",
+        "report",
+        "báo cáo"
+      ]
+    },
+    "data-warehousing": {
+      "label": "Data warehousing",
+      "category": "data",
+      "same_as": [
+        "data-warehouse",
+        "dimensional-modeling",
+        "star-schema"
+      ],
+      "aliases": [
+        "data warehouse",
+        "dwh",
+        "star schema",
+        "dimensional modeling",
+        "kimball"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "database-design": {
+      "label": "Database design",
+      "category": "database",
+      "same_as": [
+        "data-modeling",
+        "data-modelling",
+        "database-architecture"
+      ],
+      "aliases": [
+        "data modeling",
+        "data modelling",
+        "schema design",
+        "thiết kế cơ sở dữ liệu"
+      ],
+      "parents": [
+        "databases"
+      ]
+    },
+    "database-security": {
+      "label": "Database security",
+      "category": "security",
+      "aliases": [
+        "database security"
+      ]
+    },
+    "databases": {
+      "label": "Databases",
+      "category": "database",
+      "same_as": [
+        "database",
+        "relational-databases",
+        "rdbms",
+        "dbms",
+        "database-management-systems"
+      ],
+      "aliases": [
+        "database",
+        "relational database",
+        "rdbms",
+        "cơ sở dữ liệu"
+      ]
+    },
+    "dbt": {
+      "label": "dbt",
+      "category": "data",
+      "parents": [
+        "sql"
+      ]
+    },
+    "debugging": {
+      "label": "Debugging",
+      "category": "practice",
+      "same_as": [
+        "troubleshooting-code"
+      ],
+      "aliases": [
+        "debug",
+        "debugging"
+      ]
+    },
+    "deep-learning": {
+      "label": "Deep learning",
+      "category": "ai",
+      "same_as": [
+        "neural-networks",
+        "cnn"
+      ],
+      "aliases": [
+        "deep learning",
+        "neural network",
+        "cnn"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "design-of-experiments": {
+      "label": "Design of experiments (DOE)",
+      "category": "process",
+      "same_as": [
+        "doe"
+      ],
+      "aliases": [
+        "doe",
+        "design of experiments"
+      ],
+      "parents": [
+        "statistics"
+      ]
+    },
+    "design-patterns": {
+      "label": "Design patterns",
+      "category": "practice",
+      "same_as": [
+        "software-design-patterns"
+      ],
+      "aliases": [
+        "design pattern",
+        "gof"
+      ],
+      "parents": [
+        "oop"
+      ]
+    },
+    "design-systems": {
+      "label": "Design systems",
+      "category": "design",
+      "same_as": [
+        "design-system",
+        "storybook",
+        "design-tokens"
+      ],
+      "aliases": [
+        "design system",
+        "storybook",
+        "design tokens",
+        "component library"
+      ]
+    },
+    "design-thinking": {
+      "label": "Design thinking",
+      "category": "design",
+      "aliases": [
+        "design thinking"
+      ]
+    },
+    "devops": {
+      "label": "DevOps culture",
+      "category": "practice",
+      "aliases": [
+        "devops"
+      ]
+    },
+    "devsecops": {
+      "label": "DevSecOps",
+      "category": "security",
+      "aliases": [
+        "devsecops"
+      ],
+      "parents": [
+        "ci-cd"
+      ]
+    },
+    "disaster-recovery": {
+      "label": "Disaster recovery",
+      "category": "devops",
+      "same_as": [
+        "business-continuity"
+      ],
+      "aliases": [
+        "disaster recovery",
+        "DR",
+        "business continuity"
+      ]
+    },
+    "distributed-systems": {
+      "label": "Distributed systems",
+      "category": "architecture",
+      "same_as": [
+        "scalability",
+        "high-availability"
+      ],
+      "aliases": [
+        "distributed system",
+        "high availability",
+        "scalable systems",
+        "high-load",
+        "high traffic"
+      ]
+    },
+    "django": {
+      "label": "Django",
+      "category": "framework",
+      "parents": [
+        "python"
+      ]
+    },
+    "dlp": {
+      "label": "Data loss prevention",
+      "category": "security",
+      "aliases": [
+        "dlp",
+        "data loss prevention"
+      ]
+    },
+    "dns-dhcp": {
+      "label": "DNS & DHCP",
+      "category": "network",
+      "same_as": [
+        "dns",
+        "dhcp",
+        "nslookup",
+        "bind"
+      ],
+      "aliases": [
+        "dns",
+        "dhcp"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "docker": {
+      "label": "Docker",
+      "category": "devops",
+      "same_as": [
+        "containers",
+        "containerization"
+      ],
+      "aliases": [
+        "container",
+        "containers",
+        "containerization"
+      ]
+    },
+    "domain-driven-design": {
+      "label": "Domain-driven design",
+      "category": "architecture",
+      "aliases": [
+        "ddd"
+      ]
+    },
+    "dotnet": {
+      "label": ".NET",
+      "category": "framework",
+      "same_as": [
+        "dotnet-core",
+        "aspnet-core"
+      ],
+      "aliases": [
+        ".net",
+        ".net core",
+        "asp.net",
+        "asp.net core",
+        "dotnet core"
+      ],
+      "parents": [
+        "csharp"
+      ]
+    },
+    "dynamodb": {
+      "label": "DynamoDB",
+      "category": "database",
+      "parents": [
+        "nosql"
+      ]
+    },
+    "edr": {
+      "label": "EDR / endpoint security",
+      "category": "security",
+      "same_as": [
+        "antivirus",
+        "xdr",
+        "endpoint-security",
+        "anti-malware"
+      ],
+      "aliases": [
+        "edr",
+        "xdr",
+        "endpoint",
+        "antivirus"
+      ]
+    },
+    "elasticsearch": {
+      "label": "Elasticsearch",
+      "category": "database",
+      "same_as": [
+        "opensearch"
+      ],
+      "aliases": [
+        "elastic search",
+        "opensearch"
+      ]
+    },
+    "elk": {
+      "label": "ELK / log management",
+      "category": "devops",
+      "same_as": [
+        "elk-stack",
+        "kibana",
+        "logstash",
+        "splunk",
+        "log-analysis"
+      ],
+      "aliases": [
+        "elk",
+        "elastic stack",
+        "kibana",
+        "logstash",
+        "splunk",
+        "log analysis",
+        "phân tích log"
+      ],
+      "parents": [
+        "monitoring"
+      ]
+    },
+    "embedded-linux": {
+      "label": "Embedded Linux",
+      "category": "hardware",
+      "same_as": [
+        "yocto",
+        "bsp",
+        "buildroot",
+        "u-boot"
+      ],
+      "aliases": [
+        "yocto",
+        "bsp",
+        "buildroot",
+        "u-boot",
+        "embedded linux"
+      ],
+      "parents": [
+        "linux"
+      ]
+    },
+    "embedded-systems": {
+      "label": "Embedded systems",
+      "category": "hardware",
+      "same_as": [
+        "embedded",
+        "firmware",
+        "embedded-software"
+      ],
+      "aliases": [
+        "embedded",
+        "firmware",
+        "hệ thống nhúng"
+      ],
+      "parents": [
+        "c"
+      ]
+    },
+    "english": {
+      "label": "English",
+      "category": "soft-skill",
+      "same_as": [
+        "english-proficiency"
+      ],
+      "aliases": [
+        "english",
+        "tiếng anh",
+        "ielts",
+        "toeic"
+      ]
+    },
+    "enterprise-architecture": {
+      "label": "Enterprise architecture (TOGAF, SOA)",
+      "category": "architecture",
+      "same_as": [
+        "togaf",
+        "soa",
+        "esb-architecture"
+      ],
+      "aliases": [
+        "enterprise architecture",
+        "togaf",
+        "soa",
+        "service-oriented"
+      ]
+    },
+    "entity-framework": {
+      "label": "Entity Framework",
+      "category": "framework",
+      "aliases": [
+        "ef core"
+      ],
+      "parents": [
+        "dotnet"
+      ]
+    },
+    "erp": {
+      "label": "ERP concepts",
+      "category": "platform",
+      "same_as": [
+        "netsuite",
+        "odoo",
+        "dynamics-365",
+        "erp-systems"
+      ],
+      "aliases": [
+        "erp",
+        "netsuite",
+        "odoo",
+        "dynamics 365"
+      ]
+    },
+    "etl": {
+      "label": "ETL / ELT pipelines",
+      "category": "data",
+      "same_as": [
+        "elt",
+        "data-pipelines",
+        "data-integration",
+        "cdc",
+        "etl-pipelines"
+      ],
+      "aliases": [
+        "etl",
+        "elt",
+        "data pipeline",
+        "data pipelines",
+        "cdc",
+        "change data capture"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "event-driven-architecture": {
+      "label": "Event-driven architecture",
+      "category": "architecture",
+      "same_as": [
+        "cqrs",
+        "event-sourcing"
+      ],
+      "aliases": [
+        "event driven",
+        "event-driven",
+        "event sourcing",
+        "cqrs"
+      ]
+    },
+    "excel": {
+      "label": "Excel",
+      "category": "tool",
+      "same_as": [
+        "microsoft-excel",
+        "ms-excel",
+        "google-sheets",
+        "power-pivot",
+        "spreadsheets"
+      ],
+      "aliases": [
+        "excel",
+        "ms excel",
+        "google sheets",
+        "spreadsheet"
+      ]
+    },
+    "express": {
+      "label": "Express",
+      "category": "framework",
+      "same_as": [
+        "express-js"
+      ],
+      "aliases": [
+        "express.js",
+        "expressjs"
+      ],
+      "parents": [
+        "node-js"
+      ]
+    },
+    "fastapi": {
+      "label": "FastAPI",
+      "category": "framework",
+      "parents": [
+        "python"
+      ]
+    },
+    "feature-engineering": {
+      "label": "Feature engineering",
+      "category": "data",
+      "aliases": [
+        "feature engineering"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "figma": {
+      "label": "Figma",
+      "category": "design",
+      "same_as": [
+        "figjam",
+        "sketch",
+        "adobe-xd"
+      ],
+      "aliases": [
+        "figma",
+        "figjam",
+        "sketch",
+        "adobe xd"
+      ]
+    },
+    "fine-tuning": {
+      "label": "Fine-tuning LLMs",
+      "category": "ai",
+      "same_as": [
+        "llm-fine-tuning",
+        "lora",
+        "peft",
+        "transformers"
+      ],
+      "aliases": [
+        "fine-tuning",
+        "finetuning",
+        "fine tune",
+        "lora",
+        "peft",
+        "hugging face",
+        "huggingface",
+        "transformers"
+      ],
+      "parents": [
+        "deep-learning"
+      ]
+    },
+    "firebase": {
+      "label": "Firebase",
+      "category": "mobile",
+      "aliases": [
+        "firebase"
+      ]
+    },
+    "firewall": {
+      "label": "Firewalls & VPN",
+      "category": "network",
+      "same_as": [
+        "firewalls",
+        "vpn",
+        "waf",
+        "ids-ips",
+        "ips"
+      ],
+      "aliases": [
+        "firewall",
+        "firewalls",
+        "vpn",
+        "waf",
+        "ids/ips",
+        "fortigate",
+        "palo alto"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "flask": {
+      "label": "Flask",
+      "category": "framework",
+      "parents": [
+        "python"
+      ]
+    },
+    "flink": {
+      "label": "Stream processing (Flink, Kafka Streams)",
+      "category": "data",
+      "same_as": [
+        "stream-processing",
+        "kafka-streams"
+      ],
+      "aliases": [
+        "flink",
+        "stream processing",
+        "streaming",
+        "real-time data"
+      ],
+      "parents": [
+        "kafka"
+      ]
+    },
+    "flutter": {
+      "label": "Flutter",
+      "category": "mobile",
+      "parents": [
+        "dart"
+      ]
+    },
+    "fmea": {
+      "label": "FMEA",
+      "category": "process",
+      "same_as": [
+        "pfmea",
+        "dfmea"
+      ],
+      "aliases": [
+        "fmea",
+        "pfmea",
+        "dfmea"
+      ]
+    },
+    "functional-safety": {
+      "label": "Functional safety (ISO 26262)",
+      "category": "hardware",
+      "same_as": [
+        "iso-26262"
+      ],
+      "aliases": [
+        "iso 26262",
+        "iso26262",
+        "asil"
+      ]
+    },
+    "gap-analysis": {
+      "label": "Gap analysis",
+      "category": "business",
+      "aliases": [
+        "gap analysis"
+      ]
+    },
+    "gcp": {
+      "label": "Google Cloud",
+      "category": "cloud",
+      "same_as": [
+        "google-cloud",
+        "google-cloud-platform"
+      ],
+      "aliases": [
+        "gcp",
+        "google cloud",
+        "google cloud platform"
+      ]
+    },
+    "git": {
+      "label": "Git",
+      "category": "tool",
+      "same_as": [
+        "github",
+        "bitbucket",
+        "version-control",
+        "svn"
+      ],
+      "aliases": [
+        "github",
+        "bitbucket",
+        "version control",
+        "source control"
+      ]
+    },
+    "github-actions": {
+      "label": "GitHub Actions",
+      "category": "devops",
+      "parents": [
+        "ci-cd"
+      ]
+    },
+    "gitlab-ci": {
+      "label": "GitLab CI",
+      "category": "devops",
+      "same_as": [
+        "gitlab"
+      ],
+      "aliases": [
+        "gitlab ci",
+        "gitlab-ci",
+        "gitlab"
+      ],
+      "parents": [
+        "ci-cd"
+      ]
+    },
+    "go": {
+      "label": "Go",
+      "category": "language",
+      "same_as": [
+        "golang"
+      ],
+      "aliases": [
+        "golang",
+        "Golang"
+      ],
+      "case_sensitive": true
+    },
+    "go-to-market": {
+      "label": "Go-to-market & launch",
+      "category": "business",
+      "same_as": [
+        "go-to-market-strategy",
+        "product-launch",
+        "pricing-strategy"
+      ],
+      "aliases": [
+        "go-to-market",
+        "gtm",
+        "launch",
+        "pricing"
+      ]
+    },
+    "gradle": {
+      "label": "Gradle",
+      "category": "tool"
+    },
+    "graphql": {
+      "label": "GraphQL",
+      "category": "protocol"
+    },
+    "grpc": {
+      "label": "gRPC",
+      "category": "protocol",
+      "aliases": [
+        "protobuf"
+      ]
+    },
+    "hardware-support": {
+      "label": "Hardware & peripherals",
+      "category": "hardware",
+      "same_as": [
+        "hardware-installation",
+        "printer-support",
+        "av-systems",
+        "it-asset-management",
+        "asset-management"
+      ],
+      "aliases": [
+        "hardware",
+        "printer",
+        "printers",
+        "peripherals",
+        "thiết bị"
+      ]
+    },
+    "helm": {
+      "label": "Helm",
+      "category": "devops",
+      "aliases": [
+        "helm chart"
+      ],
+      "parents": [
+        "kubernetes"
+      ]
+    },
+    "hibernate": {
+      "label": "Hibernate / JPA",
+      "category": "framework",
+      "same_as": [
+        "jpa"
+      ],
+      "aliases": [
+        "jpa",
+        "spring data jpa"
+      ],
+      "parents": [
+        "java"
+      ]
+    },
+    "html": {
+      "label": "HTML",
+      "category": "frontend",
+      "same_as": [
+        "html5"
+      ],
+      "aliases": [
+        "html5"
+      ]
+    },
+    "http": {
+      "label": "HTTP",
+      "category": "protocol",
+      "aliases": [
+        "https",
+        "http/2"
+      ]
+    },
+    "iam": {
+      "label": "Identity & access management",
+      "category": "security",
+      "same_as": [
+        "identity-and-access-management",
+        "identity-access-management",
+        "access-control",
+        "rbac",
+        "pam"
+      ],
+      "aliases": [
+        "iam",
+        "identity and access",
+        "access control",
+        "rbac",
+        "pam"
+      ]
+    },
+    "incident-management": {
+      "label": "Incident management",
+      "category": "process",
+      "same_as": [
+        "on-call-operations",
+        "incident-response-ops",
+        "root-cause-analysis-ops"
+      ],
+      "aliases": [
+        "incident management",
+        "on-call",
+        "postmortem",
+        "post-mortem",
+        "incident"
+      ]
+    },
+    "incident-response": {
+      "label": "Security incident response",
+      "category": "security",
+      "same_as": [
+        "digital-forensics",
+        "forensics"
+      ],
+      "aliases": [
+        "incident response",
+        "forensics",
+        "dfir"
+      ]
+    },
+    "information-architecture": {
+      "label": "Information architecture",
+      "category": "design",
+      "aliases": [
+        "information architecture",
+        "sitemap",
+        "ia"
+      ],
+      "parents": [
+        "ux-design"
+      ]
+    },
+    "information-security": {
+      "label": "Information security fundamentals",
+      "category": "security",
+      "same_as": [
+        "cybersecurity",
+        "security",
+        "cyber-security",
+        "security-awareness-training",
+        "security-best-practices"
+      ],
+      "aliases": [
+        "information security",
+        "cybersecurity",
+        "cyber security",
+        "an toàn thông tin",
+        "bảo mật"
+      ]
+    },
+    "integration-testing": {
+      "label": "Integration testing",
+      "category": "testing",
+      "aliases": [
+        "integration test",
+        "integration tests"
+      ]
+    },
+    "interaction-design": {
+      "label": "Interaction design & user flows",
+      "category": "design",
+      "same_as": [
+        "user-flows",
+        "user-flow",
+        "user-journey-mapping",
+        "journey-mapping",
+        "task-analysis",
+        "storyboarding"
+      ],
+      "aliases": [
+        "interaction design",
+        "user flow",
+        "user flows",
+        "user journey",
+        "journey map"
+      ],
+      "parents": [
+        "ux-design"
+      ]
+    },
+    "internal-audit": {
+      "label": "Internal audit & controls",
+      "category": "business",
+      "same_as": [
+        "internal-controls",
+        "internal-control",
+        "auditing",
+        "it-audit",
+        "security-audit",
+        "sox"
+      ],
+      "aliases": [
+        "audit",
+        "internal control",
+        "kiểm toán",
+        "sox"
+      ]
+    },
+    "ios": {
+      "label": "iOS",
+      "category": "mobile",
+      "same_as": [
+        "ios-development",
+        "uikit",
+        "xcode"
+      ],
+      "aliases": [
+        "uikit",
+        "xcode",
+        "ios sdk"
+      ],
+      "parents": [
+        "swift"
+      ]
+    },
+    "iso-27001": {
+      "label": "ISO 27001 & ISMS",
+      "category": "security",
+      "same_as": [
+        "isms"
+      ],
+      "aliases": [
+        "iso 27001",
+        "iso/iec 27001",
+        "iso27001",
+        "isms"
+      ]
+    },
+    "iso-9001": {
+      "label": "ISO 9001 & QMS",
+      "category": "process",
+      "same_as": [
+        "quality-management-systems",
+        "qms",
+        "quality-management",
+        "iatf-16949",
+        "cmmi"
+      ],
+      "aliases": [
+        "iso 9001",
+        "qms",
+        "quality management system",
+        "iatf",
+        "cmmi"
+      ]
+    },
+    "it-governance": {
+      "label": "IT governance (COBIT)",
+      "category": "business",
+      "same_as": [
+        "cobit",
+        "grc"
+      ],
+      "aliases": [
+        "cobit",
+        "it governance",
+        "grc"
+      ]
+    },
+    "itil": {
+      "label": "ITIL & IT service management",
+      "category": "process",
+      "same_as": [
+        "itsm",
+        "servicenow-itsm",
+        "change-management-itil",
+        "sla-management"
+      ],
+      "aliases": [
+        "itil",
+        "itsm",
+        "sla",
+        "service desk"
+      ]
+    },
+    "japanese": {
+      "label": "Japanese (JLPT N2+)",
+      "category": "soft-skill",
+      "same_as": [
+        "japanese-n2",
+        "japanese-jlpt-n2",
+        "japanese-n1",
+        "japanese-language"
+      ],
+      "aliases": [
+        "japanese",
+        "tiếng nhật",
+        "jlpt",
+        "N1",
+        "N2"
+      ]
+    },
+    "japanese-business": {
+      "label": "Japanese business culture",
+      "category": "soft-skill",
+      "same_as": [
+        "japanese-business-culture",
+        "japanese-business-communication"
+      ],
+      "aliases": [
+        "japanese business",
+        "văn hóa nhật",
+        "horenso"
+      ],
+      "parents": [
+        "japanese"
+      ]
+    },
+    "java": {
+      "label": "Java",
+      "category": "language"
+    },
+    "javascript": {
+      "label": "JavaScript",
+      "category": "language",
+      "same_as": [
+        "js"
+      ],
+      "aliases": [
+        "js",
+        "ecmascript",
+        "es6"
+      ]
+    },
+    "jenkins": {
+      "label": "Jenkins",
+      "category": "devops",
+      "parents": [
+        "ci-cd"
+      ]
+    },
+    "jest": {
+      "label": "Frontend testing (Jest, Testing Library)",
+      "category": "testing",
+      "same_as": [
+        "react-testing-library",
+        "vitest"
+      ],
+      "aliases": [
+        "jest",
+        "vitest",
+        "testing library"
+      ]
+    },
+    "jetpack-compose": {
+      "label": "Jetpack Compose",
+      "category": "mobile",
+      "aliases": [
+        "compose"
+      ],
+      "parents": [
+        "android"
+      ]
+    },
+    "jira": {
+      "label": "Jira & Confluence",
+      "category": "tool",
+      "same_as": [
+        "confluence",
+        "trello",
+        "notion",
+        "asana",
+        "clickup"
+      ],
+      "aliases": [
+        "jira",
+        "confluence",
+        "trello",
+        "notion",
+        "asana"
+      ]
+    },
+    "jquery": {
+      "label": "jQuery",
+      "category": "frontend",
+      "parents": [
+        "javascript"
+      ]
+    },
+    "junit": {
+      "label": "JUnit",
+      "category": "testing",
+      "aliases": [
+        "junit5"
+      ],
+      "parents": [
+        "java"
+      ]
+    },
+    "kafka": {
+      "label": "Kafka",
+      "category": "data",
+      "same_as": [
+        "apache-kafka"
+      ],
+      "aliases": [
+        "apache kafka"
+      ],
+      "parents": [
+        "message-queues"
+      ]
+    },
+    "kanban": {
+      "label": "Kanban",
+      "category": "process",
+      "aliases": [
+        "kanban"
+      ],
+      "parents": [
+        "agile"
+      ]
+    },
+    "kotlin": {
+      "label": "Kotlin",
+      "category": "language"
+    },
+    "kubernetes": {
+      "label": "Kubernetes",
+      "category": "devops",
+      "same_as": [
+        "k8s",
+        "openshift",
+        "aks",
+        "gke"
+      ],
+      "aliases": [
+        "k8s",
+        "openshift",
+        "AKS",
+        "GKE"
+      ],
+      "parents": [
+        "docker"
+      ]
+    },
+    "lab-instruments": {
+      "label": "Lab instruments (oscilloscope, logic analyzer)",
+      "category": "hardware",
+      "same_as": [
+        "oscilloscope",
+        "logic-analyzer",
+        "multimeter"
+      ],
+      "aliases": [
+        "oscilloscope",
+        "logic analyzer",
+        "máy hiện sóng"
+      ]
+    },
+    "lakehouse": {
+      "label": "Lakehouse (Databricks, Delta, Iceberg)",
+      "category": "data",
+      "same_as": [
+        "databricks",
+        "delta-lake",
+        "apache-iceberg",
+        "data-lake",
+        "parquet",
+        "hive",
+        "hadoop",
+        "big-data"
+      ],
+      "aliases": [
+        "databricks",
+        "delta lake",
+        "iceberg",
+        "data lake",
+        "lakehouse",
+        "parquet",
+        "hive",
+        "hadoop",
+        "big data"
+      ],
+      "parents": [
+        "spark"
+      ]
+    },
+    "langchain": {
+      "label": "LangChain / LlamaIndex / LangGraph",
+      "category": "ai",
+      "same_as": [
+        "langgraph",
+        "llamaindex",
+        "crewai",
+        "autogen"
+      ],
+      "aliases": [
+        "langchain",
+        "langgraph",
+        "llamaindex",
+        "llama index",
+        "crewai",
+        "autogen"
+      ],
+      "parents": [
+        "llm"
+      ]
+    },
+    "laravel": {
+      "label": "Laravel",
+      "category": "framework",
+      "parents": [
+        "php"
+      ]
+    },
+    "leadership": {
+      "label": "Leadership & mentoring",
+      "category": "soft-skill",
+      "same_as": [
+        "team-leadership",
+        "people-management",
+        "team-management",
+        "mentoring",
+        "coaching",
+        "people-leadership"
+      ],
+      "aliases": [
+        "leadership",
+        "lead a team",
+        "mentor",
+        "mentoring",
+        "coaching",
+        "quản lý đội ngũ"
+      ]
+    },
+    "linux": {
+      "label": "Linux",
+      "category": "os",
+      "same_as": [
+        "unix",
+        "ubuntu",
+        "debian",
+        "linux-administration",
+        "centos",
+        "rhel"
+      ],
+      "aliases": [
+        "unix",
+        "ubuntu",
+        "debian",
+        "centos",
+        "red hat",
+        "rhel",
+        "linux administration"
+      ]
+    },
+    "linux-kernel": {
+      "label": "Linux kernel & device drivers",
+      "category": "hardware",
+      "same_as": [
+        "device-drivers",
+        "kernel-development"
+      ],
+      "aliases": [
+        "device driver",
+        "device drivers",
+        "kernel module",
+        "linux kernel"
+      ],
+      "parents": [
+        "embedded-linux"
+      ]
+    },
+    "llm": {
+      "label": "Large language models",
+      "category": "ai",
+      "same_as": [
+        "generative-ai",
+        "genai",
+        "openai",
+        "chatgpt-api",
+        "openai-api",
+        "azure-openai",
+        "gemini",
+        "claude",
+        "large-language-models"
+      ],
+      "aliases": [
+        "llm",
+        "llms",
+        "large language model",
+        "generative ai",
+        "genai",
+        "gpt",
+        "openai"
+      ]
+    },
+    "llm-evaluation": {
+      "label": "Model & LLM evaluation",
+      "category": "ai",
+      "same_as": [
+        "model-evaluation",
+        "ml-evaluation",
+        "ai-product-evaluation"
+      ],
+      "aliases": [
+        "evaluation",
+        "evals",
+        "llm evaluation",
+        "model evaluation"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "load-balancing": {
+      "label": "Load balancing",
+      "category": "network",
+      "same_as": [
+        "load-balancer",
+        "nginx",
+        "haproxy",
+        "f5"
+      ],
+      "aliases": [
+        "load balancing",
+        "load balancer",
+        "nginx",
+        "haproxy",
+        "f5"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "machine-learning": {
+      "label": "Machine learning",
+      "category": "ai",
+      "same_as": [
+        "ml",
+        "predictive-modeling"
+      ],
+      "aliases": [
+        "machine learning",
+        "ML",
+        "học máy"
+      ],
+      "parents": [
+        "python"
+      ]
+    },
+    "malware-analysis": {
+      "label": "Malware analysis",
+      "category": "security",
+      "same_as": [
+        "reverse-engineering"
+      ],
+      "aliases": [
+        "malware",
+        "reverse engineering"
+      ]
+    },
+    "manual-testing": {
+      "label": "Manual testing",
+      "category": "testing",
+      "same_as": [
+        "functional-testing",
+        "software-testing",
+        "testing",
+        "system-testing",
+        "smoke-testing",
+        "web-testing",
+        "exploratory-testing",
+        "test-execution"
+      ],
+      "aliases": [
+        "manual testing",
+        "functional testing",
+        "manual test",
+        "kiểm thử"
+      ]
+    },
+    "market-research": {
+      "label": "Market & competitive analysis",
+      "category": "business",
+      "same_as": [
+        "market-analysis",
+        "competitive-analysis",
+        "benchmarking"
+      ],
+      "aliases": [
+        "market research",
+        "market analysis",
+        "competitor",
+        "competitive analysis",
+        "nghiên cứu thị trường"
+      ]
+    },
+    "mathematics": {
+      "label": "Mathematics for ML",
+      "category": "data",
+      "same_as": [
+        "linear-algebra",
+        "calculus",
+        "optimization"
+      ],
+      "aliases": [
+        "linear algebra",
+        "calculus",
+        "toán"
+      ]
+    },
+    "matlab": {
+      "label": "MATLAB",
+      "category": "language"
+    },
+    "maven": {
+      "label": "Maven",
+      "category": "tool",
+      "parents": [
+        "java"
+      ]
+    },
+    "memory-management": {
+      "label": "Memory management",
+      "category": "practice",
+      "aliases": [
+        "memory management",
+        "memory leak"
+      ]
+    },
+    "message-queues": {
+      "label": "Message queues",
+      "category": "architecture",
+      "same_as": [
+        "message-queue",
+        "message-brokers"
+      ],
+      "aliases": [
+        "message queue",
+        "message broker",
+        "messaging"
+      ]
+    },
+    "microcontrollers": {
+      "label": "Microcontrollers (STM32, ARM, ESP32)",
+      "category": "hardware",
+      "same_as": [
+        "microcontroller",
+        "mcu",
+        "stm32",
+        "esp32",
+        "arm",
+        "arm-cortex"
+      ],
+      "aliases": [
+        "mcu",
+        "stm32",
+        "esp32",
+        "arm cortex",
+        "microcontroller",
+        "vi điều khiển"
+      ],
+      "parents": [
+        "embedded-systems"
+      ]
+    },
+    "microservices": {
+      "label": "Microservices",
+      "category": "architecture",
+      "same_as": [
+        "microservices-architecture"
+      ],
+      "aliases": [
+        "microservice",
+        "micro-service",
+        "micro services"
+      ]
+    },
+    "microsoft-365": {
+      "label": "Microsoft 365 administration",
+      "category": "tool",
+      "same_as": [
+        "office-365",
+        "exchange"
+      ],
+      "aliases": [
+        "microsoft 365",
+        "office 365",
+        "o365",
+        "exchange online"
+      ]
+    },
+    "mlops": {
+      "label": "MLOps & model deployment",
+      "category": "ai",
+      "same_as": [
+        "model-deployment",
+        "mlflow",
+        "kubeflow",
+        "ml-pipelines",
+        "llmops",
+        "dataops-ml"
+      ],
+      "aliases": [
+        "mlops",
+        "mlflow",
+        "kubeflow",
+        "model deployment",
+        "model serving"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "mobile-architecture": {
+      "label": "Mobile architecture (MVVM, MVI…)",
+      "category": "mobile",
+      "same_as": [
+        "mvvm",
+        "mvi",
+        "mvp",
+        "mvc",
+        "modularization",
+        "dependency-injection"
+      ],
+      "aliases": [
+        "mvvm",
+        "mvi",
+        "mvp",
+        "mvc",
+        "modularization",
+        "dependency injection",
+        "hilt",
+        "dagger"
+      ]
+    },
+    "mobile-release": {
+      "label": "App store release & CI",
+      "category": "mobile",
+      "same_as": [
+        "fastlane",
+        "app-store",
+        "google-play"
+      ],
+      "aliases": [
+        "fastlane",
+        "app store",
+        "google play",
+        "testflight"
+      ]
+    },
+    "mobile-testing": {
+      "label": "Mobile testing",
+      "category": "testing",
+      "same_as": [
+        "mobile-app-testing"
+      ],
+      "aliases": [
+        "mobile testing",
+        "mobile app testing"
+      ]
+    },
+    "mockito": {
+      "label": "Mockito",
+      "category": "testing",
+      "parents": [
+        "java"
+      ]
+    },
+    "model-optimization": {
+      "label": "Model optimization & serving (vLLM, TensorRT)",
+      "category": "ai",
+      "same_as": [
+        "vllm",
+        "tensorrt",
+        "quantization",
+        "onnx",
+        "triton",
+        "cuda",
+        "model-serving"
+      ],
+      "aliases": [
+        "vllm",
+        "tensorrt",
+        "quantization",
+        "onnx",
+        "triton",
+        "cuda"
+      ],
+      "parents": [
+        "deep-learning"
+      ]
+    },
+    "mongodb": {
+      "label": "MongoDB",
+      "category": "database",
+      "same_as": [
+        "mongo"
+      ],
+      "aliases": [
+        "mongo"
+      ],
+      "parents": [
+        "nosql"
+      ]
+    },
+    "monitoring": {
+      "label": "Monitoring & alerting",
+      "category": "devops",
+      "same_as": [
+        "alerting",
+        "system-monitoring",
+        "network-monitoring",
+        "zabbix",
+        "nagios",
+        "prtg",
+        "solarwinds"
+      ],
+      "aliases": [
+        "monitoring",
+        "alerting",
+        "zabbix",
+        "nagios",
+        "prtg",
+        "solarwinds",
+        "giám sát"
+      ]
+    },
+    "motion-design": {
+      "label": "Motion design",
+      "category": "design",
+      "same_as": [
+        "after-effects"
+      ],
+      "aliases": [
+        "motion",
+        "animation",
+        "after effects"
+      ]
+    },
+    "motion-planning": {
+      "label": "Motion planning & kinematics",
+      "category": "robotics",
+      "same_as": [
+        "path-planning",
+        "kinematics",
+        "robot-dynamics",
+        "trajectory-optimization"
+      ],
+      "aliases": [
+        "motion planning",
+        "path planning",
+        "kinematics",
+        "dynamics",
+        "trajectory"
+      ]
+    },
+    "ms-project": {
+      "label": "MS Project",
+      "category": "tool",
+      "same_as": [
+        "microsoft-project"
+      ],
+      "aliases": [
+        "ms project",
+        "microsoft project"
+      ]
+    },
+    "mysql": {
+      "label": "MySQL",
+      "category": "database",
+      "same_as": [
+        "mariadb"
+      ],
+      "aliases": [
+        "mariadb"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "negotiation": {
+      "label": "Negotiation",
+      "category": "soft-skill",
+      "same_as": [
+        "contract-negotiation",
+        "persuasion"
+      ],
+      "aliases": [
+        "negotiate",
+        "negotiation",
+        "đàm phán"
+      ]
+    },
+    "nestjs": {
+      "label": "NestJS",
+      "category": "framework",
+      "aliases": [
+        "nest.js"
+      ],
+      "parents": [
+        "node-js"
+      ]
+    },
+    "network-security": {
+      "label": "Network security",
+      "category": "security",
+      "aliases": [
+        "network security"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "networking": {
+      "label": "Networking fundamentals",
+      "category": "network",
+      "same_as": [
+        "network-fundamentals",
+        "lan",
+        "wan",
+        "network-administration",
+        "networks",
+        "computer-networks"
+      ],
+      "aliases": [
+        "networking",
+        "network",
+        "lan",
+        "wan",
+        "mạng máy tính"
+      ]
+    },
+    "next-js": {
+      "label": "Next.js",
+      "category": "frontend",
+      "same_as": [
+        "nextjs"
+      ],
+      "aliases": [
+        "next.js",
+        "nextjs"
+      ],
+      "parents": [
+        "react"
+      ]
+    },
+    "nist": {
+      "label": "NIST frameworks",
+      "category": "security",
+      "same_as": [
+        "nist-csf"
+      ],
+      "aliases": [
+        "nist",
+        "nist csf"
+      ]
+    },
+    "nlp": {
+      "label": "NLP",
+      "category": "ai",
+      "same_as": [
+        "natural-language-processing"
+      ],
+      "aliases": [
+        "natural language processing",
+        "xử lý ngôn ngữ tự nhiên"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "node-js": {
+      "label": "Node.js",
+      "category": "framework",
+      "same_as": [
+        "nodejs"
+      ],
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "node js"
+      ],
+      "parents": [
+        "javascript"
+      ]
+    },
+    "nosql": {
+      "label": "NoSQL",
+      "category": "database",
+      "aliases": [
+        "no-sql"
+      ]
+    },
+    "oauth2": {
+      "label": "OAuth 2.0 / OIDC",
+      "category": "security",
+      "same_as": [
+        "oidc",
+        "jwt",
+        "sso",
+        "authentication"
+      ],
+      "aliases": [
+        "oauth",
+        "oauth2",
+        "openid connect",
+        "jwt",
+        "json web token",
+        "single sign-on"
+      ]
+    },
+    "objective-c": {
+      "label": "Objective-C",
+      "category": "language",
+      "aliases": [
+        "objc"
+      ]
+    },
+    "observability": {
+      "label": "Observability",
+      "category": "devops",
+      "same_as": [
+        "opentelemetry",
+        "distributed-tracing",
+        "datadog",
+        "logging",
+        "new-relic",
+        "jaeger"
+      ],
+      "aliases": [
+        "observability",
+        "opentelemetry",
+        "tracing",
+        "datadog",
+        "new relic",
+        "jaeger"
+      ],
+      "parents": [
+        "monitoring"
+      ]
+    },
+    "office-suite": {
+      "label": "Office tools (Word, PowerPoint)",
+      "category": "tool",
+      "same_as": [
+        "microsoft-office",
+        "ms-office",
+        "powerpoint",
+        "microsoft-powerpoint",
+        "ms-powerpoint",
+        "word",
+        "microsoft-word",
+        "ms-word",
+        "google-workspace",
+        "microsoft-teams",
+        "outlook"
+      ],
+      "aliases": [
+        "powerpoint",
+        "microsoft office",
+        "ms office",
+        "word",
+        "google workspace"
+      ]
+    },
+    "oop": {
+      "label": "Object-oriented programming",
+      "category": "practice",
+      "same_as": [
+        "object-oriented-programming"
+      ],
+      "aliases": [
+        "object-oriented",
+        "object oriented",
+        "OOP"
+      ]
+    },
+    "oracle": {
+      "label": "Oracle Database",
+      "category": "database",
+      "same_as": [
+        "oracle-database"
+      ],
+      "aliases": [
+        "oracle db",
+        "oracle database"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "page-object-model": {
+      "label": "Page Object Model",
+      "category": "testing",
+      "aliases": [
+        "pom",
+        "page object"
+      ],
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "pandas": {
+      "label": "pandas & NumPy",
+      "category": "data",
+      "same_as": [
+        "numpy",
+        "data-preprocessing"
+      ],
+      "aliases": [
+        "pandas",
+        "numpy"
+      ],
+      "parents": [
+        "python"
+      ]
+    },
+    "pcb-design": {
+      "label": "PCB & schematic design",
+      "category": "hardware",
+      "same_as": [
+        "schematic-design",
+        "altium-designer",
+        "altium",
+        "kicad",
+        "orcad"
+      ],
+      "aliases": [
+        "pcb",
+        "schematic",
+        "altium",
+        "kicad",
+        "orcad"
+      ]
+    },
+    "pci-dss": {
+      "label": "PCI DSS",
+      "category": "security",
+      "aliases": [
+        "pci-dss",
+        "pci"
+      ]
+    },
+    "penetration-testing": {
+      "label": "Penetration testing",
+      "category": "security",
+      "same_as": [
+        "red-teaming",
+        "burp-suite",
+        "ethical-hacking"
+      ],
+      "aliases": [
+        "pentest",
+        "penetration test",
+        "pentesting",
+        "red team",
+        "burp",
+        "burp suite"
+      ]
+    },
+    "performance-optimization": {
+      "label": "Performance optimization",
+      "category": "practice",
+      "same_as": [
+        "performance-tuning",
+        "frontend-performance-optimization",
+        "performance-engineering"
+      ],
+      "aliases": [
+        "performance tuning",
+        "optimize performance",
+        "tối ưu hiệu năng"
+      ]
+    },
+    "performance-testing": {
+      "label": "Performance testing",
+      "category": "testing",
+      "same_as": [
+        "load-testing",
+        "jmeter",
+        "k6",
+        "gatling",
+        "stress-testing"
+      ],
+      "aliases": [
+        "performance test",
+        "load test",
+        "jmeter",
+        "k6",
+        "gatling",
+        "stress test"
+      ]
+    },
+    "peripheral-protocols": {
+      "label": "Peripheral protocols (UART, SPI, I2C, USB)",
+      "category": "hardware",
+      "same_as": [
+        "uart",
+        "spi",
+        "i2c",
+        "usb",
+        "pcie",
+        "gpio"
+      ],
+      "aliases": [
+        "uart",
+        "spi",
+        "i2c",
+        "i²c",
+        "usb",
+        "pcie",
+        "gpio"
+      ],
+      "parents": [
+        "microcontrollers"
+      ]
+    },
+    "perl": {
+      "label": "Perl",
+      "category": "language"
+    },
+    "php": {
+      "label": "PHP",
+      "category": "language"
+    },
+    "playwright": {
+      "label": "Playwright",
+      "category": "testing",
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "pm-certifications": {
+      "label": "PM certifications (PMP, PSM)",
+      "category": "business",
+      "same_as": [
+        "pmi",
+        "pmp",
+        "psm",
+        "prince2"
+      ],
+      "aliases": [
+        "pmp",
+        "pmi",
+        "psm",
+        "prince2"
+      ]
+    },
+    "postgresql": {
+      "label": "PostgreSQL",
+      "category": "database",
+      "same_as": [
+        "postgres"
+      ],
+      "aliases": [
+        "postgres"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "power-bi": {
+      "label": "Power BI",
+      "category": "data",
+      "same_as": [
+        "powerbi",
+        "dax",
+        "power-query"
+      ],
+      "aliases": [
+        "power bi",
+        "powerbi",
+        "dax",
+        "power query"
+      ]
+    },
+    "power-electronics": {
+      "label": "Power electronics",
+      "category": "hardware",
+      "same_as": [
+        "thermal-management",
+        "motor-control"
+      ],
+      "aliases": [
+        "power electronics",
+        "motor control",
+        "inverter"
+      ]
+    },
+    "powershell": {
+      "label": "PowerShell",
+      "category": "language"
+    },
+    "presentation": {
+      "label": "Presentation skills",
+      "category": "soft-skill",
+      "same_as": [
+        "presentation-skills",
+        "public-speaking",
+        "storytelling"
+      ],
+      "aliases": [
+        "presentation",
+        "present",
+        "thuyết trình"
+      ]
+    },
+    "problem-solving": {
+      "label": "Problem solving",
+      "category": "soft-skill",
+      "same_as": [
+        "critical-thinking",
+        "analytical-thinking",
+        "logical-thinking"
+      ],
+      "aliases": [
+        "problem solving",
+        "problem-solving",
+        "analytical thinking",
+        "critical thinking",
+        "tư duy logic"
+      ]
+    },
+    "process-modeling": {
+      "label": "Process modeling (BPMN, UML)",
+      "category": "business",
+      "same_as": [
+        "bpmn",
+        "uml",
+        "business-process-modeling",
+        "business-process-analysis",
+        "process-mapping",
+        "visio",
+        "draw-io"
+      ],
+      "aliases": [
+        "bpmn",
+        "uml",
+        "process model",
+        "flowchart",
+        "visio",
+        "draw.io"
+      ]
+    },
+    "product-analytics": {
+      "label": "Product analytics & metrics",
+      "category": "data",
+      "same_as": [
+        "funnel-analysis",
+        "cohort-analysis",
+        "mixpanel",
+        "amplitude",
+        "google-analytics",
+        "appsflyer",
+        "kpi-management",
+        "okr"
+      ],
+      "aliases": [
+        "funnel",
+        "cohort",
+        "mixpanel",
+        "amplitude",
+        "google analytics",
+        "appsflyer",
+        "metrics",
+        "kpi",
+        "okr"
+      ],
+      "parents": [
+        "data-analysis"
+      ]
+    },
+    "product-demo": {
+      "label": "Product demos & POC",
+      "category": "business",
+      "same_as": [
+        "product-demonstration",
+        "poc",
+        "proof-of-concept",
+        "sandbox"
+      ],
+      "aliases": [
+        "demo",
+        "demos",
+        "poc",
+        "proof of concept"
+      ]
+    },
+    "product-management": {
+      "label": "Product management",
+      "category": "business",
+      "same_as": [
+        "product-ownership",
+        "product-lifecycle-management",
+        "product-development"
+      ],
+      "aliases": [
+        "product management",
+        "product manager",
+        "quản lý sản phẩm"
+      ]
+    },
+    "product-roadmap": {
+      "label": "Product roadmap & prioritization",
+      "category": "business",
+      "same_as": [
+        "product-roadmapping",
+        "roadmap-planning",
+        "product-roadmap-management",
+        "prioritization"
+      ],
+      "aliases": [
+        "roadmap",
+        "prioritization",
+        "prioritize",
+        "ưu tiên"
+      ],
+      "parents": [
+        "product-management"
+      ]
+    },
+    "product-strategy": {
+      "label": "Product strategy & vision",
+      "category": "business",
+      "same_as": [
+        "product-vision",
+        "growth-strategy"
+      ],
+      "aliases": [
+        "product strategy",
+        "product vision"
+      ],
+      "parents": [
+        "product-management"
+      ]
+    },
+    "program-management": {
+      "label": "Program management & PMO",
+      "category": "business",
+      "same_as": [
+        "pmo",
+        "portfolio-management"
+      ],
+      "aliases": [
+        "program management",
+        "pmo",
+        "portfolio"
+      ],
+      "parents": [
+        "project-management"
+      ]
+    },
+    "project-management": {
+      "label": "Project management",
+      "category": "business",
+      "same_as": [
+        "project-planning",
+        "project-coordination",
+        "progress-management",
+        "schedule-management",
+        "project-documentation"
+      ],
+      "aliases": [
+        "project management",
+        "project plan",
+        "quản lý dự án"
+      ]
+    },
+    "prometheus": {
+      "label": "Prometheus & Grafana",
+      "category": "devops",
+      "same_as": [
+        "grafana",
+        "loki"
+      ],
+      "aliases": [
+        "prometheus",
+        "grafana",
+        "loki"
+      ],
+      "parents": [
+        "monitoring"
+      ]
+    },
+    "prompt-engineering": {
+      "label": "Prompt engineering",
+      "category": "ai",
+      "aliases": [
+        "prompt"
+      ],
+      "parents": [
+        "llm"
+      ]
+    },
+    "proposal-writing": {
+      "label": "Proposals, RFPs & bids",
+      "category": "business",
+      "same_as": [
+        "bid-documentation",
+        "rfp",
+        "rfi",
+        "tender",
+        "business-case-development"
+      ],
+      "aliases": [
+        "proposal",
+        "rfp",
+        "rfi",
+        "tender",
+        "bid",
+        "hồ sơ thầu"
+      ]
+    },
+    "python": {
+      "label": "Python",
+      "category": "language"
+    },
+    "pytorch": {
+      "label": "PyTorch",
+      "category": "ai",
+      "same_as": [
+        "torch"
+      ],
+      "aliases": [
+        "torch",
+        "pytorch"
+      ],
+      "parents": [
+        "deep-learning"
+      ]
+    },
+    "query-optimization": {
+      "label": "Query optimization",
+      "category": "database",
+      "same_as": [
+        "query-tuning",
+        "sql-tuning",
+        "indexing",
+        "index-optimization",
+        "execution-plans",
+        "database-performance-tuning",
+        "database-optimization"
+      ],
+      "aliases": [
+        "query tuning",
+        "sql tuning",
+        "indexing",
+        "execution plan",
+        "query optimization"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "r": {
+      "label": "R",
+      "category": "language",
+      "aliases": [
+        "R language",
+        "R programming"
+      ],
+      "case_sensitive": true
+    },
+    "rabbitmq": {
+      "label": "RabbitMQ",
+      "category": "data",
+      "parents": [
+        "message-queues"
+      ]
+    },
+    "rag": {
+      "label": "RAG & vector search",
+      "category": "ai",
+      "same_as": [
+        "embeddings",
+        "vector-databases",
+        "vector-database",
+        "vector-search",
+        "pgvector",
+        "qdrant",
+        "retrieval-augmented-generation"
+      ],
+      "aliases": [
+        "rag",
+        "retrieval-augmented",
+        "vector database",
+        "vector db",
+        "embedding",
+        "embeddings",
+        "pgvector",
+        "qdrant"
+      ],
+      "parents": [
+        "llm"
+      ]
+    },
+    "react": {
+      "label": "React",
+      "category": "frontend",
+      "same_as": [
+        "reactjs",
+        "react-js"
+      ],
+      "aliases": [
+        "reactjs",
+        "react.js",
+        "react js"
+      ],
+      "parents": [
+        "javascript"
+      ]
+    },
+    "react-native": {
+      "label": "React Native",
+      "category": "mobile",
+      "aliases": [
+        "react native"
+      ],
+      "parents": [
+        "react"
+      ]
+    },
+    "recommendation-systems": {
+      "label": "Recommendation systems",
+      "category": "ai",
+      "aliases": [
+        "recommendation",
+        "recommender"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "redis": {
+      "label": "Redis",
+      "category": "database"
+    },
+    "redux": {
+      "label": "State management (Redux, Zustand…)",
+      "category": "frontend",
+      "same_as": [
+        "state-management",
+        "zustand",
+        "mobx",
+        "rxjs",
+        "ngrx"
+      ],
+      "aliases": [
+        "redux",
+        "zustand",
+        "mobx",
+        "state management"
+      ]
+    },
+    "regression-testing": {
+      "label": "Regression testing",
+      "category": "testing",
+      "aliases": [
+        "regression"
+      ]
+    },
+    "reinforcement-learning": {
+      "label": "Reinforcement learning",
+      "category": "ai",
+      "aliases": [
+        "reinforcement learning",
+        "RL"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "release-management": {
+      "label": "Release management",
+      "category": "process",
+      "aliases": [
+        "release",
+        "release management"
+      ]
+    },
+    "replication": {
+      "label": "Replication & clustering",
+      "category": "database",
+      "same_as": [
+        "clustering",
+        "partitioning",
+        "always-on-availability-groups",
+        "oracle-data-guard"
+      ],
+      "aliases": [
+        "replication",
+        "clustering",
+        "partitioning",
+        "always on",
+        "data guard"
+      ],
+      "parents": [
+        "databases"
+      ]
+    },
+    "requirements-analysis": {
+      "label": "Requirements elicitation & analysis",
+      "category": "business",
+      "same_as": [
+        "requirement-analysis",
+        "requirements-gathering",
+        "requirements-elicitation",
+        "requirements-management",
+        "functional-analysis",
+        "systems-analysis"
+      ],
+      "aliases": [
+        "requirement",
+        "requirements",
+        "elicitation",
+        "gathering requirements",
+        "phân tích yêu cầu"
+      ]
+    },
+    "requirements-documentation": {
+      "label": "Requirement documents (BRD, SRS, FRD)",
+      "category": "business",
+      "same_as": [
+        "basic-design",
+        "brd",
+        "detail-design",
+        "detailed-design",
+        "documentation",
+        "frd",
+        "functional-specification",
+        "prd-writing",
+        "srs",
+        "technical-documentation"
+      ],
+      "aliases": [
+        "brd",
+        "srs",
+        "frd",
+        "prd",
+        "specification",
+        "tài liệu",
+        "basic design",
+        "detail design",
+        "thiết kế cơ bản"
+      ]
+    },
+    "responsive-design": {
+      "label": "Responsive design",
+      "category": "frontend",
+      "same_as": [
+        "responsive-web-design",
+        "cross-browser-compatibility",
+        "mobile-first"
+      ],
+      "aliases": [
+        "responsive",
+        "cross-browser",
+        "mobile-first"
+      ],
+      "parents": [
+        "css"
+      ]
+    },
+    "rest-api": {
+      "label": "REST API",
+      "category": "protocol",
+      "same_as": [
+        "restful-api",
+        "rest",
+        "rest-apis",
+        "api",
+        "apis",
+        "web-api",
+        "api-development",
+        "restful-services",
+        "web-services"
+      ],
+      "aliases": [
+        "restful",
+        "restful api",
+        "rest api",
+        "rest apis",
+        "web api"
+      ],
+      "parents": [
+        "http"
+      ]
+    },
+    "risk-management": {
+      "label": "Risk management",
+      "category": "business",
+      "same_as": [
+        "risk-assessment",
+        "it-risk-management",
+        "operational-risk-management",
+        "operational-risk",
+        "risk-reporting"
+      ],
+      "aliases": [
+        "risk management",
+        "risk assessment",
+        "quản lý rủi ro",
+        "rủi ro"
+      ]
+    },
+    "robot-framework": {
+      "label": "Robot Framework",
+      "category": "testing",
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "robot-learning": {
+      "label": "Robot learning (RL, imitation)",
+      "category": "robotics",
+      "same_as": [
+        "imitation-learning"
+      ],
+      "aliases": [
+        "imitation learning",
+        "policy learning"
+      ],
+      "parents": [
+        "reinforcement-learning"
+      ]
+    },
+    "robot-simulation": {
+      "label": "Robot simulation (Gazebo, Isaac, MuJoCo)",
+      "category": "robotics",
+      "same_as": [
+        "gazebo",
+        "isaac-sim",
+        "isaac-lab",
+        "mujoco",
+        "pybullet",
+        "robotics-simulation"
+      ],
+      "aliases": [
+        "gazebo",
+        "isaac sim",
+        "mujoco",
+        "pybullet"
+      ]
+    },
+    "root-cause-analysis": {
+      "label": "Root cause analysis",
+      "category": "process",
+      "same_as": [
+        "8d",
+        "rca",
+        "failure-analysis"
+      ],
+      "aliases": [
+        "root cause",
+        "rca",
+        "8D",
+        "5 whys",
+        "failure analysis"
+      ]
+    },
+    "ros": {
+      "label": "ROS / ROS 2",
+      "category": "robotics",
+      "same_as": [
+        "ros2",
+        "dds",
+        "moveit"
+      ],
+      "aliases": [
+        "ros",
+        "ros2",
+        "ros 2",
+        "moveit"
+      ],
+      "parents": [
+        "linux"
+      ]
+    },
+    "routing-switching": {
+      "label": "Routing & switching",
+      "category": "network",
+      "same_as": [
+        "routing",
+        "switching",
+        "vlan",
+        "nat",
+        "static-routing",
+        "dynamic-routing",
+        "ospf",
+        "bgp",
+        "routing-protocols",
+        "routers",
+        "switches",
+        "cisco",
+        "ccna"
+      ],
+      "aliases": [
+        "routing",
+        "switching",
+        "vlan",
+        "nat",
+        "ospf",
+        "bgp",
+        "router",
+        "switch",
+        "cisco",
+        "ccna"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "rtos": {
+      "label": "RTOS",
+      "category": "hardware",
+      "same_as": [
+        "freertos",
+        "qnx",
+        "real-time-systems"
+      ],
+      "aliases": [
+        "freertos",
+        "rtos",
+        "qnx",
+        "zephyr",
+        "real-time os"
+      ],
+      "parents": [
+        "embedded-systems"
+      ]
+    },
+    "ruby": {
+      "label": "Ruby",
+      "category": "language"
+    },
+    "ruby-on-rails": {
+      "label": "Ruby on Rails",
+      "category": "framework",
+      "aliases": [
+        "rails"
+      ],
+      "parents": [
+        "ruby"
+      ]
+    },
+    "rust": {
+      "label": "Rust",
+      "category": "language"
+    },
+    "salesforce": {
+      "label": "Salesforce",
+      "category": "platform",
+      "same_as": [
+        "visualforce",
+        "lightning-web-components",
+        "lwc"
+      ],
+      "aliases": [
+        "salesforce",
+        "visualforce",
+        "lwc",
+        "lightning"
+      ]
+    },
+    "sap": {
+      "label": "SAP S/4HANA",
+      "category": "platform",
+      "same_as": [
+        "sap-s4hana",
+        "sap-ecc",
+        "sap-r3",
+        "s4hana"
+      ],
+      "aliases": [
+        "sap",
+        "s/4hana",
+        "s4hana",
+        "sap ecc"
+      ],
+      "case_sensitive": true
+    },
+    "sap-modules": {
+      "label": "SAP functional modules (FI/CO, MM, SD, PP)",
+      "category": "platform",
+      "same_as": [
+        "sap-mm",
+        "sap-sd",
+        "sap-fico",
+        "sap-fi",
+        "sap-pp",
+        "sap-wm",
+        "sap-ewm",
+        "sap-pm",
+        "sap-gl",
+        "sap-ap",
+        "sap-ar",
+        "sap-copa",
+        "sap-asset-accounting",
+        "sap-cost-center-accounting",
+        "sap-profit-center-accounting"
+      ],
+      "aliases": [
+        "SAP MM",
+        "SAP SD",
+        "SAP FI",
+        "SAP CO",
+        "FICO",
+        "SAP PP",
+        "SAP WM",
+        "EWM"
+      ],
+      "case_sensitive": true,
+      "parents": [
+        "sap"
+      ]
+    },
+    "sap-technical": {
+      "label": "SAP technical (ABAP, Fiori, BTP)",
+      "category": "platform",
+      "same_as": [
+        "sapui5",
+        "sap-fiori",
+        "sap-btp",
+        "sap-integration",
+        "lsmw"
+      ],
+      "aliases": [
+        "abap",
+        "fiori",
+        "sapui5",
+        "btp",
+        "lsmw"
+      ],
+      "parents": [
+        "sap"
+      ]
+    },
+    "scala": {
+      "label": "Scala",
+      "category": "language"
+    },
+    "scikit-learn": {
+      "label": "scikit-learn",
+      "category": "ai",
+      "same_as": [
+        "sklearn",
+        "xgboost",
+        "lightgbm"
+      ],
+      "aliases": [
+        "sklearn",
+        "xgboost",
+        "lightgbm"
+      ],
+      "parents": [
+        "machine-learning"
+      ]
+    },
+    "scope-management": {
+      "label": "Scope & change control",
+      "category": "business",
+      "same_as": [
+        "change-control",
+        "change-management"
+      ],
+      "aliases": [
+        "scope",
+        "change request",
+        "change control",
+        "change management"
+      ],
+      "parents": [
+        "project-management"
+      ]
+    },
+    "scrum": {
+      "label": "Scrum",
+      "category": "process",
+      "same_as": [
+        "scrum-master"
+      ],
+      "aliases": [
+        "scrum",
+        "sprint"
+      ],
+      "parents": [
+        "agile"
+      ]
+    },
+    "sdlc": {
+      "label": "Software development lifecycle",
+      "category": "process",
+      "same_as": [
+        "software-development-lifecycle",
+        "software-development-process",
+        "software-development-processes"
+      ],
+      "aliases": [
+        "sdlc",
+        "software development life cycle",
+        "software development cycle",
+        "vòng đời phát triển"
+      ]
+    },
+    "security-architecture": {
+      "label": "Security architecture",
+      "category": "security",
+      "same_as": [
+        "zero-trust"
+      ],
+      "aliases": [
+        "security architecture",
+        "zero trust"
+      ]
+    },
+    "security-testing": {
+      "label": "Security testing",
+      "category": "testing",
+      "aliases": [
+        "security testing"
+      ]
+    },
+    "selenium": {
+      "label": "Selenium",
+      "category": "testing",
+      "aliases": [
+        "selenium webdriver"
+      ],
+      "parents": [
+        "test-automation"
+      ]
+    },
+    "sensor-fusion": {
+      "label": "Sensor fusion & state estimation",
+      "category": "robotics",
+      "same_as": [
+        "state-estimation",
+        "imu",
+        "lidar",
+        "kalman-filter"
+      ],
+      "aliases": [
+        "sensor fusion",
+        "kalman",
+        "imu",
+        "lidar",
+        "state estimation"
+      ]
+    },
+    "seo": {
+      "label": "SEO",
+      "category": "frontend",
+      "same_as": [
+        "technical-seo"
+      ],
+      "aliases": [
+        "seo",
+        "search engine optimization"
+      ]
+    },
+    "serverless": {
+      "label": "Serverless",
+      "category": "cloud",
+      "aliases": [
+        "serverless",
+        "lambda functions"
+      ],
+      "parents": [
+        "cloud"
+      ]
+    },
+    "servicenow": {
+      "label": "ServiceNow",
+      "category": "platform",
+      "same_as": [
+        "glide-record"
+      ],
+      "aliases": [
+        "servicenow",
+        "glide"
+      ]
+    },
+    "siem": {
+      "label": "SIEM & SOC operations",
+      "category": "security",
+      "same_as": [
+        "soar",
+        "soc",
+        "splunk-siem",
+        "qradar",
+        "sentinel"
+      ],
+      "aliases": [
+        "siem",
+        "soar",
+        "soc",
+        "qradar",
+        "sentinel",
+        "splunk"
+      ]
+    },
+    "signal-integrity": {
+      "label": "Signal & power integrity",
+      "category": "hardware",
+      "same_as": [
+        "power-integrity"
+      ],
+      "aliases": [
+        "signal integrity",
+        "power integrity",
+        "SI/PI"
+      ],
+      "parents": [
+        "pcb-design"
+      ]
+    },
+    "simulink": {
+      "label": "MATLAB / Simulink",
+      "category": "tool",
+      "same_as": [
+        "model-based-design"
+      ],
+      "aliases": [
+        "simulink",
+        "model-based design"
+      ],
+      "parents": [
+        "matlab"
+      ]
+    },
+    "six-sigma": {
+      "label": "Lean Six Sigma",
+      "category": "process",
+      "same_as": [
+        "lean-six-sigma",
+        "lean",
+        "dmaic",
+        "lean-manufacturing",
+        "continuous-improvement",
+        "process-improvement",
+        "kaizen"
+      ],
+      "aliases": [
+        "six sigma",
+        "lean",
+        "dmaic",
+        "kaizen",
+        "continuous improvement",
+        "cải tiến"
+      ]
+    },
+    "slam": {
+      "label": "SLAM & localization",
+      "category": "robotics",
+      "same_as": [
+        "localization",
+        "autonomous-navigation"
+      ],
+      "aliases": [
+        "slam",
+        "localization",
+        "navigation"
+      ],
+      "parents": [
+        "sensor-fusion"
+      ]
+    },
+    "soap": {
+      "label": "SOAP",
+      "category": "protocol",
+      "aliases": [
+        "soap web service"
+      ]
+    },
+    "soc-2": {
+      "label": "SOC 2",
+      "category": "security",
+      "aliases": [
+        "soc 2",
+        "soc2"
+      ]
+    },
+    "solid-principles": {
+      "label": "SOLID principles",
+      "category": "practice",
+      "same_as": [
+        "solid"
+      ],
+      "aliases": [
+        "SOLID",
+        "solid principles",
+        "SOLID principles",
+        "nguyên lý SOLID"
+      ],
+      "case_sensitive": true,
+      "parents": [
+        "oop"
+      ]
+    },
+    "solution-architecture": {
+      "label": "Solution architecture",
+      "category": "architecture",
+      "same_as": [
+        "cloud-architecture",
+        "solution-architect",
+        "architecture-design-documents"
+      ],
+      "aliases": [
+        "solution architecture",
+        "cloud architecture",
+        "solution design document"
+      ]
+    },
+    "solution-consulting": {
+      "label": "Solution consulting",
+      "category": "business",
+      "same_as": [
+        "solution-design",
+        "technical-sales",
+        "it-consulting",
+        "it-solution-consulting",
+        "consultative-selling",
+        "solution-selling",
+        "presales",
+        "technology-evaluation"
+      ],
+      "aliases": [
+        "solution consulting",
+        "pre-sales",
+        "presales",
+        "consultative",
+        "solution design",
+        "tư vấn giải pháp"
+      ]
+    },
+    "spark": {
+      "label": "Apache Spark",
+      "category": "data",
+      "same_as": [
+        "apache-spark",
+        "pyspark"
+      ],
+      "aliases": [
+        "spark",
+        "pyspark",
+        "apache spark"
+      ]
+    },
+    "spc": {
+      "label": "SPC & MSA",
+      "category": "process",
+      "same_as": [
+        "statistical-process-control",
+        "msa",
+        "measurement-system-analysis"
+      ],
+      "aliases": [
+        "spc",
+        "statistical process control",
+        "msa",
+        "gage r&r"
+      ],
+      "parents": [
+        "statistics"
+      ]
+    },
+    "spring-boot": {
+      "label": "Spring Boot",
+      "category": "framework",
+      "same_as": [
+        "spring",
+        "spring-framework",
+        "spring-mvc",
+        "spring-data"
+      ],
+      "aliases": [
+        "spring framework",
+        "spring mvc"
+      ],
+      "parents": [
+        "java"
+      ]
+    },
+    "spring-security": {
+      "label": "Spring Security",
+      "category": "framework",
+      "parents": [
+        "spring-boot"
+      ]
+    },
+    "sql": {
+      "label": "SQL",
+      "category": "language",
+      "same_as": [
+        "t-sql",
+        "pl-sql"
+      ],
+      "aliases": [
+        "t-sql",
+        "pl/sql",
+        "tsql"
+      ]
+    },
+    "sql-server": {
+      "label": "SQL Server",
+      "category": "database",
+      "same_as": [
+        "mssql",
+        "microsoft-sql-server"
+      ],
+      "aliases": [
+        "mssql",
+        "ms sql",
+        "microsoft sql server"
+      ],
+      "parents": [
+        "sql"
+      ]
+    },
+    "sqlite": {
+      "label": "SQLite",
+      "category": "database",
+      "parents": [
+        "sql"
+      ]
+    },
+    "stakeholder-management": {
+      "label": "Stakeholder management",
+      "category": "business",
+      "same_as": [
+        "stakeholder-communication",
+        "cross-functional-collaboration",
+        "cross-functional-coordination"
+      ],
+      "aliases": [
+        "stakeholder",
+        "stakeholders",
+        "cross-functional"
+      ]
+    },
+    "statistics": {
+      "label": "Statistics & probability",
+      "category": "data",
+      "same_as": [
+        "probability",
+        "statistical-analysis",
+        "statistical-modeling",
+        "hypothesis-testing",
+        "quantitative-analysis",
+        "causal-inference"
+      ],
+      "aliases": [
+        "statistics",
+        "statistical",
+        "probability",
+        "hypothesis test",
+        "thống kê"
+      ]
+    },
+    "swift": {
+      "label": "Swift",
+      "category": "language"
+    },
+    "swiftui": {
+      "label": "SwiftUI",
+      "category": "mobile",
+      "same_as": [
+        "combine"
+      ],
+      "aliases": [
+        "swiftui",
+        "combine"
+      ],
+      "parents": [
+        "ios"
+      ]
+    },
+    "system-design": {
+      "label": "System design",
+      "category": "architecture",
+      "same_as": [
+        "software-architecture",
+        "system-architecture",
+        "software-design"
+      ],
+      "aliases": [
+        "software architecture",
+        "system architecture",
+        "architecture design"
+      ]
+    },
+    "system-integration": {
+      "label": "System integration",
+      "category": "architecture",
+      "same_as": [
+        "integration",
+        "api-integration",
+        "esb",
+        "middleware"
+      ],
+      "aliases": [
+        "system integration",
+        "integration",
+        "tích hợp hệ thống",
+        "esb"
+      ]
+    },
+    "systemverilog": {
+      "label": "SystemVerilog",
+      "category": "language"
+    },
+    "tableau": {
+      "label": "Tableau",
+      "category": "data"
+    },
+    "tcl": {
+      "label": "Tcl",
+      "category": "language"
+    },
+    "tcp-ip": {
+      "label": "TCP/IP",
+      "category": "network",
+      "same_as": [
+        "tcp",
+        "udp",
+        "osi-model",
+        "ip-networking"
+      ],
+      "aliases": [
+        "tcp/ip",
+        "tcp ip",
+        "tcp",
+        "udp",
+        "osi"
+      ],
+      "parents": [
+        "networking"
+      ]
+    },
+    "tensorflow": {
+      "label": "TensorFlow / Keras",
+      "category": "ai",
+      "same_as": [
+        "keras",
+        "tensorflow-lite"
+      ],
+      "aliases": [
+        "keras",
+        "tf"
+      ],
+      "parents": [
+        "deep-learning"
+      ]
+    },
+    "terraform": {
+      "label": "Terraform",
+      "category": "devops",
+      "same_as": [
+        "infrastructure-as-code",
+        "packer"
+      ],
+      "aliases": [
+        "iac",
+        "infrastructure as code",
+        "terraform"
+      ]
+    },
+    "test-automation": {
+      "label": "Test automation",
+      "category": "testing",
+      "same_as": [
+        "automation-testing",
+        "automated-testing",
+        "test-automation-frameworks",
+        "automation"
+      ],
+      "aliases": [
+        "test automation",
+        "automation testing",
+        "automated testing",
+        "automation test",
+        "kiểm thử tự động"
+      ]
+    },
+    "test-case-design": {
+      "label": "Test case design",
+      "category": "testing",
+      "same_as": [
+        "test-case-writing",
+        "test-design",
+        "test-documentation"
+      ],
+      "aliases": [
+        "test case",
+        "test cases",
+        "test scenario",
+        "test design",
+        "viết test case"
+      ]
+    },
+    "test-management-tools": {
+      "label": "Test management tools (TestRail, Zephyr)",
+      "category": "tool",
+      "same_as": [
+        "testrail",
+        "xray"
+      ],
+      "aliases": [
+        "testrail",
+        "xray"
+      ]
+    },
+    "test-planning": {
+      "label": "Test planning & strategy",
+      "category": "testing",
+      "same_as": [
+        "test-strategy",
+        "stlc",
+        "test-management",
+        "risk-based-testing",
+        "test-reporting"
+      ],
+      "aliases": [
+        "test plan",
+        "test strategy",
+        "stlc",
+        "test report"
+      ]
+    },
+    "testng": {
+      "label": "TestNG",
+      "category": "testing",
+      "parents": [
+        "java"
+      ]
+    },
+    "threat-hunting": {
+      "label": "Threat hunting & intelligence",
+      "category": "security",
+      "same_as": [
+        "threat-intelligence",
+        "mitre-attack"
+      ],
+      "aliases": [
+        "threat hunting",
+        "threat intel",
+        "threat intelligence",
+        "mitre att&ck",
+        "mitre"
+      ]
+    },
+    "threat-modeling": {
+      "label": "Threat modeling",
+      "category": "security",
+      "aliases": [
+        "threat model",
+        "stride"
+      ]
+    },
+    "ticketing": {
+      "label": "Ticketing & help desk",
+      "category": "tool",
+      "same_as": [
+        "ticketing-systems",
+        "ticketing-system",
+        "help-desk",
+        "service-desk",
+        "application-support",
+        "customer-support"
+      ],
+      "aliases": [
+        "ticket",
+        "tickets",
+        "helpdesk",
+        "help desk",
+        "service desk",
+        "jira service"
+      ]
+    },
+    "troubleshooting": {
+      "label": "Troubleshooting",
+      "category": "practice",
+      "same_as": [
+        "hardware-troubleshooting"
+      ],
+      "aliases": [
+        "troubleshoot",
+        "troubleshooting",
+        "xử lý sự cố"
+      ]
+    },
+    "typescript": {
+      "label": "TypeScript",
+      "category": "language",
+      "same_as": [
+        "ts"
+      ],
+      "parents": [
+        "javascript"
+      ]
+    },
+    "uat": {
+      "label": "User acceptance testing",
+      "category": "testing",
+      "same_as": [
+        "user-acceptance-testing"
+      ],
+      "aliases": [
+        "uat",
+        "user acceptance"
+      ]
+    },
+    "uds": {
+      "label": "Diagnostics (UDS)",
+      "category": "hardware",
+      "same_as": [
+        "obd"
+      ],
+      "aliases": [
+        "UDS",
+        "unified diagnostic services",
+        "diagnostics"
+      ],
+      "case_sensitive": true,
+      "parents": [
+        "automotive-networks"
+      ]
+    },
+    "ui-design": {
+      "label": "UI & visual design",
+      "category": "design",
+      "same_as": [
+        "visual-design",
+        "typography",
+        "color-theory",
+        "ui"
+      ],
+      "aliases": [
+        "ui design",
+        "visual design",
+        "typography",
+        "color"
+      ]
+    },
+    "unit-testing": {
+      "label": "Unit testing",
+      "category": "testing",
+      "same_as": [
+        "tdd",
+        "test-driven-development"
+      ],
+      "aliases": [
+        "unit test",
+        "unit tests",
+        "tdd",
+        "test-driven"
+      ]
+    },
+    "usability-testing": {
+      "label": "Usability testing",
+      "category": "design",
+      "same_as": [
+        "ux-metrics",
+        "supr-q"
+      ],
+      "aliases": [
+        "usability",
+        "usability test",
+        "usability testing"
+      ],
+      "parents": [
+        "user-research"
+      ]
+    },
+    "user-research": {
+      "label": "User research",
+      "category": "design",
+      "same_as": [
+        "ux-research",
+        "user-interviews",
+        "user-insight-analysis",
+        "qualitative-research",
+        "quantitative-research",
+        "surveys",
+        "user-testing",
+        "persona-development"
+      ],
+      "aliases": [
+        "user research",
+        "user interview",
+        "user interviews",
+        "survey",
+        "persona",
+        "nghiên cứu người dùng"
+      ]
+    },
+    "user-stories": {
+      "label": "User stories & acceptance criteria",
+      "category": "business",
+      "same_as": [
+        "user-story-writing",
+        "acceptance-criteria",
+        "use-cases",
+        "use-case",
+        "use-case-modeling"
+      ],
+      "aliases": [
+        "user story",
+        "user stories",
+        "acceptance criteria",
+        "use case",
+        "use cases"
+      ]
+    },
+    "user-training": {
+      "label": "User training & go-live support",
+      "category": "business",
+      "same_as": [
+        "training",
+        "go-live",
+        "hypercare"
+      ],
+      "aliases": [
+        "training",
+        "go-live",
+        "hypercare",
+        "đào tạo"
+      ]
+    },
+    "ux-design": {
+      "label": "UX design",
+      "category": "design",
+      "same_as": [
+        "user-experience",
+        "ux",
+        "ui-ux",
+        "ui-ux-design",
+        "user-centered-design",
+        "human-centred-design",
+        "service-design",
+        "ux-strategy"
+      ],
+      "aliases": [
+        "ux",
+        "user experience",
+        "ux design",
+        "ui/ux"
+      ]
+    },
+    "vba": {
+      "label": "VBA",
+      "category": "language",
+      "same_as": [
+        "excel-vba"
+      ],
+      "aliases": [
+        "excel vba",
+        "macro"
+      ],
+      "parents": [
+        "excel"
+      ]
+    },
+    "vector-tools": {
+      "label": "Vector tools (CANoe, CANalyzer)",
+      "category": "tool",
+      "same_as": [
+        "canoe",
+        "canalyzer"
+      ],
+      "aliases": [
+        "canoe",
+        "canalyzer"
+      ],
+      "parents": [
+        "automotive-networks"
+      ]
+    },
+    "vendor-management": {
+      "label": "Vendor management",
+      "category": "business",
+      "same_as": [
+        "supplier-management",
+        "procurement",
+        "outsourcing"
+      ],
+      "aliases": [
+        "vendor",
+        "vendors",
+        "supplier",
+        "suppliers",
+        "nhà cung cấp"
+      ]
+    },
+    "verilog": {
+      "label": "Verilog",
+      "category": "language"
+    },
+    "virtualization": {
+      "label": "Virtualization",
+      "category": "os",
+      "same_as": [
+        "vmware",
+        "hyper-v",
+        "kvm",
+        "vmware-vsphere",
+        "vmware-vcenter",
+        "proxmox",
+        "openstack"
+      ],
+      "aliases": [
+        "vmware",
+        "vsphere",
+        "vcenter",
+        "hyper-v",
+        "kvm",
+        "proxmox",
+        "openstack",
+        "ảo hóa"
+      ]
+    },
+    "vue": {
+      "label": "Vue.js",
+      "category": "frontend",
+      "same_as": [
+        "vue-js",
+        "vuejs",
+        "nuxt"
+      ],
+      "aliases": [
+        "vue.js",
+        "vuejs",
+        "vue js",
+        "nuxt"
+      ],
+      "parents": [
+        "javascript"
+      ]
+    },
+    "vulnerability-management": {
+      "label": "Vulnerability management",
+      "category": "security",
+      "same_as": [
+        "vulnerability-assessment",
+        "vulnerability-scanning",
+        "nessus"
+      ],
+      "aliases": [
+        "vulnerability",
+        "vulnerabilities",
+        "nessus",
+        "qualys",
+        "va/pt"
+      ]
+    },
+    "waterfall": {
+      "label": "Waterfall",
+      "category": "process",
+      "aliases": [
+        "waterfall"
+      ]
+    },
+    "web-performance": {
+      "label": "Web performance",
+      "category": "frontend",
+      "same_as": [
+        "core-web-vitals",
+        "lighthouse"
+      ],
+      "aliases": [
+        "core web vitals",
+        "lighthouse",
+        "web vitals",
+        "page speed"
+      ]
+    },
+    "web-security": {
+      "label": "Web security",
+      "category": "security",
+      "same_as": [
+        "frontend-security",
+        "owasp",
+        "owasp-top-10"
+      ],
+      "aliases": [
+        "owasp",
+        "xss",
+        "csrf",
+        "web security"
+      ]
+    },
+    "webpack": {
+      "label": "Build tools (Vite, Webpack)",
+      "category": "frontend",
+      "same_as": [
+        "vite",
+        "gulp",
+        "grunt",
+        "rollup",
+        "esbuild"
+      ],
+      "aliases": [
+        "webpack",
+        "vite",
+        "gulp",
+        "grunt",
+        "rollup"
+      ]
+    },
+    "websocket": {
+      "label": "WebSocket",
+      "category": "protocol",
+      "same_as": [
+        "websockets"
+      ],
+      "aliases": [
+        "websockets"
+      ]
+    },
+    "windows-server": {
+      "label": "Windows Server",
+      "category": "os",
+      "same_as": [
+        "windows",
+        "windows-administration"
+      ],
+      "aliases": [
+        "windows server",
+        "windows"
+      ]
+    },
+    "wireframing": {
+      "label": "Wireframing & prototyping",
+      "category": "design",
+      "same_as": [
+        "prototyping",
+        "interactive-prototyping",
+        "balsamiq",
+        "axure-rp"
+      ],
+      "aliases": [
+        "wireframe",
+        "wireframes",
+        "mockup",
+        "mockups",
+        "prototype",
+        "prototyping",
+        "axure",
+        "balsamiq"
+      ]
+    }
+  }
+}

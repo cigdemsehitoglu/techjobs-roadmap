@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+import RoadmapView from "../components/RoadmapView.astro";
+import { bundle, roadmapBySlug } from "../lib/data.ts";
+import { UI } from "../lib/i18n.ts";
+
+export function getStaticPaths() {
+  return bundle.roadmaps.map((r) => ({ params: { slug: r.slug } }));
+}
+const roadmap = roadmapBySlug(Astro.params.slug!);
+const title = `Lộ trình ${roadmap.title.vi} | ${UI.vi.siteName}`;
+---
+<Base locale="vi" title={title} description={roadmap.intro.vi} path={roadmap.slug}>
+  <RoadmapView roadmap={roadmap} locale="vi" />
+</Base>

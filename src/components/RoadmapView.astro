@@ -1,0 +1,122 @@
+---
+import type { BundleRoadmap, Locale, Tier } from "../../scripts/lib/types.ts";
+import { bundle, drawerData, TECHJOBS } from "../lib/data.ts";
+import { cityName, formatDate, UI } from "../lib/i18n.ts";
+
+interface Props {
+  roadmap: BundleRoadmap;
+  locale: Locale;
+}
+const { roadmap, locale } = Astro.props;
+const t = UI[locale];
+const tiers: Tier[] = ["core", "recommended", "optional"];
+const total = roadmap.sections.reduce((n, s) => n + s.topics.length, 0);
+
+// Strings and lookups the drawer script needs; functions do not serialise, so templates use {n} and {total}.
+const cities = new Set<string>();
+for (const s of roadmap.sections) for (const n of s.topics) for (const c of n.demand.top_cities) cities.add(c.city);
+const strings = {
+  ...t.drawer,
+  ofJobs: t.drawer.ofJobs(1111, 2222).replace("1111", "{n}").replace("2222", "{total}"),
+  progress: t.progress(1111, 2222).replace("1111", "{n}").replace("2222", "{total}"),
+  tier: t.tier,
+  status: t.status,
+  seniority: t.seniority,
+  cities: Object.fromEntries([...cities].map((c) => [c, cityName(c, locale)])),
+  citiesLabel: t.drawer.cities,
+};
+const data = drawerData(roadmap, locale);
+let side = 0;
+---
+<article class="roadmap" data-slug={roadmap.slug}>
+  <header class="roadmap-head">
+    <h1>{roadmap.title[locale]}</h1>
+    <p class="intro">{roadmap.intro[locale]}</p>
+    <p class="meta">{t.basedOn(roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}</p>
+    {roadmap.open_jobs < 40 && <p class="note">{t.smallSample}</p>}
+    <div class="legend">
+      <span>{t.legend}</span>
+      {tiers.map((tier) => (
+        <span class={`tier-chip tier-${tier}`} title={t.tierHelp[tier]}>
+          <span class="marker" aria-hidden="true" />
+          {t.tier[tier]}
+        </span>
+      ))}
+    </div>
+    <div class="progress-bar">
+      <span class="progress-text" data-progress-text>{t.progress(0, total)}</span>
+      <span class="progress-track" aria-hidden="true"><span class="progress-fill" data-progress-fill /></span>
+      <button type="button" class="link-button" data-reset>{t.resetProgress}</button>
+    </div>
+    <p class="muted small">{t.progressNote}</p>
+  </header>
+
+  <aside class="cta">
+    <strong>{t.personalize}</strong>
+    <p>{t.personalizeText}</p>
+    <a class="button" href={`${TECHJOBS}/roadmaps/${roadmap.slug}`} rel="noopener">techjobs.vn/roadmaps/{roadmap.slug}</a>
+  </aside>
+
+  <ol class="spine">
+    {
+      roadmap.sections.map((section) => (
+        <li class="section">
+          <h2 class="section-title">{section.title[locale]}</h2>
+          <ul class="topics">
+            {section.topics.map((node) => {
+              side++;
+              return (
+                <li class={`topic-slot ${side % 2 ? "left" : "right"}`}>
+                  <button type="button" class={`topic tier-${node.tier}`} data-topic={node.id}>
+                    <span class="topic-title">{bundle.topics[node.id][locale].title}</span>
+                    <span class="topic-meta">
+                      <span class="marker" aria-hidden="true" />
+                      <span class="tier-label">{t.tier[node.tier]}</span>
+                      <span class="pct">{Math.round(node.demand.pct_must * 100)}% {t.pctRequired}</span>
+                    </span>
+                    <span class="status-label" data-status-label />
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </li>
+      ))
+    }
+  </ol>
+
+  <dialog class="drawer" data-drawer aria-labelledby="drawer-title">
+    <div class="drawer-inner">
+      <header class="drawer-head">
+        <p class="muted small" data-d="section"></p>
+        <h2 id="drawer-title" data-d="title"></h2>
+        <button type="button" class="close" data-close aria-label={t.drawer.close}>×</button>
+      </header>
+      <div class="status-buttons" role="group">
+        <button type="button" data-set="done">{t.status.done}</button>
+        <button type="button" data-set="learning">{t.status.learning}</button>
+        <button type="button" data-set="skip">{t.status.skip}</button>
+        <button type="button" data-set="">{t.status.clear}</button>
+      </div>
+      <p data-d="description"></p>
+      <section>
+        <h3>{t.drawer.demand}</h3>
+        <div data-d="demand"></div>
+      </section>
+      <section>
+        <h3>{t.drawer.evidence}</h3>
+        <ol class="citations" data-d="citations"></ol>
+      </section>
+      <section>
+        <h3>{t.drawer.resources}</h3>
+        <ul class="resources" data-d="resources"></ul>
+      </section>
+    </div>
+  </dialog>
+  <script type="application/json" data-roadmap-json set:html={JSON.stringify({ data, strings, total }).replace(/</g, "\\u003c")} />
+</article>
+
+<script>
+  import { initRoadmap } from "../scripts/roadmap-client.ts";
+  initRoadmap();
+</script>

@@ -1,0 +1,2245 @@
+{
+  "schema_version": 1,
+  "roadmap": "data-scientist",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 58,
+  "companies": 26,
+  "jobs_by_seniority": {
+    "intern_fresher": 5,
+    "junior": 0,
+    "mid": 2,
+    "senior": 15,
+    "lead_plus": 8,
+    "unknown": 28
+  },
+  "jobs_by_role": {
+    "Data Scientist": 58
+  },
+  "topics": {
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 4,
+        "jobs_any": 40,
+        "pct_must": 0.621,
+        "pct_any": 0.69,
+        "by_seniority": {
+          "intern_fresher": 5,
+          "junior": 0,
+          "mid": 2,
+          "senior": 10,
+          "lead_plus": 6,
+          "unknown": 17
+        },
+        "by_role": {
+          "Data Scientist": 40
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi-or-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong Python skills and experience with ML frameworks (e.g. PyTorch, TensorFlow, Scikit-learn)"
+        },
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm chuyên sâu về truy vấn cơ sở dữ liệu và mã hóa (ví dụ: Python, R, Spark, Scala, SQL, Java, C, C ++)"
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python và các thư viện phổ biến phục vụ cho phân tích nâng cao, học máy, học sâu (như Pandas, Scikit-learn, TensorFlow, PyTorch) và GenAI (Transformers, LangChain...)."
+        },
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python, PyTorch hoặc TensorFlow; XGBoost, LightGBM, Scikit-Learn."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency in Python (Pandas, NumPy, Scikit-learn, PyTorch or TensorFlow)"
+        },
+        {
+          "job_id": 1784950,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6a8fb3c5338303ed34333b06",
+          "title": "AI Engineer - AIS",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6a8fb3c5338303ed34333b06",
+          "apply_url": "https://vmogroup.com/recruitment/ai-engineer-ais",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Candidates should have a strong background in Python and SQL, along with proven experience in propensity modeling."
+        }
+      ]
+    },
+    "r": {
+      "skills": [
+        "r"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 1,
+        "jobs_any": 13,
+        "pct_must": 0.207,
+        "pct_any": 0.224,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Data Scientist": 13
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm chuyên sâu về truy vấn cơ sở dữ liệu và mã hóa (ví dụ: Python, R, Spark, Scala, SQL, Java, C, C ++)"
+        },
+        {
+          "job_id": 1512906,
+          "company_slug": "gimo",
+          "company_name": "GIMO",
+          "external_id": "risk-modelling-analyst",
+          "title": "Risk Modelling Analyst",
+          "url": "https://techjobs.vn/companies/gimo/jobs/risk-modelling-analyst",
+          "apply_url": "https://gimo.vn/job/risk-modelling-analyst",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Proficiency in Python, R, SQL ."
+        },
+        {
+          "job_id": 1392665,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11059",
+          "title": "Postdoctoral Researcher / Research Fellow - Environmental & Population Health Research Project - MOTOAIR Project",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11059",
+          "apply_url": "https://vinuni.talent.vn/job/postdoctoral-researcher-research-fellow-environmental-population-health-research-project-motoair-project-11059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Proficiency in a statistical/data analysis language such as R, Python, or Stata; experience with spatial/GIS or GPS-based exposure data is a strong advantage."
+        },
+        {
+          "job_id": 109038,
+          "company_slug": "mbbank",
+          "company_name": "MB Bank",
+          "external_id": "69bd3a0234b84445489441ef",
+          "title": "Chuyên viên, Chuyên viên Cao cấp Khoa học Dữ liệu - Data Scientist - Trung tâm mô hình kinh doanh - Khối Dữ liệu",
+          "url": "https://techjobs.vn/companies/mbbank/jobs/69bd3a0234b84445489441ef",
+          "apply_url": "https://careers.mbbank.com.vn/vi/list-of-posts/detail-list-of-posts?id=69bd3a0234b84445489441ef&workGroupId=11267",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Có năng lực lập trình sử dụng những ngôn ngữ phổ biến trong xử lý dữ liệu như Python, R, Matlab, Sql"
+        },
+        {
+          "job_id": 3758,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1400687533",
+          "title": "Senior Data Scientist (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1400687533",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Data-Scientist-700000/1400687533/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Strong in one or more programming languages (Python, R, C++, Java), with prior experience in data engineering, cloud data architecture, or large-scale data pipeline development."
+        },
+        {
+          "job_id": 1901,
+          "company_slug": "teko",
+          "company_name": "Teko",
+          "external_id": "93",
+          "title": "Data Scientist Intern/Fresher (KarbonMap)",
+          "url": "https://techjobs.vn/companies/teko/jobs/93",
+          "apply_url": "https://teko.vn/jobs/93",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-07-29",
+          "quote": "Proficient in both theory and practical implementation of data science models. Comfortable working with Python, R, CI/CD. Willing and able to pick up new tech stacks as required, such as embedded AI models on-device."
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 0,
+        "jobs_any": 25,
+        "pct_must": 0.431,
+        "pct_any": 0.431,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 5,
+          "unknown": 11
+        },
+        "by_role": {
+          "Data Scientist": 25
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606374,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1363989466",
+          "title": "EDA-61_CVCC Khoa học dữ liệu_JG 07 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1363989466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-EDA-61_CVCC-Khoa-h%E1%BB%8Dc-d%E1%BB%AF-li%E1%BB%87u_JG-07/1363989466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Kinh nghiệm làm việc với SQL và Excel để xử lý và phân tích dữ liệu."
+        },
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm chuyên sâu về truy vấn cơ sở dữ liệu và mã hóa (ví dụ: Python, R, Spark, Scala, SQL, Java, C, C ++)"
+        },
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo SQL/Python để truy vấn và trích xuất feature từ các Data Warehouse/OLAP như"
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Experience with SQL and relational databases (PostgreSQL, MySQL, BigQuery, etc.)"
+        },
+        {
+          "job_id": 1784950,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6a8fb3c5338303ed34333b06",
+          "title": "AI Engineer - AIS",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6a8fb3c5338303ed34333b06",
+          "apply_url": "https://vmogroup.com/recruitment/ai-engineer-ais",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Candidates should have a strong background in Python and SQL, along with proven experience in propensity modeling."
+        },
+        {
+          "job_id": 1512906,
+          "company_slug": "gimo",
+          "company_name": "GIMO",
+          "external_id": "risk-modelling-analyst",
+          "title": "Risk Modelling Analyst",
+          "url": "https://techjobs.vn/companies/gimo/jobs/risk-modelling-analyst",
+          "apply_url": "https://gimo.vn/job/risk-modelling-analyst",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Proficiency in Python, R, SQL ."
+        }
+      ]
+    },
+    "statistics": {
+      "skills": [
+        "statistics"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 28,
+        "jobs_nice": 3,
+        "jobs_any": 31,
+        "pct_must": 0.483,
+        "pct_any": 0.534,
+        "by_seniority": {
+          "intern_fresher": 5,
+          "junior": 0,
+          "mid": 2,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 12
+        },
+        "by_role": {
+          "Data Scientist": 31
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "beijing,singapore,shanghai,hanoi,ho-chi-minh-city,remote",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong foundation in algorithms, data structures, and applied statistics"
+        },
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Tối thiểu 10 năm kinh nghiệm liên quan trong các lĩnh vực phân tích dữ liệu, học máy, phát triển mô hình học sâu trên lượng dữ liệu lớn, thực hiện và triển khai các mô hình thống kê khác nhau"
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Nắm chắc kiến thức về các mô hình thống kê, kỹ thuật dự báo, thuật toán học máy, học sâu và/hoặc GenAI; có khả năng lựa chọn và áp dụng phù hợp với bài toán thực tế."
+        },
+        {
+          "job_id": 2133135,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4460465471",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4460465471",
+          "apply_url": "https://www.linkedin.com/jobs/view/4460465471",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Build and train uplift and causal ML models to identify customers with the highest probability of positive response."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong statistical knowledge (probability, hypothesis testing, statistical modeling)"
+        },
+        {
+          "job_id": 1392665,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11059",
+          "title": "Postdoctoral Researcher / Research Fellow - Environmental & Population Health Research Project - MOTOAIR Project",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11059",
+          "apply_url": "https://vinuni.talent.vn/job/postdoctoral-researcher-research-fellow-environmental-population-health-research-project-motoair-project-11059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Proficiency in a statistical/data analysis language such as R, Python, or Stata; experience with spatial/GIS or GPS-based exposure data is a strong advantage."
+        }
+      ]
+    },
+    "mathematics": {
+      "skills": [
+        "mathematics"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 1,
+        "jobs_any": 16,
+        "pct_must": 0.259,
+        "pct_any": 0.276,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Data Scientist": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "beijing,singapore,shanghai,hanoi,ho-chi-minh-city,remote",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1251256,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58945944",
+          "title": "Data Scientist (40000032) (TP. Ho Chi Minh, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58945944",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ho-Chi-Minh-Data-Scientist-%2840000032%29/58945944/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Experience using of data optimization (linear / non-linear) to solve constrained business problems"
+        },
+        {
+          "job_id": 286677,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "298",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/298",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-scientist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Phối hợp với các Phòng/Ban liên quan để thu thập yêu cầu, phân tích dữ liệu và hỗ trợ giải quyết các bài toán nghiệp vụ bằng khoa học dữ liệu"
+        },
+        {
+          "job_id": 1649,
+          "company_slug": "dtl",
+          "company_name": "Dynamic Technology Lab (DTL)",
+          "external_id": "6139",
+          "title": "Quantitative Researcher, Machine Learning (Intern)",
+          "url": "https://techjobs.vn/companies/dtl/jobs/6139",
+          "apply_url": "https://www.dytechlab.com/careers/",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-07-29",
+          "quote": "\"Penultimate or final year student pursuing a Bachelor's/Master's/PhD in mathematics, statistics, computer science, financial engineering, physics or other science and engineering-related fields\","
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Guide the design, implementation, and optimization of robust data pipelines and ML system architectures in collaboration with Data Engineering, ensuring scalability for both real-time and batch use cases"
+        },
+        {
+          "job_id": 331165,
+          "company_slug": "viettel-ai",
+          "company_name": "Viettel AI",
+          "external_id": "6",
+          "title": "Kỹ sư Khoa học Dữ liệu (Data Scientist)",
+          "url": "https://techjobs.vn/companies/viettel-ai/jobs/6",
+          "apply_url": "https://viettelai.vn/tim-job/6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2023-04-13",
+          "quote": "Kiến thức về các thuật toán machine learning cơ bản: decision trees, linear regression, ensemble (random forest, boosting tree), k-means, SVM..."
+        },
+        {
+          "job_id": 822,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "title": "Data Scientist I",
+          "url": "https://techjobs.vn/companies/momo/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": null
+        }
+      ]
+    },
+    "pandas": {
+      "skills": [
+        "pandas"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 0,
+        "jobs_any": 8,
+        "pct_must": 0.138,
+        "pct_any": 0.138,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "by_role": {
+          "Data Scientist": 8
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python và các thư viện phổ biến phục vụ cho phân tích nâng cao, học máy, học sâu (như Pandas, Scikit-learn, TensorFlow, PyTorch) và GenAI (Transformers, LangChain...)."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency in Python (Pandas, NumPy, Scikit-learn, PyTorch or TensorFlow)"
+        },
+        {
+          "job_id": 1133859,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "data-science-analytics-lead",
+          "title": "Lead Data Science & Analytics",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/data-science-analytics-lead",
+          "apply_url": "https://careers.ahamove.com/jobs/data-science-analytics-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-16",
+          "quote": "Python for modeling and analysis (pandas, scikit-learn or equivalent), and strong SQL on a modern warehouse."
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Proficiency in Python (e.g., Pandas, NumPy, FastAPI)"
+        },
+        {
+          "job_id": 68077,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "26083144",
+          "title": "Data Science (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/26083144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Data-Science/26083144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-01",
+          "quote": null
+        },
+        {
+          "job_id": 822,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "title": "Data Scientist I",
+          "url": "https://techjobs.vn/companies/momo/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": null
+        }
+      ]
+    },
+    "data-visualization": {
+      "skills": [
+        "data-visualization"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 3,
+        "jobs_any": 5,
+        "pct_must": 0.034,
+        "pct_any": 0.086,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "Data Scientist": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1251256,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58945944",
+          "title": "Data Scientist (40000032) (TP. Ho Chi Minh, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58945944",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ho-Chi-Minh-Data-Scientist-%2840000032%29/58945944/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "…data science solutions using advance machine learning and deep learning methods, recommendation engines, statistical analysis, data mining and data visualization techniques, to create solutions that enable enhanced business performance."
+        },
+        {
+          "job_id": 954740,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-scientist-zvas",
+          "title": "(Senior) Data Scientist, ZVAS",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-scientist-zvas",
+          "apply_url": "https://zalo.careers/job/senior-data-scientist-zvas-n-5sDLOF89FWJNKrfM",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Build and maintain dashboards and BI systems for performance tracking and decision support;"
+        },
+        {
+          "job_id": 943334,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11026",
+          "title": "Computational Biologist - Central Lab - Vinmec-VinUni Institute of Immunology",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11026",
+          "apply_url": "https://vinuni.talent.vn/job/computational-biologist-central-lab-vinmec-vinuni-institute-of-immunology-11026",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Experience applying programming, statistical modeling, data visualization, and/or scalable computing approaches to biological research is preferred."
+        },
+        {
+          "job_id": 109038,
+          "company_slug": "mbbank",
+          "company_name": "MB Bank",
+          "external_id": "69bd3a0234b84445489441ef",
+          "title": "Chuyên viên, Chuyên viên Cao cấp Khoa học Dữ liệu - Data Scientist - Trung tâm mô hình kinh doanh - Khối Dữ liệu",
+          "url": "https://techjobs.vn/companies/mbbank/jobs/69bd3a0234b84445489441ef",
+          "apply_url": "https://careers.mbbank.com.vn/vi/list-of-posts/detail-list-of-posts?id=69bd3a0234b84445489441ef&workGroupId=11267",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "…chỉ hoặc có kinh nghiệm sử dụng thành thạo ngôn ngữ, công cụ xử lý dữ liệu lớn, và các chứng chỉ kĩ năng về khoa học dữ liệu: Data science, Data engieering, Data analysis, Python, Spark, SQL, Tableau, Power BI, Oracle, Data visualization"
+        },
+        {
+          "job_id": 954749,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-scientist-adtima",
+          "title": "Senior Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/senior-data-scientist-adtima-n-FdDe4sS6g1ThJVOp",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-06-11",
+          "quote": "Experienced with NLP tasks, building insightful dashboards is a plus;"
+        }
+      ]
+    },
+    "ab-testing": {
+      "skills": [
+        "ab-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 1,
+        "jobs_any": 10,
+        "pct_must": 0.155,
+        "pct_any": 0.172,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "Data Scientist": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Hiểu biết về các phương pháp kiểm thử như A/B Testing, Switchback Test, Uplift Modelling và sự khác nhau, tính ưu việt của từng phương pháp nhằm lực chọn đúng phương pháp đánh giá tối ưu & phù hợp với thực tiễn khi đưa lên production."
+        },
+        {
+          "job_id": 1680518,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-adtima",
+          "title": "Lead Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-adtima-n-Y4OoH2D8eGgOFgjz",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "Leverage the existing A/B testing infrastructure to evaluate model changes — design experiments, analyze results, and make informed deployment decisions;"
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Experience in designing experiments (e.g., A/B testing) and interpreting statistical significance"
+        },
+        {
+          "job_id": 822,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "title": "Data Scientist I",
+          "url": "https://techjobs.vn/companies/momo/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18601-data-scientist-i-935d1299abfe96f98a24cd1d1f193a",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": "Designing, conducting A/B tests and analyzing the results for experiment insights."
+        },
+        {
+          "job_id": 1784950,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6a8fb3c5338303ed34333b06",
+          "title": "AI Engineer - AIS",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6a8fb3c5338303ed34333b06",
+          "apply_url": "https://vmogroup.com/recruitment/ai-engineer-ais",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "A/B testing and experimentation knowledge"
+        },
+        {
+          "job_id": 2133135,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4460465471",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4460465471",
+          "apply_url": "https://www.linkedin.com/jobs/view/4460465471",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Contribute to the development of experimentation frameworks and uplift platforms with ML engineers to automate analysis and reporting."
+        }
+      ]
+    },
+    "machine-learning": {
+      "skills": [
+        "machine-learning"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 1,
+        "jobs_any": 38,
+        "pct_must": 0.638,
+        "pct_any": 0.655,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 2,
+          "senior": 13,
+          "lead_plus": 5,
+          "unknown": 16
+        },
+        "by_role": {
+          "Data Scientist": 38
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 17
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "beijing,singapore,shanghai,hanoi,ho-chi-minh-city,remote",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "4–7+ years of experience in Data Science, Machine Learning, or related fields"
+        },
+        {
+          "job_id": 2606374,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1363989466",
+          "title": "EDA-61_CVCC Khoa học dữ liệu_JG 07 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1363989466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-EDA-61_CVCC-Khoa-h%E1%BB%8Dc-d%E1%BB%AF-li%E1%BB%87u_JG-07/1363989466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Tối thiểu 1-3 năm kinh nghiệm làm việc về phân tích nâng cao/ phát triển mô hình học máy/ học sâu, và/hoặc ứng dụng AI/GenAI."
+        },
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Xây dựng các thuật toán tiên tiến và làm việc với các công cụ học máy và học sâu để cung cấp các giải pháp phân tích tiên tiến trong toàn công ty bao gồm công cụ đề xuất, mô hình dữ liệu tùy chỉnh, v.v."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "2–5+ years of hands-on work as a Data Scientist or ML/AI Engineer"
+        },
+        {
+          "job_id": 1393097,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6851",
+          "title": "Senior Data Scientist, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6851",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6851-senior-data-scientist-zalopay",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "4 - 8+ years of hands-on experience building and deploying machine learning solutions on large-scale production data."
+        },
+        {
+          "job_id": 1133859,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "data-science-analytics-lead",
+          "title": "Lead Data Science & Analytics",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/data-science-analytics-lead",
+          "apply_url": "https://careers.ahamove.com/jobs/data-science-analytics-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-16",
+          "quote": "Identify where machine learning and AI can measurably improve platform performance: pricing efficiency, dispatch quality, driver and customer experience, operational cost."
+        }
+      ]
+    },
+    "scikit-learn": {
+      "skills": [
+        "scikit-learn"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 1,
+        "jobs_any": 11,
+        "pct_must": 0.172,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 5
+        },
+        "by_role": {
+          "Data Scientist": 11
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong Python skills and experience with ML frameworks (e.g. PyTorch, TensorFlow, Scikit-learn)"
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python và các thư viện phổ biến phục vụ cho phân tích nâng cao, học máy, học sâu (như Pandas, Scikit-learn, TensorFlow, PyTorch) và GenAI (Transformers, LangChain...)."
+        },
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python, PyTorch hoặc TensorFlow; XGBoost, LightGBM, Scikit-Learn."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency in Python (Pandas, NumPy, Scikit-learn, PyTorch or TensorFlow)"
+        },
+        {
+          "job_id": 1784950,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6a8fb3c5338303ed34333b06",
+          "title": "AI Engineer - AIS",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6a8fb3c5338303ed34333b06",
+          "apply_url": "https://vmogroup.com/recruitment/ai-engineer-ais",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Hands-on with XGBoost, LightGBM"
+        },
+        {
+          "job_id": 1133859,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "data-science-analytics-lead",
+          "title": "Lead Data Science & Analytics",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/data-science-analytics-lead",
+          "apply_url": "https://careers.ahamove.com/jobs/data-science-analytics-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-16",
+          "quote": "Python for modeling and analysis (pandas, scikit-learn or equivalent), and strong SQL on a modern warehouse."
+        }
+      ]
+    },
+    "feature-engineering": {
+      "skills": [
+        "feature-engineering"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.155,
+        "pct_any": 0.155,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Data Scientist": 9
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "thực hiện Feature Engineering;"
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Conduct feature engineering, model selection, training, evaluation, and tuning"
+        },
+        {
+          "job_id": 1680518,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-adtima",
+          "title": "Lead Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-adtima-n-Y4OoH2D8eGgOFgjz",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "Feature engineering — embeddings, historical aggregation, cross-feature interactions;"
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Lead and oversee the Data Science team across research, development, evaluation, fine-tuning, and deployment of ML and generative AI models, including statistical analysis, feature engineering, and hands-on contribution when needed"
+        },
+        {
+          "job_id": 68077,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "26083144",
+          "title": "Data Science (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/26083144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Data-Science/26083144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-01",
+          "quote": null
+        },
+        {
+          "job_id": 887,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "17146-senior-data-scientist-risk-fraud-8f1a1cc896d461a515d7c07786c745",
+          "title": "Senior - Data Scientist, Risk/Fraud",
+          "url": "https://techjobs.vn/companies/momo/jobs/17146-senior-data-scientist-risk-fraud-8f1a1cc896d461a515d7c07786c745",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/17146-senior-data-scientist-risk-fraud-8f1a1cc896d461a515d7c07786c745",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": null
+        }
+      ]
+    },
+    "deep-learning": {
+      "skills": [
+        "deep-learning"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 20,
+        "jobs_nice": 3,
+        "jobs_any": 23,
+        "pct_must": 0.345,
+        "pct_any": 0.397,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 5,
+          "unknown": 12
+        },
+        "by_role": {
+          "Data Scientist": 23
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-or-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Nắm vững thuật toán Backpropagation, tính đạo hàm theo từng layer, các thuật toán tối ưu hóa (SGD, Adam, Adagrad) và khả năng tự cài đặt và training các building blocks chính trong Deep Learning Architectures."
+        },
+        {
+          "job_id": 1688963,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59202244",
+          "title": "Senior Data Scientist (Techcom Insurance) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59202244",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Data-Scientist-%28Techcom-Insurance%29/59202244/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-25",
+          "quote": "10+ years of relevant experience in areas of data analysis, machine learning, deep learning model development on large amount of data, implementing and deploying various statistical models"
+        },
+        {
+          "job_id": 286677,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "298",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/298",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-scientist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Có kiến thức vững về Machine Learning, Deep Learning và kinh nghiệm triển khai các dự án có áp dụng thuật toán Machine Learning"
+        },
+        {
+          "job_id": 1680518,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-adtima",
+          "title": "Lead Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-adtima-n-Y4OoH2D8eGgOFgjz",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "Deep learning fundamentals + PyTorch (or equivalent). Experience with architectures used in recommendation/ranking (deep interaction networks, two-tower, attention/transformer-based);"
+        },
+        {
+          "job_id": 1651,
+          "company_slug": "dtl",
+          "company_name": "Dynamic Technology Lab (DTL)",
+          "external_id": "6143",
+          "title": "Quantitative Researcher, Machine Learning",
+          "url": "https://techjobs.vn/companies/dtl/jobs/6143",
+          "apply_url": "https://www.dytechlab.com/careers/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "\"Experience in machine learning/deep learning/artificial intelligence projects\","
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Strong foundation in machine learning concepts and deep learning (e.g., CNNs, RNNs, Transformers)"
+        }
+      ]
+    },
+    "pytorch": {
+      "skills": [
+        "pytorch"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 0,
+        "jobs_any": 11,
+        "pct_must": 0.19,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "by_role": {
+          "Data Scientist": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong Python skills and experience with ML frameworks (e.g. PyTorch, TensorFlow, Scikit-learn)"
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python và các thư viện phổ biến phục vụ cho phân tích nâng cao, học máy, học sâu (như Pandas, Scikit-learn, TensorFlow, PyTorch) và GenAI (Transformers, LangChain...)."
+        },
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python, PyTorch hoặc TensorFlow; XGBoost, LightGBM, Scikit-Learn."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency in Python (Pandas, NumPy, Scikit-learn, PyTorch or TensorFlow)"
+        },
+        {
+          "job_id": 1393097,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6851",
+          "title": "Senior Data Scientist, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6851",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6851-senior-data-scientist-zalopay",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Proficient in Python, distributed computing, large-scale data processing engines, advanced SQL and deep learning frameworks (PyTorch/TensorFlow)."
+        },
+        {
+          "job_id": 1680518,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-adtima",
+          "title": "Lead Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-adtima-n-Y4OoH2D8eGgOFgjz",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "Deep learning fundamentals + PyTorch (or equivalent). Experience with architectures used in recommendation/ranking (deep interaction networks, two-tower, attention/transformer-based);"
+        }
+      ]
+    },
+    "tensorflow": {
+      "skills": [
+        "tensorflow"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 0,
+        "jobs_any": 12,
+        "pct_must": 0.207,
+        "pct_any": 0.207,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "by_role": {
+          "Data Scientist": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong Python skills and experience with ML frameworks (e.g. PyTorch, TensorFlow, Scikit-learn)"
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python và các thư viện phổ biến phục vụ cho phân tích nâng cao, học máy, học sâu (như Pandas, Scikit-learn, TensorFlow, PyTorch) và GenAI (Transformers, LangChain...)."
+        },
+        {
+          "job_id": 2367242,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4462967423",
+          "title": "Lead Data Scientist",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4462967423",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462967423",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Thành thạo Python, PyTorch hoặc TensorFlow; XGBoost, LightGBM, Scikit-Learn."
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency in Python (Pandas, NumPy, Scikit-learn, PyTorch or TensorFlow)"
+        },
+        {
+          "job_id": 1393097,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6851",
+          "title": "Senior Data Scientist, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6851",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6851-senior-data-scientist-zalopay",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Proficient in Python, distributed computing, large-scale data processing engines, advanced SQL and deep learning frameworks (PyTorch/TensorFlow)."
+        },
+        {
+          "job_id": 3782,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "56813344",
+          "title": "Senior Manager, Data Science (40000029) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/56813344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Manager%2C-Data-Science-%2840000029%29/56813344/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Deep experience in querying databases and using programming languages (e.g. Python, spark, TensorFlow, scala, sql, C, C++, Java)"
+        }
+      ]
+    },
+    "nlp": {
+      "skills": [
+        "nlp"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 6,
+        "jobs_any": 10,
+        "pct_must": 0.069,
+        "pct_any": 0.172,
+        "by_seniority": {
+          "intern_fresher": 4,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Data Scientist": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "beijing,singapore,shanghai,hanoi,ho-chi-minh-city,remote",
+            "jobs": 1
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Develop predictive and prescriptive machine learning models (classification, regression, forecasting, clustering, NLP, etc.)"
+        },
+        {
+          "job_id": 102974,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "794",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/794",
+          "apply_url": "https://careers.qualgo.net/jobs/data-scientist-en-794",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Hands-on experience with NLP and LLM techniques — text classification, transformer-based models, embeddings, and fine-tuning."
+        },
+        {
+          "job_id": 1652,
+          "company_slug": "dtl",
+          "company_name": "Dynamic Technology Lab (DTL)",
+          "external_id": "6129",
+          "title": "Quantitative Researcher, NLP (Intern)",
+          "url": "https://techjobs.vn/companies/dtl/jobs/6129",
+          "apply_url": "https://www.dytechlab.com/careers/",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-07-29",
+          "quote": "\"Familiar with the cutting-edge development and application of Chinese NLP\","
+        },
+        {
+          "job_id": 1901,
+          "company_slug": "teko",
+          "company_name": "Teko",
+          "external_id": "93",
+          "title": "Data Scientist Intern/Fresher (KarbonMap)",
+          "url": "https://techjobs.vn/companies/teko/jobs/93",
+          "apply_url": "https://teko.vn/jobs/93",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-07-29",
+          "quote": "…to lead our research & developments of applied ML models, to walk alongside our customers, customising voice-2-text, NLP, image processing, generative AI, amongst other technologies to optimise operational processes, analysing and…"
+        },
+        {
+          "job_id": 1393097,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6851",
+          "title": "Senior Data Scientist, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6851",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6851-senior-data-scientist-zalopay",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Strong foundation in ML System Design, statistics, and core machine learning principles (familiarity with NLP is a plus)."
+        },
+        {
+          "job_id": 954749,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-scientist-adtima",
+          "title": "Senior Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/senior-data-scientist-adtima-n-FdDe4sS6g1ThJVOp",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-06-11",
+          "quote": "Experienced with NLP tasks, building insightful dashboards is a plus;"
+        }
+      ]
+    },
+    "llm": {
+      "skills": [
+        "llm"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 4,
+        "jobs_any": 13,
+        "pct_must": 0.155,
+        "pct_any": 0.224,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Data Scientist": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606374,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1363989466",
+          "title": "EDA-61_CVCC Khoa học dữ liệu_JG 07 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1363989466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-EDA-61_CVCC-Khoa-h%E1%BB%8Dc-d%E1%BB%AF-li%E1%BB%87u_JG-07/1363989466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Tối thiểu 1-3 năm kinh nghiệm làm việc về phân tích nâng cao/ phát triển mô hình học máy/ học sâu, và/hoặc ứng dụng AI/GenAI."
+        },
+        {
+          "job_id": 286677,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "298",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/298",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-scientist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Có kiến thức về việc xây dựng hệ thống AI Agent hoặc LLM"
+        },
+        {
+          "job_id": 102974,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "794",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/794",
+          "apply_url": "https://careers.qualgo.net/jobs/data-scientist-en-794",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Fine-tune and adapt LLMs across the spectrum from supervised fine-tuning (SFT) through RL-based alignment to knowledge distillation, with practical awareness of model efficiency and size constraints for on-device deployment."
+        },
+        {
+          "job_id": 3758,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1400687533",
+          "title": "Senior Data Scientist (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1400687533",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Data-Scientist-700000/1400687533/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Experience with AI/Machine Learning (ML), including LLMs and trendy ML models, encompassing prompt engineering, fine-tuning, pipeline setup, validation, and Quality Assurance (QA) for targeted applications."
+        },
+        {
+          "job_id": 673,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02116263",
+          "title": "Data Scientist - BI & Planning, Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02116263",
+          "apply_url": "https://careers.shopee.vn/job-detail/132205",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Build and implement predictive, causal machine learning and GenAI models, to understand customer behaviors, optimize operational efficiency, and perform forecasting exercises"
+        },
+        {
+          "job_id": 1092145,
+          "company_slug": "greensm",
+          "company_name": "Green SM",
+          "external_id": "cG9zdDo3MjA5OQ==",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/greensm/jobs/cG9zdDo3MjA5OQ%3D%3D",
+          "apply_url": "https://www.greensm.com/vn-vi/career/data-scientist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-02-28",
+          "quote": "Kinh nghiệm làm việc với các Mô hình Ngôn ngữ Lớn (LLMs)."
+        }
+      ]
+    },
+    "spark": {
+      "skills": [
+        "spark"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 1,
+        "jobs_any": 15,
+        "pct_must": 0.241,
+        "pct_any": 0.259,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "by_role": {
+          "Data Scientist": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience working with distributed data processing (Spark, PySpark, or similar)"
+        },
+        {
+          "job_id": 2545115,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59657344",
+          "title": "Chuyên gia, Khoa học Dữ liệu (Techcom Insurance) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59657344",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-gia%2C-Khoa-h%E1%BB%8Dc-D%E1%BB%AF-li%E1%BB%87u-%28Techcom-Insurance%29/59657344/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm chuyên sâu về truy vấn cơ sở dữ liệu và mã hóa (ví dụ: Python, R, Spark, Scala, SQL, Java, C, C ++)"
+        },
+        {
+          "job_id": 286677,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "298",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/298",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-scientist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Có kinh nghiệm xây dựng API và làm việc với các nền tảng, công cụ xử lý dữ liệu như Spark, Airflow, Kafka"
+        },
+        {
+          "job_id": 1680518,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-adtima",
+          "title": "Lead Data Scientist, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-adtima",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-adtima-n-Y4OoH2D8eGgOFgjz",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "Python, SQL, data processing at scale (Spark). ML pipeline orchestration (Airflow or equivalent);"
+        },
+        {
+          "job_id": 109038,
+          "company_slug": "mbbank",
+          "company_name": "MB Bank",
+          "external_id": "69bd3a0234b84445489441ef",
+          "title": "Chuyên viên, Chuyên viên Cao cấp Khoa học Dữ liệu - Data Scientist - Trung tâm mô hình kinh doanh - Khối Dữ liệu",
+          "url": "https://techjobs.vn/companies/mbbank/jobs/69bd3a0234b84445489441ef",
+          "apply_url": "https://careers.mbbank.com.vn/vi/list-of-posts/detail-list-of-posts?id=69bd3a0234b84445489441ef&workGroupId=11267",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Có kinh nghiệm tương tác, sử dụng, phát triển, xử lý dữ liệu trên các hệ thống dữ liệu lớn hoặc các công cụ xử lý dữ liệu lớn Spark, Hadoop, S3 storage"
+        },
+        {
+          "job_id": 673,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02116263",
+          "title": "Data Scientist - BI & Planning, Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02116263",
+          "apply_url": "https://careers.shopee.vn/job-detail/132205",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "2+ years of Python and SQL proficiency, with a proven track record in model fine-tuning, data debugging, and utilizing large-scale distributed frameworks like Spark or Trino"
+        }
+      ]
+    },
+    "mlops": {
+      "skills": [
+        "mlops"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 4,
+        "jobs_any": 14,
+        "pct_must": 0.172,
+        "pct_any": 0.241,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "by_role": {
+          "Data Scientist": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "da-nang-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Familiarity with ML deployment tools (MLflow, Docker, FastAPI, CI/CD pipelines)"
+        },
+        {
+          "job_id": 175305,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4365",
+          "title": "Data Scientist Lead",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4365",
+          "apply_url": "https://careers.nashtechglobal.com/job/data-scientist-lead/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-28",
+          "quote": "Experience with MLOps tools (e.g., MLflow, SageMaker, Azure ML, Vertex AI)"
+        },
+        {
+          "job_id": 954742,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-data-scientist-zvideo",
+          "title": "Lead Data Scientist, ZVideo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-data-scientist-zvideo",
+          "apply_url": "https://zalo.careers/job/lead-data-scientist-zvideo-n-PZkcPg9xL6xsUC8_",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-05-21",
+          "quote": "Experience in MLOps pipelines: automated training, CI/CD, monitoring, versioning, and deployment;"
+        },
+        {
+          "job_id": 1092145,
+          "company_slug": "greensm",
+          "company_name": "Green SM",
+          "external_id": "cG9zdDo3MjA5OQ==",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/greensm/jobs/cG9zdDo3MjA5OQ%3D%3D",
+          "apply_url": "https://www.greensm.com/vn-vi/career/data-scientist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-02-28",
+          "quote": "Làm việc với nhiều nền tảng Cloud Computing như GCP, AWS để triển khai và tối ưu hệ thống ML/MLOps."
+        },
+        {
+          "job_id": 2362237,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366981866",
+          "title": "Middle Data Scientist - TA192 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366981866",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Middle-Data-Scientist-TA192/1366981866/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": null
+        },
+        {
+          "job_id": 286678,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "217",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/217",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/data-scientist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": null
+        }
+      ]
+    },
+    "aws": {
+      "skills": [
+        "aws"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 7,
+        "jobs_any": 9,
+        "pct_must": 0.034,
+        "pct_any": 0.155,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Data Scientist": 9
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2415854,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1367042566",
+          "title": "CG Khoa học dữ liệu (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1367042566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CG-Khoa-h%E1%BB%8Dc-d%E1%BB%AF-li%E1%BB%87u/1367042566/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Kinh nghiệm làm phân tích nâng cao, xây dựng và triển khai mô hình dự báo/mô hình học máy/ học sâu và/hoặc ứng dụng AI/GenAI trên các nền tảng cloud phổ biến như AWS, Azure, Google Cloud, và/hoặc Databricks,…."
+        },
+        {
+          "job_id": 1092145,
+          "company_slug": "greensm",
+          "company_name": "Green SM",
+          "external_id": "cG9zdDo3MjA5OQ==",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/greensm/jobs/cG9zdDo3MjA5OQ%3D%3D",
+          "apply_url": "https://www.greensm.com/vn-vi/career/data-scientist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-02-28",
+          "quote": "Làm việc với nhiều nền tảng Cloud Computing như GCP, AWS để triển khai và tối ưu hệ thống ML/MLOps."
+        },
+        {
+          "job_id": 2752884,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4465479825",
+          "title": "Senior Data Scientist",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4465479825",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465479825",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with cloud platforms (Azure, AWS, or GCP)"
+        },
+        {
+          "job_id": 2135191,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4462775369",
+          "title": "Data Scientist",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4462775369",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462775369",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Familiarity with cloud platforms (AWS), ML pipelines, and CI/CD"
+        },
+        {
+          "job_id": 3758,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1400687533",
+          "title": "Senior Data Scientist (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1400687533",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Data-Scientist-700000/1400687533/",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "AWS Experience: Familiarity with core AWS services used in a data context."
+        },
+        {
+          "job_id": 1726,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "170",
+          "title": "Data Scientist (Middle - Senior)",
+          "url": "https://techjobs.vn/companies/cake/jobs/170",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Data-Scientist",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-07-03",
+          "quote": "Experience with big data technologies and cloud platforms (e.g., AWS, GCP, Azure) is a plus."
+        }
+      ]
+    }
+  }
+}

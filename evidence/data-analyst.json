@@ -1,0 +1,2240 @@
+{
+  "schema_version": 1,
+  "roadmap": "data-analyst",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 136,
+  "companies": 65,
+  "jobs_by_seniority": {
+    "intern_fresher": 15,
+    "junior": 6,
+    "mid": 4,
+    "senior": 38,
+    "lead_plus": 11,
+    "unknown": 62
+  },
+  "jobs_by_role": {
+    "Data Analyst": 96,
+    "BI Analyst / BI Developer": 28,
+    "Product Analyst": 12
+  },
+  "topics": {
+    "excel": {
+      "skills": [
+        "excel"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 48,
+        "jobs_nice": 4,
+        "jobs_any": 52,
+        "pct_must": 0.353,
+        "pct_any": 0.382,
+        "by_seniority": {
+          "intern_fresher": 7,
+          "junior": 2,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 7,
+          "unknown": 23
+        },
+        "by_role": {
+          "Data Analyst": 33,
+          "BI Analyst / BI Developer": 11,
+          "Product Analyst": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 32
+          },
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "thu-duc-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2759127,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51011",
+          "title": "Market Intelligence & Data Analyst",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51011",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Market-Intelligence---Data-Analyst_JR51011",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Advanced proficiency working with large and complex datasets, predominantly in Excel and SQL; statistical analysis using tools such as SPSS, R or Python; Power BI or equivalent a strong advantage."
+        },
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong SQL, and hands-on experience with analysis tools (Excel, Python, or R)."
+        },
+        {
+          "job_id": 2606663,
+          "company_slug": "socotec",
+          "company_name": "SOCOTEC",
+          "external_id": "li-4464854795",
+          "title": "Data Monitoring Analyst Intern",
+          "url": "https://techjobs.vn/companies/socotec/jobs/li-4464854795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464854795",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with Microsoft Excel, knowledge of Python, Power BI or similar tools is an advantage."
+        },
+        {
+          "job_id": 2541340,
+          "company_slug": "athena-studio",
+          "company_name": "Athena Studio",
+          "external_id": "itviec-1207",
+          "title": "Advertising Monetization Specialist (Fresher/Junior)",
+          "url": "https://techjobs.vn/companies/athena-studio/jobs/itviec-1207",
+          "apply_url": "https://itviec.com/viec-lam-it/advertising-monetization-specialist-fresher-junior-athena-studio-1207",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-10",
+          "quote": "Comfortable using Excel/Google Sheets, including formulas, Pivot Tables, and lookup functions."
+        },
+        {
+          "job_id": 2543714,
+          "company_slug": "jabil",
+          "company_name": "Jabil",
+          "external_id": "J2463912",
+          "title": "EIT-HR Generalist (L&D)",
+          "url": "https://techjobs.vn/companies/jabil/jobs/J2463912",
+          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT-HR-Generalist--L-D-_J2463912",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Excel — intermediate level (formulas, pivot tables, data analysis)"
+        },
+        {
+          "job_id": 2546251,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "data-analyst-collaborator-fiza",
+          "title": "Data Analyst Collaborator, Fiza",
+          "url": "https://techjobs.vn/companies/zalo/jobs/data-analyst-collaborator-fiza",
+          "apply_url": "https://zalo.careers/job/data-analyst-collaborator-fiza-n-mLbaMxab2Z5BJbnR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Solid Excel skills (pivot tables, formulas)."
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 64,
+        "jobs_nice": 11,
+        "jobs_any": 75,
+        "pct_must": 0.471,
+        "pct_any": 0.551,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 3,
+          "mid": 2,
+          "senior": 25,
+          "lead_plus": 7,
+          "unknown": 35
+        },
+        "by_role": {
+          "Data Analyst": 46,
+          "BI Analyst / BI Developer": 20,
+          "Product Analyst": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 49
+          },
+          {
+            "city": "hanoi",
+            "jobs": 20
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2743753,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "title": "Senior - Data Analyst",
+          "url": "https://techjobs.vn/companies/momo/jobs/19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Yêu cầu công việc3+ years as a data analyst, analytics engineer, or equivalentAdvanced SQL and Python - data wrangling, modeling, pipeline workHands-on experience building AI agents or automated data workflowsFamiliar with…"
+        },
+        {
+          "job_id": 2759127,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51011",
+          "title": "Market Intelligence & Data Analyst",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51011",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Market-Intelligence---Data-Analyst_JR51011",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Advanced proficiency working with large and complex datasets, predominantly in Excel and SQL; statistical analysis using tools such as SPSS, R or Python; Power BI or equivalent a strong advantage."
+        },
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong SQL, and hands-on experience with analysis tools (Excel, Python, or R)."
+        },
+        {
+          "job_id": 2605312,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-e444-08df0ff2a506",
+          "title": "Kỹ phát triển báo cáo và xử lý dữ liệu vận hành - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-e444-08df0ff2a506",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yeV64P",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm IBM datastage, SQL, banking data model, nghiệp vụ ngân hàng, jasper report, Cognos, Qlick, PowerBI."
+        },
+        {
+          "job_id": 2546251,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "data-analyst-collaborator-fiza",
+          "title": "Data Analyst Collaborator, Fiza",
+          "url": "https://techjobs.vn/companies/zalo/jobs/data-analyst-collaborator-fiza",
+          "apply_url": "https://zalo.careers/job/data-analyst-collaborator-fiza-n-mLbaMxab2Z5BJbnR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Strong SQL skills, Experience with Python."
+        },
+        {
+          "job_id": 2474815,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115101",
+          "title": "Product Support",
+          "url": "https://techjobs.vn/companies/timo/jobs/115101",
+          "apply_url": "https://timo.vn/career/115101/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Comfortable working with data — able to pull, interpret, and present data clearly using tools such as SQL, Excel, or BI platforms (e.g., Holistics, Amplitude)."
+        }
+      ]
+    },
+    "data-analysis": {
+      "skills": [
+        "data-analysis"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 33,
+        "jobs_nice": 1,
+        "jobs_any": 34,
+        "pct_must": 0.243,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 2,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 19
+        },
+        "by_role": {
+          "Data Analyst": 27,
+          "Product Analyst": 6,
+          "BI Analyst / BI Developer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606663,
+          "company_slug": "socotec",
+          "company_name": "SOCOTEC",
+          "external_id": "li-4464854795",
+          "title": "Data Monitoring Analyst Intern",
+          "url": "https://techjobs.vn/companies/socotec/jobs/li-4464854795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464854795",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-11",
+          "quote": "Basic knowledge of data analysis, data processing and data visualization."
+        },
+        {
+          "job_id": 2541340,
+          "company_slug": "athena-studio",
+          "company_name": "Athena Studio",
+          "external_id": "itviec-1207",
+          "title": "Advertising Monetization Specialist (Fresher/Junior)",
+          "url": "https://techjobs.vn/companies/athena-studio/jobs/itviec-1207",
+          "apply_url": "https://itviec.com/viec-lam-it/advertising-monetization-specialist-fresher-junior-athena-studio-1207",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-10",
+          "quote": "Bachelor’s degree in any field. Background in Operations, IT/Technical, Data Analytics, or related fields is preferred."
+        },
+        {
+          "job_id": 2471247,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-41f0-9aaa-c8eb-08defd0cbaa0",
+          "title": "Chuyên viên Cao cấp - Digital Growth Marketing",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-41f0-9aaa-c8eb-08defd0cbaa0",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/ypVzgR",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Có từ 2 năm kinh nghiệm trong Growth Marketing, Digital Marketing, CRM/Customer Lifecycle, Customer Analytics, E-commerce hoặc các mảng tương đương."
+        },
+        {
+          "job_id": 2480544,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037557636",
+          "title": "Data Analyst Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037557636",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037557636",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Basic knowledge of data analysis and data processing;"
+        },
+        {
+          "job_id": 1214860,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abcf71",
+          "title": "Chuyên Viên/ CVCC Phân Tích Dữ Liệu (Data Analyst)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abcf71",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cvcc-phan-tich-du-lieu-data-analyst.35abcf71.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Sử dụng thành thạo các công cụ phân tích dữ liệu và phần mềm quản lý dự án."
+        },
+        {
+          "job_id": 1133857,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "chuyen-vien-ke-toan-cong-no-phai-thu",
+          "title": "Accounts Receivable Specialist",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/chuyen-vien-ke-toan-cong-no-phai-thu",
+          "apply_url": "https://careers.ahamove.com/jobs/chuyen-vien-ke-toan-cong-no-phai-thu",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Có khả năng phân tích dữ liệu, đối soát số liệu và xác định nguyên nhân chênh lệch một cách logic."
+        }
+      ]
+    },
+    "statistics": {
+      "skills": [
+        "statistics"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 3,
+        "jobs_any": 15,
+        "pct_must": 0.088,
+        "pct_any": 0.11,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Data Analyst": 14,
+          "BI Analyst / BI Developer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2743761,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19380-associate-credit-risk-analyst-a00bf7e0c0d8e47d071d878aea077a",
+          "title": "Associate - Credit Risk Analyst",
+          "url": "https://techjobs.vn/companies/momo/jobs/19380-associate-credit-risk-analyst-a00bf7e0c0d8e47d071d878aea077a",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19380-associate-credit-risk-analyst-a00bf7e0c0d8e47d071d878aea077a",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "…or engineering fieldHands-on experience in data analyticsStrong SQL on large transactional datasetsSolid statistical grounding for analysis and experimentationDiscipline in verifying results against source dataClear written…"
+        },
+        {
+          "job_id": 2759127,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51011",
+          "title": "Market Intelligence & Data Analyst",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51011",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Market-Intelligence---Data-Analyst_JR51011",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Strong quantitative and statistical skills, with demonstrated experience applying advanced techniques such as regression, segmentation/clustering, forecasting and trend analysis, and significance/hypothesis testing."
+        },
+        {
+          "job_id": 2485452,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "3E70891FE8",
+          "title": "Senior Product Insights Analyst - Credit Card",
+          "url": "https://techjobs.vn/companies/tyme/jobs/3E70891FE8",
+          "apply_url": "https://apply.workable.com/j/3E70891FE8",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Python / PySpark: proficient for data manipulation, statistical analysis, and automation"
+        },
+        {
+          "job_id": 1679264,
+          "company_slug": "synodus",
+          "company_name": "Synodus",
+          "external_id": "data-analyst-senior",
+          "title": "Middle Data Analyst",
+          "url": "https://techjobs.vn/companies/synodus/jobs/data-analyst-senior",
+          "apply_url": "https://synodus.com/careers/job-offers/data-analyst-senior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Strong analytical and problem-solving skills, with a good understanding of statistics and data analysis methodologies; ability to generate meaningful insights and recommendations."
+        },
+        {
+          "job_id": 1510693,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-373d-f6a4-86ed-08debe0b30cd",
+          "title": "Senior Data Analyst (Retail Banking Digital Transformation)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-373d-f6a4-86ed-08debe0b30cd",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/RkAEVy",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Nắm vững các kiến thức nền tảng về xác suất thống kê, các mô hình định lượng;"
+        },
+        {
+          "job_id": 952313,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1396548133",
+          "title": "Manager - Valuation, Modeling and Economics (VME) - Hanoi Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1396548133",
+          "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Manager-Valuation%2C-Modeling-and-Economics-%28VME%29-Hanoi-Office/1396548133/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-13",
+          "quote": "Strong knowledge on the concepts of accounting, finance theory and analysis, risk and return, capital budgeting and financial strategies, statistics and forecasting."
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 22,
+        "jobs_any": 58,
+        "pct_must": 0.265,
+        "pct_any": 0.426,
+        "by_seniority": {
+          "intern_fresher": 7,
+          "junior": 2,
+          "mid": 3,
+          "senior": 21,
+          "lead_plus": 5,
+          "unknown": 20
+        },
+        "by_role": {
+          "Data Analyst": 39,
+          "BI Analyst / BI Developer": 18,
+          "Product Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 39
+          },
+          {
+            "city": "hanoi",
+            "jobs": 16
+          },
+          {
+            "city": "an-phuoc-dong-nai",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2743753,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "title": "Senior - Data Analyst",
+          "url": "https://techjobs.vn/companies/momo/jobs/19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19304-senior-data-analyst-f6c92f79f225c3f096bde8cae46071",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Yêu cầu công việc3+ years as a data analyst, analytics engineer, or equivalentAdvanced SQL and Python - data wrangling, modeling, pipeline workHands-on experience building AI agents or automated data workflowsFamiliar with…"
+        },
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong SQL, and hands-on experience with analysis tools (Excel, Python, or R)."
+        },
+        {
+          "job_id": 2546251,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "data-analyst-collaborator-fiza",
+          "title": "Data Analyst Collaborator, Fiza",
+          "url": "https://techjobs.vn/companies/zalo/jobs/data-analyst-collaborator-fiza",
+          "apply_url": "https://zalo.careers/job/data-analyst-collaborator-fiza-n-mLbaMxab2Z5BJbnR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Strong SQL skills, Experience with Python."
+        },
+        {
+          "job_id": 2485452,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "3E70891FE8",
+          "title": "Senior Product Insights Analyst - Credit Card",
+          "url": "https://techjobs.vn/companies/tyme/jobs/3E70891FE8",
+          "apply_url": "https://apply.workable.com/j/3E70891FE8",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Python / PySpark: proficient for data manipulation, statistical analysis, and automation"
+        },
+        {
+          "job_id": 2350550,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120986",
+          "title": "Manager, Data Reporting & Insights - NAB Vietnam center",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120986",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Manager--Data-Reporting---Insights---NAB-Vietnam-center_JR120986",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Experience with analysing and manipulating complex, high volume data sets using SQL, Spark (Databrick) and/or Python, MS PowerBI with multiple user roles."
+        },
+        {
+          "job_id": 2172880,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366892566",
+          "title": "Data & Analytics Lead (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366892566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Data-&-Analytics-Lead/1366892566/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "SQL / Python / BI Tools"
+        }
+      ]
+    },
+    "pandas": {
+      "skills": [
+        "pandas"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 3,
+        "jobs_any": 6,
+        "pct_must": 0.022,
+        "pct_any": 0.044,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 2,
+          "Data Analyst": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2195639,
+          "company_slug": "socotec",
+          "company_name": "SOCOTEC",
+          "external_id": "li-4442019608",
+          "title": "BI DEVELOPMENT & IT SUPPORT INTERN",
+          "url": "https://techjobs.vn/companies/socotec/jobs/li-4442019608",
+          "apply_url": "https://www.linkedin.com/jobs/view/4442019608",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-31",
+          "quote": "Able to work with Python (Especially in using Pandas for ETL data process)"
+        },
+        {
+          "job_id": 2137329,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000036755377",
+          "title": "ADAS Vehicle Log & Data Analysis Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000036755377",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000036755377",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Tools & Programming: Proficiency in Python and data processing/visualization libraries such as Pandas, NumPy, and Matplotlib/Plotly;"
+        },
+        {
+          "job_id": 281133,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-data-analyst-000445",
+          "title": "AI Data Analyst",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-data-analyst-000445",
+          "apply_url": "https://vindynamics.net/career/ai-data-analyst-000445.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Strong experience with Python and analytical libraries (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)."
+        },
+        {
+          "job_id": 110769,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "4141",
+          "title": "Senior Business Intelligence Specialist",
+          "url": "https://techjobs.vn/companies/urbox/jobs/4141",
+          "apply_url": "https://talent.urbox.vn/job/senior-business-intelligence-specialist-4141",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Preferred skills: Python (pandas), knowledge of CRM systems (e.g., HubSpot), analytics tools (GA4, AppsFlyer), or experience in performance measurement system development."
+        },
+        {
+          "job_id": 2480544,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037557636",
+          "title": "Data Analyst Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037557636",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037557636",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "knowledge of Python/Pandas and SQL is a plus."
+        },
+        {
+          "job_id": 1091984,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000026300211",
+          "title": "Senior Inventory Data Analyst",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000026300211",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000026300211",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-06-03",
+          "quote": "Experience prototyping in collaborative environments and using libraries such as Pandas or OR-Tools for complex routing and optimization problems is highly desirable."
+        }
+      ]
+    },
+    "r": {
+      "skills": [
+        "r"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 10,
+        "jobs_any": 21,
+        "pct_must": 0.081,
+        "pct_any": 0.154,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 10,
+          "Data Analyst": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong SQL, and hands-on experience with analysis tools (Excel, Python, or R)."
+        },
+        {
+          "job_id": 1780618,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6861",
+          "title": "Business Intelligence Analyst (Financial Services), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6861",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6861-business-intelligence-analyst-credit-enablement-zalopay",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "knowledge of statistical programming language (Python, R) to manipulate and"
+        },
+        {
+          "job_id": 1510737,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-c2fe-3eb2-8b8b-08dec6d2e36a",
+          "title": "[Hội sở] Chuyên viên cao cấp/Chuyên viên chính phân tích dữ liệu Khách hàng - Khối Ngân hàng Cá nhân",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-c2fe-3eb2-8b8b-08dec6d2e36a",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yvAJbq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Thành thạo về Microsoft Office, SQL, Python/R, Power BI/Tableau."
+        },
+        {
+          "job_id": 1392664,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11060",
+          "title": "Data/Lab Manager - Environmental & Population Health Research Project - MOTOAIR Project",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11060",
+          "apply_url": "https://vinuni.talent.vn/job/datalab-manager-environmental-population-health-research-project-motoair-project-11060",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-20",
+          "quote": "Demonstrated experience managing and harmonizing multi-source datasets (environmental/sensor, survey, and clinical data) using statistical software (R or Stata)."
+        },
+        {
+          "job_id": 946429,
+          "company_slug": "propertyguru",
+          "company_name": "PropertyGuru",
+          "external_id": "JR100861",
+          "title": "Lead Data Analyst",
+          "url": "https://techjobs.vn/companies/propertyguru/jobs/JR100861",
+          "apply_url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Is proficient in Python or R for data analysis and automation."
+        },
+        {
+          "job_id": 136907,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18778-senior-customer-intelligence-analyst-d49a7f37c757737c7301c8d347cbd0",
+          "title": "Senior - Customer Intelligence Analyst",
+          "url": "https://techjobs.vn/companies/momo/jobs/18778-senior-customer-intelligence-analyst-d49a7f37c757737c7301c8d347cbd0",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18778-senior-customer-intelligence-analyst-d49a7f37c757737c7301c8d347cbd0",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-03",
+          "quote": "Strong foundational knowledge of research tools and techniques - good moderation skills for qualitative work, and comfort with statistical analysis and tools such as SPSS or R for quantitative work."
+        }
+      ]
+    },
+    "power-bi": {
+      "skills": [
+        "power-bi"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 12,
+        "jobs_any": 48,
+        "pct_must": 0.265,
+        "pct_any": 0.353,
+        "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 1,
+          "mid": 2,
+          "senior": 16,
+          "lead_plus": 4,
+          "unknown": 19
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 17,
+          "Data Analyst": 29,
+          "Product Analyst": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 23
+          },
+          {
+            "city": "hanoi",
+            "jobs": 18
+          },
+          {
+            "city": "an-phuoc-dong-nai",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with a data-visualization tool (Power BI, Looker / Google Data Studio, Tableau, Metabase, or similar)."
+        },
+        {
+          "job_id": 2605312,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-e444-08df0ff2a506",
+          "title": "Kỹ phát triển báo cáo và xử lý dữ liệu vận hành - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-e444-08df0ff2a506",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yeV64P",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm IBM datastage, SQL, banking data model, nghiệp vụ ngân hàng, jasper report, Cognos, Qlick, PowerBI."
+        },
+        {
+          "job_id": 2543714,
+          "company_slug": "jabil",
+          "company_name": "Jabil",
+          "external_id": "J2463912",
+          "title": "EIT-HR Generalist (L&D)",
+          "url": "https://techjobs.vn/companies/jabil/jobs/J2463912",
+          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT-HR-Generalist--L-D-_J2463912",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Microsoft Power BI, SharePoint, Power Apps, Power Automate — basic proficiency; willingness to learn and build on the job"
+        },
+        {
+          "job_id": 2350550,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120986",
+          "title": "Manager, Data Reporting & Insights - NAB Vietnam center",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120986",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Manager--Data-Reporting---Insights---NAB-Vietnam-center_JR120986",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Experience with analysing and manipulating complex, high volume data sets using SQL, Spark (Databrick) and/or Python, MS PowerBI with multiple user roles."
+        },
+        {
+          "job_id": 2133378,
+          "company_slug": "cong-ty-tnhh-cong-nghe-b2b",
+          "company_name": "Cong Ty Tnhh Cong Nghe B2B",
+          "external_id": "itviec-5250",
+          "title": "Data Analyst (Azure, SQL, NoSQL, Power BI)",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-cong-nghe-b2b/jobs/itviec-5250",
+          "apply_url": "https://itviec.com/viec-lam-it/data-analyst-azure-sql-nosql-power-bi-cong-ty-tnhh-cong-nghe-b2b-5250",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hơn 2 năm kinh nghiệm làm việc với các công nghệ và công cụ BI như Microsoft Power BI, Tableau."
+        },
+        {
+          "job_id": 2195639,
+          "company_slug": "socotec",
+          "company_name": "SOCOTEC",
+          "external_id": "li-4442019608",
+          "title": "BI DEVELOPMENT & IT SUPPORT INTERN",
+          "url": "https://techjobs.vn/companies/socotec/jobs/li-4442019608",
+          "apply_url": "https://www.linkedin.com/jobs/view/4442019608",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-31",
+          "quote": "Abilities to work with data visualization tools Power BI are required (Having PL300 certificate would be a strong advantage)"
+        }
+      ]
+    },
+    "tableau": {
+      "skills": [
+        "tableau"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 8,
+        "jobs_any": 25,
+        "pct_must": 0.125,
+        "pct_any": 0.184,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 11
+        },
+        "by_role": {
+          "Data Analyst": 18,
+          "Product Analyst": 2,
+          "BI Analyst / BI Developer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "multiple-locations",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with a data-visualization tool (Power BI, Looker / Google Data Studio, Tableau, Metabase, or similar)."
+        },
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience building and maintaining dashboards using BI tools (Holistics, Metabase, Superset, Looker, Tableau, or similar)."
+        },
+        {
+          "job_id": 2128196,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "CC0DFED7B1",
+          "title": "Data Analyst",
+          "url": "https://techjobs.vn/companies/tyme/jobs/CC0DFED7B1",
+          "apply_url": "https://apply.workable.com/j/CC0DFED7B1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Data Visualization: Experience with BI tools (Looker preferred, Tableau, or similar)"
+        },
+        {
+          "job_id": 1679264,
+          "company_slug": "synodus",
+          "company_name": "Synodus",
+          "external_id": "data-analyst-senior",
+          "title": "Middle Data Analyst",
+          "url": "https://techjobs.vn/companies/synodus/jobs/data-analyst-senior",
+          "apply_url": "https://synodus.com/careers/job-offers/data-analyst-senior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Proficiency in Power BI, Tableau, Apache Superset, or equivalent data visualization tools, with experience building dashboards and management reports."
+        },
+        {
+          "job_id": 1510693,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-373d-f6a4-86ed-08debe0b30cd",
+          "title": "Senior Data Analyst (Retail Banking Digital Transformation)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-373d-f6a4-86ed-08debe0b30cd",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/RkAEVy",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm sử dụng các công cụ BI như Power BI, Tableau, Superset…;"
+        },
+        {
+          "job_id": 1510737,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-c2fe-3eb2-8b8b-08dec6d2e36a",
+          "title": "[Hội sở] Chuyên viên cao cấp/Chuyên viên chính phân tích dữ liệu Khách hàng - Khối Ngân hàng Cá nhân",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-c2fe-3eb2-8b8b-08dec6d2e36a",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yvAJbq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Thành thạo về Microsoft Office, SQL, Python/R, Power BI/Tableau."
+        }
+      ]
+    },
+    "bi-tools": {
+      "skills": [
+        "bi-tools"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 4,
+        "jobs_any": 17,
+        "pct_must": 0.096,
+        "pct_any": 0.125,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 8
+        },
+        "by_role": {
+          "Product Analyst": 2,
+          "Data Analyst": 8,
+          "BI Analyst / BI Developer": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "multiple-locations",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with a data-visualization tool (Power BI, Looker / Google Data Studio, Tableau, Metabase, or similar)."
+        },
+        {
+          "job_id": 2605312,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-e444-08df0ff2a506",
+          "title": "Kỹ phát triển báo cáo và xử lý dữ liệu vận hành - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-e444-08df0ff2a506",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yeV64P",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Ưu tiên kinh nghiệm ngân hàng/tài chính, dữ liệu khách hàng, giao dịch lớn, BI/AI/ML hoặc nền tảng on-prem/hybrid cloud."
+        },
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience building and maintaining dashboards using BI tools (Holistics, Metabase, Superset, Looker, Tableau, or similar)."
+        },
+        {
+          "job_id": 2172880,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366892566",
+          "title": "Data & Analytics Lead (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366892566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Data-&-Analytics-Lead/1366892566/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "SQL / Python / BI Tools"
+        },
+        {
+          "job_id": 2128196,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "CC0DFED7B1",
+          "title": "Data Analyst",
+          "url": "https://techjobs.vn/companies/tyme/jobs/CC0DFED7B1",
+          "apply_url": "https://apply.workable.com/j/CC0DFED7B1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Data Visualization: Experience with BI tools (Looker preferred, Tableau, or similar)"
+        },
+        {
+          "job_id": 1510693,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-373d-f6a4-86ed-08debe0b30cd",
+          "title": "Senior Data Analyst (Retail Banking Digital Transformation)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-373d-f6a4-86ed-08debe0b30cd",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/RkAEVy",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm sử dụng các công cụ BI như Power BI, Tableau, Superset…;"
+        }
+      ]
+    },
+    "data-visualization": {
+      "skills": [
+        "data-visualization"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 29,
+        "jobs_nice": 3,
+        "jobs_any": 32,
+        "pct_must": 0.213,
+        "pct_any": 0.235,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 2,
+          "mid": 1,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 14
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 4,
+          "Data Analyst": 24,
+          "Product Analyst": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2759127,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51011",
+          "title": "Market Intelligence & Data Analyst",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51011",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Market-Intelligence---Data-Analyst_JR51011",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with data visualisation and BI tools (e.g. Power BI) to communicate business insights through clear, well-designed reports and dashboards."
+        },
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with a data-visualization tool (Power BI, Looker / Google Data Studio, Tableau, Metabase, or similar)."
+        },
+        {
+          "job_id": 2606663,
+          "company_slug": "socotec",
+          "company_name": "SOCOTEC",
+          "external_id": "li-4464854795",
+          "title": "Data Monitoring Analyst Intern",
+          "url": "https://techjobs.vn/companies/socotec/jobs/li-4464854795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464854795",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-11",
+          "quote": "Basic knowledge of data analysis, data processing and data visualization."
+        },
+        {
+          "job_id": 2546253,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "data-analysis-collaborator",
+          "title": "Data Analysis Collaborator",
+          "url": "https://techjobs.vn/companies/zalo/jobs/data-analysis-collaborator",
+          "apply_url": "https://zalo.careers/job/data-analysis-collaborator-n-b1NKAx7VcYiM-7yr",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Basic understanding of data analysis concepts, with familiarity in Python and data visualization tools;"
+        },
+        {
+          "job_id": 2480544,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037557636",
+          "title": "Data Analyst Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037557636",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037557636",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Basic knowledge of Data Visualization (Excel, Power BI, Tableau, etc.) and the ability to present analysis results using tables and charts."
+        },
+        {
+          "job_id": 2195617,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "data-analyst-4",
+          "title": "Data Analyst (Fresher/Junior)",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/data-analyst-4",
+          "apply_url": "https://bravestars.com/vi/job/data-analyst-4",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Hỗ trợ xây dựng và duy trì data models, data marts và dashboards phục vụ theo dõi các business metrics quan trọng."
+        }
+      ]
+    },
+    "database-design": {
+      "skills": [
+        "database-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.096,
+        "pct_any": 0.118,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 6,
+          "Data Analyst": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "multiple-locations",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid data modelling, segmentation, and experimentation skills; strong attention to detail and accuracy."
+        },
+        {
+          "job_id": 2195566,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44840",
+          "title": "BI Developer (SSIS)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44840",
+          "apply_url": "https://careers.amaris.com/jobs/44840",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Strong understanding and practical experience in data modeling and Data Warehouse concepts."
+        },
+        {
+          "job_id": 2195617,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "data-analyst-4",
+          "title": "Data Analyst (Fresher/Junior)",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/data-analyst-4",
+          "apply_url": "https://bravestars.com/vi/job/data-analyst-4",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Có kinh nghiệm với BI, Data Modeling, Data Warehouse và ETL/ELT ."
+        },
+        {
+          "job_id": 1780618,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6861",
+          "title": "Business Intelligence Analyst (Financial Services), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6861",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6861-business-intelligence-analyst-credit-enablement-zalopay",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "analyzing large and complex datasets. Experience with data modeling and"
+        },
+        {
+          "job_id": 1679264,
+          "company_slug": "synodus",
+          "company_name": "Synodus",
+          "external_id": "data-analyst-senior",
+          "title": "Middle Data Analyst",
+          "url": "https://techjobs.vn/companies/synodus/jobs/data-analyst-senior",
+          "apply_url": "https://synodus.com/careers/job-offers/data-analyst-senior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-25",
+          "quote": "Basic knowledge of Data Modeling and Data Architecture."
+        },
+        {
+          "job_id": 1214860,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abcf71",
+          "title": "Chuyên Viên/ CVCC Phân Tích Dữ Liệu (Data Analyst)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abcf71",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cvcc-phan-tich-du-lieu-data-analyst.35abcf71.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Xây dựng bài giảng trên hệ thống đào tạo về sử dụng tool visualize và tài liệu thiết kế dữ liệu, data modeling"
+        }
+      ]
+    },
+    "data-warehousing": {
+      "skills": [
+        "data-warehousing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 3,
+        "jobs_any": 12,
+        "pct_must": 0.066,
+        "pct_any": 0.088,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "by_role": {
+          "Data Analyst": 4,
+          "BI Analyst / BI Developer": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Working knowledge of data pipeline tools and data warehouse concepts (BigQuery, Redshift, Snowflake, dbt, etc.)."
+        },
+        {
+          "job_id": 2195566,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44840",
+          "title": "BI Developer (SSIS)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44840",
+          "apply_url": "https://careers.amaris.com/jobs/44840",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Ensure the accuracy, reliability, performance, and maintainability of BI and Data Warehouse solutions."
+        },
+        {
+          "job_id": 2133378,
+          "company_slug": "cong-ty-tnhh-cong-nghe-b2b",
+          "company_name": "Cong Ty Tnhh Cong Nghe B2B",
+          "external_id": "itviec-5250",
+          "title": "Data Analyst (Azure, SQL, NoSQL, Power BI)",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-cong-nghe-b2b/jobs/itviec-5250",
+          "apply_url": "https://itviec.com/viec-lam-it/data-analyst-azure-sql-nosql-power-bi-cong-ty-tnhh-cong-nghe-b2b-5250",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hơn 2 năm BI có kinh nghiệm liên quan đến sử dụng ETL, Data warehousing management, Data Mining, Report Designer hoặc phát triển; khả năng viết các truy vấn SQL phức tạp đối với nhiều nguồn dữ liệu khác nhau"
+        },
+        {
+          "job_id": 1740699,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-1c09-06e4-da74-08df034b1a8d",
+          "title": "[Hà Nội] CV/CVC/CVCC Quản trị Dữ liệu Tài chính - Khối Tài chính",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-1c09-06e4-da74-08df034b1a8d",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/PmV8XR",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-26",
+          "quote": "Có kinh nghiệm phát triển và khai thác một trong các hệ quản trị Cơ sở Dữ liệu (Oracle,SQL Server, MySQL,...) và làm việc với hệ thống phân tích tập trung như Data Warehouse"
+        },
+        {
+          "job_id": 1214855,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abe798",
+          "title": "Chuyên Viên Cao Cấp/ Chuyên Gia Quản Trị Dữ Liệu MIS & Hiệu Suất Kinh Doanh – Bộ phận BFM (Business Finance Management)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abe798",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cao-cap-chuyen-gia-quan-tri-du-lieu-mis-hieu-suat-kinh-doanh-bo-phan-bfm-business-finance-management.35abe798.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Cầu nối Data: Tiếp nhận nhu cầu thông tin/báo cáo từ bộ phận BFM và các phòng ban nghiệp vụ để chuyển dịch thành yêu cầu kỹ thuật chi tiết; tối ưu hóa kho dữ liệu (Data Warehouse) và quy trình ETL."
+        },
+        {
+          "job_id": 323351,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1970",
+          "title": "JAD | Senior BI Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1970",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1970/jad-%7c-senior-bi-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "You will split your expertise between enhancing the JobAdder Analytics Product (Looker/Python/SQL) and supporting our Internal Business Intelligence ecosystem (Tableau/DWH Strategy)."
+        }
+      ]
+    },
+    "cloud-data-warehouses": {
+      "skills": [
+        "cloud-data-warehouses"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 3,
+        "jobs_any": 9,
+        "pct_must": 0.044,
+        "pct_any": 0.066,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Data Analyst": 8,
+          "BI Analyst / BI Developer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "nha-trang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Working knowledge of data pipeline tools and data warehouse concepts (BigQuery, Redshift, Snowflake, dbt, etc.)."
+        },
+        {
+          "job_id": 2413263,
+          "company_slug": "gravity-global",
+          "company_name": "Gravity Global",
+          "external_id": "574302",
+          "title": "Data Analyst",
+          "url": "https://techjobs.vn/companies/gravity-global/jobs/574302",
+          "apply_url": "https://gravityglobal.pinpointhq.com/en/postings/c846bd21-7739-4e9c-80c5-7521343d35a0",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "You will work with data from platforms including GA4, BigQuery and Google Marketing Platform, alongside campaign, media and other business data sources."
+        },
+        {
+          "job_id": 946429,
+          "company_slug": "propertyguru",
+          "company_name": "PropertyGuru",
+          "external_id": "JR100861",
+          "title": "Lead Data Analyst",
+          "url": "https://techjobs.vn/companies/propertyguru/jobs/JR100861",
+          "apply_url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Utilizing relational databases (BigQuery, Redshift, MySQL) and authoring queries using SQL, leveraging experience with Google Analytics to enhance data analysis."
+        },
+        {
+          "job_id": 666,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02145085",
+          "title": "Senior Market Intelligence Analyst, ShopeeFood",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02145085",
+          "apply_url": "https://careers.shopee.vn/job-detail/133957",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Advanced Excel & SQL proficiency — including window functions, CTEs, performance tuning, and query optimization on distributed systems (Presto/Trino, BigQuery, Redshift, or Snowflake)."
+        },
+        {
+          "job_id": 2472795,
+          "company_slug": "savis",
+          "company_name": "SAVIS",
+          "external_id": "3467",
+          "title": "FRAUD & DATA ANALYST ENGINEER",
+          "url": "https://techjobs.vn/companies/savis/jobs/3467",
+          "apply_url": "https://career.savis.vn/fraud-data-analyst-engineer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-03-18",
+          "quote": "SQL : Thành thạo truy vấn dữ liệu lớn trên Oracle, PostgreSQL hoặc BigQuery."
+        },
+        {
+          "job_id": 2099971,
+          "company_slug": "binance",
+          "company_name": "Binance",
+          "external_id": "74b46a59-997b-4e73-8002-a0ced88ebafb",
+          "title": "Senior Data Analyst (AI Compliance)",
+          "url": "https://techjobs.vn/companies/binance/jobs/74b46a59-997b-4e73-8002-a0ced88ebafb",
+          "apply_url": "https://jobs.lever.co/binance/74b46a59-997b-4e73-8002-a0ced88ebafb",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2023-12-15",
+          "quote": "Familiar and comfortable with large volumes of data and big data technology (Hadoop, Redshift, Spark, Presto, hive)."
+        }
+      ]
+    },
+    "etl": {
+      "skills": [
+        "etl"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 5,
+        "jobs_any": 10,
+        "pct_must": 0.037,
+        "pct_any": 0.074,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "BI Analyst / BI Developer": 5,
+          "Data Analyst": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2743764,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "title": "Data Analyst (Media)",
+          "url": "https://techjobs.vn/companies/momo/jobs/19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Proficiency in Python or similar programming language for data manipulation, automation, and analysisData Engineering Mindset: Experience building or working with data pipelines, ETL processes, or automated reporting systems;"
+        },
+        {
+          "job_id": 2195566,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44840",
+          "title": "BI Developer (SSIS)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44840",
+          "apply_url": "https://careers.amaris.com/jobs/44840",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on experience with SSIS (SQL Server Integration Services) for ETL development, maintenance, and troubleshooting."
+        },
+        {
+          "job_id": 2133378,
+          "company_slug": "cong-ty-tnhh-cong-nghe-b2b",
+          "company_name": "Cong Ty Tnhh Cong Nghe B2B",
+          "external_id": "itviec-5250",
+          "title": "Data Analyst (Azure, SQL, NoSQL, Power BI)",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-cong-nghe-b2b/jobs/itviec-5250",
+          "apply_url": "https://itviec.com/viec-lam-it/data-analyst-azure-sql-nosql-power-bi-cong-ty-tnhh-cong-nghe-b2b-5250",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hơn 2 năm BI có kinh nghiệm liên quan đến sử dụng ETL, Data warehousing management, Data Mining, Report Designer hoặc phát triển; khả năng viết các truy vấn SQL phức tạp đối với nhiều nguồn dữ liệu khác nhau"
+        },
+        {
+          "job_id": 1214855,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abe798",
+          "title": "Chuyên Viên Cao Cấp/ Chuyên Gia Quản Trị Dữ Liệu MIS & Hiệu Suất Kinh Doanh – Bộ phận BFM (Business Finance Management)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abe798",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cao-cap-chuyen-gia-quan-tri-du-lieu-mis-hieu-suat-kinh-doanh-bo-phan-bfm-business-finance-management.35abe798.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Cầu nối Data: Tiếp nhận nhu cầu thông tin/báo cáo từ bộ phận BFM và các phòng ban nghiệp vụ để chuyển dịch thành yêu cầu kỹ thuật chi tiết; tối ưu hóa kho dữ liệu (Data Warehouse) và quy trình ETL."
+        },
+        {
+          "job_id": 110792,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "14993",
+          "title": "Business Intelligence (BI) Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/14993",
+          "apply_url": "https://galaxyholdings.co/en/job/business-intelligence-bi-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-06-11",
+          "quote": "Technical Skills: Proficiency in BI tools such as Tableau, Power BI, or Looker; strong SQL skills; experience with data warehousing and ETL processes."
+        },
+        {
+          "job_id": 1682551,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000145479944",
+          "title": "Specialist, GIP Business Insight Analysis",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000145479944",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000145479944",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Experience building, automating, or managing end-to-end ETL data pipelines."
+        }
+      ]
+    },
+    "ab-testing": {
+      "skills": [
+        "ab-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 4,
+        "jobs_any": 14,
+        "pct_must": 0.074,
+        "pct_any": 0.103,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Data Analyst": 11,
+          "Product Analyst": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2743764,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "title": "Data Analyst (Media)",
+          "url": "https://techjobs.vn/companies/momo/jobs/19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19316-data-analyst-media-a6f9bbb59c9bd0f85da9fd1fa63798",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "…campaign setupConduct user segmentation from internal data based on campaign objectiveSupport A/B testing and experimentation to validate media strategies and product decisionsBuild automated systems to streamline media plan setup,…"
+        },
+        {
+          "job_id": 2772286,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "707384",
+          "title": "Senior Data Analyst - Partnership Lending Business",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/707384",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-data-analyst-partnership-lending-business-707384",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Solid data modelling, segmentation, and experimentation skills; strong attention to detail and accuracy."
+        },
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Exposure to A/B testing and experiment analysis methodologies."
+        },
+        {
+          "job_id": 2195617,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "data-analyst-4",
+          "title": "Data Analyst (Fresher/Junior)",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/data-analyst-4",
+          "apply_url": "https://bravestars.com/vi/job/data-analyst-4",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Có kiến thức về Statistics, A/B Testing và Predictive Analytics ."
+        },
+        {
+          "job_id": 1408298,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "189",
+          "title": "Sr. Digital Marketing Executive",
+          "url": "https://techjobs.vn/companies/cake/jobs/189",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-Digital-Marketing-Executive",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Proven experience in A/B testing, conversion rate optimization, and data-driven campaign decision-making."
+        },
+        {
+          "job_id": 946429,
+          "company_slug": "propertyguru",
+          "company_name": "PropertyGuru",
+          "external_id": "JR100861",
+          "title": "Lead Data Analyst",
+          "url": "https://techjobs.vn/companies/propertyguru/jobs/JR100861",
+          "apply_url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Brings a curious, hypothesis-driven mindset with deep expertise in A/B testing and experimentation — designing, running, and interpreting experiments to drive product and business decisions."
+        }
+      ]
+    },
+    "product-analytics": {
+      "skills": [
+        "product-analytics"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 6,
+        "jobs_any": 11,
+        "pct_must": 0.037,
+        "pct_any": 0.081,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Data Analyst": 6,
+          "Product Analyst": 4,
+          "BI Analyst / BI Developer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2474815,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115101",
+          "title": "Product Support",
+          "url": "https://techjobs.vn/companies/timo/jobs/115101",
+          "apply_url": "https://timo.vn/career/115101/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "This is a foundational role for the Product team as it scales, and is designed with two clear long-term growth paths into either Product Management or Product Analytics."
+        },
+        {
+          "job_id": 2485452,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "3E70891FE8",
+          "title": "Senior Product Insights Analyst - Credit Card",
+          "url": "https://techjobs.vn/companies/tyme/jobs/3E70891FE8",
+          "apply_url": "https://apply.workable.com/j/3E70891FE8",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Monitor portfolio health: revolve rates, payment behaviour, limit utilisation, and cohort evolution — with forward-looking commentary, not just snapshots"
+        },
+        {
+          "job_id": 1408298,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "189",
+          "title": "Sr. Digital Marketing Executive",
+          "url": "https://techjobs.vn/companies/cake/jobs/189",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-Digital-Marketing-Executive",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Cake is seeking an experienced Senior Digital Marketing Executive to plan, execute, and optimize digital marketing activities across the full customer funnel as Cake scales toward its growth and revenue objectives."
+        },
+        {
+          "job_id": 625118,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "263bc71c-8a76-4f22-a4ea-ea4d7be620bb",
+          "title": "UA Marketing Specialist, Global E-commerce Mobile App (up to $5000)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/263bc71c-8a76-4f22-a4ea-ea4d7be620bb",
+          "apply_url": "https://talent.cake.hr/jobs/263bc71c-8a76-4f22-a4ea-ea4d7be620bb",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-09",
+          "quote": "Familiarity with tracking & attribution tools (e.g., Google Analytics, Appsflyer, Adjust, or similar)"
+        },
+        {
+          "job_id": 946429,
+          "company_slug": "propertyguru",
+          "company_name": "PropertyGuru",
+          "external_id": "JR100861",
+          "title": "Lead Data Analyst",
+          "url": "https://techjobs.vn/companies/propertyguru/jobs/JR100861",
+          "apply_url": "https://propertyguru.wd105.myworkdayjobs.com/en-US/PropertyGuru/job/Ha-Noi/Lead-Data-Analyst_JR100861",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Partnering with business stakeholders to define and evaluate key metrics for business success and progress, and assisting stakeholders in understanding data changes and trends"
+        },
+        {
+          "job_id": 2471247,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-41f0-9aaa-c8eb-08defd0cbaa0",
+          "title": "Chuyên viên Cao cấp - Digital Growth Marketing",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-41f0-9aaa-c8eb-08defd0cbaa0",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/ypVzgR",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Biết sử dụng một hoặc một số công cụ như SQL, Power BI/Tableau, Google Analytics, CDP, Excel nâng cao là lợi thế."
+        }
+      ]
+    },
+    "presentation": {
+      "skills": [
+        "presentation"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 0,
+        "jobs_any": 3,
+        "pct_must": 0.022,
+        "pct_any": 0.022,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Data Analyst": 3
+        },
+        "top_cities": [
+          {
+            "city": "dong-nai",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1092059,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000024207729",
+          "title": "Vehicle Data Analysis Senior Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000024207729",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000024207729",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "· Strong analytical, data synthesis, and presentation skills to support technical decision-making."
+        },
+        {
+          "job_id": 411781,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000131579839",
+          "title": "[Bosch HcP - Internship] Production Engineering Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000131579839",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000131579839",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-06-11",
+          "quote": "Fluent in English and Vietnamese communication skills. Good presentation skill."
+        },
+        {
+          "job_id": 392,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000136432620",
+          "title": "Marketplace Assistant Manager (Mobility)",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000136432620",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000136432620",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-08",
+          "quote": null
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 0,
+        "jobs_any": 8,
+        "pct_must": 0.059,
+        "pct_any": 0.059,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Product Analyst": 2,
+          "Data Analyst": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2474816,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115099",
+          "title": "Product Analyst",
+          "url": "https://techjobs.vn/companies/timo/jobs/115099",
+          "apply_url": "https://timo.vn/career/product-analyst/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong communication skills — ability to present findings clearly and confidently to non-technical stakeholders."
+        },
+        {
+          "job_id": 625125,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "12eaf187-14cf-4a14-9201-64971df41438",
+          "title": "Supply Chain Data Analyst (Total Annual Compensation up-to 37,000 USD)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/12eaf187-14cf-4a14-9201-64971df41438",
+          "apply_url": "https://talent.cake.hr/jobs/12eaf187-14cf-4a14-9201-64971df41438",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-09",
+          "quote": "Strong Communication Skills to present insights to operational teams."
+        },
+        {
+          "job_id": 884,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "17730-growth-specialist-promotion-loyalty-63c14dd0f079660730e1058acb09d2",
+          "title": "Growth Specialist, Promotion & Loyalty",
+          "url": "https://techjobs.vn/companies/momo/jobs/17730-growth-specialist-promotion-loyalty-63c14dd0f079660730e1058acb09d2",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/17730-growth-specialist-promotion-loyalty-63c14dd0f079660730e1058acb09d2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Excellent communication and stakeholder management skills;"
+        },
+        {
+          "job_id": 2057,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119942",
+          "title": "Senior Data Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119942",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Data-Analyst_JR119942",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-22",
+          "quote": "Strong English communication"
+        },
+        {
+          "job_id": 954717,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "product-operations-specialist-media-content-understanding-data-labeling",
+          "title": "Product Operations Specialist, Media (Content Understanding & Data Labeling)",
+          "url": "https://techjobs.vn/companies/zalo/jobs/product-operations-specialist-media-content-understanding-data-labeling",
+          "apply_url": "https://zalo.careers/job/product-operations-specialist-media-content-understanding-data-labeling-n-pllAHM5l5dcThUi4",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-14",
+          "quote": "Cross-functional Alignment: Exceptional communication skills with the ability to translate technical algorithmic needs into practical operational guidelines, and vice-versa, for Engineering, Product, and Content Operations teams."
+        },
+        {
+          "job_id": 1092059,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000024207729",
+          "title": "Vehicle Data Analysis Senior Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000024207729",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000024207729",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "· Good communication skills with the ability to work effectively with cross-functional teams and international markets."
+        }
+      ]
+    }
+  }
+}

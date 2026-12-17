@@ -1,0 +1,1 @@
+Lộ trình cho Data Analyst và BI tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. SQL và Excel là hai yêu cầu phổ biến nhất, theo sau là Python, Power BI và Tableau. Giá trị của analyst nằm ở việc biến dữ liệu thành câu trả lời và khuyến nghị cho người ra quyết định.

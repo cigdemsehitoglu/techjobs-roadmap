@@ -1,0 +1,232 @@
+{
+  "slug": "ai-ml-engineer",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "mathematics",
+          "skills": [
+            "mathematics"
+          ]
+        },
+        {
+          "topic": "statistics",
+          "skills": [
+            "statistics"
+          ]
+        },
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "title": {
+        "vi": "Machine learning",
+        "en": "Machine learning"
+      },
+      "topics": [
+        {
+          "topic": "machine-learning",
+          "skills": [
+            "machine-learning"
+          ]
+        },
+        {
+          "topic": "scikit-learn",
+          "skills": [
+            "scikit-learn"
+          ]
+        },
+        {
+          "topic": "deep-learning",
+          "skills": [
+            "deep-learning"
+          ]
+        },
+        {
+          "topic": "pytorch",
+          "skills": [
+            "pytorch"
+          ]
+        },
+        {
+          "topic": "tensorflow",
+          "skills": [
+            "tensorflow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domains",
+      "title": {
+        "vi": "Lĩnh vực",
+        "en": "Domains"
+      },
+      "topics": [
+        {
+          "topic": "computer-vision",
+          "skills": [
+            "computer-vision"
+          ]
+        },
+        {
+          "topic": "nlp",
+          "skills": [
+            "nlp"
+          ]
+        },
+        {
+          "topic": "reinforcement-learning",
+          "skills": [
+            "reinforcement-learning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "title": {
+        "vi": "Ứng dụng LLM",
+        "en": "LLM applications"
+      },
+      "topics": [
+        {
+          "topic": "llm",
+          "skills": [
+            "llm"
+          ]
+        },
+        {
+          "topic": "prompt-engineering",
+          "skills": [
+            "prompt-engineering"
+          ]
+        },
+        {
+          "topic": "rag",
+          "skills": [
+            "rag"
+          ]
+        },
+        {
+          "topic": "ai-agents",
+          "skills": [
+            "ai-agents"
+          ]
+        },
+        {
+          "topic": "langchain",
+          "skills": [
+            "langchain"
+          ]
+        },
+        {
+          "topic": "fine-tuning",
+          "skills": [
+            "fine-tuning"
+          ]
+        },
+        {
+          "topic": "llm-evaluation",
+          "skills": [
+            "llm-evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "title": {
+        "vi": "Đưa vào production",
+        "en": "Production"
+      },
+      "topics": [
+        {
+          "topic": "python-web-frameworks",
+          "skills": [
+            "fastapi",
+            "flask",
+            "django"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "mlops",
+          "skills": [
+            "mlops"
+          ]
+        },
+        {
+          "topic": "model-optimization",
+          "skills": [
+            "model-optimization"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        },
+        {
+          "topic": "cpp",
+          "skills": [
+            "cpp"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "data-scientist",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "r",
+          "skills": [
+            "r"
+          ]
+        },
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "statistics",
+          "skills": [
+            "statistics"
+          ]
+        },
+        {
+          "topic": "mathematics",
+          "skills": [
+            "mathematics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": {
+        "vi": "Phân tích",
+        "en": "Analysis"
+      },
+      "topics": [
+        {
+          "topic": "pandas",
+          "skills": [
+            "pandas"
+          ]
+        },
+        {
+          "topic": "data-visualization",
+          "skills": [
+            "data-visualization"
+          ]
+        },
+        {
+          "topic": "ab-testing",
+          "skills": [
+            "ab-testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "title": {
+        "vi": "Machine learning",
+        "en": "Machine learning"
+      },
+      "topics": [
+        {
+          "topic": "machine-learning",
+          "skills": [
+            "machine-learning"
+          ]
+        },
+        {
+          "topic": "scikit-learn",
+          "skills": [
+            "scikit-learn"
+          ]
+        },
+        {
+          "topic": "feature-engineering",
+          "skills": [
+            "feature-engineering"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dl",
+      "title": {
+        "vi": "Deep learning",
+        "en": "Deep learning"
+      },
+      "topics": [
+        {
+          "topic": "deep-learning",
+          "skills": [
+            "deep-learning"
+          ]
+        },
+        {
+          "topic": "pytorch",
+          "skills": [
+            "pytorch"
+          ]
+        },
+        {
+          "topic": "tensorflow",
+          "skills": [
+            "tensorflow"
+          ]
+        },
+        {
+          "topic": "nlp",
+          "skills": [
+            "nlp"
+          ]
+        },
+        {
+          "topic": "llm",
+          "skills": [
+            "llm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "title": {
+        "vi": "Dữ liệu lớn và production",
+        "en": "Big data and production"
+      },
+      "topics": [
+        {
+          "topic": "spark",
+          "skills": [
+            "spark"
+          ]
+        },
+        {
+          "topic": "mlops",
+          "skills": [
+            "mlops"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        }
+      ]
+    }
+  ]
+}

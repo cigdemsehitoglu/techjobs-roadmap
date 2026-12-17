@@ -1,0 +1,1 @@
+Lộ trình cho AI và Machine Learning Engineer tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Python là bắt buộc; nhu cầu chia đôi giữa ML/deep learning truyền thống (PyTorch, TensorFlow, computer vision) và ứng dụng LLM (RAG, prompt engineering, agent). Đưa mô hình lên production (MLOps, Docker, cloud) là phần phân biệt kỹ sư với người làm nghiên cứu.

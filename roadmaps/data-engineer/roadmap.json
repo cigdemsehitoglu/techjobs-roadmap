@@ -1,0 +1,252 @@
+{
+  "slug": "data-engineer",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "scala",
+          "skills": [
+            "scala"
+          ]
+        },
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": {
+        "vi": "Cơ sở dữ liệu",
+        "en": "Databases"
+      },
+      "topics": [
+        {
+          "topic": "postgresql",
+          "skills": [
+            "postgresql"
+          ]
+        },
+        {
+          "topic": "mysql",
+          "skills": [
+            "mysql"
+          ]
+        },
+        {
+          "topic": "oracle-db",
+          "skills": [
+            "oracle"
+          ]
+        },
+        {
+          "topic": "mongodb",
+          "skills": [
+            "mongodb",
+            "nosql"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modeling",
+      "title": {
+        "vi": "Mô hình hóa dữ liệu",
+        "en": "Data modelling"
+      },
+      "topics": [
+        {
+          "topic": "database-design",
+          "skills": [
+            "database-design"
+          ]
+        },
+        {
+          "topic": "data-warehousing",
+          "skills": [
+            "data-warehousing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pipelines",
+      "title": {
+        "vi": "Pipeline",
+        "en": "Pipelines"
+      },
+      "topics": [
+        {
+          "topic": "etl",
+          "skills": [
+            "etl"
+          ]
+        },
+        {
+          "topic": "airflow",
+          "skills": [
+            "airflow"
+          ]
+        },
+        {
+          "topic": "dbt",
+          "skills": [
+            "dbt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-data",
+      "title": {
+        "vi": "Dữ liệu lớn",
+        "en": "Big data"
+      },
+      "topics": [
+        {
+          "topic": "spark",
+          "skills": [
+            "spark"
+          ]
+        },
+        {
+          "topic": "lakehouse",
+          "skills": [
+            "lakehouse"
+          ]
+        },
+        {
+          "topic": "cloud-data-warehouses",
+          "skills": [
+            "cloud-data-warehouses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streaming",
+      "title": {
+        "vi": "Dữ liệu thời gian thực",
+        "en": "Streaming"
+      },
+      "topics": [
+        {
+          "topic": "kafka",
+          "skills": [
+            "kafka"
+          ]
+        },
+        {
+          "topic": "flink",
+          "skills": [
+            "flink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "title": {
+        "vi": "Cloud và DevOps",
+        "en": "Cloud and DevOps"
+      },
+      "topics": [
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "terraform",
+          "skills": [
+            "terraform"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "title": {
+        "vi": "Chất lượng và phục vụ dữ liệu",
+        "en": "Quality and serving"
+      },
+      "topics": [
+        {
+          "topic": "data-quality",
+          "skills": [
+            "data-quality"
+          ]
+        },
+        {
+          "topic": "power-bi",
+          "skills": [
+            "power-bi"
+          ]
+        }
+      ]
+    }
+  ]
+}

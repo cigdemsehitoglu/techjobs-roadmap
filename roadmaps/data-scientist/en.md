@@ -1,0 +1,1 @@
+A roadmap for Data Scientists in Vietnam, built from the jobs open on techjobs.vn. Python, machine learning, SQL and statistics are the core requirements, common at banks, fintechs and e-commerce. Deep learning and LLMs are an increasingly frequent plus.

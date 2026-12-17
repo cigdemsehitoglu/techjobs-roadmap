@@ -1,0 +1,1 @@
+Lộ trình cho Solution Architect và Software Architect tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Microservices, hệ thống phân tán, kiến trúc hướng sự kiện và cloud (AWS, Azure, GCP) là trọng tâm; JD thường đòi nhiều năm làm backend (Java phổ biến nhất) trước đó. Kiến trúc cho ứng dụng LLM đang bắt đầu xuất hiện.

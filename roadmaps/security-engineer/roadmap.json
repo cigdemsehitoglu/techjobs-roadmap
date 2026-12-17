@@ -1,0 +1,248 @@
+{
+  "slug": "security-engineer",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "networking",
+          "skills": [
+            "networking",
+            "tcp-ip",
+            "dns-dhcp",
+            "routing-switching"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "windows-server",
+          "skills": [
+            "windows-server"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "powershell",
+          "skills": [
+            "powershell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "title": {
+        "vi": "Phòng thủ và SOC",
+        "en": "Defence and SOC"
+      },
+      "topics": [
+        {
+          "topic": "siem",
+          "skills": [
+            "siem"
+          ]
+        },
+        {
+          "topic": "incident-response",
+          "skills": [
+            "incident-response"
+          ]
+        },
+        {
+          "topic": "edr",
+          "skills": [
+            "edr"
+          ]
+        },
+        {
+          "topic": "threat-hunting",
+          "skills": [
+            "threat-hunting"
+          ]
+        },
+        {
+          "topic": "malware-analysis",
+          "skills": [
+            "malware-analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "offense",
+      "title": {
+        "vi": "Kiểm thử xâm nhập",
+        "en": "Offensive security"
+      },
+      "topics": [
+        {
+          "topic": "penetration-testing",
+          "skills": [
+            "penetration-testing"
+          ]
+        },
+        {
+          "topic": "web-security",
+          "skills": [
+            "web-security"
+          ]
+        },
+        {
+          "topic": "vulnerability-management",
+          "skills": [
+            "vulnerability-management"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appsec",
+      "title": {
+        "vi": "Bảo mật ứng dụng",
+        "en": "Application security"
+      },
+      "topics": [
+        {
+          "topic": "application-security",
+          "skills": [
+            "application-security"
+          ]
+        },
+        {
+          "topic": "threat-modeling",
+          "skills": [
+            "threat-modeling"
+          ]
+        },
+        {
+          "topic": "devsecops",
+          "skills": [
+            "devsecops"
+          ]
+        },
+        {
+          "topic": "cryptography",
+          "skills": [
+            "cryptography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infra",
+      "title": {
+        "vi": "Bảo mật hạ tầng và cloud",
+        "en": "Infrastructure and cloud security"
+      },
+      "topics": [
+        {
+          "topic": "firewall",
+          "skills": [
+            "firewall"
+          ]
+        },
+        {
+          "topic": "network-security",
+          "skills": [
+            "network-security"
+          ]
+        },
+        {
+          "topic": "iam",
+          "skills": [
+            "iam"
+          ]
+        },
+        {
+          "topic": "cloud-security",
+          "skills": [
+            "cloud-security"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "dlp",
+          "skills": [
+            "dlp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frameworks",
+      "title": {
+        "vi": "Tiêu chuẩn và kiến trúc",
+        "en": "Standards and architecture"
+      },
+      "topics": [
+        {
+          "topic": "iso-27001",
+          "skills": [
+            "iso-27001"
+          ]
+        },
+        {
+          "topic": "pci-dss",
+          "skills": [
+            "pci-dss"
+          ]
+        },
+        {
+          "topic": "nist",
+          "skills": [
+            "nist"
+          ]
+        },
+        {
+          "topic": "security-architecture",
+          "skills": [
+            "security-architecture"
+          ]
+        }
+      ]
+    }
+  ]
+}

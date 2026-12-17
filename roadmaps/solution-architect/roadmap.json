@@ -1,0 +1,279 @@
+{
+  "slug": "solution-architect",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "system-design",
+          "skills": [
+            "system-design"
+          ]
+        },
+        {
+          "topic": "design-patterns",
+          "skills": [
+            "design-patterns"
+          ]
+        },
+        {
+          "topic": "clean-architecture",
+          "skills": [
+            "clean-architecture",
+            "domain-driven-design"
+          ]
+        },
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "nodejs",
+          "skills": [
+            "node-js"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "styles",
+      "title": {
+        "vi": "Phong cách kiến trúc",
+        "en": "Architecture styles"
+      },
+      "topics": [
+        {
+          "topic": "microservices",
+          "skills": [
+            "microservices"
+          ]
+        },
+        {
+          "topic": "distributed-systems",
+          "skills": [
+            "distributed-systems"
+          ]
+        },
+        {
+          "topic": "event-driven-architecture",
+          "skills": [
+            "event-driven-architecture"
+          ]
+        },
+        {
+          "topic": "enterprise-architecture",
+          "skills": [
+            "enterprise-architecture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "title": {
+        "vi": "API và tích hợp",
+        "en": "APIs and integration"
+      },
+      "topics": [
+        {
+          "topic": "rest-api",
+          "skills": [
+            "rest-api",
+            "api-design"
+          ]
+        },
+        {
+          "topic": "api-gateway",
+          "skills": [
+            "api-gateway"
+          ]
+        },
+        {
+          "topic": "kafka",
+          "skills": [
+            "kafka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "vi": "Dữ liệu",
+        "en": "Data"
+      },
+      "topics": [
+        {
+          "topic": "postgresql",
+          "skills": [
+            "postgresql"
+          ]
+        },
+        {
+          "topic": "mysql",
+          "skills": [
+            "mysql"
+          ]
+        },
+        {
+          "topic": "mongodb",
+          "skills": [
+            "mongodb",
+            "nosql"
+          ]
+        },
+        {
+          "topic": "redis",
+          "skills": [
+            "redis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Cloud và hạ tầng",
+        "en": "Cloud and infrastructure"
+      },
+      "topics": [
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "terraform",
+          "skills": [
+            "terraform"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": {
+        "vi": "Bảo mật và vận hành",
+        "en": "Security and operations"
+      },
+      "topics": [
+        {
+          "topic": "security-architecture",
+          "skills": [
+            "security-architecture"
+          ]
+        },
+        {
+          "topic": "iam",
+          "skills": [
+            "iam"
+          ]
+        },
+        {
+          "topic": "observability",
+          "skills": [
+            "observability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": {
+        "vi": "Kiến trúc AI",
+        "en": "AI architecture"
+      },
+      "topics": [
+        {
+          "topic": "llm",
+          "skills": [
+            "llm"
+          ]
+        },
+        {
+          "topic": "rag",
+          "skills": [
+            "rag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": {
+        "vi": "Hành nghề kiến trúc sư",
+        "en": "Architecture practice"
+      },
+      "topics": [
+        {
+          "topic": "solution-architecture",
+          "skills": [
+            "solution-architecture"
+          ]
+        },
+        {
+          "topic": "risk-management",
+          "skills": [
+            "risk-management"
+          ]
+        },
+        {
+          "topic": "stakeholder-management",
+          "skills": [
+            "stakeholder-management"
+          ]
+        },
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3929 @@
+{
+  "schema_version": 1,
+  "roadmap": "solution-architect",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 106,
+  "companies": 53,
+  "jobs_by_seniority": {
+    "intern_fresher": 1,
+    "junior": 2,
+    "mid": 1,
+    "senior": 16,
+    "lead_plus": 32,
+    "unknown": 54
+  },
+  "jobs_by_role": {
+    "Software/Technical Architect": 34,
+    "Solution Architect": 60,
+    "AI Architect": 2,
+    "Enterprise Architect": 10
+  },
+  "topics": {
+    "system-design": {
+      "skills": [
+        "system-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 0,
+        "jobs_any": 18,
+        "pct_must": 0.17,
+        "pct_any": 0.17,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 10,
+          "unknown": 5
+        },
+        "by_role": {
+          "Software/Technical Architect": 10,
+          "Solution Architect": 7,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1903914,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "9cf6e298-345a-458c-bd63-9318181de2e6",
+          "title": "Principal Software Engineer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-29",
+          "quote": "Raising engineering quality through stronger system design, testing, security, observability and development practices."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế & Kiến trúc Tổng thể (System Architecture): Đóng vai trò quy hoạch và thiết kế kiến trúc hệ thống E-commerce đa kênh (Omnichannel) dựa trên Shopify Plus và các nền tảng liên quan."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Architecture design: Định nghĩa và thiết kế kiến trúc phần mềm có khả năng mở rộng, hiệu suất cao, đáp ứng yêu cầu kinh doanh, tập trung vào tính bảo trì, bảo mật và khả năng mở rộng."
+        },
+        {
+          "job_id": 1334606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "543",
+          "title": "AI Solution Expert",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/543",
+          "apply_url": "https://career.fpt-software.com/jobs/ai-solution-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Strong foundation in software engineering principles, design patterns, and system architecture. AI/ML Skills"
+        },
+        {
+          "job_id": 1022877,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143448280",
+          "title": "[EDA] Embedded Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143448280",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143448280",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Must work with multisite teams and represent organization for software architecture with interdisciplinary mindset"
+        },
+        {
+          "job_id": 1023751,
+          "company_slug": "playstudios",
+          "company_name": "PLAYSTUDIOS",
+          "external_id": "1593",
+          "title": "Enterprise Architect",
+          "url": "https://techjobs.vn/companies/playstudios/jobs/1593",
+          "apply_url": "https://jobs.dayforcehcm.com/en-US/playstudios/CANDIDATEPORTAL/jobs/1593",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Strong background in system architecture and end-to-end design"
+        }
+      ]
+    },
+    "design-patterns": {
+      "skills": [
+        "design-patterns"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.066,
+        "pct_any": 0.066,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Software/Technical Architect": 3,
+          "Solution Architect": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1334606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "543",
+          "title": "AI Solution Expert",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/543",
+          "apply_url": "https://career.fpt-software.com/jobs/ai-solution-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Strong foundation in software engineering principles, design patterns, and system architecture. AI/ML Skills"
+        },
+        {
+          "job_id": 1022877,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143448280",
+          "title": "[EDA] Embedded Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143448280",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143448280",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Good knowledge of software architecture standards, design patterns, architectural style, and technical infrastructure."
+        },
+        {
+          "job_id": 68063,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "56696144",
+          "title": "Chuyên viên chính Giải pháp kiến trúc (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/56696144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-Gi%E1%BA%A3i-ph%C3%A1p-ki%E1%BA%BFn-tr%C3%BAc/56696144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-01",
+          "quote": "Có kiến thức, hiểu biết về design patterns, lựa chọn phù hợp cho các trường hợp và vấn đề thường gặp khi thiêt kế phần mềm."
+        },
+        {
+          "job_id": 3750,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1175190201",
+          "title": "Solution Architect (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1175190201",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Solution-Architect-700000/1175190201/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Expertise in enterprise architecture, software design patterns, and API-driven architectures ."
+        },
+        {
+          "job_id": 1810,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "2001",
+          "title": "Technical Architect (NodeJS, ReactJS)",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/2001",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/2001/technical-architect-%28nodejs%2c-reactjs%29/job",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Deep understanding of design patterns, architecture principles, coding standards, and code quality."
+        },
+        {
+          "job_id": 1510742,
+          "company_slug": "vinova",
+          "company_name": "Vinova",
+          "external_id": "3142fbe3-a8b8-49e7-ae5f-eaa1aaee566f",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/vinova/jobs/3142fbe3-a8b8-49e7-ae5f-eaa1aaee566f",
+          "apply_url": "https://vinova.careers-page.com/jobs/3142fbe3-a8b8-49e7-ae5f-eaa1aaee566f",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-17",
+          "quote": "Strong knowledge of software architecture principles and design patterns."
+        }
+      ]
+    },
+    "clean-architecture": {
+      "skills": [
+        "clean-architecture",
+        "domain-driven-design"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 2,
+        "jobs_any": 8,
+        "pct_must": 0.057,
+        "pct_any": 0.075,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "by_role": {
+          "Software/Technical Architect": 4,
+          "Solution Architect": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Champion observability, low-latency execution, clean code, and Domain-Driven Design (DDD) methodologies."
+        },
+        {
+          "job_id": 1204878,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-0619",
+          "title": "[Da Nang] Technical Architect",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-0619",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-technical-architect-one-tech-stop-vietnam-company-ltd-0619",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Application Architecture : Expertise in designing, evaluating, and validating modern software architectures such as Microservices, Domain-Driven Design (DDD), Clean Architecture."
+        },
+        {
+          "job_id": 220385,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR115291",
+          "title": "Principal Engineer Integration Design and Governance",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR115291",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Principal-Engineer-Integration-Design-and-Governance_JR115291",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "Design and Implement Microservices Architecture : Leverage your deep understanding of domain-driven design principles to architect a scalable and maintainable microservices ecosystem."
+        },
+        {
+          "job_id": 834328,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "D87F7081BD",
+          "title": "Mobile Community and Design System Lead / Architect (Android & iOS)",
+          "url": "https://techjobs.vn/companies/tyme/jobs/D87F7081BD",
+          "apply_url": "https://apply.workable.com/j/D87F7081BD",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-11",
+          "quote": "Architectural Patterns: Deep understanding of mobile architectural patterns (e.g., MVVM, MVP, Clean Architecture) and their application."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": null
+        },
+        {
+          "job_id": 857141,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1059",
+          "title": "Solution Architect (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1059",
+          "apply_url": "https://careers.onemount.com/jobs/1059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Strong expertise in enterprise Java (Spring Boot, WebFlux), DDD, and reactive systems."
+        }
+      ]
+    },
+    "java": {
+      "skills": [
+        "java"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 4,
+        "jobs_any": 29,
+        "pct_must": 0.236,
+        "pct_any": 0.274,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 8,
+          "unknown": 17
+        },
+        "by_role": {
+          "Software/Technical Architect": 8,
+          "Solution Architect": 21
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Core Tech Stack: Deep expertise in Enterprise Java (Spring Boot / WebFlux) and designing low-latency, high-availability systems."
+        },
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience in working with Java, Kafka, PostgreSQL, Redis, NoSQL datastores (or similar), and cloud-native (k8s) is a bonus."
+        },
+        {
+          "job_id": 2598188,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148937636",
+          "title": "[EMC] Embedded SW Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148937636",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148937636",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Proficient in C/C++, Java, and Android build systems"
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Strong understanding of modern programming languages and development frameworks, such as: Java (e.g., Spring); Scala; Python; Node.js (e.g., NestJS, Express); Go (e.g., Gin, Fiber); Spark (Java, Scala, Python); Flink; Beam"
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Vững ít nhất 1 ngôn ngữ lập trình phổ biến: Java, C# .NET, v.v. (Ưu tiên Java)"
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kỹ năng kỹ thuật: Thành thạo ít nhất 1 ngôn ngữ lập trình như Mobile (iOS/Android/JS) và một ngôn ngữ phía backend như Java, Python, Node , và các công cụ kiến trúc phần mềm phổ biến."
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 4,
+        "jobs_any": 19,
+        "pct_must": 0.142,
+        "pct_any": 0.179,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 12
+        },
+        "by_role": {
+          "Software/Technical Architect": 2,
+          "Solution Architect": 16,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Strong understanding of modern programming languages and development frameworks, such as: Java (e.g., Spring); Scala; Python; Node.js (e.g., NestJS, Express); Go (e.g., Gin, Fiber); Spark (Java, Scala, Python); Flink; Beam"
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kỹ năng kỹ thuật: Thành thạo ít nhất 1 ngôn ngữ lập trình như Mobile (iOS/Android/JS) và một ngôn ngữ phía backend như Java, Python, Node , và các công cụ kiến trúc phần mềm phổ biến."
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Extensive experience with modern programming languages (e.g., Java, Python, .NET, Node.js) and frameworks."
+        },
+        {
+          "job_id": 681767,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10496639",
+          "title": "Associate Solutions Architect, PACE, APJ ECT SA",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10496639",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10496639/associate-solutions-architect-pace-apj-ect-sa",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with one of the following programming languages: Python, Ruby, Node.js, C#, or C++"
+        },
+        {
+          "job_id": 331428,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1095",
+          "title": "Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1095",
+          "apply_url": "https://careers.onemount.com/jobs/1095",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "AI & Modern Tech Stack: Hands-on familiarity with Python, model fine-tuning, Vector Search (Milvus/PGVector), orchestration frameworks (LangChain, LlamaIndex), and operationalizing AI/ML solutions in production."
+        },
+        {
+          "job_id": 289746,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "9798",
+          "title": "AI Solution Architecture",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/9798",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-architecture/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Proficiency in Python and familiarity with major AI/ML frameworks like TensorFlow or PyTorch."
+        }
+      ]
+    },
+    "nodejs": {
+      "skills": [
+        "node-js"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 4,
+        "jobs_any": 18,
+        "pct_must": 0.132,
+        "pct_any": 0.17,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 4,
+          "unknown": 10
+        },
+        "by_role": {
+          "Software/Technical Architect": 5,
+          "Solution Architect": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Strong understanding of modern programming languages and development frameworks, such as: Java (e.g., Spring); Scala; Python; Node.js (e.g., NestJS, Express); Go (e.g., Gin, Fiber); Spark (Java, Scala, Python); Flink; Beam"
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Công nghệ & Stack: Nắm vững hệ sinh thái Web hiện đại (.NET, Node.js/PHP, React/Vue, TypeScript) và kinh nghiệm làm việc với các dịch vụ Cloud (AWS, GCP, hoặc Azure)."
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Experience with Java (Spring boot, Spring Data, Java 8 &11,...), JavaScript/Typescript (NodeJS, ReactJS,...),"
+        },
+        {
+          "job_id": 1204878,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-0619",
+          "title": "[Da Nang] Technical Architect",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-0619",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-technical-architect-one-tech-stop-vietnam-company-ltd-0619",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Full-stack Development Expertise : Extensive experience in both backend (Node.js/NestJS) and frontend (React/Next.js) development."
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Extensive experience with modern programming languages (e.g., Java, Python, .NET, Node.js) and frameworks."
+        },
+        {
+          "job_id": 681767,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10496639",
+          "title": "Associate Solutions Architect, PACE, APJ ECT SA",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10496639",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10496639/associate-solutions-architect-pace-apj-ect-sa",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with one of the following programming languages: Python, Ruby, Node.js, C#, or C++"
+        }
+      ]
+    },
+    "microservices": {
+      "skills": [
+        "microservices"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 1,
+        "jobs_any": 38,
+        "pct_must": 0.349,
+        "pct_any": 0.358,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 8,
+          "unknown": 23
+        },
+        "by_role": {
+          "Software/Technical Architect": 8,
+          "Solution Architect": 26,
+          "Enterprise Architect": 3,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 18
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "System & Database Design: Hands-on experience with Microservices, Event-Driven Architecture, relational DB tuning (PostgreSQL/MySQL), and NoSQL."
+        },
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with event-based and microservice solutions developed in large cloud computing infrastructures such as Amazon Web Services, Azure Cloud, and/or Google Cloud."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Knowledge and hands-on experience with SOA, Microservices, System Integration, and DevSecOps."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Am hiểu Redis kafka, Elastic search, microservice, có kn xử lý hiệu năng"
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm với distributed system, microservices hoặc modular architecture."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Giải pháp Tích hợp Chuyên sâu (System Integration): Thiết kế kiến trúc tích hợp (API-first, Microservices, Middleware) giữa Shopify và các hệ thống Enterprise của khách hàng (ERP, CRM, PIM, WMS, Payment/Logistics Gateways)."
+        }
+      ]
+    },
+    "distributed-systems": {
+      "skills": [
+        "distributed-systems"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 29,
+        "jobs_nice": 0,
+        "jobs_any": 29,
+        "pct_must": 0.274,
+        "pct_any": 0.274,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 10,
+          "unknown": 11
+        },
+        "by_role": {
+          "Software/Technical Architect": 15,
+          "Solution Architect": 12,
+          "Enterprise Architect": 1,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2168994,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147407969",
+          "title": "ADAS Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147407969",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147407969",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "resource management and software performance optimization (multi-core and distributed systems)"
+        },
+        {
+          "job_id": 1903914,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "9cf6e298-345a-458c-bd63-9318181de2e6",
+          "title": "Principal Software Engineer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-29",
+          "quote": "Driving architecture decisions and trade-offs across speed, scalability, reliability, cost and maintainability."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế các thành phần phục vụ multi-tenancy, scalability, security, data isolation và reliability ."
+        },
+        {
+          "job_id": 1510719,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-99f5-8e6b-8046-08def8f6d709",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiến trúc Giải pháp - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-99f5-8e6b-8046-08def8f6d709",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/P6DWmq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "+ Có kinh nghiệm xây dựng kiến trúc Hybrid Cloud, Multi-DC, High Availability (HA), Disaster Recovery (DR) và Business Continuity."
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Ensure solutions align with enterprise architecture, security, scalability, reliability, and operational excellence requirements."
+        },
+        {
+          "job_id": 1333397,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1427809733",
+          "title": "Technical Lead (Java) (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1427809733",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Technical-Lead-%28Java%29-700000/1427809733/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Deep expertise in Java-based enterprise applications and distributed systems"
+        }
+      ]
+    },
+    "event-driven-architecture": {
+      "skills": [
+        "event-driven-architecture"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 1,
+        "jobs_any": 25,
+        "pct_must": 0.226,
+        "pct_any": 0.236,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 8,
+          "unknown": 12
+        },
+        "by_role": {
+          "Software/Technical Architect": 7,
+          "Solution Architect": 15,
+          "Enterprise Architect": 2,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "System & Database Design: Hands-on experience with Microservices, Event-Driven Architecture, relational DB tuning (PostgreSQL/MySQL), and NoSQL."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Có khả năng thiết kế API, database, caching và asynchronous/event-driven communication."
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Solid knowledge of Kubernetes, containers, API design, event-driven architecture, and modern DevOps practices."
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Solid experience in designing and developing RESTful APIs and microservices-based system, Event-Driven Architecture (Kafka)"
+        },
+        {
+          "job_id": 1333397,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1427809733",
+          "title": "Technical Lead (Java) (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1427809733",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Technical-Lead-%28Java%29-700000/1427809733/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Experience with messaging and event-driven architectures"
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Strong understanding of various architectural patterns (e.g., microservices, event-driven, SOA) and design principles."
+        }
+      ]
+    },
+    "enterprise-architecture": {
+      "skills": [
+        "enterprise-architecture"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 2,
+        "jobs_any": 19,
+        "pct_must": 0.16,
+        "pct_any": 0.179,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 14
+        },
+        "by_role": {
+          "Solution Architect": 11,
+          "Software/Technical Architect": 1,
+          "Enterprise Architect": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Deep knowledge of enterprise architecture understanding, including enterprise stack, JAVA spring boot, UI and front-end technologies, mobile applications (Android and iOS), middleware, databases, data warehouses, and core banking solutions."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Knowledge and hands-on experience with SOA, Microservices, System Integration, and DevSecOps."
+        },
+        {
+          "job_id": 1510719,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-99f5-8e6b-8046-08def8f6d709",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiến trúc Giải pháp - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-99f5-8e6b-8046-08def8f6d709",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/P6DWmq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "+ Am hiểu Enterprise Architecture, Infrastructure Architecture, Cloud Architecture và Architecture Governance."
+        },
+        {
+          "job_id": 1510822,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1359580466",
+          "title": "Business Architect (Enterprise) - TA171 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1359580466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Business-Architect-%28Enterprise%29-TA171/1359580466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Eight or more years of business experience in strategic and operations planning and/or business analysis or experience as an enterprise architecture consultant."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kiến thức về Hệ thống: Hiểu biết sâu rộng về thiết kế hệ thống (Clean Architect, MVVM, MVC..), kiến trúc dịch vụ (SOA), kiến trúc microservices, và các công nghệ đám mây."
+        },
+        {
+          "job_id": 1257818,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-4138",
+          "title": "Enterprise / Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-4138",
+          "apply_url": "https://itviec.com/viec-lam-it/enterprise-solution-architect-expert-hdbank-4138",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Enterprise Architecture: TOGAF 9/10 (Required or Highly Preferred), ArchiMate."
+        }
+      ]
+    },
+    "rest-api": {
+      "skills": [
+        "rest-api",
+        "api-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 1,
+        "jobs_any": 26,
+        "pct_must": 0.236,
+        "pct_any": 0.245,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 7,
+          "unknown": 16
+        },
+        "by_role": {
+          "Solution Architect": 15,
+          "Software/Technical Architect": 9,
+          "Enterprise Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with event-based and microservice solutions developed in large cloud computing infrastructures such as Amazon Web Services, Azure Cloud, and/or Google Cloud."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Understanding of protocols and architectural patterns, including RESTful APIs, JWT/OAuth2, messaging systems, batch and stream processing, multithreading, and singleton patterns."
+        },
+        {
+          "job_id": 1903914,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "9cf6e298-345a-458c-bd63-9318181de2e6",
+          "title": "Principal Software Engineer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-29",
+          "quote": "Deep expertise in backend, frontend, distributed systems, APIs, databases or cloud infrastructure."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế kiến trúc microservices, API cho Web/Mobile, đảm bảo bảo mật, hiệu năng và khả năng mở rộng."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Có khả năng thiết kế API, database, caching và asynchronous/event-driven communication."
+        },
+        {
+          "job_id": 1510822,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1359580466",
+          "title": "Business Architect (Enterprise) - TA171 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1359580466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Business-Architect-%28Enterprise%29-TA171/1359580466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Knowledge of business ecosystems, SaaS, infrastructure as a service (IaaS), platform as a service (PaaS), SOA, APIs, open data, microservices, event-driven IT and predictive analytics."
+        }
+      ]
+    },
+    "api-gateway": {
+      "skills": [
+        "api-gateway"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 1,
+        "jobs_any": 8,
+        "pct_must": 0.066,
+        "pct_any": 0.075,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Solution Architect": 6,
+          "AI Architect": 1,
+          "Software/Technical Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1327808,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-4944",
+          "title": "API - Tích hợp & Kết nối - Core Banking",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-4944",
+          "apply_url": "https://itviec.com/viec-lam-it/api-tich-hop-ket-noi-core-banking-hdbank-4944",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Xây dựng chuẩn API Gateway, quản lý phiên bản, bảo mật & hiệu năng tích hợp dùng chung toàn Tập đoàn."
+        },
+        {
+          "job_id": 281098,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-ai-system-architect-000487",
+          "title": "Senior AI System Architect",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-ai-system-architect-000487",
+          "apply_url": "https://vindynamics.net/career/senior-ai-system-architect-000487.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "System Design: Proficient in distributed systems design — microservices, event-driven architectures, API gateway patterns, message queues (Kafka, MQTT, or equivalent)."
+        },
+        {
+          "job_id": 11498,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "bltvs50ujt3wz38hx3e",
+          "title": "Solutions Architect (AI Native SDLC)",
+          "url": "https://techjobs.vn/companies/epam/jobs/bltvs50ujt3wz38hx3e",
+          "apply_url": "https://careers.epam.com/en/vacancy/solutions-architect-ai-native-sdlc-bltvs50ujt3wz38hx3e_en",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Comprehensive development skills in serverless and cloud-native services including Lambda functions, SNS, SQS, DynamoDB, API Gateway, Step Functions, S3, IAM, CloudWatch, CloudTrail and KMS"
+        },
+        {
+          "job_id": 2073,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120141",
+          "title": "Solution Design, Senior Consultant - Merchant Services",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120141",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Solution-Design--Senior-Consultant---Merchant-Services_JR120141",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-21",
+          "quote": "Experience on applying MS Architecture Patterns (e.g. BFF, API Gateway, Circuit breaker, Saga,...)"
+        },
+        {
+          "job_id": 331428,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1095",
+          "title": "Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1095",
+          "apply_url": "https://careers.onemount.com/jobs/1095",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": null
+        },
+        {
+          "job_id": 834328,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "D87F7081BD",
+          "title": "Mobile Community and Design System Lead / Architect (Android & iOS)",
+          "url": "https://techjobs.vn/companies/tyme/jobs/D87F7081BD",
+          "apply_url": "https://apply.workable.com/j/D87F7081BD",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-11",
+          "quote": null
+        }
+      ]
+    },
+    "kafka": {
+      "skills": [
+        "kafka"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 2,
+        "jobs_any": 15,
+        "pct_must": 0.123,
+        "pct_any": 0.142,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "by_role": {
+          "Solution Architect": 12,
+          "Software/Technical Architect": 2,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2589047,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1116",
+          "title": "Java Technical Lead",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1116",
+          "apply_url": "https://careers.onemount.com/jobs/1116",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Solid experience with Message Queue / Streaming systems such as Apache Kafka."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience in database architecture, data modeling, and performance tuning across databases, caching, and messaging platforms, including Redis, Kafka, PostgreSQL, MongoDB, and NoSQL databases."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Am hiểu Redis kafka, Elastic search, microservice, có kn xử lý hiệu năng"
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Solid experience in designing and developing RESTful APIs and microservices-based system, Event-Driven Architecture (Kafka)"
+        },
+        {
+          "job_id": 1260351,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1427309233",
+          "title": "Engineering Manager (Hanoi, VN, 10000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1427309233",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Hanoi-Engineering-Manager-10000/1427309233/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Experience with event-driven architecture (Kafka)."
+        },
+        {
+          "job_id": 281098,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-ai-system-architect-000487",
+          "title": "Senior AI System Architect",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-ai-system-architect-000487",
+          "apply_url": "https://vindynamics.net/career/senior-ai-system-architect-000487.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "System Design: Proficient in distributed systems design — microservices, event-driven architectures, API gateway patterns, message queues (Kafka, MQTT, or equivalent)."
+        }
+      ]
+    },
+    "postgresql": {
+      "skills": [
+        "postgresql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 1,
+        "jobs_any": 11,
+        "pct_must": 0.094,
+        "pct_any": 0.104,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Solution Architect": 9,
+          "Software/Technical Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "System & Database Design: Hands-on experience with Microservices, Event-Driven Architecture, relational DB tuning (PostgreSQL/MySQL), and NoSQL."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience in database architecture, data modeling, and performance tuning across databases, caching, and messaging platforms, including Redis, Kafka, PostgreSQL, MongoDB, and NoSQL databases."
+        },
+        {
+          "job_id": 1204878,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-0619",
+          "title": "[Da Nang] Technical Architect",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-0619",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-technical-architect-one-tech-stop-vietnam-company-ltd-0619",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Data Architecture : Expertise in designing and managing data models, with a strong focus on PostgreSQL, as well as other SQL/NoSQL databases, ensuring optimal performance and scalability."
+        },
+        {
+          "job_id": 11465,
+          "company_slug": "microsoft",
+          "company_name": "Microsoft",
+          "external_id": "1970393556921508",
+          "title": "Partner Solution Architect: Data & AI",
+          "url": "https://techjobs.vn/companies/microsoft/jobs/1970393556921508",
+          "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393556921508",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-10",
+          "quote": "Accelerate adoption of Microsoft Data & AI platforms including Fabric, Azure SQL, Cosmos DB, PostgreSQL, Azure AI Foundry, Copilot and Copilot Studio through technical strategy, architecture and readiness."
+        },
+        {
+          "job_id": 24617,
+          "company_slug": "inspectorio",
+          "company_name": "Inspectorio",
+          "external_id": "dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/inspectorio/jobs/dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "apply_url": "https://ats.rippling.com/inspectoriocareers/jobs/dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-03",
+          "quote": "Familiarity with technologies relevant to our products, including Python, Angular, React, Node.js, PostgreSQL, and Google Cloud."
+        },
+        {
+          "job_id": 920203,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "5915936",
+          "title": "Cloud Solutions Architect - Alliances",
+          "url": "https://techjobs.vn/companies/canonical/jobs/5915936",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/5915936",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2024-04-18",
+          "quote": "Architect and integrate popular open source software such as PostgreSQL, MongoDB, Kafka, Cassandra and NGINX"
+        }
+      ]
+    },
+    "mysql": {
+      "skills": [
+        "mysql"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.066,
+        "pct_any": 0.066,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Solution Architect": 6,
+          "Software/Technical Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "japan",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "System & Database Design: Hands-on experience with Microservices, Event-Driven Architecture, relational DB tuning (PostgreSQL/MySQL), and NoSQL."
+        },
+        {
+          "job_id": 175360,
+          "company_slug": "ominext",
+          "company_name": "Ominext",
+          "external_id": "digital-health-specialist",
+          "title": "デジタルヘルススペシャリスト (Digital Health Specialist)",
+          "url": "https://techjobs.vn/companies/ominext/jobs/digital-health-specialist",
+          "apply_url": "https://tuyendung.omigroup.vn/r/digital-health-specialist.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "データベース（MySQL、SQL Server、その他のDB管理システム）の使用経験"
+        },
+        {
+          "job_id": 68063,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "56696144",
+          "title": "Chuyên viên chính Giải pháp kiến trúc (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/56696144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-Gi%E1%BA%A3i-ph%C3%A1p-ki%E1%BA%BFn-tr%C3%BAc/56696144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-01",
+          "quote": "Database Design: Thiết kế chi tiết CSDL (Oracle/MySQL), bao gồm mô hình dữ liệu (ERD), chiến lược đánh Index, Partitioning cho các bảng dữ liệu lớn."
+        },
+        {
+          "job_id": 331005,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "24928",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/24928",
+          "apply_url": "https://careers.smartosc.com/job/solution-architect/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2023-05-08",
+          "quote": "Experienced working with SQL, NoSQL Databases such as MySQL, SQL Server, Oracle DB, MongoDB"
+        },
+        {
+          "job_id": 2589047,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1116",
+          "title": "Java Technical Lead",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1116",
+          "apply_url": "https://careers.onemount.com/jobs/1116",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Strong working knowledge of both Relational Databases (PostgreSQL, MySQL, Oracle) and NoSQL Databases (Elasticsearch, Redis)."
+        },
+        {
+          "job_id": 857141,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1059",
+          "title": "Solution Architect (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1059",
+          "apply_url": "https://careers.onemount.com/jobs/1059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Experience with relational (Oracle, PostgreSQL, MySQL) and NoSQL (MongoDB, ClickHouse, Hazelcast) databases."
+        }
+      ]
+    },
+    "mongodb": {
+      "skills": [
+        "mongodb",
+        "nosql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 2,
+        "jobs_any": 17,
+        "pct_must": 0.142,
+        "pct_any": 0.16,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 13
+        },
+        "by_role": {
+          "Solution Architect": 16,
+          "Software/Technical Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "System & Database Design: Hands-on experience with Microservices, Event-Driven Architecture, relational DB tuning (PostgreSQL/MySQL), and NoSQL."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience in database architecture, data modeling, and performance tuning across databases, caching, and messaging platforms, including Redis, Kafka, PostgreSQL, MongoDB, and NoSQL databases."
+        },
+        {
+          "job_id": 1204878,
+          "company_slug": "one-tech-stop-vietnam-company-ltd",
+          "company_name": "One Tech Stop Vietnam Company Ltd",
+          "external_id": "itviec-0619",
+          "title": "[Da Nang] Technical Architect",
+          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/itviec-0619",
+          "apply_url": "https://itviec.com/viec-lam-it/da-nang-technical-architect-one-tech-stop-vietnam-company-ltd-0619",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Data Architecture : Expertise in designing and managing data models, with a strong focus on PostgreSQL, as well as other SQL/NoSQL databases, ensuring optimal performance and scalability."
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Solid understanding of database technologies (relational and NoSQL) and data modeling."
+        },
+        {
+          "job_id": 681767,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10496639",
+          "title": "Associate Solutions Architect, PACE, APJ ECT SA",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10496639",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10496639/associate-solutions-architect-pace-apj-ect-sa",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with two or more of the following: networking fundamentals, security, storage or databases (relational or NoSQL), operating systems (Unix, Linux, or Windows)"
+        },
+        {
+          "job_id": 68063,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "56696144",
+          "title": "Chuyên viên chính Giải pháp kiến trúc (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/56696144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-Gi%E1%BA%A3i-ph%C3%A1p-ki%E1%BA%BFn-tr%C3%BAc/56696144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-01",
+          "quote": "Technology Selection: Đánh giá và quyết định công nghệ áp dụng cho từng module cụ thể, phương pháp lưu trữ dữ liệu (SQL vs NoSQL) phù hợp với đặc thù sản phẩm."
+        }
+      ]
+    },
+    "redis": {
+      "skills": [
+        "redis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 1,
+        "jobs_any": 5,
+        "pct_must": 0.038,
+        "pct_any": 0.047,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Solution Architect": 4,
+          "Software/Technical Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2589047,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1116",
+          "title": "Java Technical Lead",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1116",
+          "apply_url": "https://careers.onemount.com/jobs/1116",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Strong working knowledge of both Relational Databases (PostgreSQL, MySQL, Oracle) and NoSQL Databases (Elasticsearch, Redis)."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience in database architecture, data modeling, and performance tuning across databases, caching, and messaging platforms, including Redis, Kafka, PostgreSQL, MongoDB, and NoSQL databases."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Am hiểu Redis kafka, Elastic search, microservice, có kn xử lý hiệu năng"
+        },
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience in working with Java, Kafka, PostgreSQL, Redis, NoSQL datastores (or similar), and cloud-native (k8s) is a bonus."
+        },
+        {
+          "job_id": 2190748,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461152381",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461152381",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461152381",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Experience designing data models and optimizing databases, caching, and messaging systems such as PostgreSQL, MongoDB, NoSQL, Redis, and Kafka."
+        }
+      ]
+    },
+    "aws": {
+      "skills": [
+        "aws"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 31,
+        "jobs_nice": 11,
+        "jobs_any": 42,
+        "pct_must": 0.292,
+        "pct_any": 0.396,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 10,
+          "unknown": 22
+        },
+        "by_role": {
+          "Software/Technical Architect": 8,
+          "Solution Architect": 31,
+          "AI Architect": 1,
+          "Enterprise Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 17
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Cloud & DevOps: Strong knowledge of GCP/AWS, Containerization (Docker, Kubernetes/GKE), and modern CI/CD pipelines."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience with Kubernetes, Docker, AWS/GCP (EKS/GKE, ECS, Cloud Run, etc.), and Infrastructure as Code (IaC)."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Tư vấn, thiết kế và triển khai giải pháp trên Public Cloud (AWS, GCP, Azure); đánh giá và thực hiện chuyển đổi hệ thống database & application từ On-Premises lên Cloud."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Công nghệ & Stack: Nắm vững hệ sinh thái Web hiện đại (.NET, Node.js/PHP, React/Vue, TypeScript) và kinh nghiệm làm việc với các dịch vụ Cloud (AWS, GCP, hoặc Azure)."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kiến thức về cloud computing: Có khả năng xây dựng và triển khai các ứng dụng trên các nền tảng ảo hoá như Docker, K8s, sử dụng được các nền tảng đám mây như GCP, AWS, Azure"
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Understanding of DevOps including the knowledge of testing automation, AWS/Azure cloud, APIs and microservices, app hosting concepts"
+        }
+      ]
+    },
+    "azure": {
+      "skills": [
+        "azure"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 8,
+        "jobs_any": 29,
+        "pct_must": 0.198,
+        "pct_any": 0.274,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 8,
+          "unknown": 16
+        },
+        "by_role": {
+          "Software/Technical Architect": 6,
+          "Solution Architect": 20,
+          "AI Architect": 1,
+          "Enterprise Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Tư vấn, thiết kế và triển khai giải pháp trên Public Cloud (AWS, GCP, Azure); đánh giá và thực hiện chuyển đổi hệ thống database & application từ On-Premises lên Cloud."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Công nghệ & Stack: Nắm vững hệ sinh thái Web hiện đại (.NET, Node.js/PHP, React/Vue, TypeScript) và kinh nghiệm làm việc với các dịch vụ Cloud (AWS, GCP, hoặc Azure)."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kiến thức về cloud computing: Có khả năng xây dựng và triển khai các ứng dụng trên các nền tảng ảo hoá như Docker, K8s, sử dụng được các nền tảng đám mây như GCP, AWS, Azure"
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Lead initiatives involving Microsoft Azure, Terraform, Kubernetes, microservices, distributed systems, and developer experience."
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Understanding of DevOps including the knowledge of testing automation, AWS/Azure cloud, APIs and microservices, app hosting concepts"
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Proficiency in at least one major cloud platform (AWS, Azure, or GCP) with relevant certifications highly desirable."
+        }
+      ]
+    },
+    "gcp": {
+      "skills": [
+        "gcp"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 7,
+        "jobs_any": 28,
+        "pct_must": 0.198,
+        "pct_any": 0.264,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 7,
+          "unknown": 17
+        },
+        "by_role": {
+          "Solution Architect": 22,
+          "Software/Technical Architect": 4,
+          "AI Architect": 1,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Cloud & DevOps: Strong knowledge of GCP/AWS, Containerization (Docker, Kubernetes/GKE), and modern CI/CD pipelines."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience with Kubernetes, Docker, AWS/GCP (EKS/GKE, ECS, Cloud Run, etc.), and Infrastructure as Code (IaC)."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Tư vấn, thiết kế và triển khai giải pháp trên Public Cloud (AWS, GCP, Azure); đánh giá và thực hiện chuyển đổi hệ thống database & application từ On-Premises lên Cloud."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Công nghệ & Stack: Nắm vững hệ sinh thái Web hiện đại (.NET, Node.js/PHP, React/Vue, TypeScript) và kinh nghiệm làm việc với các dịch vụ Cloud (AWS, GCP, hoặc Azure)."
+        },
+        {
+          "job_id": 1512851,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "google-cloud-infrastructure-lead-principal-se",
+          "title": "Google Cloud Infrastructure Lead/Principal SE",
+          "url": "https://techjobs.vn/companies/hblab/jobs/google-cloud-infrastructure-lead-principal-se",
+          "apply_url": "https://hblab.vn/job/google-cloud-infrastructure-lead-principal-se",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-23",
+          "quote": "…Nhật Bản, nơi bạn sẽ cùng đội ngũ kỹ sư thiết kế và triển khai quá trình Cloud Migration từ On-premise lên Google Cloud Platform (GCP), ứng dụng Terraform và Infrastructure as Code để xây dựng hạ tầng hiện đại, bảo mật và có khả năng mở…"
+        },
+        {
+          "job_id": 2471148,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140273",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140273",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Solution-Architect_R0140273",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Proficiency in at least one major cloud platform (AWS, Azure, or GCP) with relevant certifications highly desirable."
+        }
+      ]
+    },
+    "docker": {
+      "skills": [
+        "docker"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 20,
+        "jobs_nice": 4,
+        "jobs_any": 24,
+        "pct_must": 0.189,
+        "pct_any": 0.226,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 6,
+          "unknown": 14
+        },
+        "by_role": {
+          "Software/Technical Architect": 7,
+          "Solution Architect": 16,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Cloud & DevOps: Strong knowledge of GCP/AWS, Containerization (Docker, Kubernetes/GKE), and modern CI/CD pipelines."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience with Kubernetes, Docker, AWS/GCP (EKS/GKE, ECS, Cloud Run, etc.), and Infrastructure as Code (IaC)."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế và triển khai CI/CD Pipeline (Jenkins, GitLab CI/CD); làm việc với Containerization (Docker, VMWare) và Orchestrator (Kubernetes Engine, Docker Swarm)."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm với container, Kubernetes và các thành phần hạ tầng như database, cache, message queue hoặc search engine."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kiến thức về cloud computing: Có khả năng xây dựng và triển khai các ứng dụng trên các nền tảng ảo hoá như Docker, K8s, sử dụng được các nền tảng đám mây như GCP, AWS, Azure"
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Solid knowledge of Kubernetes, containers, API design, event-driven architecture, and modern DevOps practices."
+        }
+      ]
+    },
+    "kubernetes": {
+      "skills": [
+        "kubernetes"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 4,
+        "jobs_any": 31,
+        "pct_must": 0.255,
+        "pct_any": 0.292,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 6,
+          "unknown": 19
+        },
+        "by_role": {
+          "Software/Technical Architect": 8,
+          "Solution Architect": 22,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Cloud & DevOps: Strong knowledge of GCP/AWS, Containerization (Docker, Kubernetes/GKE), and modern CI/CD pipelines."
+        },
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience in working with Java, Kafka, PostgreSQL, Redis, NoSQL datastores (or similar), and cloud-native (k8s) is a bonus."
+        },
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience with Kubernetes, Docker, AWS/GCP (EKS/GKE, ECS, Cloud Run, etc.), and Infrastructure as Code (IaC)."
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế và triển khai CI/CD Pipeline (Jenkins, GitLab CI/CD); làm việc với Containerization (Docker, VMWare) và Orchestrator (Kubernetes Engine, Docker Swarm)."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm với container, Kubernetes và các thành phần hạ tầng như database, cache, message queue hoặc search engine."
+        },
+        {
+          "job_id": 1512867,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "title": "Kiến trúc sư Phần mềm (Software Architect/Solution Architect)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "apply_url": "https://hblab.vn/job/kien-truc-su-phan-mem-software-architect-solution-architect-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kiến thức về cloud computing: Có khả năng xây dựng và triển khai các ứng dụng trên các nền tảng ảo hoá như Docker, K8s, sử dụng được các nền tảng đám mây như GCP, AWS, Azure"
+        }
+      ]
+    },
+    "terraform": {
+      "skills": [
+        "terraform"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 3,
+        "jobs_any": 15,
+        "pct_must": 0.113,
+        "pct_any": 0.142,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Solution Architect": 12,
+          "Software/Technical Architect": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Experience with Kubernetes, Docker, AWS/GCP (EKS/GKE, ECS, Cloud Run, etc.), and Infrastructure as Code (IaC)."
+        },
+        {
+          "job_id": 1758362,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10515928",
+          "title": "Software Development Engineer, Amazon Vietnam Design Center",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10515928",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10515928/software-development-engineer-amazon-vietnam-design-center",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Experience with Infrastructure as Code or CI/CD pipeline development"
+        },
+        {
+          "job_id": 1512851,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "google-cloud-infrastructure-lead-principal-se",
+          "title": "Google Cloud Infrastructure Lead/Principal SE",
+          "url": "https://techjobs.vn/companies/hblab/jobs/google-cloud-infrastructure-lead-principal-se",
+          "apply_url": "https://hblab.vn/job/google-cloud-infrastructure-lead-principal-se",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-23",
+          "quote": "…Bản, nơi bạn sẽ cùng đội ngũ kỹ sư thiết kế và triển khai quá trình Cloud Migration từ On-premise lên Google Cloud Platform (GCP), ứng dụng Terraform và Infrastructure as Code để xây dựng hạ tầng hiện đại, bảo mật và có khả năng mở rộng."
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Lead initiatives involving Microsoft Azure, Terraform, Kubernetes, microservices, distributed systems, and developer experience."
+        },
+        {
+          "job_id": 943215,
+          "company_slug": "softwareone",
+          "company_name": "SoftwareOne",
+          "external_id": "29626",
+          "title": "AWS Cloud Architect",
+          "url": "https://techjobs.vn/companies/softwareone/jobs/29626",
+          "apply_url": "https://careers-softwareone.icims.com/jobs/29626/job",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Experience using Infrastructure as Code tools such as Terraform or CloudFormation"
+        },
+        {
+          "job_id": 857141,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1059",
+          "title": "Solution Architect (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1059",
+          "apply_url": "https://careers.onemount.com/jobs/1059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Hands-on knowledge of CI/CD, container orchestration, infrastructure-as-code (Terraform, Helm), and observability tools."
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 4,
+        "jobs_any": 26,
+        "pct_must": 0.208,
+        "pct_any": 0.245,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 8,
+          "unknown": 14
+        },
+        "by_role": {
+          "Software/Technical Architect": 8,
+          "Solution Architect": 17,
+          "AI Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753486,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1118",
+          "title": "Solution Architect / Technical Principal",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1118",
+          "apply_url": "https://careers.onemount.com/jobs/1118",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Cloud & DevOps: Strong knowledge of GCP/AWS, Containerization (Docker, Kubernetes/GKE), and modern CI/CD pipelines."
+        },
+        {
+          "job_id": 1758362,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10515928",
+          "title": "Software Development Engineer, Amazon Vietnam Design Center",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10515928",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10515928/software-development-engineer-amazon-vietnam-design-center",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Experience with Infrastructure as Code or CI/CD pipeline development"
+        },
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết kế và triển khai CI/CD Pipeline (Jenkins, GitLab CI/CD); làm việc với Containerization (Docker, VMWare) và Orchestrator (Kubernetes Engine, Docker Swarm)."
+        },
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Thiết lập Tiêu chuẩn & Quy trình: Xây dựng Engineering Culture, Định chuẩn kiến trúc, Coding Standards, quy trình DevSecOps, CI/CD pipeline và QA/Automation Testing để đảm bảo chất lượng source code ở mức Enterprise."
+        },
+        {
+          "job_id": 1412195,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-5211",
+          "title": "Technical Lead (C#, .NET, Azure)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-5211",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-lead-c-net-azure-mitek-vietnam-5211",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Hands-on experience with Microsoft Azure, Terraform, Infrastructure as Code, and CI/CD pipelines, Cloud Native Security"
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Understanding CI/CD and its related tools (e.g. Harness, Jenkins...)"
+        }
+      ]
+    },
+    "security-architecture": {
+      "skills": [
+        "security-architecture"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 1,
+        "jobs_any": 10,
+        "pct_must": 0.085,
+        "pct_any": 0.094,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "by_role": {
+          "Solution Architect": 6,
+          "Software/Technical Architect": 2,
+          "Enterprise Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1849702,
+          "company_slug": "de-heus-asia",
+          "company_name": "De Heus Asia",
+          "external_id": "itviec-3455",
+          "title": "Medior Enterprise Security Architect",
+          "url": "https://techjobs.vn/companies/de-heus-asia/jobs/itviec-3455",
+          "apply_url": "https://itviec.com/viec-lam-it/medior-enterprise-security-architect-de-heus-asia-3455",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-28",
+          "quote": "Continuously strengthen knowledge in security architecture, secure design principles and stakeholder management."
+        },
+        {
+          "job_id": 752021,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR103540",
+          "title": "Security Architect - Group Security",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR103540",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Security-Architect---Security-Consultancy--Cyber-Defence-IAM-_JR103540",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "10+ years experience in the Technology industry AND 2+ years Security Architecture Experience / OR 5+ years Solution Architecture Experience with significant security exposure"
+        },
+        {
+          "job_id": 2471142,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0135165",
+          "title": "Senior Platform Engineering Lead",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0135165",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Platform-Engineering-Lead_R0135165",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-10",
+          "quote": "Define security architecture :"
+        },
+        {
+          "job_id": 102979,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "12",
+          "title": "(Senior) Principal Software Architect",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/12",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-principal-software-architect-en-12",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-02",
+          "quote": "Experience with security architecture and secure development practices."
+        },
+        {
+          "job_id": 103000,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1083",
+          "title": "IT Infrastructure Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1083",
+          "apply_url": "https://careers.onemount.com/jobs/1083",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Network & Security: Nắm vững cấu trúc mạng Datacenter (TCP/IP, VLAN, OSPF, BGP, VXLAN EVPN, Cisco Nexus/Catalyst) và bảo mật (Firewall, IPS/IDS, VPN, Zero Trust, Segmentation)."
+        },
+        {
+          "job_id": 1023751,
+          "company_slug": "playstudios",
+          "company_name": "PLAYSTUDIOS",
+          "external_id": "1593",
+          "title": "Enterprise Architect",
+          "url": "https://techjobs.vn/companies/playstudios/jobs/1593",
+          "apply_url": "https://jobs.dayforcehcm.com/en-US/playstudios/CANDIDATEPORTAL/jobs/1593",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Well-versed in Security Architecture"
+        }
+      ]
+    },
+    "iam": {
+      "skills": [
+        "iam"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 2,
+        "jobs_any": 13,
+        "pct_must": 0.104,
+        "pct_any": 0.123,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 9
+        },
+        "by_role": {
+          "Solution Architect": 10,
+          "Software/Technical Architect": 2,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1849702,
+          "company_slug": "de-heus-asia",
+          "company_name": "De Heus Asia",
+          "external_id": "itviec-3455",
+          "title": "Medior Enterprise Security Architect",
+          "url": "https://techjobs.vn/companies/de-heus-asia/jobs/itviec-3455",
+          "apply_url": "https://itviec.com/viec-lam-it/medior-enterprise-security-architect-de-heus-asia-3455",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-28",
+          "quote": "Working knowledge of identity and access management, segmentation, secure remote access and privileged access concepts."
+        },
+        {
+          "job_id": 752021,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR103540",
+          "title": "Security Architect - Group Security",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR103540",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Security-Architect---Security-Consultancy--Cyber-Defence-IAM-_JR103540",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "Considering the business drivers for security and outline controls related to domains such as Identity and Access, Data and Media Protection, Security Information and Event Management, Communications, Configurations, and Vulnerability…"
+        },
+        {
+          "job_id": 2471142,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0135165",
+          "title": "Senior Platform Engineering Lead",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0135165",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Platform-Engineering-Lead_R0135165",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-10",
+          "quote": "IAM, encryption, secrets management"
+        },
+        {
+          "job_id": 103000,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1083",
+          "title": "IT Infrastructure Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1083",
+          "apply_url": "https://careers.onemount.com/jobs/1083",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Tích hợp các giải pháp Backup, Monitoring, Logging, IAM và Automation."
+        },
+        {
+          "job_id": 11498,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "bltvs50ujt3wz38hx3e",
+          "title": "Solutions Architect (AI Native SDLC)",
+          "url": "https://techjobs.vn/companies/epam/jobs/bltvs50ujt3wz38hx3e",
+          "apply_url": "https://careers.epam.com/en/vacancy/solutions-architect-ai-native-sdlc-bltvs50ujt3wz38hx3e_en",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Comprehensive development skills in serverless and cloud-native services including Lambda functions, SNS, SQS, DynamoDB, API Gateway, Step Functions, S3, IAM, CloudWatch, CloudTrail and KMS"
+        },
+        {
+          "job_id": 943215,
+          "company_slug": "softwareone",
+          "company_name": "SoftwareOne",
+          "external_id": "29626",
+          "title": "AWS Cloud Architect",
+          "url": "https://techjobs.vn/companies/softwareone/jobs/29626",
+          "apply_url": "https://careers-softwareone.icims.com/jobs/29626/job",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": null
+        }
+      ]
+    },
+    "observability": {
+      "skills": [
+        "observability"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 2,
+        "jobs_any": 12,
+        "pct_must": 0.094,
+        "pct_any": 0.113,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 5,
+          "unknown": 6
+        },
+        "by_role": {
+          "Solution Architect": 6,
+          "Software/Technical Architect": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2251567,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4461456717",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4461456717",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461456717",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Ensure observability, tracing, and performance tuning."
+        },
+        {
+          "job_id": 1903914,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "9cf6e298-345a-458c-bd63-9318181de2e6",
+          "title": "Principal Software Engineer",
+          "url": "https://techjobs.vn/companies/bjak/jobs/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/9cf6e298-345a-458c-bd63-9318181de2e6",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-29",
+          "quote": "Raising engineering quality through stronger system design, testing, security, observability and development practices."
+        },
+        {
+          "job_id": 1611242,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5488",
+          "title": "[HN] Software Architect – AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5488",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-software-architect-ai-product-center-5488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Hiểu rõ scalability, concurrency, security, reliability, performance và observability."
+        },
+        {
+          "job_id": 857141,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1059",
+          "title": "Solution Architect (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1059",
+          "apply_url": "https://careers.onemount.com/jobs/1059",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Hands-on knowledge of CI/CD, container orchestration, infrastructure-as-code (Terraform, Helm), and observability tools."
+        },
+        {
+          "job_id": 2471142,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0135165",
+          "title": "Senior Platform Engineering Lead",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0135165",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Platform-Engineering-Lead_R0135165",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-10",
+          "quote": "Define observability architecture (monitoring, logging, tracing)"
+        },
+        {
+          "job_id": 834328,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "D87F7081BD",
+          "title": "Mobile Community and Design System Lead / Architect (Android & iOS)",
+          "url": "https://techjobs.vn/companies/tyme/jobs/D87F7081BD",
+          "apply_url": "https://apply.workable.com/j/D87F7081BD",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-11",
+          "quote": "Performance Optimization: Expertise in identifying and resolving performance bottlenecks in mobile applications. Exposure to APM and monitoring technologies such as Datadog, Cloudwatch, Firebase etc"
+        }
+      ]
+    },
+    "llm": {
+      "skills": [
+        "llm"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 5,
+        "jobs_any": 17,
+        "pct_must": 0.113,
+        "pct_any": 0.16,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 7
+        },
+        "by_role": {
+          "Solution Architect": 11,
+          "AI Architect": 2,
+          "Enterprise Architect": 1,
+          "Software/Technical Architect": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1334606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "543",
+          "title": "AI Solution Expert",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/543",
+          "apply_url": "https://career.fpt-software.com/jobs/ai-solution-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Hands-on experience with AI/LLM tools (e.g., GitHub Copilot, Azure OpenAI, HuggingFace, AWS Bedrock, LangChain)."
+        },
+        {
+          "job_id": 331428,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1095",
+          "title": "Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1095",
+          "apply_url": "https://careers.onemount.com/jobs/1095",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "…& AI Integration: Design solution patterns incorporating microservices, event-driven architecture, and cutting-edge AI stack (LLMs, Vector Search, RAG, LangChain/LlamaIndex, AWS Bedrock/Vertex AI) to power intelligent business features."
+        },
+        {
+          "job_id": 281098,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-ai-system-architect-000487",
+          "title": "Senior AI System Architect",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-ai-system-architect-000487",
+          "apply_url": "https://vindynamics.net/career/senior-ai-system-architect-000487.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "LLM / GenAI: Deep understanding of large language model architectures, prompt engineering, RAG (Retrieval-Augmented Generation), function calling, multi-modal models, and agentic AI patterns."
+        },
+        {
+          "job_id": 289746,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "9798",
+          "title": "AI Solution Architecture",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/9798",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-architecture/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Proven experience in designing and delivering AI/genAI/ML/AI Agent solutions."
+        },
+        {
+          "job_id": 68097,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "55438544",
+          "title": "Trí tuệ Nhân tạo - Chuyên viên chính Trí tuệ Nhân tạo (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/55438544",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Tr%C3%AD-tu%E1%BB%87-Nh%C3%A2n-t%E1%BA%A1o-Chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-Tr%C3%AD-tu%E1%BB%87-Nh%C3%A2n-t%E1%BA%A1o/55438544/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-01",
+          "quote": "Chủ trì thiết kế kiến trúc, phát triển và triển khai các hệ thống AI/ML quy mô lớn, tập trung vào LLM, Foundation Models, NLP, Computer Vision và Generative AI."
+        },
+        {
+          "job_id": 11498,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "bltvs50ujt3wz38hx3e",
+          "title": "Solutions Architect (AI Native SDLC)",
+          "url": "https://techjobs.vn/companies/epam/jobs/bltvs50ujt3wz38hx3e",
+          "apply_url": "https://careers.epam.com/en/vacancy/solutions-architect-ai-native-sdlc-bltvs50ujt3wz38hx3e_en",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Combine your architectural expertise with hands-on application to build AI-augmented software development lifecycle (SDLC) workflows, agentic systems and LLM-powered delivery tooling."
+        }
+      ]
+    },
+    "rag": {
+      "skills": [
+        "rag"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 2,
+        "jobs_any": 10,
+        "pct_must": 0.075,
+        "pct_any": 0.094,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Solution Architect": 7,
+          "AI Architect": 1,
+          "Software/Technical Architect": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1334606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "543",
+          "title": "AI Solution Expert",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/543",
+          "apply_url": "https://career.fpt-software.com/jobs/ai-solution-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Understanding of context engineering, RAG, model evaluation, and AI safety basics."
+        },
+        {
+          "job_id": 331428,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1095",
+          "title": "Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1095",
+          "apply_url": "https://careers.onemount.com/jobs/1095",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "AI & Modern Tech Stack: Hands-on familiarity with Python, model fine-tuning, Vector Search (Milvus/PGVector), orchestration frameworks (LangChain, LlamaIndex), and operationalizing AI/ML solutions in production."
+        },
+        {
+          "job_id": 281098,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-ai-system-architect-000487",
+          "title": "Senior AI System Architect",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-ai-system-architect-000487",
+          "apply_url": "https://vindynamics.net/career/senior-ai-system-architect-000487.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "LLM / GenAI: Deep understanding of large language model architectures, prompt engineering, RAG (Retrieval-Augmented Generation), function calling, multi-modal models, and agentic AI patterns."
+        },
+        {
+          "job_id": 289746,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "9798",
+          "title": "AI Solution Architecture",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/9798",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-architecture/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Practical experience with LLM frameworks such as LangChain, RAG, or similar."
+        },
+        {
+          "job_id": 330989,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32949",
+          "title": "Senior Solution Architect/ Technical Manager",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32949",
+          "apply_url": "https://careers.smartosc.com/job/senior-solution-architect-technical-manager/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Hands-on experience with AI/GenAI technologies (LLMs, AI Agents, RAG, Azure OpenAI, AWS AI Services, etc.)."
+        },
+        {
+          "job_id": 24617,
+          "company_slug": "inspectorio",
+          "company_name": "Inspectorio",
+          "external_id": "dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/inspectorio/jobs/dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "apply_url": "https://ats.rippling.com/inspectoriocareers/jobs/dac4693e-e358-4c7e-a248-47c7bedc5ef7",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-03",
+          "quote": "Practical experience architecting AI/GenAI solutions in production or near-production settings - RAG, LLM integration, evaluation, and the operational concerns (cost, latency, observability, safety) that come with them."
+        }
+      ]
+    },
+    "solution-architecture": {
+      "skills": [
+        "solution-architecture"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 1,
+        "jobs_any": 18,
+        "pct_must": 0.16,
+        "pct_any": 0.17,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 10
+        },
+        "by_role": {
+          "Solution Architect": 15,
+          "Enterprise Architect": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "singapore-kuala-lumpur-jakarta-bangkok-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1510719,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-99f5-8e6b-8046-08def8f6d709",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiến trúc Giải pháp - Khối Công nghệ thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-99f5-8e6b-8046-08def8f6d709",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/P6DWmq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "+ Am hiểu Enterprise Architecture, Infrastructure Architecture, Cloud Architecture và Architecture Governance."
+        },
+        {
+          "job_id": 1257818,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-4138",
+          "title": "Enterprise / Solution Architect Expert",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-4138",
+          "apply_url": "https://itviec.com/viec-lam-it/enterprise-solution-architect-expert-hdbank-4138",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "We are looking for a visionary and highly experienced Enterprise / Solution Architect Expert to spearhead the technological transformation at our Group level."
+        },
+        {
+          "job_id": 1193219,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121140",
+          "title": "Solution Architect- BTB (Transaction banking)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121140",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/54A-Nguyen-Chi-Thanh/Solution-Architect--BTB--Transaction-banking-_JR121140-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "We're currently hiring for Solution Architect position in Vietnam, a pivotal position that will play key role in designing scalable, secure, and modern enterprise solutions aligned with NAB's global technology strategy."
+        },
+        {
+          "job_id": 282857,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "15467",
+          "title": "Loyalty Technology Expert",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/15467",
+          "apply_url": "https://galaxyholdings.co/en/job/loyalty-technology-expert/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Minimum 10 years of experience in Enterprise Architecture, Solution Architecture, Digital Platforms, Loyalty, CRM, Customer Engagement, Fintech or Digital Ecosystems, including at least 5 years leading enterprise-scale technology solutions."
+        },
+        {
+          "job_id": 289741,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "10666",
+          "title": "Solution Architect (AI/CLOUD)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/10666",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/solution-architect-ai-cloud/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "We are looking for a Solution Architect (AI / Cloud) to design and shape AI solutions for early-stage market expansion in SEA and Japan."
+        },
+        {
+          "job_id": 1257984,
+          "company_slug": "coderpush",
+          "company_name": "CoderPush",
+          "external_id": "cms46y68e04xvez9rwqfo7xc7",
+          "title": "Solution Architect - Enterprise Technology",
+          "url": "https://techjobs.vn/companies/coderpush/jobs/cms46y68e04xvez9rwqfo7xc7",
+          "apply_url": "https://jobs.coderpush.com/jobs/cms46y68e04xvez9rwqfo7xc7",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-28",
+          "quote": "5+ years of relevant experience across software engineering, infrastructure engineering, cloud engineering, solution architecture, systems integration or enterprise implementation."
+        }
+      ]
+    },
+    "risk-management": {
+      "skills": [
+        "risk-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.085,
+        "pct_any": 0.085,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Solution Architect": 7,
+          "Software/Technical Architect": 1,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1610315,
+          "company_slug": "rikkeisoft",
+          "company_name": "Rikkeisoft",
+          "external_id": "itviec-1945",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/rikkeisoft/jobs/itviec-1945",
+          "apply_url": "https://itviec.com/viec-lam-it/solution-architect-rikkeisoft-1945",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Quản lý đc rủi ro, đánh giá và giảm thiểu được tech debt"
+        },
+        {
+          "job_id": 1510822,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1359580466",
+          "title": "Business Architect (Enterprise) - TA171 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1359580466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Business-Architect-%28Enterprise%29-TA171/1359580466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Understanding business models, operating models, financial models, cost-benefit analysis, budgeting and risk management."
+        },
+        {
+          "job_id": 752021,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR103540",
+          "title": "Security Architect - Group Security",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR103540",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Security-Architect---Security-Consultancy--Cyber-Defence-IAM-_JR103540",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "Coaching and mentoring others in the practical application of security and risk management concepts, principles and strategies, and relevant industry standards."
+        },
+        {
+          "job_id": 1257984,
+          "company_slug": "coderpush",
+          "company_name": "CoderPush",
+          "external_id": "cms46y68e04xvez9rwqfo7xc7",
+          "title": "Solution Architect - Enterprise Technology",
+          "url": "https://techjobs.vn/companies/coderpush/jobs/cms46y68e04xvez9rwqfo7xc7",
+          "apply_url": "https://jobs.coderpush.com/jobs/cms46y68e04xvez9rwqfo7xc7",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-28",
+          "quote": null
+        },
+        {
+          "job_id": 920945,
+          "company_slug": "keyloop",
+          "company_name": "Keyloop",
+          "external_id": "b576fc05-e2d5-4de7-80ed-725da5813471",
+          "title": "Principal Engineer",
+          "url": "https://techjobs.vn/companies/keyloop/jobs/b576fc05-e2d5-4de7-80ed-725da5813471",
+          "apply_url": "https://jobs.lever.co/keyloop/b576fc05-e2d5-4de7-80ed-725da5813471",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-02",
+          "quote": null
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.066,
+        "pct_any": 0.066,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Solution Architect": 5,
+          "Software/Technical Architect": 1,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1612861,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "techlead-solution-architect-shopifye-commerce",
+          "title": "Techlead/Solution Architect (Shopify/E-commerce)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/techlead-solution-architect-shopifye-commerce",
+          "apply_url": "https://career.ntq.com.vn/career/techlead-solution-architect-shopifye-commerce",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Leadership: Có tư duy lãnh đạo, quản lý các bên liên quan (Stakeholders, PO, BA, Dev Team) và kỹ năng mentoring."
+        },
+        {
+          "job_id": 1510822,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1359580466",
+          "title": "Business Architect (Enterprise) - TA171 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1359580466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Business-Architect-%28Enterprise%29-TA171/1359580466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Strong consulting skills such as targeted communications, engagement management, stakeholder management and business development."
+        },
+        {
+          "job_id": 1419006,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120057",
+          "title": "Solution Designer - Digital",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120057",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Solution-Designer---Digital_JR120057",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Strong stakeholder management and communication skills"
+        },
+        {
+          "job_id": 1022877,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143448280",
+          "title": "[EDA] Embedded Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143448280",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143448280",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Manage technical complexities and must be able to drive, enforce and evaluate best practices with various stakeholders and make process enhancements for the entire development fraternity as needed."
+        },
+        {
+          "job_id": 943209,
+          "company_slug": "softwareone",
+          "company_name": "SoftwareOne",
+          "external_id": "30411",
+          "title": "Senior Enterprise Solution Architect - Data",
+          "url": "https://techjobs.vn/companies/softwareone/jobs/30411",
+          "apply_url": "https://careers-softwareone.icims.com/jobs/30411/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Strong stakeholder management and communication skills, with the ability to engage both technical and business audiences."
+        },
+        {
+          "job_id": 330989,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32949",
+          "title": "Senior Solution Architect/ Technical Manager",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32949",
+          "apply_url": "https://careers.smartosc.com/job/senior-solution-architect-technical-manager/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Ability to manage multiple projects and stakeholders effectively."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 3,
+        "jobs_any": 12,
+        "pct_must": 0.085,
+        "pct_any": 0.113,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "by_role": {
+          "Software/Technical Architect": 6,
+          "Solution Architect": 5,
+          "Enterprise Architect": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2592631,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4466025665",
+          "title": "Solutions Architect",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466025665",
+          "apply_url": "https://www.linkedin.com/jobs/view/4466025665",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience delivering in scrum, agile, and other modern development methodologies."
+        },
+        {
+          "job_id": 2168994,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147407969",
+          "title": "ADAS Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147407969",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147407969",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "SDLC with agile methodologies and practices"
+        },
+        {
+          "job_id": 1510822,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1359580466",
+          "title": "Business Architect (Enterprise) - TA171 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1359580466",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Business-Architect-%28Enterprise%29-TA171/1359580466/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Understanding of various operating models such as project-centric and product-centric and also different types of agile principles, methodologies and frameworks, especially those designed to be scaled at the enterprise level."
+        },
+        {
+          "job_id": 102979,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "12",
+          "title": "(Senior) Principal Software Architect",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/12",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-principal-software-architect-en-12",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-02",
+          "quote": "Experience working in an Agile environment."
+        },
+        {
+          "job_id": 1724181,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "462",
+          "title": "Solution Architect (Java) - Signing Bonus Upto 30M",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/462",
+          "apply_url": "https://career.fpt-software.com/jobs/solution-architect-java-signing-bonus-upto-30m",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-06-28",
+          "quote": "Good understanding of Agile principles and methodologies."
+        },
+        {
+          "job_id": 834328,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "D87F7081BD",
+          "title": "Mobile Community and Design System Lead / Architect (Android & iOS)",
+          "url": "https://techjobs.vn/companies/tyme/jobs/D87F7081BD",
+          "apply_url": "https://apply.workable.com/j/D87F7081BD",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-11",
+          "quote": "Agile Methodologies: Familiarity with Agile development methodologies (e.g., Scrum, Kanban)."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2432 @@
+{
+  "schema_version": 1,
+  "roadmap": "grc-compliance",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 92,
+  "companies": 44,
+  "jobs_by_seniority": {
+    "intern_fresher": 7,
+    "junior": 5,
+    "mid": 2,
+    "senior": 29,
+    "lead_plus": 20,
+    "unknown": 29
+  },
+  "jobs_by_role": {
+    "Compliance Officer / Analyst": 40,
+    "IT Auditor / IT Risk Manager": 27,
+    "GRC Specialist": 25
+  },
+  "topics": {
+    "information-security": {
+      "skills": [
+        "information-security"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.141,
+        "pct_any": 0.174,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 6
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 2,
+          "IT Auditor / IT Risk Manager": 5,
+          "GRC Specialist": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Có kiến thức về các nền tảng và thành phần hệ thống CNTT như mạng, bảo mật, máy chủ, lưu trữ, hệ điều hành, cơ sở dữ liệu, lập trình ứng dụng, ..."
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Tối thiểu 3–5 năm kinh nghiệm trong lĩnh vực: Tuân thủ CNTT / An toàn thông tin / Quản trị rủi ro CNTT"
+        },
+        {
+          "job_id": 1781389,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145890409",
+          "title": "[SO] IT Security Governance Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145890409",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145890409",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-27",
+          "quote": "Basic understanding of IT / Cybersecurity concepts ."
+        },
+        {
+          "job_id": 1628303,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-1c09-06e4-19f4-08df01ddd619",
+          "title": "Cộng tác viên Quản lý Rủi ro Công nghệ thông tin - Khối Quản trị Rủi ro",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-1c09-06e4-19f4-08df01ddd619",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/qbVnwq",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-24",
+          "quote": "Có kiến thức nền tảng về CNTT, hệ thống thông tin, an toàn thông tin ; hiểu biết về quản trị rủi ro CNTT/IT Governance là một lợi thế."
+        },
+        {
+          "job_id": 1327714,
+          "company_slug": "lg-cns-viet-nam",
+          "company_name": "Lg Cns Viet Nam",
+          "external_id": "itviec-4321",
+          "title": "Security Management Associate (Open For Fresher)",
+          "url": "https://techjobs.vn/companies/lg-cns-viet-nam/jobs/itviec-4321",
+          "apply_url": "https://itviec.com/viec-lam-it/security-management-associate-open-for-fresher-lg-cns-viet-nam-4321",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-19",
+          "quote": "Knowledge of information security principles is required. No prior professional experience is necessary, as training and guidance will be provided."
+        },
+        {
+          "job_id": 920316,
+          "company_slug": "uniqlo",
+          "company_name": "Uniqlo",
+          "external_id": "R00000004178488",
+          "title": "[Production Office] Information Security Specialist (ISO)",
+          "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004178488",
+          "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/Vietnam-Production-office/XMLNAME--Production-Office--Information-Security-Specialist--ISO-_R00000004178488",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Build strong relationships with Production, Factory Inspection Center, factory management and local business stakeholders to promote security awareness and implementation of security requirements."
+        }
+      ]
+    },
+    "risk-management": {
+      "skills": [
+        "risk-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 3,
+        "jobs_any": 40,
+        "pct_must": 0.402,
+        "pct_any": 0.435,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 1,
+          "senior": 10,
+          "lead_plus": 10,
+          "unknown": 16
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 10,
+          "GRC Specialist": 13,
+          "IT Auditor / IT Risk Manager": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 14
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2598451,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "196",
+          "title": "Trưởng nhóm Quản trị vận hành",
+          "url": "https://techjobs.vn/companies/cake/jobs/196",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Trưởng nhóm quản trị vận hành",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Quản lý, điều phối và giám sát các hoạt động quản trị vận hành nhằm đảm bảo quy trình vận hành tuân thủ quy định nội bộ, yêu cầu của cơ quan quản lý và các tiêu chuẩn kiểm soát rủi ro vận hành."
+        },
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "10. Báo cáo Quản trị: Thực hiện các báo cáo định kỳ/đột xuất về rủi ro công nghệ, bao gồm các chỉ số rủi ro trọng yếu (KRI) và mức độ tuân thủ khẩu vị rủi ro, theo yêu cầu của Khối QLRR & PCTT và Ban Lãnh đạo."
+        },
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm thực tế về đánh giá rủi ro/kiểm soát CNTT, ưu tiên đã làm việc với ITGC, Access Management, Change Management, IT Operations, Incident Management."
+        },
+        {
+          "job_id": 2476317,
+          "company_slug": "vcbs",
+          "company_name": "VCBS",
+          "external_id": "35abc635",
+          "title": "Chuyên viên An ninh thông tin – Chính sách và tuân thủ an ninh thông tin",
+          "url": "https://techjobs.vn/companies/vcbs/jobs/35abc635",
+          "apply_url": "https://tuyendung.vcbs.com.vn/viec-lam/chuyen-vien-an-ninh-thong-tin-chinh-sach-va-tuan-thu-an-ninh-thong-tin.35abc635.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "+ Xây dựng kế hoạch đánh giá, kiểm thử ATTT các hệ thống hạ tầng, ứng dụng CNTT; phân tích các nguy cơ rủi ro về CNTT để đề xuất và kiểm tra, giám sát việc thực hiện các biện pháp đảm bảo ATTT cho hệ thống CNTT của VCBS;"
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Tối thiểu 3–5 năm kinh nghiệm trong lĩnh vực: Tuân thủ CNTT / An toàn thông tin / Quản trị rủi ro CNTT"
+        },
+        {
+          "job_id": 2424317,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1114",
+          "title": "Operational Risk Expert (Technology & Digital)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1114",
+          "apply_url": "https://careers.onemount.com/jobs/1114",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Theo dõi việc thực hiện các biện pháp kiểm soát và kế hoạch xử lý rủi ro; cảnh báo kịp thời các vấn đề có khả năng ảnh hưởng đến hoạt động kinh doanh."
+        }
+      ]
+    },
+    "compliance": {
+      "skills": [
+        "compliance"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 28,
+        "jobs_nice": 2,
+        "jobs_any": 30,
+        "pct_must": 0.304,
+        "pct_any": 0.326,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 7,
+          "unknown": 8
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 12,
+          "GRC Specialist": 10,
+          "IT Auditor / IT Risk Manager": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 19
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2587085,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5557",
+          "title": "[HCM] Chuyên viên Pháp chế",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5557",
+          "apply_url": "https://careers.cmcts.com.vn/job/hcm-chuyen-vien-phap-che-5557",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Tư vấn, soạn thảo hồ sơ và làm việc với cơ quan nhà nước trong các thủ tục xin cấp các loại giấy phép phục vụ hoạt động kinh doanh CNTT, tuân thủ quy định pháp luật."
+        },
+        {
+          "job_id": 2598451,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "196",
+          "title": "Trưởng nhóm Quản trị vận hành",
+          "url": "https://techjobs.vn/companies/cake/jobs/196",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Trưởng nhóm quản trị vận hành",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Quản lý, điều phối và giám sát các hoạt động quản trị vận hành nhằm đảm bảo quy trình vận hành tuân thủ quy định nội bộ, yêu cầu của cơ quan quản lý và các tiêu chuẩn kiểm soát rủi ro vận hành."
+        },
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "10. Báo cáo Quản trị: Thực hiện các báo cáo định kỳ/đột xuất về rủi ro công nghệ, bao gồm các chỉ số rủi ro trọng yếu (KRI) và mức độ tuân thủ khẩu vị rủi ro, theo yêu cầu của Khối QLRR & PCTT và Ban Lãnh đạo."
+        },
+        {
+          "job_id": 2470926,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50649",
+          "title": "Senior Legal Operations and Compliance Specialist",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50649",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Senior-Legal-Operations-and-Compliance-Specialist_JR50649",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Responsible for the reporting of required data to MOET and other regulatory bodies under the supervision of Associate Director, Legal and Education Regulatory Compliance."
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Tối thiểu 3–5 năm kinh nghiệm trong lĩnh vực: Tuân thủ CNTT / An toàn thông tin / Quản trị rủi ro CNTT"
+        },
+        {
+          "job_id": 1792701,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121392",
+          "title": "Senior Associate, Operational Risks - Divisional Controls",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121392",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Associate--Operational-Risks---Divisional-Controls_JR121392",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "Tertiary qualification in a relevant technology/business-related discipline (or equivalent 1st Line of Defence risk and compliance experience)."
+        }
+      ]
+    },
+    "internal-audit": {
+      "skills": [
+        "internal-audit"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 6,
+        "jobs_any": 30,
+        "pct_must": 0.261,
+        "pct_any": 0.326,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 7,
+          "unknown": 8
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 10,
+          "GRC Specialist": 10,
+          "IT Auditor / IT Risk Manager": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 17
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2598451,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "196",
+          "title": "Trưởng nhóm Quản trị vận hành",
+          "url": "https://techjobs.vn/companies/cake/jobs/196",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Trưởng nhóm quản trị vận hành",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Trình độ Đại học trở lên, chuyên ngành Tài chính – Ngân hàng, Ngoại thương, Kinh tế, Kế toán, Kiểm toán hoặc các ngành liên quan."
+        },
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có từ 4 năm kinh nghiệm trong một hoặc nhiều lĩnh vực: IT Risk, Technology Risk, IT Audit, IT Governance, IT Control, Cyber/Information Security Risk hoặc tương đương."
+        },
+        {
+          "job_id": 2474814,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115104",
+          "title": "Senior IT GRC",
+          "url": "https://techjobs.vn/companies/timo/jobs/115104",
+          "apply_url": "https://timo.vn/career/115104/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Frameworks & Methodologies: Deep, practical knowledge of GRC frameworks, security audit methodologies."
+        },
+        {
+          "job_id": 2331113,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "title": "Senior Lead/ Lead- Internal Control",
+          "url": "https://techjobs.vn/companies/momo/jobs/16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Track, consolidate and report internal control results periodically and on an ad-hoc basis to management as required."
+        },
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "At least 3 years of experience in IT compliance, information security, IT audit, governance, risk management, or related areas."
+        },
+        {
+          "job_id": 1792701,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121392",
+          "title": "Senior Associate, Operational Risks - Divisional Controls",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121392",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Associate--Operational-Risks---Divisional-Controls_JR121392",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-27",
+          "quote": "Providing business specific input and context to: Risk deep dive reviews; Internal Audit reviews; Assurance reports; Action plans for ineffective operational controls"
+        }
+      ]
+    },
+    "iso-27001": {
+      "skills": [
+        "iso-27001"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 2,
+        "jobs_any": 13,
+        "pct_must": 0.12,
+        "pct_any": 0.141,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "by_role": {
+          "GRC Specialist": 8,
+          "IT Auditor / IT Risk Manager": 4,
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm tham gia triển khai dự án quản lý an ninh thông tin theo tiêu chuẩn ISO/IEC 27001:2013."
+        },
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có hiểu biết và khả năng vận dụng một hoặc nhiều framework/tiêu chuẩn như COBIT, ISO 27001, NIST, ITIL vào công việc."
+        },
+        {
+          "job_id": 2474814,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115104",
+          "title": "Senior IT GRC",
+          "url": "https://techjobs.vn/companies/timo/jobs/115104",
+          "apply_url": "https://timo.vn/career/115104/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Proven track record of participating in or leading the implementation and assessment of international governance frameworks (PCI-DSS, ISO-27001)."
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm xây dựng chính sách, quy trình theo các chuẩn: ISO 27001, PCI DSS, hoặc tương đương"
+        },
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Ensure compliance with relevant regulations and standards such as ISO 27001, SOC 2, GDPR, PCI-DSS, HIPAA, SOX, and local regulatory requirements."
+        },
+        {
+          "job_id": 1781389,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145890409",
+          "title": "[SO] IT Security Governance Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145890409",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145890409",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-27",
+          "quote": "Basic awareness of security standards and frameworks such as ISO 27001, NIST, CIS, etc."
+        }
+      ]
+    },
+    "nist": {
+      "skills": [
+        "nist"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 3,
+        "jobs_any": 8,
+        "pct_must": 0.054,
+        "pct_any": 0.087,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "GRC Specialist": 4,
+          "IT Auditor / IT Risk Manager": 3,
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Am hiểu các khung/tiêu chuẩn quản lý rủi ro công nghệ và an toàn thông tin quốc tế (ISO/IEC 27001, NIST, PCI-DSS...) và các quy định của Ngân hàng Nhà nước, pháp luật Việt Nam về an toàn hệ thống thông tin, an ninh mạng, bảo vệ dữ liệu cá…"
+        },
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có hiểu biết và khả năng vận dụng một hoặc nhiều framework/tiêu chuẩn như COBIT, ISO 27001, NIST, ITIL vào công việc."
+        },
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "NIST Cybersecurity Framework"
+        },
+        {
+          "job_id": 1781389,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000145890409",
+          "title": "[SO] IT Security Governance Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000145890409",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000145890409",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-27",
+          "quote": "Basic awareness of security standards and frameworks such as ISO 27001, NIST, CIS, etc."
+        },
+        {
+          "job_id": 68082,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "36429144",
+          "title": "Kỹ sư Chính sách An toàn thông tin (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/36429144",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-Ch%C3%ADnh-s%C3%A1ch-An-to%C3%A0n-th%C3%B4ng-tin/36429144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-01",
+          "quote": "Hỗ trợ cho lãnh đạo trong việc Xây dựng các mục tiêu, chính sách, tiêu chuẩn về đảm bảo An toàn thông tin theo các tiêu chuẩn quốc tế (ISO, NIST,...), các quy định của pháp luật Việt Nam về lĩnh vực ATTT, ANM;"
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Am hiểu các framework/tiêu chuẩn: ISO/IEC 27001/ PCI DSS/ COBIT, NIST (là lợi thế)"
+        }
+      ]
+    },
+    "pci-dss": {
+      "skills": [
+        "pci-dss"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 2,
+        "jobs_any": 7,
+        "pct_must": 0.054,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "GRC Specialist": 5,
+          "Compliance Officer / Analyst": 1,
+          "IT Auditor / IT Risk Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Am hiểu các khung/tiêu chuẩn quản lý rủi ro công nghệ và an toàn thông tin quốc tế (ISO/IEC 27001, NIST, PCI-DSS...) và các quy định của Ngân hàng Nhà nước, pháp luật Việt Nam về an toàn hệ thống thông tin, an ninh mạng, bảo vệ dữ liệu cá…"
+        },
+        {
+          "job_id": 2474814,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115104",
+          "title": "Senior IT GRC",
+          "url": "https://techjobs.vn/companies/timo/jobs/115104",
+          "apply_url": "https://timo.vn/career/115104/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "International Standards Maintenance : Prepare evidence and drive annual assessments to maintain the PCI DSS Level 1 Standard certification."
+        },
+        {
+          "job_id": 2489861,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-1c09-06e4-78a8-08df0e6315cb",
+          "title": "IT - Mid/Senior Technology Governance & Compliance (GRC - Chính sách tuân thủ công nghệ)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-1c09-06e4-78a8-08df0e6315cb",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/qrVBWq",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm xây dựng chính sách, quy trình theo các chuẩn: ISO 27001, PCI DSS, hoặc tương đương"
+        },
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Ensure compliance with relevant regulations and standards such as ISO 27001, SOC 2, GDPR, PCI-DSS, HIPAA, SOX, and local regulatory requirements."
+        },
+        {
+          "job_id": 920326,
+          "company_slug": "uniqlo",
+          "company_name": "Uniqlo",
+          "external_id": "R00000004175175",
+          "title": "Information Security Manager",
+          "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004175175",
+          "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/UQ-Head-office-Vietnam/Information-Security-Manager_R00000004175175",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-14",
+          "quote": "Identify, track and oversee internal and external compliance and regulatory requirements (PCI, Data Privacy, etc.) for the organization including compliance with established policies, procedures, standards, baselines and controls."
+        },
+        {
+          "job_id": 77569,
+          "company_slug": "razer",
+          "company_name": "Razer",
+          "external_id": "JR2026006872",
+          "title": "Senior IT Risk & Compliance Specialist",
+          "url": "https://techjobs.vn/companies/razer/jobs/JR2026006872",
+          "apply_url": "https://razer.wd3.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh/Senior-IT-Risk---Compliance-Specialist_JR2026006872",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-07-02",
+          "quote": "Knowledge of global IT standards (e.g., GDPR, ISO 27001, NIST, PCI DSS) is an advantage."
+        }
+      ]
+    },
+    "soc-2": {
+      "skills": [
+        "soc-2"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 1,
+        "jobs_any": 4,
+        "pct_must": 0.033,
+        "pct_any": 0.043,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "GRC Specialist": 2,
+          "IT Auditor / IT Risk Manager": 1,
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Ensure compliance with relevant regulations and standards such as ISO 27001, SOC 2, GDPR, PCI-DSS, HIPAA, SOX, and local regulatory requirements."
+        },
+        {
+          "job_id": 347889,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "15482",
+          "title": "Data Protection Officer (DPO) Leader",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/15482",
+          "apply_url": "https://galaxyholdings.co/en/job/data-protection-officer-dpo-leader/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Strong understanding of and hands-on experience implementing Decree No. 356/ND-CP. Familiarity with GDPR, ISO 27701, and SOC 2."
+        },
+        {
+          "job_id": 77539,
+          "company_slug": "tinyfish",
+          "company_name": "TinyFish",
+          "external_id": "c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "title": "HCM - Senior Security Program Manager",
+          "url": "https://techjobs.vn/companies/tinyfish/jobs/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "apply_url": "https://app.dover.com/apply/TinyFish/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Lived experience running and owning ISO 27001 and SOC 2 audits end-to-end, including auditor management."
+        },
+        {
+          "job_id": 954789,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "manager-lead-internal-audit-it-systems-process-zalo",
+          "title": "(Manager) Lead Internal Audit (IT Systems & Process), Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/manager-lead-internal-audit-it-systems-process-zalo",
+          "apply_url": "https://zalo.careers/job/manager-lead-internal-audit-it-systems-process-zalo-n-DrZH5puyMdaxLBDQ",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2025-11-24",
+          "quote": "Experience with cloud audits (AWS/Azure/GCP), SOC 2/ISO 27001 readiness, and privacy programs."
+        }
+      ]
+    },
+    "it-governance": {
+      "skills": [
+        "it-governance"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 5,
+        "jobs_any": 12,
+        "pct_must": 0.076,
+        "pct_any": 0.13,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "GRC Specialist": 5,
+          "IT Auditor / IT Risk Manager": 6,
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có từ 4 năm kinh nghiệm trong một hoặc nhiều lĩnh vực: IT Risk, Technology Risk, IT Audit, IT Governance, IT Control, Cyber/Information Security Risk hoặc tương đương."
+        },
+        {
+          "job_id": 952293,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1369090033",
+          "title": "Manager |GRC Technology | Hanoi Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1369090033",
+          "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Manager-GRC-Technology-Hanoi-Office/1369090033/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-13",
+          "quote": "This role is dedicated for GRC Manager to lead end-to-end delivery of governance, risk, and compliance (GRC) consulting and implementation GRC solutions, focusing on ERM,ORM, TPRM, Compliance Management, IT Risk Management modules:"
+        },
+        {
+          "job_id": 225696,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR111550",
+          "title": "Associate Director, Technology Risks - Divisional Controls (T&EO COO)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR111550",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Associate-Director--Divisional-Controls--T-EO-COO-_JR111550",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "IT Governance & Compliance"
+        },
+        {
+          "job_id": 954732,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-protection-officer-zalo",
+          "title": "Senior Data Protection Officer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-protection-officer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-data-protection-officer-zalo-n--l_GPNYmeaQmTqiI",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-21",
+          "quote": "Minimum 3 years of experience in Data Privacy, Information Security, Governance, Risk & Compliance (GRC), or a related legal-tech role."
+        },
+        {
+          "job_id": 77539,
+          "company_slug": "tinyfish",
+          "company_name": "TinyFish",
+          "external_id": "c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "title": "HCM - Senior Security Program Manager",
+          "url": "https://techjobs.vn/companies/tinyfish/jobs/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "apply_url": "https://app.dover.com/apply/TinyFish/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "4-7 years in security or GRC program management, ideally at a B2B SaaS company that grew through early stages."
+        },
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": null
+        }
+      ]
+    },
+    "data-protection": {
+      "skills": [
+        "data-protection"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 2,
+        "jobs_any": 10,
+        "pct_must": 0.087,
+        "pct_any": 0.109,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 5
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 4,
+          "GRC Specialist": 5,
+          "IT Auditor / IT Risk Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1841052,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55784",
+          "title": "IT - IT Compliance Specialist",
+          "url": "https://techjobs.vn/companies/acb/jobs/55784",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-it-compliance-specialist-55784",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Ensure compliance with relevant regulations and standards such as ISO 27001, SOC 2, GDPR, PCI-DSS, HIPAA, SOX, and local regulatory requirements."
+        },
+        {
+          "job_id": 691868,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000142601592",
+          "title": "[SO] IT Security Assistant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000142601592",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000142601592",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Knowledge of AI governance, AI risk management, and Responsible AI and applicable AI regulations and standards, such as the EU AI Act, ISO/IEC 42001, NIST AI RMF, and relevant data protection requirements."
+        },
+        {
+          "job_id": 347889,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "15482",
+          "title": "Data Protection Officer (DPO) Leader",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/15482",
+          "apply_url": "https://galaxyholdings.co/en/job/data-protection-officer-dpo-leader/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "2–4 years of experience in Data Protection Officer (DPO), IT Audit, IT Risk Management, or Security Consulting."
+        },
+        {
+          "job_id": 745,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6793",
+          "title": "Compliance Manager, Business Operations",
+          "url": "https://techjobs.vn/companies/vng/jobs/6793",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6793-compliance-manager-business-operations",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "Lead periodic campaigns on integrity, anti-corruption, data privacy, and AML awareness."
+        },
+        {
+          "job_id": 1442,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6720",
+          "title": "Compliance Specialist, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6720",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6720-compliance-specialist-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Knowledge of regulatory compliance, data protection."
+        },
+        {
+          "job_id": 954732,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-protection-officer-zalo",
+          "title": "Senior Data Protection Officer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-protection-officer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-data-protection-officer-zalo-n--l_GPNYmeaQmTqiI",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-21",
+          "quote": "Review and advise on contracts and agreements (such as DPAs, NDAs, ...), while leading initiatives to develop, implement, and enforce strong data privacy policies and procedures."
+        }
+      ]
+    },
+    "aml-kyc": {
+      "skills": [
+        "aml-kyc"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 4,
+        "jobs_any": 9,
+        "pct_must": 0.054,
+        "pct_any": 0.098,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 6,
+          "unknown": 1
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 8,
+          "GRC Specialist": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "singapore",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1775873,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6860",
+          "title": "Compliance Manager (based in Singapore), Instantia",
+          "url": "https://techjobs.vn/companies/vng/jobs/6860",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6860-compliance-lead-instantia",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-27",
+          "quote": "Comprehensive knowledge of Singapore’s AML/CFT regime, including customer due diligence and KYC, transaction monitoring, suspicious transaction reporting, sanctions risk management, and anti-bribery and corruption controls."
+        },
+        {
+          "job_id": 1734694,
+          "company_slug": "nexusfrontiertech",
+          "company_name": "Nexus FrontierTech",
+          "external_id": "li-4456974977",
+          "title": "REMOTE - Data Services - KYC Analyst (Mid-level)",
+          "url": "https://techjobs.vn/companies/nexusfrontiertech/jobs/li-4456974977",
+          "apply_url": "https://www.linkedin.com/jobs/view/4456974977",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-26",
+          "quote": "Apply working knowledge of KYC/AML regulatory requirements and banking compliance standards to identify red flags and escalate appropriately;"
+        },
+        {
+          "job_id": 951487,
+          "company_slug": "bytedance",
+          "company_name": "ByteDance",
+          "external_id": "7447042353707763976",
+          "title": "Senior Compliance Expert, Vietnam - Global Payment",
+          "url": "https://techjobs.vn/companies/bytedance/jobs/7447042353707763976",
+          "apply_url": "https://joinbytedance.com/search/7447042353707763976",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Working knowledge of AML/CFT and the ability to own the programme end to end, including CDD, screening, transaction monitoring and STR filing."
+        },
+        {
+          "job_id": 1092125,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035437060",
+          "title": "Manager – Sales & Aftersales Quality Control",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035437060",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035437060",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Technical Skills Quality Management Systems Operational Audit & Compliance Investigation & Fraud Detection Root Cause Analysis (RCA) Corrective & Preventive Action (CAPA) Risk Management & Internal Control Data Analytics, Power BI,…"
+        },
+        {
+          "job_id": 2017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119545",
+          "title": "Lead, Customer Due Diligence Support",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119545",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Lead--Customer-Due-Diligence-Support_JR119545",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-23",
+          "quote": "Proven working experience in Customer Due Diligence (CDD) or KYC Operations for individual and non-individual customers) in financial institutions is a big plus."
+        },
+        {
+          "job_id": 1462534,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "715623WD",
+          "title": "Manager - Forensics Services (Risk Consulting)",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/715623WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Ho-Chi-Minh-City/Manager---Forensics-Services--Risk-Consulting-_715623WD",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-23",
+          "quote": "Carrying out Anti-Bribery and Anti-Corruption due diligence engagements and reviews."
+        }
+      ]
+    },
+    "incident-management": {
+      "skills": [
+        "incident-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 1,
+        "jobs_any": 5,
+        "pct_must": 0.043,
+        "pct_any": 0.054,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "GRC Specialist": 2,
+          "IT Auditor / IT Risk Manager": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm thực tế về đánh giá rủi ro/kiểm soát CNTT, ưu tiên đã làm việc với ITGC, Access Management, Change Management, IT Operations, Incident Management."
+        },
+        {
+          "job_id": 1248288,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-0406",
+          "title": "CVCC Quản trị dịch vụ CNTT (ITSM, ITIL, COBIT)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-0406",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-quan-tri-dich-vu-cntt-itsm-itil-cobit-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-0406",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Tham gia điều phối Major Incident, làm báo cáo RCA cho sự cố nghiêm trọng. Đánh giá rủi ro vận hành CNTT và đề xuất biện pháp phòng ngừa."
+        },
+        {
+          "job_id": 232101,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10488108",
+          "title": "Supply Chain Security Compliance Specialist, Supply Chain Intellectual Property Security",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10488108",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10488108/supply-chain-security-compliance-specialist-supply-chain-intellectual-property-security",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Experience in Incident Management, Threat Management, Corporate Investigations, Law Enforcement, Security Operations, Crisis Management or a related field that involves conducting threat assessments, workplace investigations, and/or…"
+        },
+        {
+          "job_id": 77539,
+          "company_slug": "tinyfish",
+          "company_name": "TinyFish",
+          "external_id": "c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "title": "HCM - Senior Security Program Manager",
+          "url": "https://techjobs.vn/companies/tinyfish/jobs/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "apply_url": "https://app.dover.com/apply/TinyFish/c170332f-453e-47f9-b1e1-a7fbef93bf7b",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Risk and incident program ownership. Maintain the risk register, run quarterly reviews, own the incident runbook artifact (technical response stays with Security Engineering), schedule and run tabletops."
+        },
+        {
+          "job_id": 2424317,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1114",
+          "title": "Operational Risk Expert (Technology & Digital)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1114",
+          "apply_url": "https://careers.onemount.com/jobs/1114",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Có kinh nghiệm triển khai một hoặc nhiều nội dung như RCSA, KRI, Risk Event, LDC, Incident/Risk Management, Root Cause Analysis, Control Assessment là lợi thế."
+        }
+      ]
+    },
+    "root-cause-analysis": {
+      "skills": [
+        "root-cause-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.076,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "by_role": {
+          "IT Auditor / IT Risk Manager": 5,
+          "GRC Specialist": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527240,
+          "company_slug": "hdbank",
+          "company_name": "Hdbank",
+          "external_id": "itviec-3844",
+          "title": "[Operational Risk] _IT Risk",
+          "url": "https://techjobs.vn/companies/hdbank/jobs/itviec-3844",
+          "apply_url": "https://itviec.com/viec-lam-it/operational-risk-_it-risk-hdbank-3844",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "9. Phối hợp với Khối CNTT thực hiện phân tích nguyên nhân gốc rễ (RCA), giám sát việc triển khai các hành động khắc phục (Action Plan) nhằm hạn chế nguy cơ tái diễn sự cố."
+        },
+        {
+          "job_id": 2424317,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1114",
+          "title": "Operational Risk Expert (Technology & Digital)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1114",
+          "apply_url": "https://careers.onemount.com/jobs/1114",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Có kinh nghiệm triển khai một hoặc nhiều nội dung như RCSA, KRI, Risk Event, LDC, Incident/Risk Management, Root Cause Analysis, Control Assessment là lợi thế."
+        },
+        {
+          "job_id": 1690647,
+          "company_slug": "be",
+          "company_name": "BE Group",
+          "external_id": "senior-risk-management-specialist",
+          "title": "Senior Risk Management Specialist",
+          "url": "https://techjobs.vn/companies/be/jobs/senior-risk-management-specialist",
+          "apply_url": "https://be.com.vn/ve-be/tuyen-dung/senior-risk-management-specialist",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-25",
+          "quote": "Support RCA for major incidents, system/security-related losses, and high-impact technology failures."
+        },
+        {
+          "job_id": 1248288,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-0406",
+          "title": "CVCC Quản trị dịch vụ CNTT (ITSM, ITIL, COBIT)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-0406",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-quan-tri-dich-vu-cntt-itsm-itil-cobit-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-0406",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Tham gia điều phối Major Incident, làm báo cáo RCA cho sự cố nghiêm trọng. Đánh giá rủi ro vận hành CNTT và đề xuất biện pháp phòng ngừa."
+        },
+        {
+          "job_id": 1092125,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035437060",
+          "title": "Manager – Sales & Aftersales Quality Control",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035437060",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035437060",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Technical Skills Quality Management Systems Operational Audit & Compliance Investigation & Fraud Detection Root Cause Analysis (RCA) Corrective & Preventive Action (CAPA) Risk Management & Internal Control Data Analytics, Power BI,…"
+        },
+        {
+          "job_id": 954789,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "manager-lead-internal-audit-it-systems-process-zalo",
+          "title": "(Manager) Lead Internal Audit (IT Systems & Process), Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/manager-lead-internal-audit-it-systems-process-zalo",
+          "apply_url": "https://zalo.careers/job/manager-lead-internal-audit-it-systems-process-zalo-n-DrZH5puyMdaxLBDQ",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2025-11-24",
+          "quote": "Strong process modeling (BPMN), root-cause analysis, and control design; working knowledge of SDLC/DevOps/CI/CD and ITIL (Incident/Problem/Change/Release)."
+        }
+      ]
+    },
+    "vendor-management": {
+      "skills": [
+        "vendor-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 0,
+        "jobs_nice": 1,
+        "jobs_any": 1,
+        "pct_must": 0,
+        "pct_any": 0.011,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2470926,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50649",
+          "title": "Senior Legal Operations and Compliance Specialist",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50649",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Senior-Legal-Operations-and-Compliance-Specialist_JR50649",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Maintain and oversee the L&C supplier list, ensuring vendor relationships and contracts are appropriately documented and renewed;"
+        }
+      ]
+    },
+    "excel": {
+      "skills": [
+        "excel"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.174,
+        "pct_any": 0.174,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 2,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "by_role": {
+          "GRC Specialist": 6,
+          "IT Auditor / IT Risk Manager": 4,
+          "Compliance Officer / Analyst": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "an-phuoc-commune",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1734694,
+          "company_slug": "nexusfrontiertech",
+          "company_name": "Nexus FrontierTech",
+          "external_id": "li-4456974977",
+          "title": "REMOTE - Data Services - KYC Analyst (Mid-level)",
+          "url": "https://techjobs.vn/companies/nexusfrontiertech/jobs/li-4456974977",
+          "apply_url": "https://www.linkedin.com/jobs/view/4456974977",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-26",
+          "quote": "Proficient in Excel formulas, data structures, and basic visualisation;"
+        },
+        {
+          "job_id": 1628303,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-1c09-06e4-19f4-08df01ddd619",
+          "title": "Cộng tác viên Quản lý Rủi ro Công nghệ thông tin - Khối Quản trị Rủi ro",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-1c09-06e4-19f4-08df01ddd619",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/qbVnwq",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng tốt Excel và PowerPoint ; biết Power BI, SQL hoặc các công cụ xử lý/phân tích dữ liệu là một lợi thế."
+        },
+        {
+          "job_id": 1461937,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1331384666",
+          "title": "T&L: Business Tax, Senior Associate (HCMc and HN) (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1331384666",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&L-Business-Tax%2C-Senior-Associate-%28HCMc-and-HN%29-Ho-C/1331384666/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Fluent in MS office (e.g. Excel, Power point). Good at power BI is an advantage."
+        },
+        {
+          "job_id": 1389108,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144467936",
+          "title": "[Bosch HcP – Internship] ISP Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144467936",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144467936",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-20",
+          "quote": "Good at Microsoft Office (Excel, PowerPoint, PowerBI…)."
+        },
+        {
+          "job_id": 1327714,
+          "company_slug": "lg-cns-viet-nam",
+          "company_name": "Lg Cns Viet Nam",
+          "external_id": "itviec-4321",
+          "title": "Security Management Associate (Open For Fresher)",
+          "url": "https://techjobs.vn/companies/lg-cns-viet-nam/jobs/itviec-4321",
+          "apply_url": "https://itviec.com/viec-lam-it/security-management-associate-open-for-fresher-lg-cns-viet-nam-4321",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-19",
+          "quote": "Ability to work with Microsoft Office, especially Excel and PowerPoint."
+        },
+        {
+          "job_id": 1331873,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1427763533",
+          "title": "Staff Consultant ( Staff/Assistant) ) - Forensic & Integrity Services (Forensics) | Hanoi Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1427763533",
+          "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Staff-Consultant-%28-StaffAssistant%29-%29-Forensic-&-Integrity-Services-%28Forensics%29-Hanoi-Office/1427763533/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Proficiency in Microsoft Excel and PowerPoint."
+        }
+      ]
+    },
+    "data-analysis": {
+      "skills": [
+        "data-analysis"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 3,
+        "jobs_any": 17,
+        "pct_must": 0.152,
+        "pct_any": 0.185,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 6,
+          "unknown": 5
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 9,
+          "IT Auditor / IT Risk Manager": 6,
+          "GRC Specialist": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2598451,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "196",
+          "title": "Trưởng nhóm Quản trị vận hành",
+          "url": "https://techjobs.vn/companies/cake/jobs/196",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Trưởng nhóm quản trị vận hành",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Kỹ năng phân tích dữ liệu, tổng hợp thông tin, lập báo cáo quản trị/tuân thủ và nhận diện, cảnh báo rủi ro."
+        },
+        {
+          "job_id": 2471249,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-d63b-08defcd2114e",
+          "title": "Chuyên gia Quản trị Rủi ro Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-d63b-08defcd2114e",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/RdVlly",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có khả năng phân tích dữ liệu, xây dựng báo cáo/chỉ số giám sát rủi ro phục vụ đánh giá và cảnh báo."
+        },
+        {
+          "job_id": 1724950,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4457671460",
+          "title": "Senior Internal Auditor",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4457671460",
+          "apply_url": "https://www.linkedin.com/jobs/view/4457671460",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-26",
+          "quote": "This role is ideal for an audit professional with hands-on internal audit experience in Manufacturing or FMCG, strong business acumen, strong data analysis capabilities, and the ability to engage confidently with stakeholders at all levels."
+        },
+        {
+          "job_id": 1510689,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-98e8-22e3-98ba-08def4391368",
+          "title": "Hội sở, Khối Quản lý rủi ro - CVCC Chiến lược quản lý rủi ro",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-98e8-22e3-98ba-08def4391368",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PYaLeP",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kinh nghiệp từ 2 - 3 năm trong lĩnh vực ngân hàng vị trí Quản lý rủi ro. Có kiến thức về nghiệp vụ ngân hàng, quản trị rủi ro, xác suất thống kê, phân tích dữ liệu."
+        },
+        {
+          "job_id": 943351,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "10955",
+          "title": "Compliance Specialist",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/10955",
+          "apply_url": "https://vinuni.talent.vn/job/compliance-specialist-10955",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Strong analytical skills with attention to detail."
+        },
+        {
+          "job_id": 1092125,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035437060",
+          "title": "Manager – Sales & Aftersales Quality Control",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035437060",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035437060",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "…Detection Root Cause Analysis (RCA) Corrective & Preventive Action (CAPA) Risk Management & Internal Control Data Analytics, Power BI, Advanced Excel Project & Stakeholder Management Leadership Competencies Strategic thinking…"
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 9,
+        "jobs_any": 14,
+        "pct_must": 0.054,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "GRC Specialist": 5,
+          "IT Auditor / IT Risk Manager": 8,
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1510689,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-98e8-22e3-98ba-08def4391368",
+          "title": "Hội sở, Khối Quản lý rủi ro - CVCC Chiến lược quản lý rủi ro",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-98e8-22e3-98ba-08def4391368",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PYaLeP",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kiến thức và kinh nghiệm thực tế trong việc xử lý số liệu bằng SQL/Python hoặc có kinh nghiệm tham gia và triển khai các dự án về quản lý rủi ro là điểm cộng."
+        },
+        {
+          "job_id": 952308,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1148853001",
+          "title": "Senior - Technology Assurance - Hanoi Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1148853001",
+          "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Senior-Technology-Assurance-Hanoi-Office/1148853001/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Deep knowledge of at least one of following areas ERP, core banking system, database management (Oracle, SQL)"
+        },
+        {
+          "job_id": 1462536,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "597192WD",
+          "title": "Senior Associate, IT Risk Services",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/597192WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Ho-Chi-Minh-City/Senior-Associate--IT-Risk-Services_597192WD",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-23",
+          "quote": "Intermediate coding experiences or use of data technology such as SQL, Alteryx, Celonis, Power BI or Python will be an advantage"
+        },
+        {
+          "job_id": 954789,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "manager-lead-internal-audit-it-systems-process-zalo",
+          "title": "(Manager) Lead Internal Audit (IT Systems & Process), Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/manager-lead-internal-audit-it-systems-process-zalo",
+          "apply_url": "https://zalo.careers/job/manager-lead-internal-audit-it-systems-process-zalo-n-DrZH5puyMdaxLBDQ",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2025-11-24",
+          "quote": "Data skills: basic SQL queries; comfort with logs/metrics; Excel/BI proficiency; scripting (Python) is a plus."
+        },
+        {
+          "job_id": 2603468,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000148976099",
+          "title": "Associate, Internal Audit - Mobility & Deliveries",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000148976099",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000148976099",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with data analytics such as SQL, Python, R, JavaScript, Google Apps Script, KNIME, Power BI, and Tableau."
+        },
+        {
+          "job_id": 1628303,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-1c09-06e4-19f4-08df01ddd619",
+          "title": "Cộng tác viên Quản lý Rủi ro Công nghệ thông tin - Khối Quản trị Rủi ro",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-1c09-06e4-19f4-08df01ddd619",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/qbVnwq",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng tốt Excel và PowerPoint ; biết Power BI, SQL hoặc các công cụ xử lý/phân tích dữ liệu là một lợi thế."
+        }
+      ]
+    },
+    "power-bi": {
+      "skills": [
+        "power-bi"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 7,
+        "jobs_any": 9,
+        "pct_must": 0.022,
+        "pct_any": 0.098,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "GRC Specialist": 1,
+          "Compliance Officer / Analyst": 3,
+          "IT Auditor / IT Risk Manager": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "an-phuoc-commune",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1389108,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144467936",
+          "title": "[Bosch HcP – Internship] ISP Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144467936",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144467936",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-20",
+          "quote": "Good at Microsoft Office (Excel, PowerPoint, PowerBI…)."
+        },
+        {
+          "job_id": 1092125,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035437060",
+          "title": "Manager – Sales & Aftersales Quality Control",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035437060",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035437060",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "…Root Cause Analysis (RCA) Corrective & Preventive Action (CAPA) Risk Management & Internal Control Data Analytics, Power BI, Advanced Excel Project & Stakeholder Management Leadership Competencies Strategic thinking Decision-making and…"
+        },
+        {
+          "job_id": 2603468,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000148976099",
+          "title": "Associate, Internal Audit - Mobility & Deliveries",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000148976099",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000148976099",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with data analytics such as SQL, Python, R, JavaScript, Google Apps Script, KNIME, Power BI, and Tableau."
+        },
+        {
+          "job_id": 1724950,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4457671460",
+          "title": "Senior Internal Auditor",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4457671460",
+          "apply_url": "https://www.linkedin.com/jobs/view/4457671460",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-26",
+          "quote": "Strong data analysis skills; experience with Power BI or similar data analytics tools is a strong plus."
+        },
+        {
+          "job_id": 1628303,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-1c09-06e4-19f4-08df01ddd619",
+          "title": "Cộng tác viên Quản lý Rủi ro Công nghệ thông tin - Khối Quản trị Rủi ro",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-1c09-06e4-19f4-08df01ddd619",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/qbVnwq",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng tốt Excel và PowerPoint ; biết Power BI, SQL hoặc các công cụ xử lý/phân tích dữ liệu là một lợi thế."
+        },
+        {
+          "job_id": 1461933,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1364138366",
+          "title": "A&A - VN - Audit (Senior - Assistant Manager) (Hanoi, Hanoi, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1364138366",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Hanoi-A&A-VN-Audit-%28Senior-Assistant-Manager%29-Hano/1364138366/",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Having knowledge or background in computer science, data science, data analytics, programming, Power BI, SQL language is a priority"
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 1,
+        "jobs_any": 13,
+        "pct_must": 0.13,
+        "pct_any": 0.141,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 4,
+          "unknown": 5
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 7,
+          "GRC Specialist": 2,
+          "IT Auditor / IT Risk Manager": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2470926,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50649",
+          "title": "Senior Legal Operations and Compliance Specialist",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50649",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Senior-Legal-Operations-and-Compliance-Specialist_JR50649",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Excellent communication skills, both written and verbal, with the ability to translate legal concepts for non-legal audiences and prepare clear, concise reports for senior stakeholders;"
+        },
+        {
+          "job_id": 1787958,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121346",
+          "title": "Head of Divisional Controls",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121346",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Head-of-Divisional-Controls_JR121346",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Outstanding stakeholder mgmt. skills – up to executive level and beyond"
+        },
+        {
+          "job_id": 1724950,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4457671460",
+          "title": "Senior Internal Auditor",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4457671460",
+          "apply_url": "https://www.linkedin.com/jobs/view/4457671460",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-26",
+          "quote": "This role is ideal for an audit professional with hands-on internal audit experience in Manufacturing or FMCG, strong business acumen, strong data analysis capabilities, and the ability to engage confidently with stakeholders at all levels."
+        },
+        {
+          "job_id": 1202648,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000143797040",
+          "title": "Specialist, Driver Enforcement",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000143797040",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000143797040",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Planning & Execution: Strong with the proven ability to connect cross-functional teams and drive the end-to-end execution of operational plans."
+        },
+        {
+          "job_id": 951487,
+          "company_slug": "bytedance",
+          "company_name": "ByteDance",
+          "external_id": "7447042353707763976",
+          "title": "Senior Compliance Expert, Vietnam - Global Payment",
+          "url": "https://techjobs.vn/companies/bytedance/jobs/7447042353707763976",
+          "apply_url": "https://joinbytedance.com/search/7447042353707763976",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Proven ability to coordinate partners and internal functions, and to secure firm commitments from stakeholders who do not report to you."
+        },
+        {
+          "job_id": 792,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6691",
+          "title": "Legal Specialist, Business Operations",
+          "url": "https://techjobs.vn/companies/vng/jobs/6691",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6691-legal-specialist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Strong stakeholder management, project management, and task-tracking skills."
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 1,
+        "jobs_any": 11,
+        "pct_must": 0.109,
+        "pct_any": 0.12,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 6,
+          "unknown": 1
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 9,
+          "IT Auditor / IT Risk Manager": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 952304,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1049928401",
+          "title": "Senior Associate | Forensic & Integrity Services (Forensics) | HCMC Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1049928401",
+          "apply_url": "https://careers.ey.com/ey/job/Ho-Chi-Minh-City-Senior-Associate-Forensic-&-Integrity-Services-%28Forensics%29-HCMC-Office/1049928401/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Excellent communication skills (reading, writing, and speaking) – English and Vietnamese."
+        },
+        {
+          "job_id": 415469,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120094",
+          "title": "Manager, Risk Enablement and Delivery",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120094",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Manager--Risk-Enablement-and-Delivery_JR120094-1",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-07",
+          "quote": "Highly developed communication skills - verbal and written"
+        },
+        {
+          "job_id": 920328,
+          "company_slug": "uniqlo",
+          "company_name": "Uniqlo",
+          "external_id": "R00000004166805",
+          "title": "[Production Office] Senior Labor Consulting Management",
+          "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004166805",
+          "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/Vietnam-Production-office/XMLNAME--Production-Office--Senior-Labor-Consulting-Management_R00000004166805",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "Excellent written and verbal communication skills, with the ability to summarise complex situations and data into easily understandable materials"
+        },
+        {
+          "job_id": 954733,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-legal-compliance-specialist-zalo",
+          "title": "Senior Legal Compliance Specialist, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-legal-compliance-specialist-zalo",
+          "apply_url": "https://zalo.careers/job/senior-legal-compliance-specialist-zalo-n-vXTtN_8GbM8cCT4B",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-16",
+          "quote": "Communication Skills : Strong communication skills to guide internal departments and work with external stake holders;"
+        },
+        {
+          "job_id": 1462534,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "715623WD",
+          "title": "Manager - Forensics Services (Risk Consulting)",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/715623WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Ho-Chi-Minh-City/Manager---Forensics-Services--Risk-Consulting-_715623WD",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-23",
+          "quote": "Able to articulate complex issues clearly in written and verbal communication appropriate to diverse audience s ."
+        },
+        {
+          "job_id": 225696,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR111550",
+          "title": "Associate Director, Technology Risks - Divisional Controls (T&EO COO)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR111550",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Associate-Director--Divisional-Controls--T-EO-COO-_JR111550",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "Strong written and verbal communication skills. ​"
+        }
+      ]
+    },
+    "presentation": {
+      "skills": [
+        "presentation"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 1,
+        "jobs_nice": 0,
+        "jobs_any": 1,
+        "pct_must": 0.011,
+        "pct_any": 0.011,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2331113,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "title": "Senior Lead/ Lead- Internal Control",
+          "url": "https://techjobs.vn/companies/momo/jobs/16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/16279-senior-lead-lead-internal-control-01c64f8f0daadb180dca783d0904fb",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Strong risk analysis, reporting, and presentation skills;"
+        }
+      ]
+    },
+    "project-management": {
+      "skills": [
+        "project-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 2,
+        "jobs_any": 8,
+        "pct_must": 0.065,
+        "pct_any": 0.087,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "Compliance Officer / Analyst": 5,
+          "GRC Specialist": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1462539,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "747739WD",
+          "title": "Intern – Risk Services – Business Solution",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/747739WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Ho-Chi-Minh-City/Intern---Risk-Services---Business-Solution_747739WD",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-07-30",
+          "quote": "Ability to easily adapt and prioritize, demonstrating project management skills to handle changing priorities."
+        },
+        {
+          "job_id": 792,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6691",
+          "title": "Legal Specialist, Business Operations",
+          "url": "https://techjobs.vn/companies/vng/jobs/6691",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6691-legal-specialist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Strong stakeholder management, project management, and task-tracking skills."
+        },
+        {
+          "job_id": 954732,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-data-protection-officer-zalo",
+          "title": "Senior Data Protection Officer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-protection-officer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-data-protection-officer-zalo-n--l_GPNYmeaQmTqiI",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-21",
+          "quote": "Strong project management and cross-functional team management skills;"
+        },
+        {
+          "job_id": 952293,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "1369090033",
+          "title": "Manager |GRC Technology | Hanoi Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/1369090033",
+          "apply_url": "https://careers.ey.com/ey/job/Ha-Noi-Manager-GRC-Technology-Hanoi-Office/1369090033/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-13",
+          "quote": null
+        },
+        {
+          "job_id": 2017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119545",
+          "title": "Lead, Customer Due Diligence Support",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119545",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Lead--Customer-Due-Diligence-Support_JR119545",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-23",
+          "quote": "Demonstrated experience in operations, quality management, process improvement, project management or related function will be highly regarded."
+        },
+        {
+          "job_id": 954733,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-legal-compliance-specialist-zalo",
+          "title": "Senior Legal Compliance Specialist, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-legal-compliance-specialist-zalo",
+          "apply_url": "https://zalo.careers/job/senior-legal-compliance-specialist-zalo-n-vXTtN_8GbM8cCT4B",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-16",
+          "quote": "Ability to work independently and manage multiple tasks simultaneously: Strong time and project management skills."
+        }
+      ]
+    }
+  }
+}

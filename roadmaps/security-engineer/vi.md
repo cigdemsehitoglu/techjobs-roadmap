@@ -1,0 +1,1 @@
+Lộ trình cho Security Engineer tại Việt Nam, gộp SOC, pentest, AppSec và DevSecOps, dựng từ các job đang tuyển trên techjobs.vn. Ứng phó sự cố, SIEM và Python là các yêu cầu nổi bật; bảo mật cloud (AWS, Azure) và ISO 27001 xuất hiện ngày càng nhiều, nhất là ở ngân hàng và fintech.

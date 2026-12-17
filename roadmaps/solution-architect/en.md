@@ -1,0 +1,1 @@
+A roadmap for Solution and Software Architects in Vietnam, built from the jobs open on techjobs.vn. Microservices, distributed systems, event-driven architecture and cloud (AWS, Azure, GCP) are the core; JDs usually expect years of backend work first (Java most often). Architecture for LLM applications is starting to appear.

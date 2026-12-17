@@ -1,0 +1,3842 @@
+{
+  "schema_version": 1,
+  "roadmap": "automation-tester",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 158,
+  "companies": 80,
+  "jobs_by_seniority": {
+    "intern_fresher": 3,
+    "junior": 9,
+    "mid": 9,
+    "senior": 63,
+    "lead_plus": 12,
+    "unknown": 62
+  },
+  "jobs_by_role": {
+    "Software Engineer in Test (SDET)": 52,
+    "Automation Tester": 103,
+    "Performance / Load Tester": 3
+  },
+  "topics": {
+    "manual-testing": {
+      "skills": [
+        "manual-testing"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 68,
+        "jobs_nice": 0,
+        "jobs_any": 68,
+        "pct_must": 0.43,
+        "pct_any": 0.43,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 3,
+          "senior": 24,
+          "lead_plus": 3,
+          "unknown": 34
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 14,
+          "Automation Tester": 54
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 39
+          },
+          {
+            "city": "hanoi",
+            "jobs": 16
+          },
+          {
+            "city": "vietnam",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761817,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-0430",
+          "title": "Manual & Automation Tester (Selenium, QA/QC)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-0430",
+          "apply_url": "https://itviec.com/viec-lam-it/manual-automation-tester-selenium-qa-qc-mitek-vietnam-0430",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "4+ years of experience in Software Testing / QA, with hands-on experience in both manual and automated testing"
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "We are seeking a QC Engineer with solid experience in software testing within the FMCG or Retail domain, combining strong manual testing skills with hands-on experience in test automation."
+        },
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "2-3 years of experience in software testing (required)"
+        },
+        {
+          "job_id": 2602929,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148976220",
+          "title": "[IT Delivery Center] Test Automation Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148976220",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148976220",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "You perform exploratory testing in addition to automated UI tests to uncover usability issues, visual glitches, hidden defects and functionality gaps."
+        },
+        {
+          "job_id": 2605314,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-6a26-08df0fee4134",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiểm thử phần mềm tự động - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-6a26-08df0fee4134",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RaVOdq",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Có từ 5 năm kinh nghiệm kiểm thử phần mềm, trong đó có ít nhất 2 năm ở vị trí Test Lead."
+        },
+        {
+          "job_id": 2542041,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148698561",
+          "title": "[ECA] Embedded Software Test Engineer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148698561",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148698561",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Have 0.5 + years of experience in Software Testing"
+        }
+      ]
+    },
+    "test-case-design": {
+      "skills": [
+        "test-case-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 29,
+        "jobs_nice": 1,
+        "jobs_any": 30,
+        "pct_must": 0.184,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 2,
+          "senior": 12,
+          "lead_plus": 3,
+          "unknown": 10
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 6,
+          "Automation Tester": 24
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2595224,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148921849",
+          "title": "[Internship Program Q4] Automation Tester Intern (Selenium)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148921849",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148921849",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-11",
+          "quote": "Execute automated and manual test cases and report test results"
+        },
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Strong experience in creating, maintaining test artifacts (test plan, test cases, test scenarios, test report...)"
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Strong experience in writing and executing test plans, test cases, and test scripts"
+        },
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Having solid knowledge of test case design techniques and testing strategies"
+        },
+        {
+          "job_id": 1983524,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8368",
+          "title": "QA Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8368",
+          "apply_url": "https://sun-asterisk.vn/recruitment/qa-engineer-manual-automation/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Kinh nghiệm chuyên sâu về Manual Testing: Thành thạo lập kế hoạch kiểm thử, thiết kế kịch bản (Test Case Design), chiến lược kiểm thử (Testing Strategies) và quản lý, theo dõi lỗi"
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Strong test case design skills."
+        }
+      ]
+    },
+    "regression-testing": {
+      "skills": [
+        "regression-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 0,
+        "jobs_any": 24,
+        "pct_must": 0.152,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Automation Tester": 18,
+          "Software Engineer in Test (SDET)": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2542041,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148698561",
+          "title": "[ECA] Embedded Software Test Engineer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148698561",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148698561",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Run test cases and regression tests"
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Perform functional, integration, system, regression, and performance testing"
+        },
+        {
+          "job_id": 2195559,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44678",
+          "title": "QC Engineer (Automation)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44678",
+          "apply_url": "https://careers.amaris.com/jobs/44678",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Knowledge of End-to-End (E2E) testing, API testing , and regression testing ."
+        },
+        {
+          "job_id": 2168485,
+          "company_slug": "orgscale-recruitment",
+          "company_name": "Orgscale Recruitment",
+          "external_id": "itviec-2135",
+          "title": "Remote - Senior QA Engineer",
+          "url": "https://techjobs.vn/companies/orgscale-recruitment/jobs/itviec-2135",
+          "apply_url": "https://itviec.com/viec-lam-it/remote-senior-qa-engineer-orgscale-recruitment-2135",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "5+ years of QA experience with strong hands-on testing skills (functional, regression, integration, API, DB, etc.)."
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Perform functional, regression, integration, exploratory, usability, and edge-case testing."
+        },
+        {
+          "job_id": 1264927,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "C9FDF6309F",
+          "title": "QA Automation",
+          "url": "https://techjobs.vn/companies/tyme/jobs/C9FDF6309F",
+          "apply_url": "https://apply.workable.com/j/C9FDF6309F",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Carry out all other testing activities such as Functional testing, Smoke test, Regression testing … and Exploratory testing as required by the project."
+        }
+      ]
+    },
+    "sdlc": {
+      "skills": [
+        "sdlc"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.101,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Automation Tester": 12,
+          "Software Engineer in Test (SDET)": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2397821,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839250",
+          "title": "Junior QA Engineer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839250",
+          "apply_url": "https://careers.dxc.com/job/23839250/junior-qa-engineer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-08",
+          "quote": "Solid understanding of SDLC/STLC and QA best practices."
+        },
+        {
+          "job_id": 2406840,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4463227426",
+          "title": "Quality Assurance Automation Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4463227426",
+          "apply_url": "https://www.linkedin.com/jobs/view/4463227426",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Having good knowledge of SDLC, STLC, and testing principles."
+        },
+        {
+          "job_id": 2411176,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45029",
+          "title": "Automation Tester (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45029",
+          "apply_url": "https://careers.amaris.com/jobs/45029",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of SDLC, STLC, and software testing methodologies."
+        },
+        {
+          "job_id": 2179927,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7940",
+          "title": "Senior Software QA Engineer (Functional/Embedded QA)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7940",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-QA-Engineer--Functional-Embedded-QA-_R7940",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Strong understanding of QA methodologies and software development lifecycle"
+        },
+        {
+          "job_id": 1190168,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143735609",
+          "title": "[EAE] PK - Software Test Engineer - SiL (1 year contract)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143735609",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143735609",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with Software Development Life-Cycle as well as vECU standard: FMU, FMI, DLL or equivalent."
+        },
+        {
+          "job_id": 1026900,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "672b30883a02b8e3f38be9b7",
+          "title": "Automation Quality Engineer (Australian Project)",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/672b30883a02b8e3f38be9b7",
+          "apply_url": "https://www.orientsoftware.com/company/careers/672b30883a02b8e3f38be9b7",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Good understanding of the Software Development Life Cycle (SDLC), particularly in Agile environments."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 45,
+        "jobs_nice": 7,
+        "jobs_any": 52,
+        "pct_must": 0.285,
+        "pct_any": 0.329,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 22,
+          "lead_plus": 3,
+          "unknown": 24
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 9,
+          "Automation Tester": 43
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 28
+          },
+          {
+            "city": "hanoi",
+            "jobs": 15
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761817,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-0430",
+          "title": "Manual & Automation Tester (Selenium, QA/QC)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-0430",
+          "apply_url": "https://itviec.com/viec-lam-it/manual-automation-tester-selenium-qa-qc-mitek-vietnam-0430",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with Agile development methodologies"
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Participate in projects following Agile/Scrum methodologies."
+        },
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Having experience working under the Agile model (Scrum)."
+        },
+        {
+          "job_id": 2602929,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148976220",
+          "title": "[IT Delivery Center] Test Automation Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148976220",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148976220",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "You have working knowledge of Agile methodologies (Scrum, Kanban) and DevOps practices for effective integration of testing into the development process."
+        },
+        {
+          "job_id": 2406840,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4463227426",
+          "title": "Quality Assurance Automation Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4463227426",
+          "apply_url": "https://www.linkedin.com/jobs/view/4463227426",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Strong knowledge of Agile/ SCRUM."
+        },
+        {
+          "job_id": 2407756,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839392",
+          "title": "QA Engineer (ServiceNow Tester)",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839392",
+          "apply_url": "https://careers.dxc.com/job/23839392/qa-engineer-servicenow-tester-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Basic understanding of Agile methodology."
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 74,
+        "jobs_nice": 15,
+        "jobs_any": 89,
+        "pct_must": 0.468,
+        "pct_any": 0.563,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 4,
+          "senior": 39,
+          "lead_plus": 7,
+          "unknown": 34
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 38,
+          "Automation Tester": 49,
+          "Performance / Load Tester": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 53
+          },
+          {
+            "city": "hanoi",
+            "jobs": 28
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2645619,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037715147",
+          "title": "Automation Test Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037715147",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037715147",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-12",
+          "quote": "Requirements Programing language Python andd C/C++ Experience using source version control."
+        },
+        {
+          "job_id": 2542041,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148698561",
+          "title": "[ECA] Embedded Software Test Engineer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148698561",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148698561",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Strong in 1 of following programming language: C/C++/Python/VBA/Perl scripting language, API programming"
+        },
+        {
+          "job_id": 2471160,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0143125",
+          "title": "Senior Automotive Test Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143125",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Automotive-Test-Engineer_R0143125",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in at least one of the following programming/scripting languages: Python (mandatory) , CAPL, C/C++ (good to have)"
+        },
+        {
+          "job_id": 2365254,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65723",
+          "title": "Senior QA Engineer (AI & Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65723",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-QA-Engineer--AI---Computer-Vision-_R65723",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong proficiency in Python for test framework development and data processing."
+        },
+        {
+          "job_id": 2173188,
+          "company_slug": "floware",
+          "company_name": "Floware",
+          "external_id": "itviec-1219",
+          "title": "Senior Automation Test (AI, QA QC, API)",
+          "url": "https://techjobs.vn/companies/floware/jobs/itviec-1219",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-automation-test-ai-qa-qc-api-floware-1219",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on experience with a programming language such as Python"
+        }
+      ]
+    },
+    "java": {
+      "skills": [
+        "java"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 48,
+        "jobs_nice": 4,
+        "jobs_any": 52,
+        "pct_must": 0.304,
+        "pct_any": 0.329,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 4,
+          "senior": 20,
+          "lead_plus": 3,
+          "unknown": 19
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 16,
+          "Automation Tester": 35,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 36
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2751046,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149228859",
+          "title": "[SX/EIT] Automation Tester Intern (Selenium)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149228859",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149228859",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-14",
+          "quote": "Must have program skill using Java, .NET"
+        },
+        {
+          "job_id": 2602929,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148976220",
+          "title": "[IT Delivery Center] Test Automation Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148976220",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148976220",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "You are proficient in test automation using object-oriented languages (such as Java or C#)."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Strong programming skills in Java"
+        },
+        {
+          "job_id": 2411176,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45029",
+          "title": "Automation Tester (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45029",
+          "apply_url": "https://careers.amaris.com/jobs/45029",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Strong hands-on experience with Java and Selenium WebDriver."
+        },
+        {
+          "job_id": 2417653,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839584",
+          "title": "Senior Quality Engineering",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839584",
+          "apply_url": "https://careers.dxc.com/job/23839584/senior-quality-engineering-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Selenium Webdriver automation framework (Java)"
+        },
+        {
+          "job_id": 2229825,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-2909",
+          "title": "QA Automation Tester (C#, JavaScript, Java)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-2909",
+          "apply_url": "https://itviec.com/viec-lam-it/qa-automation-tester-c-javascript-java-mitek-vietnam-2909",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Programming experience in any language (e.g., C#, JavaScript, Java)"
+        }
+      ]
+    },
+    "javascript": {
+      "skills": [
+        "javascript"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 7,
+        "jobs_any": 43,
+        "pct_must": 0.228,
+        "pct_any": 0.272,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 5,
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 14
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 13,
+          "Automation Tester": 28,
+          "Performance / Load Tester": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 28
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Good coding skills at JS, TS"
+        },
+        {
+          "job_id": 2417653,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839584",
+          "title": "Senior Quality Engineering",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839584",
+          "apply_url": "https://careers.dxc.com/job/23839584/senior-quality-engineering-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Cypress (Javascript/ Typescript)"
+        },
+        {
+          "job_id": 2229825,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-2909",
+          "title": "QA Automation Tester (C#, JavaScript, Java)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-2909",
+          "apply_url": "https://itviec.com/viec-lam-it/qa-automation-tester-c-javascript-java-mitek-vietnam-2909",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "Programming experience in any language (e.g., C#, JavaScript, Java)"
+        },
+        {
+          "job_id": 2195559,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44678",
+          "title": "QC Engineer (Automation)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44678",
+          "apply_url": "https://careers.amaris.com/jobs/44678",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on experience with Playwright and TypeScript/JavaScript for test automation."
+        },
+        {
+          "job_id": 1834039,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "75F831C22C",
+          "title": "Automation QC Engineer (Senior)",
+          "url": "https://techjobs.vn/companies/epos/jobs/75F831C22C",
+          "apply_url": "https://apply.workable.com/j/75F831C22C",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Solid programming skills and knowledge of data structures, proficient in any coding languages (Java/JavaScript ) and Automation testing frameworks (such as Selenium/Cucumber/Appium/Playwright/Robot)"
+        }
+      ]
+    },
+    "typescript": {
+      "skills": [
+        "typescript"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 4,
+        "jobs_any": 31,
+        "pct_must": 0.171,
+        "pct_any": 0.196,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 13
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 7,
+          "Automation Tester": 24
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 22
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Good coding skills at JS, TS"
+        },
+        {
+          "job_id": 2417653,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839584",
+          "title": "Senior Quality Engineering",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839584",
+          "apply_url": "https://careers.dxc.com/job/23839584/senior-quality-engineering-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Cypress (Javascript/ Typescript)"
+        },
+        {
+          "job_id": 2195559,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44678",
+          "title": "QC Engineer (Automation)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44678",
+          "apply_url": "https://careers.amaris.com/jobs/44678",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on experience with Playwright and TypeScript/JavaScript for test automation."
+        },
+        {
+          "job_id": 2144751,
+          "company_slug": "orgscale-recruitment",
+          "company_name": "Orgscale Recruitment",
+          "external_id": "itviec-3015",
+          "title": "Remote - Automation QA Lead",
+          "url": "https://techjobs.vn/companies/orgscale-recruitment/jobs/itviec-3015",
+          "apply_url": "https://itviec.com/viec-lam-it/remote-automation-qa-lead-orgscale-recruitment-3015",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-03",
+          "quote": "6+ years in test automation with deep hands-on expertise in Playwright and TypeScript (or a strong equivalent), including test framework architecture."
+        },
+        {
+          "job_id": 1023119,
+          "company_slug": "restaff-house-of-norway",
+          "company_name": "Restaff House Of Norway",
+          "external_id": "369",
+          "title": "Quality Control Engineer (Manual & Automation)",
+          "url": "https://techjobs.vn/companies/restaff-house-of-norway/jobs/369",
+          "apply_url": "https://www.restaff.no/en/careers/369",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Comfortable being hands-on with code — reading C#/JS/TS, writing scripts with AI support, and working in a repository with Git and pull requests."
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 29,
+        "jobs_nice": 11,
+        "jobs_any": 40,
+        "pct_must": 0.184,
+        "pct_any": 0.253,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 3,
+          "senior": 14,
+          "lead_plus": 2,
+          "unknown": 18
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 11,
+          "Automation Tester": 29
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge of API Testing (REST/GraphQL), SQL data validation, and complex database architectures."
+        },
+        {
+          "job_id": 2641153,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1367952955",
+          "title": "Senior Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1367952955",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Test-Lead/1367952955/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Perform data validation using SQL queries."
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with databases and SQL queries."
+        },
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience in using SQL statements"
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with SQL and at least one database , such as MySQL, SQL Server, PostgreSQL, or Oracle"
+        },
+        {
+          "job_id": 1983524,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8368",
+          "title": "QA Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8368",
+          "apply_url": "https://sun-asterisk.vn/recruitment/qa-engineer-manual-automation/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Có kinh nghiệm sử dụng SQL để truy vấn, kiểm tra và xác thực dữ liệu"
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 23,
+        "jobs_nice": 6,
+        "jobs_any": 29,
+        "pct_must": 0.146,
+        "pct_any": 0.184,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 4,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 10
+        },
+        "by_role": {
+          "Automation Tester": 21,
+          "Software Engineer in Test (SDET)": 7,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 19
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2751046,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149228859",
+          "title": "[SX/EIT] Automation Tester Intern (Selenium)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149228859",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149228859",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-14",
+          "quote": "Ability to know how to use source control basically."
+        },
+        {
+          "job_id": 2645619,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037715147",
+          "title": "Automation Test Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037715147",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037715147",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-12",
+          "quote": "Requirements Programing language Python andd C/C++ Experience using source version control."
+        },
+        {
+          "job_id": 2411176,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45029",
+          "title": "Automation Tester (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45029",
+          "apply_url": "https://careers.amaris.com/jobs/45029",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Familiarity with Git and CI/CD tools such as Jenkins, GitLab CI, or Azure DevOps."
+        },
+        {
+          "job_id": 2173188,
+          "company_slug": "floware",
+          "company_name": "Floware",
+          "external_id": "itviec-1219",
+          "title": "Senior Automation Test (AI, QA QC, API)",
+          "url": "https://techjobs.vn/companies/floware/jobs/itviec-1219",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-automation-test-ai-qa-qc-api-floware-1219",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience in CI/CD process (Github, Jenkins, Gitlab CI, nightly run, etc.)"
+        },
+        {
+          "job_id": 1785572,
+          "company_slug": "nakivo",
+          "company_name": "Nakivo",
+          "external_id": "itviec-2956",
+          "title": "Performance QA Engineer",
+          "url": "https://techjobs.vn/companies/nakivo/jobs/itviec-2956",
+          "apply_url": "https://itviec.com/viec-lam-it/performance-qa-engineer-nakivo-2956",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Basic knowledge of version control systems (e.g., Git)"
+        },
+        {
+          "job_id": 1264927,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "C9FDF6309F",
+          "title": "QA Automation",
+          "url": "https://techjobs.vn/companies/tyme/jobs/C9FDF6309F",
+          "apply_url": "https://apply.workable.com/j/C9FDF6309F",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Experience with Version Control (GIT) and CI/CD (Teamcity / Jenkin)"
+        }
+      ]
+    },
+    "test-automation": {
+      "skills": [
+        "test-automation"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 83,
+        "jobs_nice": 5,
+        "jobs_any": 88,
+        "pct_must": 0.525,
+        "pct_any": 0.557,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 3,
+          "senior": 39,
+          "lead_plus": 7,
+          "unknown": 33
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 33,
+          "Automation Tester": 54,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 53
+          },
+          {
+            "city": "hanoi",
+            "jobs": 21
+          },
+          {
+            "city": "vietnam",
+            "jobs": 9
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Operating at a Leadership level, you combine deep hands-on testing execution (Manual, E2E/API Automation, Performance, and Security awareness) with strategic Quality Enablement."
+        },
+        {
+          "job_id": 2761817,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-0430",
+          "title": "Manual & Automation Tester (Selenium, QA/QC)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-0430",
+          "apply_url": "https://itviec.com/viec-lam-it/manual-automation-tester-selenium-qa-qc-mitek-vietnam-0430",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "4+ years of experience in Software Testing / QA, with hands-on experience in both manual and automated testing"
+        },
+        {
+          "job_id": 2641153,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1367952955",
+          "title": "Senior Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1367952955",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Test-Lead/1367952955/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Test Automation Development"
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "We are seeking a QC Engineer with solid experience in software testing within the FMCG or Retail domain, combining strong manual testing skills with hands-on experience in test automation."
+        },
+        {
+          "job_id": 2602929,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148976220",
+          "title": "[IT Delivery Center] Test Automation Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148976220",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148976220",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "You have at least three years of experience in software testing, with a strong focus on automation and proven manual testing skills."
+        },
+        {
+          "job_id": 2542041,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148698561",
+          "title": "[ECA] Embedded Software Test Engineer",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148698561",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148698561",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Running & Develop automation scripts"
+        }
+      ]
+    },
+    "api-testing": {
+      "skills": [
+        "api-testing"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 77,
+        "jobs_nice": 10,
+        "jobs_any": 87,
+        "pct_must": 0.487,
+        "pct_any": 0.551,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 7,
+          "senior": 40,
+          "lead_plus": 5,
+          "unknown": 29
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 24,
+          "Automation Tester": 61,
+          "Performance / Load Tester": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 56
+          },
+          {
+            "city": "hanoi",
+            "jobs": 21
+          },
+          {
+            "city": "da-nang",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Strong knowledge of API Testing (REST/GraphQL), SQL data validation, and complex database architectures."
+        },
+        {
+          "job_id": 2761817,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-0430",
+          "title": "Manual & Automation Tester (Selenium, QA/QC)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-0430",
+          "apply_url": "https://itviec.com/viec-lam-it/manual-automation-tester-selenium-qa-qc-mitek-vietnam-0430",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Nice to have: SQL, Postman, CI/CD, and Python"
+        },
+        {
+          "job_id": 2641153,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1367952955",
+          "title": "Senior Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1367952955",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Test-Lead/1367952955/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Automate REST and SOAP API testing."
+        },
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experienced in testing API using Postman, Soap UI …"
+        },
+        {
+          "job_id": 2605314,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-6a26-08df0fee4134",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiểm thử phần mềm tự động - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-6a26-08df0fee4134",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RaVOdq",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm Functional Test, Integration Test và kiểm thử API (Postman, SOAP UI)."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Familiarity with testing tools such as Postman and Charles"
+        }
+      ]
+    },
+    "integration-testing": {
+      "skills": [
+        "integration-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.12,
+        "pct_any": 0.12,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 5,
+          "Automation Tester": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2605314,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-6a26-08df0fee4134",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiểm thử phần mềm tự động - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-6a26-08df0fee4134",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RaVOdq",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm Functional Test, Integration Test và kiểm thử API (Postman, SOAP UI)."
+        },
+        {
+          "job_id": 1258317,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143997854",
+          "title": "[BD] Senior Test Automation Engineer (Python, Playwright) - AI Global Product ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143997854",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143997854",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "API and integration testing"
+        },
+        {
+          "job_id": 1026900,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "672b30883a02b8e3f38be9b7",
+          "title": "Automation Quality Engineer (Australian Project)",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/672b30883a02b8e3f38be9b7",
+          "apply_url": "https://www.orientsoftware.com/company/careers/672b30883a02b8e3f38be9b7",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Strong hands-on experience in unit testing, integration testing, regression testing, API testing, and database testing, testing framework or tools."
+        },
+        {
+          "job_id": 109104,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6a6abcaf64089d0c4eaa7a8d",
+          "title": "Automation Tester - ENG GOOD - DU33",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6a6abcaf64089d0c4eaa7a8d",
+          "apply_url": "https://vmogroup.com/recruitment/automation-tester-eng-good-du33",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Experience with end-to-end testing, regression testing, integration testing, white-box testing, and black-box testing."
+        },
+        {
+          "job_id": 2168485,
+          "company_slug": "orgscale-recruitment",
+          "company_name": "Orgscale Recruitment",
+          "external_id": "itviec-2135",
+          "title": "Remote - Senior QA Engineer",
+          "url": "https://techjobs.vn/companies/orgscale-recruitment/jobs/itviec-2135",
+          "apply_url": "https://itviec.com/viec-lam-it/remote-senior-qa-engineer-orgscale-recruitment-2135",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": null
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": null
+        }
+      ]
+    },
+    "playwright": {
+      "skills": [
+        "playwright"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 45,
+        "jobs_nice": 9,
+        "jobs_any": 54,
+        "pct_must": 0.285,
+        "pct_any": 0.342,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 5,
+          "senior": 24,
+          "lead_plus": 3,
+          "unknown": 17
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 10,
+          "Automation Tester": 44
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 36
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with automation frameworks such as Selenium, Cucumber, Appium, Playwright, or Robot Framework"
+        },
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "At least 4 year of experience with Playwright"
+        },
+        {
+          "job_id": 2411617,
+          "company_slug": "aperia-solutions",
+          "company_name": "Aperia Solutions",
+          "external_id": "5232102007",
+          "title": "Senior QA Automation Engineer (Playwright) - HCMC (Vietnam) Office",
+          "url": "https://techjobs.vn/companies/aperia-solutions/jobs/5232102007",
+          "apply_url": "https://job-boards.greenhouse.io/aperiasolutions/jobs/5232102007",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "We are seeking a highly skilled and motivated Senior QA Automation Engineer (Playwright) to join our team in Ho Chi Minh City, Vietnam."
+        },
+        {
+          "job_id": 2195559,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44678",
+          "title": "QC Engineer (Automation)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44678",
+          "apply_url": "https://careers.amaris.com/jobs/44678",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on experience with Playwright and TypeScript/JavaScript for test automation."
+        },
+        {
+          "job_id": 2144751,
+          "company_slug": "orgscale-recruitment",
+          "company_name": "Orgscale Recruitment",
+          "external_id": "itviec-3015",
+          "title": "Remote - Automation QA Lead",
+          "url": "https://techjobs.vn/companies/orgscale-recruitment/jobs/itviec-3015",
+          "apply_url": "https://itviec.com/viec-lam-it/remote-automation-qa-lead-orgscale-recruitment-3015",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-03",
+          "quote": "6+ years in test automation with deep hands-on expertise in Playwright and TypeScript (or a strong equivalent), including test framework architecture."
+        }
+      ]
+    },
+    "selenium": {
+      "skills": [
+        "selenium"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 39,
+        "jobs_nice": 12,
+        "jobs_any": 51,
+        "pct_must": 0.247,
+        "pct_any": 0.323,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 4,
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 21
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 10,
+          "Automation Tester": 40,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 30
+          },
+          {
+            "city": "hanoi",
+            "jobs": 16
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2595224,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148921849",
+          "title": "[Internship Program Q4] Automation Tester Intern (Selenium)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148921849",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148921849",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-11",
+          "quote": "Experienced in using Selenium (is plus)"
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Hands-on experience with automation testing tools/frameworks (e.g., Selenium, Appium, Cypress, or similar)."
+        },
+        {
+          "job_id": 2602929,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148976220",
+          "title": "[IT Delivery Center] Test Automation Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148976220",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148976220",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "You have experience with UI automation testing using tools like Selenium or JavaScript frameworks such as WebdriverIO."
+        },
+        {
+          "job_id": 2605314,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-9f4b-3a44-6a26-08df0fee4134",
+          "title": "Chuyên viên cao cấp/Trưởng nhóm Kiểm thử phần mềm tự động - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-6a26-08df0fee4134",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RaVOdq",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Có khả năng xây dựng hoặc duy trì Automation Test (Selenium, Katalon...)."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with automation frameworks such as Selenium, Cucumber, Appium, Playwright, or Robot Framework"
+        }
+      ]
+    },
+    "cypress": {
+      "skills": [
+        "cypress"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 6,
+        "jobs_any": 30,
+        "pct_must": 0.152,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 3,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 6,
+          "Automation Tester": 24
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Deep expertise in Test Automation: hands-on mastery of JavaScript / TypeScript (or Python) using Playwright, Cypress, or Selenium."
+        },
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Hands-on experience with automation testing tools/frameworks (e.g., Selenium, Appium, Cypress, or similar)."
+        },
+        {
+          "job_id": 2417653,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839584",
+          "title": "Senior Quality Engineering",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839584",
+          "apply_url": "https://careers.dxc.com/job/23839584/senior-quality-engineering-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Cypress (Javascript/ Typescript)"
+        },
+        {
+          "job_id": 1790755,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6a8feea5b51e7a001c963826",
+          "title": "QA Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6a8feea5b51e7a001c963826",
+          "apply_url": "https://jobs.everfit.vn/jobs/6a8feea5b51e7a001c963826",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Working experience with at least one test automation framework such as Cypress, Playwright or Selenium, with the ability to write and maintain your own tests."
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Experience in:Functional TestingRegression TestingIntegration TestingExploratory TestingSmoke/Sanity TestingUAT supportExperience with automation tools/frameworks such as Selenium, Playwright, Cypress, or Appium."
+        },
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Hands-on experience with test automation tools (e.g., Selenium, Appium, Cypress, Playwright, Robot Framework)"
+        }
+      ]
+    },
+    "page-object-model": {
+      "skills": [
+        "page-object-model"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.044,
+        "pct_any": 0.057,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Automation Tester": 7,
+          "Software Engineer in Test (SDET)": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Understand about Page Object Model"
+        },
+        {
+          "job_id": 145636,
+          "company_slug": "kiotviet",
+          "company_name": "KiotViet",
+          "external_id": "test-engineer-auto-exploring-testing",
+          "title": "KVA – Test Engineer (Auto + Exploring Testing)",
+          "url": "https://techjobs.vn/companies/kiotviet/jobs/test-engineer-auto-exploring-testing",
+          "apply_url": "https://about.kiotviet.vn/jobs/test-engineer-auto-exploring-testing/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "+ Page Object Model, Locator Strategy (CSS/XPath);"
+        },
+        {
+          "job_id": 1959,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120776",
+          "title": "Senior Automation Test",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120776",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Automation-Test_JR120776",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Knowledge of UI Automation using Selenium, Cucumber, Page Object Design Pattern, Page Factory, TestNG etc."
+        },
+        {
+          "job_id": 110796,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "14361",
+          "title": "Senior Quality Control Engineer (Manual & Automation Testing)",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/14361",
+          "apply_url": "https://galaxyholdings.co/en/job/senior-quality-control-engineer-manual-automation-testing/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-05-14",
+          "quote": "Proven experience designing and building automation frameworks from scratch (not just maintaining existing ones), with strong knowledge of design patterns such as Page Object Model, Factory, Dependency Injection, and Data-Driven Testing."
+        },
+        {
+          "job_id": 954776,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-automation-qc-engineer-sdet-zalo",
+          "title": "(Senior) Automation QC Engineer | SDET, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-automation-qc-engineer-sdet-zalo",
+          "apply_url": "https://zalo.careers/job/senior-automation-qc-engineer-sdet-zalo-n--3Y6JH2y3ohQiRrH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-02",
+          "quote": "Experience design patterns, such as Page Object Model (POM) and Screen Object, to ensure code maintainability and reusability;"
+        },
+        {
+          "job_id": 2195559,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44678",
+          "title": "QC Engineer (Automation)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44678",
+          "apply_url": "https://careers.amaris.com/jobs/44678",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Familiarity with automation design patterns such as Page Object Model (POM) is preferred."
+        }
+      ]
+    },
+    "robot-framework": {
+      "skills": [
+        "robot-framework"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 4,
+        "jobs_any": 16,
+        "pct_must": 0.076,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 1,
+          "Automation Tester": 15
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with automation frameworks such as Selenium, Cucumber, Appium, Playwright, or Robot Framework"
+        },
+        {
+          "job_id": 2229825,
+          "company_slug": "mitek-vietnam",
+          "company_name": "Mitek Vietnam",
+          "external_id": "itviec-2909",
+          "title": "QA Automation Tester (C#, JavaScript, Java)",
+          "url": "https://techjobs.vn/companies/mitek-vietnam/jobs/itviec-2909",
+          "apply_url": "https://itviec.com/viec-lam-it/qa-automation-tester-c-javascript-java-mitek-vietnam-2909",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-05",
+          "quote": "4+ years of experience with automation testing frameworks (e.g, Robot Framework or Selenium or equivalent tools.)"
+        },
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Hands-on experience with test automation tools (e.g., Selenium, Appium, Cypress, Playwright, Robot Framework)"
+        },
+        {
+          "job_id": 952218,
+          "company_slug": "axon-networks",
+          "company_name": "Axon Networks",
+          "external_id": "fk0zdow",
+          "title": "Senior QA Automation Engineer (Hanoi, Hybrid)",
+          "url": "https://techjobs.vn/companies/axon-networks/jobs/fk0zdow",
+          "apply_url": "https://axon-networks.hire.trakstar.com/jobs/fk0zdow/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Extensive knowledge and experience in Python and robot framework."
+        },
+        {
+          "job_id": 2546706,
+          "company_slug": "ingenico-vietnam",
+          "company_name": "Ingenico Vietnam",
+          "external_id": "itviec-0000",
+          "title": "Auto/ Manual QA Engineer (Salary upto 2500 USD/month)",
+          "url": "https://techjobs.vn/companies/ingenico-vietnam/jobs/itviec-0000",
+          "apply_url": "https://itviec.com/viec-lam-it/auto-manual-qa-engineer-salary-upto-2500-usd-month-ingenico-vietnam-0000",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Experience with Robot Framework, Cypress, Katalon, Serenity, or equivalent frameworks."
+        },
+        {
+          "job_id": 751059,
+          "company_slug": "ntt-data-vds",
+          "company_name": "Ntt Data Vds",
+          "external_id": "itviec-5200",
+          "title": "Software Tester (Manual + Auto) - Up to 30M",
+          "url": "https://techjobs.vn/companies/ntt-data-vds/jobs/itviec-5200",
+          "apply_url": "https://itviec.com/viec-lam-it/software-tester-manual-auto-up-to-30m-ntt-data-vds-5200",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "Has experience with automation testing such as Appium Server/Appium Inspector/ Robot framework/Python/Java basic"
+        }
+      ]
+    },
+    "bdd": {
+      "skills": [
+        "bdd"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 9,
+        "jobs_any": 19,
+        "pct_must": 0.063,
+        "pct_any": 0.12,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 0,
+          "unknown": 8
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 5,
+          "Automation Tester": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2641153,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1367952955",
+          "title": "Senior Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1367952955",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Test-Lead/1367952955/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Develop and maintain hybrid, data-driven, keyword-driven, and BDD frameworks."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with automation frameworks such as Selenium, Cucumber, Appium, Playwright, or Robot Framework"
+        },
+        {
+          "job_id": 1834039,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "75F831C22C",
+          "title": "Automation QC Engineer (Senior)",
+          "url": "https://techjobs.vn/companies/epos/jobs/75F831C22C",
+          "apply_url": "https://apply.workable.com/j/75F831C22C",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Solid programming skills and knowledge of data structures, proficient in any coding languages (Java/JavaScript ) and Automation testing frameworks (such as Selenium/Cucumber/Appium/Playwright/Robot)"
+        },
+        {
+          "job_id": 2546706,
+          "company_slug": "ingenico-vietnam",
+          "company_name": "Ingenico Vietnam",
+          "external_id": "itviec-0000",
+          "title": "Auto/ Manual QA Engineer (Salary upto 2500 USD/month)",
+          "url": "https://techjobs.vn/companies/ingenico-vietnam/jobs/itviec-0000",
+          "apply_url": "https://itviec.com/viec-lam-it/auto-manual-qa-engineer-salary-upto-2500-usd-month-ingenico-vietnam-0000",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-13",
+          "quote": "Understanding of POM, BDD, TDD, and Data-Driven Testing."
+        },
+        {
+          "job_id": 1959,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120776",
+          "title": "Senior Automation Test",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120776",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Automation-Test_JR120776",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Knowledge of UI Automation using Selenium, Cucumber, Page Object Design Pattern, Page Factory, TestNG etc."
+        },
+        {
+          "job_id": 1838,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1529",
+          "title": "MT | Senior Automation QA Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1529",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1529/mt-%7c-senior-automation-qa-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Skilled in building test automation frameworks from scratch including BDD & TDD"
+        }
+      ]
+    },
+    "appium": {
+      "skills": [
+        "appium"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 7,
+        "jobs_any": 25,
+        "pct_must": 0.114,
+        "pct_any": 0.158,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 1,
+          "unknown": 10
+        },
+        "by_role": {
+          "Automation Tester": 20,
+          "Software Engineer in Test (SDET)": 4,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2596993,
+          "company_slug": "masan",
+          "company_name": "Masan Group",
+          "external_id": "li-4464853690",
+          "title": "Senior Quality Control Engineer (FMCG/Retail Domain)",
+          "url": "https://techjobs.vn/companies/masan/jobs/li-4464853690",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464853690",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Hands-on experience with automation testing tools/frameworks (e.g., Selenium, Appium, Cypress, or similar)."
+        },
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Hands-on experience with automation frameworks such as Selenium, Cucumber, Appium, Playwright, or Robot Framework"
+        },
+        {
+          "job_id": 1834039,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "75F831C22C",
+          "title": "Automation QC Engineer (Senior)",
+          "url": "https://techjobs.vn/companies/epos/jobs/75F831C22C",
+          "apply_url": "https://apply.workable.com/j/75F831C22C",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Solid programming skills and knowledge of data structures, proficient in any coding languages (Java/JavaScript ) and Automation testing frameworks (such as Selenium/Cucumber/Appium/Playwright/Robot)"
+        },
+        {
+          "job_id": 1785572,
+          "company_slug": "nakivo",
+          "company_name": "Nakivo",
+          "external_id": "itviec-2956",
+          "title": "Performance QA Engineer",
+          "url": "https://techjobs.vn/companies/nakivo/jobs/itviec-2956",
+          "apply_url": "https://itviec.com/viec-lam-it/performance-qa-engineer-nakivo-2956",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Familiarity with automation testing tools such as Selenium, Appium, or similar"
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Experience in:Functional TestingRegression TestingIntegration TestingExploratory TestingSmoke/Sanity TestingUAT supportExperience with automation tools/frameworks such as Selenium, Playwright, Cypress, or Appium."
+        },
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Hands-on experience with test automation tools (e.g., Selenium, Appium, Cypress, Playwright, Robot Framework)"
+        }
+      ]
+    },
+    "mobile-testing": {
+      "skills": [
+        "mobile-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 2,
+        "jobs_any": 16,
+        "pct_must": 0.089,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 5,
+          "Automation Tester": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1264927,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "C9FDF6309F",
+          "title": "QA Automation",
+          "url": "https://techjobs.vn/companies/tyme/jobs/C9FDF6309F",
+          "apply_url": "https://apply.workable.com/j/C9FDF6309F",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Have opportunities to learn and practice Automation Testing, Performance Testing, … (Automation test for Mobile Testing, Web Testing, API Testing, Serverless Testing, Micro-service Testing, …)"
+        },
+        {
+          "job_id": 1838,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1529",
+          "title": "MT | Senior Automation QA Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1529",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1529/mt-%7c-senior-automation-qa-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Expertise of Web, API and/or Mobile testing"
+        },
+        {
+          "job_id": 110796,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "14361",
+          "title": "Senior Quality Control Engineer (Manual & Automation Testing)",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/14361",
+          "apply_url": "https://galaxyholdings.co/en/job/senior-quality-control-engineer-manual-automation-testing/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-05-14",
+          "quote": "Solid understanding of mobile testing fundamentals: device fragmentation, OS versioning, gestures, push notifications, deep linking, offline behavior, and app lifecycle."
+        },
+        {
+          "job_id": 954776,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-automation-qc-engineer-sdet-zalo",
+          "title": "(Senior) Automation QC Engineer | SDET, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-automation-qc-engineer-sdet-zalo",
+          "apply_url": "https://zalo.careers/job/senior-automation-qc-engineer-sdet-zalo-n--3Y6JH2y3ohQiRrH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-02",
+          "quote": "Good understanding of Model Context Protocol (MCP), AI-integrated mobile testing solutions;"
+        },
+        {
+          "job_id": 1513053,
+          "company_slug": "colonial-surety",
+          "company_name": "Colonial Surety Company",
+          "external_id": "breezy-26543be864b6",
+          "title": "QA Engineer - Manual/Visual tester and automation tester",
+          "url": "https://techjobs.vn/companies/colonial-surety/jobs/breezy-26543be864b6",
+          "apply_url": "https://colonial-surety-company.breezy.hr/p/26543be864b6-qa-engineer-manual-visual-tester-and-automation-tester",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2023-12-01",
+          "quote": "Experience in Mobile App Testing, Web Development, and Enterprise Software testing."
+        },
+        {
+          "job_id": 1983524,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8368",
+          "title": "QA Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8368",
+          "apply_url": "https://sun-asterisk.vn/recruitment/qa-engineer-manual-automation/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": null
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 56,
+        "jobs_nice": 20,
+        "jobs_any": 76,
+        "pct_must": 0.354,
+        "pct_any": 0.481,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 6,
+          "senior": 35,
+          "lead_plus": 5,
+          "unknown": 25
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 26,
+          "Automation Tester": 49,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 47
+          },
+          {
+            "city": "hanoi",
+            "jobs": 19
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Conduct hands-on automation code reviews, enforce coding standards, eliminate test flakiness, and integrate quality gates into CI/CD pipelines (GitHub Actions, GitLab CI)."
+        },
+        {
+          "job_id": 2641153,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1367952955",
+          "title": "Senior Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1367952955",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Test-Lead/1367952955/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Integrate API testing into CI/CD pipelines."
+        },
+        {
+          "job_id": 2467850,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-4350",
+          "title": "Middle/Senior Automation QC (Tester, QA QC)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-4350",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-automation-qc-tester-qa-qc-saigon-technology-4350",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in CI/CD test automation intergration"
+        },
+        {
+          "job_id": 2471160,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0143125",
+          "title": "Senior Automotive Test Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143125",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Automotive-Test-Engineer_R0143125",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in integrating automated test scripts into CI/CD pipeline: Jenkins / GitLab / Azure DevOps (good to have)"
+        },
+        {
+          "job_id": 2411176,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45029",
+          "title": "Automation Tester (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45029",
+          "apply_url": "https://careers.amaris.com/jobs/45029",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Familiarity with Git and CI/CD tools such as Jenkins, GitLab CI, or Azure DevOps."
+        },
+        {
+          "job_id": 2411617,
+          "company_slug": "aperia-solutions",
+          "company_name": "Aperia Solutions",
+          "external_id": "5232102007",
+          "title": "Senior QA Automation Engineer (Playwright) - HCMC (Vietnam) Office",
+          "url": "https://techjobs.vn/companies/aperia-solutions/jobs/5232102007",
+          "apply_url": "https://job-boards.greenhouse.io/aperiasolutions/jobs/5232102007",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Hands-on experience with CI/CD pipelines, preferably using Azure DevOps"
+        }
+      ]
+    },
+    "jenkins": {
+      "skills": [
+        "jenkins"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 11,
+        "jobs_any": 27,
+        "pct_must": 0.101,
+        "pct_any": 0.171,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 13
+        },
+        "by_role": {
+          "Automation Tester": 19,
+          "Software Engineer in Test (SDET)": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "remote-apac",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2365254,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65723",
+          "title": "Senior QA Engineer (AI & Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65723",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-QA-Engineer--AI---Computer-Vision-_R65723",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on experience with Docker containerization and CI/CD tools (Jenkins, GitLab CI, GitHub Actions)."
+        },
+        {
+          "job_id": 2173188,
+          "company_slug": "floware",
+          "company_name": "Floware",
+          "external_id": "itviec-1219",
+          "title": "Senior Automation Test (AI, QA QC, API)",
+          "url": "https://techjobs.vn/companies/floware/jobs/itviec-1219",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-automation-test-ai-qa-qc-api-floware-1219",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience in CI/CD process (Github, Jenkins, Gitlab CI, nightly run, etc.)"
+        },
+        {
+          "job_id": 857142,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1020",
+          "title": "Senior QC Engineer (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1020",
+          "apply_url": "https://careers.onemount.com/jobs/1020",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-12",
+          "quote": "Practical experience with CI/CD tools such as Jenkins, GitLab CI/CD, GitHub Actions, or Azure DevOps."
+        },
+        {
+          "job_id": 102947,
+          "company_slug": "kiotviet",
+          "company_name": "KiotViet",
+          "external_id": "kv-retail-test-engineer",
+          "title": "KV Retail – Test Engineer",
+          "url": "https://techjobs.vn/companies/kiotviet/jobs/kv-retail-test-engineer",
+          "apply_url": "https://about.kiotviet.vn/jobs/kv-retail-test-engineer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Làm việc được với CI/CD và quản lý mã nguồn (Git, Jenkins…) ở mức vận hành pipeline có sẵn;"
+        },
+        {
+          "job_id": 76841,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "114500",
+          "title": "Senior Software Engineer in Test (SDET)",
+          "url": "https://techjobs.vn/companies/timo/jobs/114500",
+          "apply_url": "https://timo.vn/career/senior-software-engineer-in-test-sdet/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-12",
+          "quote": "Experience integrating tests into CI/CD pipelines: Jenkins, GitLab CI, or similar"
+        },
+        {
+          "job_id": 1753576,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840028",
+          "title": "Senior Software Engineer, Quality Assurance",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840028",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840028-senior-software-engineer-quality-assurance",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Experience with CI/CD tools (e.g., Jenkins, GitHub Actions, CircleCI) and cloud-based infrastructure testing."
+        }
+      ]
+    },
+    "github-actions": {
+      "skills": [
+        "github-actions"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 2,
+        "jobs_any": 14,
+        "pct_must": 0.076,
+        "pct_any": 0.089,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Automation Tester": 8,
+          "Software Engineer in Test (SDET)": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "remote-apac",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Conduct hands-on automation code reviews, enforce coding standards, eliminate test flakiness, and integrate quality gates into CI/CD pipelines (GitHub Actions, GitLab CI)."
+        },
+        {
+          "job_id": 2365254,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65723",
+          "title": "Senior QA Engineer (AI & Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65723",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-QA-Engineer--AI---Computer-Vision-_R65723",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on experience with Docker containerization and CI/CD tools (Jenkins, GitLab CI, GitHub Actions)."
+        },
+        {
+          "job_id": 857142,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1020",
+          "title": "Senior QC Engineer (Fintech/Financial)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1020",
+          "apply_url": "https://careers.onemount.com/jobs/1020",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-12",
+          "quote": "Practical experience with CI/CD tools such as Jenkins, GitLab CI/CD, GitHub Actions, or Azure DevOps."
+        },
+        {
+          "job_id": 412460,
+          "company_slug": "clearer",
+          "company_name": "Clearer",
+          "external_id": "6d9a35f7-95de-4e7f-8454-b2fb9e64c36b",
+          "title": "QA Automation Engineer I",
+          "url": "https://techjobs.vn/companies/clearer/jobs/6d9a35f7-95de-4e7f-8454-b2fb9e64c36b",
+          "apply_url": "https://jobs.lever.co/Clearer/6d9a35f7-95de-4e7f-8454-b2fb9e64c36b",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-07",
+          "quote": "Basic familiarity with Git and CI/CD workflows such as GitHub Actions ."
+        },
+        {
+          "job_id": 522329,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "69eb32dd7b0e22a0a1b8860d",
+          "title": "Senior Automation Quality Engineer",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/69eb32dd7b0e22a0a1b8860d",
+          "apply_url": "https://www.orientsoftware.com/company/careers/69eb32dd7b0e22a0a1b8860d",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-03",
+          "quote": "Strong experience building and maintaining CI/CD pipelines using GitHub Actions."
+        },
+        {
+          "job_id": 1753576,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840028",
+          "title": "Senior Software Engineer, Quality Assurance",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840028",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840028-senior-software-engineer-quality-assurance",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Experience with CI/CD tools (e.g., Jenkins, GitHub Actions, CircleCI) and cloud-based infrastructure testing."
+        }
+      ]
+    },
+    "docker": {
+      "skills": [
+        "docker"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 7,
+        "jobs_any": 12,
+        "pct_must": 0.032,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Automation Tester": 5,
+          "Software Engineer in Test (SDET)": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2645619,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037715147",
+          "title": "Automation Test Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037715147",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037715147",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-12",
+          "quote": "Experience with Docker and containerized development environments."
+        },
+        {
+          "job_id": 2365254,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65723",
+          "title": "Senior QA Engineer (AI & Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65723",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-QA-Engineer--AI---Computer-Vision-_R65723",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on experience with Docker containerization and CI/CD tools (Jenkins, GitLab CI, GitHub Actions)."
+        },
+        {
+          "job_id": 2758357,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "209",
+          "title": "[Hanoi] Fullstack QA Engineer Lead (Manual, Auto, AI Adoption)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/209",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-fullstack-qa-engineer-lead-manual-auto-ai-adoption",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": null
+        },
+        {
+          "job_id": 2179927,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7940",
+          "title": "Senior Software QA Engineer (Functional/Embedded QA)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7940",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-QA-Engineer--Functional-Embedded-QA-_R7940",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience with cloud platforms and container technologies (e.g., Kubernetes, Docker)"
+        },
+        {
+          "job_id": 1374604,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "itviec-1735",
+          "title": "Automation Test Engineer (Java)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/itviec-1735",
+          "apply_url": "https://itviec.com/viec-lam-it/automation-test-engineer-java-ngan-hang-tmcp-sai-gon-ha-noi-shb-1735",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Experience with tools such as Serenity BDD, Selenium, Jenkins, and Docker is a plus."
+        },
+        {
+          "job_id": 1061276,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1363682955",
+          "title": "SDET Test Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1363682955",
+          "apply_url": "https://careers.hcltech.com/job/SDET-Test-Lead/1363682955/",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-15",
+          "quote": "Experience with Docker"
+        }
+      ]
+    },
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 1,
+        "jobs_any": 17,
+        "pct_must": 0.101,
+        "pct_any": 0.108,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 12,
+          "Automation Tester": 4,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "remote-apac",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2645619,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037715147",
+          "title": "Automation Test Collaborator",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037715147",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037715147",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-12",
+          "quote": "knowledge of Linux operating systems / command-line (CLI) environment."
+        },
+        {
+          "job_id": 2365254,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65723",
+          "title": "Senior QA Engineer (AI & Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65723",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-QA-Engineer--AI---Computer-Vision-_R65723",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Proficient in Linux environments and Bash/Shell scripting."
+        },
+        {
+          "job_id": 2150361,
+          "company_slug": "nvidia",
+          "company_name": "NVIDIA",
+          "external_id": "JR2024404",
+          "title": "Senior Software Development Engineer in Test - SDET",
+          "url": "https://techjobs.vn/companies/nvidia/jobs/JR2024404",
+          "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Senior-Software-Development-Engineer-in-Test---SDET_JR2024404-1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Proficient in Unix/Linux and shell/python programming skills."
+        },
+        {
+          "job_id": 1061257,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1357862455",
+          "title": "Senior Tester (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1357862455",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Tester/1357862455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-15",
+          "quote": "Also, the candidate should have worked on Linux platform, so that he / she can work on windows also."
+        },
+        {
+          "job_id": 860761,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446720384409",
+          "title": "Staff, Engineer – Product Stability Test (PDT)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446720384409",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446720384409",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-12",
+          "quote": "Drive system-level stability initiatives spanning Android, Linux, QNX, Hypervisor, and embedded software environments."
+        },
+        {
+          "job_id": 920310,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "7965671",
+          "title": "Ubuntu Linux Kernel Test Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/7965671",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/7965671",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-29",
+          "quote": "The successful candidate will bring strong Python skills, familiarity with Linux kernel internals, and experience building test infrastructure that scales."
+        }
+      ]
+    },
+    "performance-testing": {
+      "skills": [
+        "performance-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 30,
+        "jobs_any": 55,
+        "pct_must": 0.158,
+        "pct_any": 0.348,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 6,
+          "senior": 26,
+          "lead_plus": 5,
+          "unknown": 17
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 19,
+          "Automation Tester": 35,
+          "Performance / Load Tester": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 34
+          },
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2594602,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1950",
+          "title": "Senior QC Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1950",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-qc-engineer-manual-automation-epos-vietnam-1950",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Experience with performance testing is a plus"
+        },
+        {
+          "job_id": 2411617,
+          "company_slug": "aperia-solutions",
+          "company_name": "Aperia Solutions",
+          "external_id": "5232102007",
+          "title": "Senior QA Automation Engineer (Playwright) - HCMC (Vietnam) Office",
+          "url": "https://techjobs.vn/companies/aperia-solutions/jobs/5232102007",
+          "apply_url": "https://job-boards.greenhouse.io/aperiasolutions/jobs/5232102007",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Perform performance testing using JMeter to ensure the scalability and reliability of our applications."
+        },
+        {
+          "job_id": 2173188,
+          "company_slug": "floware",
+          "company_name": "Floware",
+          "external_id": "itviec-1219",
+          "title": "Senior Automation Test (AI, QA QC, API)",
+          "url": "https://techjobs.vn/companies/floware/jobs/itviec-1219",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-automation-test-ai-qa-qc-api-floware-1219",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience in API automation testing (Python, Java, JMeter, Postman, etc.)"
+        },
+        {
+          "job_id": 1374604,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "itviec-1735",
+          "title": "Automation Test Engineer (Java)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/itviec-1735",
+          "apply_url": "https://itviec.com/viec-lam-it/automation-test-engineer-java-ngan-hang-tmcp-sai-gon-ha-noi-shb-1735",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Strong expertise in Performance Testing."
+        },
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Perform basic security, load, and performance testing as needed."
+        },
+        {
+          "job_id": 1258317,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143997854",
+          "title": "[BD] Senior Test Automation Engineer (Python, Playwright) - AI Global Product ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143997854",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143997854",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "API automation and performance testing"
+        }
+      ]
+    },
+    "security-testing": {
+      "skills": [
+        "security-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 15,
+        "jobs_any": 19,
+        "pct_must": 0.025,
+        "pct_any": 0.12,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 13,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 7,
+          "Automation Tester": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Experience in basic security testing and vulnerability awareness"
+        },
+        {
+          "job_id": 687556,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "202",
+          "title": "[IDM] Senior QA Engineer (Hybrid, AI, Data)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/202",
+          "apply_url": "https://careers.moneyforward.vn/job/idm-senior-qa-engineer-hybrid-ai-data",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with security testing including XSS, SQL injection, and other common vulnerabilities (OWASP Top 10)"
+        },
+        {
+          "job_id": 80301,
+          "company_slug": "hrs",
+          "company_name": "HRS Group",
+          "external_id": "li-4442285628",
+          "title": "Software Engineer in Test",
+          "url": "https://techjobs.vn/companies/hrs/jobs/li-4442285628",
+          "apply_url": "https://www.linkedin.com/jobs/view/4442285628",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-21",
+          "quote": "Security Testing: Integrate security testing into automation suites — authentication, authorization, input validation, and common vulnerability checks (OWASP Top 10) — critical for contract, quota, price and tax data."
+        },
+        {
+          "job_id": 411667,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000141761441",
+          "title": "[BD] Senior Automation Test Lead - AI Global Product",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000141761441",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000141761441",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": null
+        },
+        {
+          "job_id": 2173188,
+          "company_slug": "floware",
+          "company_name": "Floware",
+          "external_id": "itviec-1219",
+          "title": "Senior Automation Test (AI, QA QC, API)",
+          "url": "https://techjobs.vn/companies/floware/jobs/itviec-1219",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-automation-test-ai-qa-qc-api-floware-1219",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Experience in Performance and Security testing is a plus."
+        },
+        {
+          "job_id": 2179927,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7940",
+          "title": "Senior Software QA Engineer (Functional/Embedded QA)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7940",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-QA-Engineer--Functional-Embedded-QA-_R7940",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Knowledge of SQL, XML, JSON, and RESTful APIs • Exposure to performance and security testing"
+        }
+      ]
+    },
+    "jira": {
+      "skills": [
+        "jira"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 28,
+        "jobs_nice": 6,
+        "jobs_any": 34,
+        "pct_must": 0.177,
+        "pct_any": 0.215,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 4,
+          "senior": 9,
+          "lead_plus": 5,
+          "unknown": 14
+        },
+        "by_role": {
+          "Automation Tester": 27,
+          "Software Engineer in Test (SDET)": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2600601,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1117",
+          "title": "Tester Engineer (Manual/Auto)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1117",
+          "apply_url": "https://careers.onemount.com/jobs/1117",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Performs log bugs, evaluates bug severity and keeps track bug status via JIRA as workflow actions."
+        },
+        {
+          "job_id": 2397821,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839250",
+          "title": "Junior QA Engineer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839250",
+          "apply_url": "https://careers.dxc.com/job/23839250/junior-qa-engineer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-08",
+          "quote": "You will be responsible for the full defect lifecycle using Jira, work closely with cross‑functional teams in an Agile/Scrum environment, and maintain and execute automated test scripts using Katalon Studio and/or TestComplete ."
+        },
+        {
+          "job_id": 1983524,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8368",
+          "title": "QA Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8368",
+          "apply_url": "https://sun-asterisk.vn/recruitment/qa-engineer-manual-automation/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Thành thạo các công cụ quản lý công việc và kiểm thử như Jira, TestRail hoặc tương đương"
+        },
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Experience working in Agile/Scrum with Jira;Basic/Intermediate experience in API Testing and SQL database queries."
+        },
+        {
+          "job_id": 1610116,
+          "company_slug": "cong-ty-tnhh-salary-viet-nam",
+          "company_name": "Cong Ty Tnhh Salary Viet Nam",
+          "external_id": "itviec-1258",
+          "title": "Junior Software Test Engineer",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-1258",
+          "apply_url": "https://itviec.com/viec-lam-it/junior-software-test-engineer-cong-ty-tnhh-salary-viet-nam-1258",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-24",
+          "quote": "Familiarity with defect and test management tools such as Azure DevOps, Jira, QC, or MTM."
+        },
+        {
+          "job_id": 1264927,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "C9FDF6309F",
+          "title": "QA Automation",
+          "url": "https://techjobs.vn/companies/tyme/jobs/C9FDF6309F",
+          "apply_url": "https://apply.workable.com/j/C9FDF6309F",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Familiar with Issue/ Test management tools: Jira, Confluence, Xray, Test Rails, …"
+        }
+      ]
+    },
+    "test-management-tools": {
+      "skills": [
+        "test-management-tools"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.082,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "by_role": {
+          "Automation Tester": 14,
+          "Software Engineer in Test (SDET)": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1983524,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8368",
+          "title": "QA Engineer (Manual/Automation)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8368",
+          "apply_url": "https://sun-asterisk.vn/recruitment/qa-engineer-manual-automation/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Thành thạo các công cụ quản lý công việc và kiểm thử như Jira, TestRail hoặc tương đương"
+        },
+        {
+          "job_id": 1264927,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "C9FDF6309F",
+          "title": "QA Automation",
+          "url": "https://techjobs.vn/companies/tyme/jobs/C9FDF6309F",
+          "apply_url": "https://apply.workable.com/j/C9FDF6309F",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Familiar with Issue/ Test management tools: Jira, Confluence, Xray, Test Rails, …"
+        },
+        {
+          "job_id": 687566,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "127",
+          "title": "[Platform] Principal QA QC Engineer (AI, Manual & Auto)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/127",
+          "apply_url": "https://careers.moneyforward.vn/job/platform-principal-qa-qc-engineer-ai-manual-auto",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-10",
+          "quote": "(5) Issue and test case management tools (e.g., Jira, TestRail, Zephyr)"
+        },
+        {
+          "job_id": 281056,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-qc-engineer-ai-conversation-000611",
+          "title": "Senior QC Engineer – AI Conversation",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-qc-engineer-ai-conversation-000611",
+          "apply_url": "https://vindynamics.net/vi/career/senior-qc-engineer-ai-conversation-000611.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Proficient with test case & bug management tools: Jira, TestRail, or equivalent."
+        },
+        {
+          "job_id": 1092099,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126770",
+          "title": "Automotive Software Test Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126770",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126770",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-31",
+          "quote": "…using: Python C/C++ Shell scripting Familiarity with: Requirement management tools (DOORS, Polarion, Codebeamer, Jama) Test management tools Defect tracking systems (Jira, Azure DevOps) Strong problem-solving and debugging skills."
+        },
+        {
+          "job_id": 1828,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1875",
+          "title": "Senior Automation AI-Augmented QA Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1875",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1875/senior-automation-ai-augmented-qa-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Integrate automated testing with Xray (Jira) and Atlassian MCP servers to enable AI-assisted test management, traceability, and workflow automation."
+        }
+      ]
+    },
+    "ai-assisted-testing": {
+      "skills": [
+        "ai-assisted-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 7,
+        "jobs_any": 18,
+        "pct_must": 0.07,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Software Engineer in Test (SDET)": 4,
+          "Automation Tester": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1587398,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "title": "QC Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19106-qc-engineer-ii-a70ed182beb028965aa6bb96f8fd21",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-24",
+          "quote": "Apply AI-assisted testing throughout the workflow — using AI/LLM tools to generate test cases, expand coverage, and accelerate writing/maintaining automation code for both Web and Mobile applications."
+        },
+        {
+          "job_id": 1610116,
+          "company_slug": "cong-ty-tnhh-salary-viet-nam",
+          "company_name": "Cong Ty Tnhh Salary Viet Nam",
+          "external_id": "itviec-1258",
+          "title": "Junior Software Test Engineer",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-1258",
+          "apply_url": "https://itviec.com/viec-lam-it/junior-software-test-engineer-cong-ty-tnhh-salary-viet-nam-1258",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-24",
+          "quote": "Hands-on or learning experience with AI-assisted testing tools, particularly OpenClaw and GitHub Copilot."
+        },
+        {
+          "job_id": 1316402,
+          "company_slug": "nashtech",
+          "company_name": "NashTech",
+          "external_id": "4366",
+          "title": "Senior Test Engineer – Automation",
+          "url": "https://techjobs.vn/companies/nashtech/jobs/4366",
+          "apply_url": "https://careers.nashtechglobal.com/job/senior-test-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-19",
+          "quote": "Strong capability in AI-assisted testing, prompt engineering."
+        },
+        {
+          "job_id": 68214,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "197",
+          "title": "[AI Cowork] AI QA & Data Quality Specialist",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/197",
+          "apply_url": "https://careers.moneyforward.vn/job/ai-cowork-ai-qa-data-quality-specialist",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-01",
+          "quote": "Contribute to building AI testing standards, data quality guidelines, and QA best practices."
+        },
+        {
+          "job_id": 2168485,
+          "company_slug": "orgscale-recruitment",
+          "company_name": "Orgscale Recruitment",
+          "external_id": "itviec-2135",
+          "title": "Remote - Senior QA Engineer",
+          "url": "https://techjobs.vn/companies/orgscale-recruitment/jobs/itviec-2135",
+          "apply_url": "https://itviec.com/viec-lam-it/remote-senior-qa-engineer-orgscale-recruitment-2135",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": null
+        },
+        {
+          "job_id": 1026900,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "672b30883a02b8e3f38be9b7",
+          "title": "Automation Quality Engineer (Australian Project)",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/672b30883a02b8e3f38be9b7",
+          "apply_url": "https://www.orientsoftware.com/company/careers/672b30883a02b8e3f38be9b7",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+A roadmap for PQA and quality engineers in Vietnam, built from the jobs open on techjobs.vn. Demand comes from two sides: process QA in software companies (CMMI, ISO, project audits) and quality engineering in manufacturing, electronics and automotive (ISO 9001, IATF, FMEA, SPC, 8D). Root cause analysis and data analysis are common ground.

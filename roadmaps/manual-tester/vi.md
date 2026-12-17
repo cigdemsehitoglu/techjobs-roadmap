@@ -1,0 +1,1 @@
+Lộ trình cho Manual Tester và QC tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Thiết kế test case, kiểm thử API với Postman, SQL và Jira là các yêu cầu phổ biến nhất. Nhiều JD coi automation là điểm cộng, nên đây là bước tiếp theo tự nhiên.

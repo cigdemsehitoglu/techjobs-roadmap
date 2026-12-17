@@ -1,0 +1,270 @@
+{
+  "slug": "automation-tester",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng kiểm thử",
+        "en": "Testing fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "manual-testing",
+          "skills": [
+            "manual-testing"
+          ]
+        },
+        {
+          "topic": "test-case-design",
+          "skills": [
+            "test-case-design"
+          ]
+        },
+        {
+          "topic": "regression-testing",
+          "skills": [
+            "regression-testing"
+          ]
+        },
+        {
+          "topic": "sdlc",
+          "skills": [
+            "sdlc"
+          ]
+        },
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "title": {
+        "vi": "Lập trình",
+        "en": "Programming"
+      },
+      "topics": [
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        },
+        {
+          "topic": "javascript",
+          "skills": [
+            "javascript"
+          ]
+        },
+        {
+          "topic": "typescript",
+          "skills": [
+            "typescript"
+          ]
+        },
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "vi": "Framework automation",
+        "en": "Automation frameworks"
+      },
+      "topics": [
+        {
+          "topic": "test-automation",
+          "skills": [
+            "test-automation"
+          ]
+        },
+        {
+          "topic": "api-testing",
+          "skills": [
+            "api-testing"
+          ]
+        },
+        {
+          "topic": "integration-testing",
+          "skills": [
+            "integration-testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "title": {
+        "vi": "Kiểm thử UI",
+        "en": "UI testing"
+      },
+      "topics": [
+        {
+          "topic": "playwright",
+          "skills": [
+            "playwright"
+          ]
+        },
+        {
+          "topic": "selenium",
+          "skills": [
+            "selenium"
+          ]
+        },
+        {
+          "topic": "cypress",
+          "skills": [
+            "cypress"
+          ]
+        },
+        {
+          "topic": "page-object-model",
+          "skills": [
+            "page-object-model"
+          ]
+        },
+        {
+          "topic": "robot-framework",
+          "skills": [
+            "robot-framework"
+          ]
+        },
+        {
+          "topic": "bdd",
+          "skills": [
+            "bdd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": {
+        "vi": "Kiểm thử di động",
+        "en": "Mobile testing"
+      },
+      "topics": [
+        {
+          "topic": "appium",
+          "skills": [
+            "appium"
+          ]
+        },
+        {
+          "topic": "mobile-testing",
+          "skills": [
+            "mobile-testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ci",
+      "title": {
+        "vi": "CI/CD",
+        "en": "CI/CD"
+      },
+      "topics": [
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "jenkins",
+          "skills": [
+            "jenkins"
+          ]
+        },
+        {
+          "topic": "github-actions",
+          "skills": [
+            "github-actions"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "non-functional",
+      "title": {
+        "vi": "Phi chức năng",
+        "en": "Non-functional testing"
+      },
+      "topics": [
+        {
+          "topic": "performance-testing",
+          "skills": [
+            "performance-testing"
+          ]
+        },
+        {
+          "topic": "security-testing",
+          "skills": [
+            "security-testing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "vi": "Công cụ và AI",
+        "en": "Tools and AI"
+      },
+      "topics": [
+        {
+          "topic": "jira",
+          "skills": [
+            "jira"
+          ]
+        },
+        {
+          "topic": "test-management-tools",
+          "skills": [
+            "test-management-tools"
+          ]
+        },
+        {
+          "topic": "ai-assisted-testing",
+          "skills": [
+            "ai-assisted-testing"
+          ]
+        }
+      ]
+    }
+  ]
+}

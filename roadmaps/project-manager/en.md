@@ -1,0 +1,1 @@
+A roadmap for Project Managers, PMO and Scrum Masters in Vietnam, built from the jobs open on techjobs.vn. Project management, Agile, risk management and stakeholder work are the four biggest requirements; outsourcing projects also need tight control of scope, cost and vendors.

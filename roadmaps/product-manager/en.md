@@ -1,0 +1,1 @@
+A roadmap for Product Managers in Vietnam, built from the jobs open on techjobs.vn. Product management, data analysis, communication and stakeholder work top the list; many roles at fintechs and digital banks need domain knowledge such as KYC, and AI products need an understanding of LLMs.

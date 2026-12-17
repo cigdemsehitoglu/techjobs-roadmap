@@ -1,0 +1,3273 @@
+{
+  "schema_version": 1,
+  "roadmap": "business-analyst",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 197,
+  "companies": 86,
+  "jobs_by_seniority": {
+    "intern_fresher": 11,
+    "junior": 7,
+    "mid": 16,
+    "senior": 42,
+    "lead_plus": 14,
+    "unknown": 107
+  },
+  "jobs_by_role": {
+    "Business Analyst": 197
+  },
+  "topics": {
+    "business-analysis": {
+      "skills": [
+        "business-analysis"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 67,
+        "jobs_nice": 3,
+        "jobs_any": 70,
+        "pct_must": 0.34,
+        "pct_any": 0.355,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 3,
+          "senior": 16,
+          "lead_plus": 6,
+          "unknown": 43
+        },
+        "by_role": {
+          "Business Analyst": 70
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 42
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 25
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Nắm vững các phương pháp phân tích nghiệp vụ: use case, user story, BPMN, process mapping."
+        },
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "5–7 years of experience in Business Analysis, IT Consulting, or Enterprise Solution environments"
+        },
+        {
+          "job_id": 2543590,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18225483",
+          "title": "Japanese IT Business Analyst (HCM, Da Nang, Ha Noi)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18225483",
+          "apply_url": "https://careers.hitachi.com/jobs/18225483",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Prepare technical documents like specifications, manuals, analysis reports, and business analysis plans."
+        },
+        {
+          "job_id": 2462817,
+          "company_slug": "sacombank",
+          "company_name": "Sacombank",
+          "external_id": "itviec-3642",
+          "title": "Chuyên Viên Phân Tích Giải Pháp (Business Analyst)",
+          "url": "https://techjobs.vn/companies/sacombank/jobs/itviec-3642",
+          "apply_url": "https://itviec.com/viec-lam-it/chuyen-vien-phan-tich-giai-phap-business-analyst-sacombank-3642",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Nắm vững phương pháp phân tích nghiệp vụ, thiết kế giải pháp và phát triển phần mềm."
+        },
+        {
+          "job_id": 2471246,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-b3e8-08defd1af6b8",
+          "title": "Chuyên viên/ Chuyên viên cao cấp Giải pháp Kinh doanh - Business Solution Officer/ Senior Officer - Khối Phát triển Giá trị Khách hàng",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-b3e8-08defd1af6b8",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/PWX2aR",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Từ 3 năm kinh nghiệm trong các lĩnh vực: Business Analysis/ Business Planning;"
+        },
+        {
+          "job_id": 2471281,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-baf5-08def362f64e",
+          "title": "Business Analyst (Data)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-baf5-08def362f64e",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RaawgR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có từ 2 năm kinh nghiệm trở lên làm chuyên viên phân tích nghiệp vụ."
+        }
+      ]
+    },
+    "sdlc": {
+      "skills": [
+        "sdlc"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.096,
+        "pct_any": 0.096,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "by_role": {
+          "Business Analyst": 19
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Good understanding of SDLC, enterprise systems, and business process optimization"
+        },
+        {
+          "job_id": 2463847,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "A57FC24268",
+          "title": "Business Analyst Intern",
+          "url": "https://techjobs.vn/companies/covergo/jobs/A57FC24268",
+          "apply_url": "https://apply.workable.com/j/A57FC24268",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Understanding of SDLC, user stories, and requirements gathering"
+        },
+        {
+          "job_id": 2471248,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "title": "Chuyên viên/Chuyên viên cao cấp Phân tích nghiệp vụ - (Senior) IT Business Analyst",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qzNlvq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Hiểu biết tốt về quy trình nghiệp vụ (Business Process) và vòng đời phát triển phần mềm (SDLC)."
+        },
+        {
+          "job_id": 2351319,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12892",
+          "title": "Business Analyst Expert/Lead",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12892",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/business-analyst-expertlead-12892",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Phối hợp với Business, Product và Technology trong toàn bộ SDLC , từ phân tích yêu cầu đến triển khai và vận hành."
+        },
+        {
+          "job_id": 1685422,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1360393666",
+          "title": "Senior Business Analyst (Corebanking T24) (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1360393666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Business-Analyst-%28Corebanking-T24%29/1360393666/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-25",
+          "quote": "Có tối thiểu 3 năm kinh nghiệm triển khai phát triển phần mềm theo quy trình SDLC."
+        },
+        {
+          "job_id": 1512853,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "business-analyst-2",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/hblab/jobs/business-analyst-2",
+          "apply_url": "https://hblab.vn/job/business-analyst-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm tham gia xuyên suốt vòng đời phát triển phần mềm (SDLC)."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 57,
+        "jobs_nice": 12,
+        "jobs_any": 69,
+        "pct_must": 0.289,
+        "pct_any": 0.35,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 2,
+          "mid": 8,
+          "senior": 23,
+          "lead_plus": 6,
+          "unknown": 27
+        },
+        "by_role": {
+          "Business Analyst": 69
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 35
+          },
+          {
+            "city": "hanoi",
+            "jobs": 33
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772210,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59741144",
+          "title": "Expert, Business Analysis (40000041) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59741144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Business-Analysis-%2840000041%29/59741144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in Agile Product Development and has a strong understanding of Agile principles and practices and Scrum methodologies"
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Am hiểu phương pháp quản lý dự án (Waterfall, Agile/Scrum, Hybrid)."
+        },
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience gathering requirements, writing user stories, and supporting Agile delivery"
+        },
+        {
+          "job_id": 2601696,
+          "company_slug": "abbank",
+          "company_name": "ABBank",
+          "external_id": "11845",
+          "title": "Chuyên gia Phân tích nghiệp vụ số",
+          "url": "https://techjobs.vn/companies/abbank/jobs/11845",
+          "apply_url": "https://abbank.talent.vn/job/chuyen-gia-phan-tich-nghiep-vu-so-11845",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm làm việc theo quy trình Agile;"
+        },
+        {
+          "job_id": 2476403,
+          "company_slug": "laidon-group",
+          "company_name": "Laidon Group",
+          "external_id": "itviec-3955",
+          "title": "[English] Mid-Senior Business Analyst",
+          "url": "https://techjobs.vn/companies/laidon-group/jobs/itviec-3955",
+          "apply_url": "https://itviec.com/viec-lam-it/english-mid-senior-business-analyst-laidon-group-3955",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Product Ownership: Proven expertise in backlog management, user story mapping, feature prioritization, and managing product delivery within Agile/Scrum frameworks."
+        },
+        {
+          "job_id": 2476509,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-0735",
+          "title": "Business Analyst (Middle)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-0735",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-middle-saigon-technology-0735",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in working with Agile model and software development team"
+        }
+      ]
+    },
+    "waterfall": {
+      "skills": [
+        "waterfall"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 0,
+        "jobs_any": 11,
+        "pct_must": 0.056,
+        "pct_any": 0.056,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 4,
+          "unknown": 6
+        },
+        "by_role": {
+          "Business Analyst": 11
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Am hiểu phương pháp quản lý dự án (Waterfall, Agile/Scrum, Hybrid)."
+        },
+        {
+          "job_id": 2397801,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839334",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839334",
+          "apply_url": "https://careers.dxc.com/job/23839334/business-analyst-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of Agile and/or Waterfall delivery methodologies."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Strong project experience across multiple business units and complex environments and methodologies (e.g. Agile, Waterfall)"
+        },
+        {
+          "job_id": 2351319,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12892",
+          "title": "Business Analyst Expert/Lead",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12892",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/business-analyst-expertlead-12892",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Có kinh nghiệm triển khai dự án theo Agile/Scrum, Waterfall hoặc Hybrid ."
+        },
+        {
+          "job_id": 1201450,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "cong-tac-vien-business-analyst-leader",
+          "title": "CỘNG TÁC VIÊN BUSINESS ANALYST LEADER",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/cong-tac-vien-business-analyst-leader",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/cong-tac-vien-business-analyst-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": "Am hiểu về chu trình phát triển phần mềm theo mô hình WaterFall hoặc Agile"
+        },
+        {
+          "job_id": 330987,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32952",
+          "title": "Business Analysis Manager",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32952",
+          "apply_url": "https://careers.smartosc.com/job/business-analysis-manager/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-30",
+          "quote": "Proficient in business analysis tools and methodologies (e.g., Agile, Scrum, Waterfall)."
+        }
+      ]
+    },
+    "requirements-analysis": {
+      "skills": [
+        "requirements-analysis"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 62,
+        "jobs_nice": 0,
+        "jobs_any": 62,
+        "pct_must": 0.315,
+        "pct_any": 0.315,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 0,
+          "senior": 15,
+          "lead_plus": 4,
+          "unknown": 41
+        },
+        "by_role": {
+          "Business Analyst": 62
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 32
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 29
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763449,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6aa7d4548b994e001b6dfe96",
+          "title": "Business Analyst, Core",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6aa7d4548b994e001b6dfe96",
+          "apply_url": "https://jobs.everfit.vn/jobs/6aa7d4548b994e001b6dfe96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Work with the development team to verify that all requirements are fulfilled, maintaining traceability between requirements and implementation."
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kỹ năng thu thập, phân tích, xác thực và quản lý yêu cầu (elicitation & requirement management)."
+        },
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience gathering requirements, writing user stories, and supporting Agile delivery"
+        },
+        {
+          "job_id": 2601696,
+          "company_slug": "abbank",
+          "company_name": "ABBank",
+          "external_id": "11845",
+          "title": "Chuyên gia Phân tích nghiệp vụ số",
+          "url": "https://techjobs.vn/companies/abbank/jobs/11845",
+          "apply_url": "https://abbank.talent.vn/job/chuyen-gia-phan-tich-nghiep-vu-so-11845",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Thu thập thông tin, phân tích yêu cầu và đưa ra giải pháp nghiệp vụ dựa trên yêu cầu đã thu thập."
+        },
+        {
+          "job_id": 2543589,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18225484",
+          "title": "Japanese IT Business Analyst (HCM, Da Nang, Ha Noi)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18225484",
+          "apply_url": "https://careers.hitachi.com/jobs/18225484",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "We don’t expect you to ‘fit’ every requirement – your life experience, character, perspective, and passion for achieving great things in the world are equally as important to us."
+        },
+        {
+          "job_id": 2462817,
+          "company_slug": "sacombank",
+          "company_name": "Sacombank",
+          "external_id": "itviec-3642",
+          "title": "Chuyên Viên Phân Tích Giải Pháp (Business Analyst)",
+          "url": "https://techjobs.vn/companies/sacombank/jobs/itviec-3642",
+          "apply_url": "https://itviec.com/viec-lam-it/chuyen-vien-phan-tich-giai-phap-business-analyst-sacombank-3642",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Đầu mối tiếp nhận, tham gia nghiên cứu và làm rõ yêu cầu nghiệp vụ với đơn vị đề xuất; phân tích yêu cầu chức năng, phi chức năng, dữ liệu và quy tắc nghiệp vụ; xác định phạm vi, tác động và các hệ thống liên quan đến yêu cầu."
+        }
+      ]
+    },
+    "requirements-documentation": {
+      "skills": [
+        "requirements-documentation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 49,
+        "jobs_nice": 0,
+        "jobs_any": 49,
+        "pct_must": 0.249,
+        "pct_any": 0.249,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 5,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 34
+        },
+        "by_role": {
+          "Business Analyst": 49
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 25
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 24
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2762072,
+          "company_slug": "shinhan-ds",
+          "company_name": "Shinhan Ds",
+          "external_id": "itviec-5152",
+          "title": "Business Analyst (Banking/ Finance)",
+          "url": "https://techjobs.vn/companies/shinhan-ds/jobs/itviec-5152",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-banking-finance-shinhan-ds-5152",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Excellent documentation skills, with the ability to clearly define business processes and system requirements."
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kiến thức về chuẩn tài liệu: BRD, FRD, URS, Solution Design."
+        },
+        {
+          "job_id": 2543590,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18225483",
+          "title": "Japanese IT Business Analyst (HCM, Da Nang, Ha Noi)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18225483",
+          "apply_url": "https://careers.hitachi.com/jobs/18225483",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "At least 5 years of Business Analyst experience, including writing user stories, requirement specification, creating mock-up, document, giving presentations, and working directly customers."
+        },
+        {
+          "job_id": 2463847,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "A57FC24268",
+          "title": "Business Analyst Intern",
+          "url": "https://techjobs.vn/companies/covergo/jobs/A57FC24268",
+          "apply_url": "https://apply.workable.com/j/A57FC24268",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Excellent organizational and documentation skills."
+        },
+        {
+          "job_id": 2471281,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-baf5-08def362f64e",
+          "title": "Business Analyst (Data)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-baf5-08def362f64e",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RaawgR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm trong việc xây dựng tài liệu phân tích nghiệp vụ (BRD, FRD, user story, BPMN, flowchart)."
+        },
+        {
+          "job_id": 2475665,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6aa0db68ca35400620657913",
+          "title": "Business Analyst - DX",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6aa0db68ca35400620657913",
+          "apply_url": "https://vmogroup.com/recruitment/business-analyst-dx",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Create and maintain requirement documents, including User Stories, Use Cases, BRD/FRD, and Acceptance Criteria."
+        }
+      ]
+    },
+    "user-stories": {
+      "skills": [
+        "user-stories"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 55,
+        "jobs_nice": 0,
+        "jobs_any": 55,
+        "pct_must": 0.279,
+        "pct_any": 0.279,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 12,
+          "lead_plus": 4,
+          "unknown": 35
+        },
+        "by_role": {
+          "Business Analyst": 55
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 31
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 23
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763449,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6aa7d4548b994e001b6dfe96",
+          "title": "Business Analyst, Core",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6aa7d4548b994e001b6dfe96",
+          "apply_url": "https://jobs.everfit.vn/jobs/6aa7d4548b994e001b6dfe96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Create Business Requirement Specifications, UC lists and details, User Stories, and wireframes for complex UCs (when needed)."
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Nắm vững các phương pháp phân tích nghiệp vụ: use case, user story, BPMN, process mapping."
+        },
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience gathering requirements, writing user stories, and supporting Agile delivery"
+        },
+        {
+          "job_id": 2543589,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18225484",
+          "title": "Japanese IT Business Analyst (HCM, Da Nang, Ha Noi)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18225484",
+          "apply_url": "https://careers.hitachi.com/jobs/18225484",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "At least 5 years of Business Analyst experience, including writing user stories, requirement specification, creating mock-up, document, giving presentations, and working directly customers."
+        },
+        {
+          "job_id": 2471281,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-baf5-08def362f64e",
+          "title": "Business Analyst (Data)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-baf5-08def362f64e",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RaawgR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm trong việc xây dựng tài liệu phân tích nghiệp vụ (BRD, FRD, user story, BPMN, flowchart)."
+        },
+        {
+          "job_id": 2475665,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6aa0db68ca35400620657913",
+          "title": "Business Analyst - DX",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6aa0db68ca35400620657913",
+          "apply_url": "https://vmogroup.com/recruitment/business-analyst-dx",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Create and maintain requirement documents, including User Stories, Use Cases, BRD/FRD, and Acceptance Criteria."
+        }
+      ]
+    },
+    "gap-analysis": {
+      "skills": [
+        "gap-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 0,
+        "jobs_any": 11,
+        "pct_must": 0.056,
+        "pct_any": 0.056,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Business Analyst": 11
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772210,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59741144",
+          "title": "Expert, Business Analysis (40000041) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59741144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Business-Analysis-%2840000041%29/59741144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in identifying risk and potential issues through conducting gap analysis, understanding and reviewing criteria"
+        },
+        {
+          "job_id": 2397801,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839334",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839334",
+          "apply_url": "https://careers.dxc.com/job/23839334/business-analyst-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Perform gap analysis between current processes and target-state solutions."
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Performing system analysis activities (e.g., “as-is”, “to-be”, gap analysis) to ensure system and data integrity."
+        },
+        {
+          "job_id": 2357770,
+          "company_slug": "innotech-vietnam-corporation",
+          "company_name": "Innotech Vietnam Corporation",
+          "external_id": "itviec-2231",
+          "title": "(Good English/Urgent Hiring) Business Analyst | Banking",
+          "url": "https://techjobs.vn/companies/innotech-vietnam-corporation/jobs/itviec-2231",
+          "apply_url": "https://itviec.com/viec-lam-it/good-english-urgent-hiring-business-analyst-banking-innotech-vietnam-corporation-2231",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Conduct Gap Analysis and Impact Analysis and recommend suitable solutions to address business needs."
+        },
+        {
+          "job_id": 2149692,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18128653",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18128653",
+          "apply_url": "https://careers.hitachi.com/jobs/18128653",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Conduct gap analysis, feasibility studies, and impact assessments for new features and system enhancements."
+        },
+        {
+          "job_id": 2472800,
+          "company_slug": "savis",
+          "company_name": "SAVIS",
+          "external_id": "3043",
+          "title": "BUSINESS ANALYST LEADER (Security & AI Driven)",
+          "url": "https://techjobs.vn/companies/savis/jobs/3043",
+          "apply_url": "https://career.savis.vn/business-analyst-leader/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2025-03-13",
+          "quote": "Khung phân tích: Thành thạo các kỹ thuật phân tích khoảng cách (Gap Analysis), phân tích tác động (Impact Analysis) và phân tích tiến trình nghiệp vụ (As-is & To-be)"
+        }
+      ]
+    },
+    "uat": {
+      "skills": [
+        "uat"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.096,
+        "pct_any": 0.096,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 9
+        },
+        "by_role": {
+          "Business Analyst": 19
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763449,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6aa7d4548b994e001b6dfe96",
+          "title": "Business Analyst, Core",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6aa7d4548b994e001b6dfe96",
+          "apply_url": "https://jobs.everfit.vn/jobs/6aa7d4548b994e001b6dfe96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Support UAT by testing and verifying bugs/issues with clients."
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Hiểu quy trình kiểm thử phần mềm (UAT, SIT, Performance test) và đảm bảo chất lượng."
+        },
+        {
+          "job_id": 2475665,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6aa0db68ca35400620657913",
+          "title": "Business Analyst - DX",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6aa0db68ca35400620657913",
+          "apply_url": "https://vmogroup.com/recruitment/business-analyst-dx",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Participate in UAT and validate that the delivered product meets business requirements."
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Providing support in testing activities, reviewing test cases and results, organising reviews, tracking feedback, and facilitating UAT when needed."
+        },
+        {
+          "job_id": 2195570,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44922",
+          "title": "Business Analyst (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44922",
+          "apply_url": "https://careers.amaris.com/jobs/44922",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Practical experience in UAT and quality assurance: defining test scenarios, coordinating user testing, and ensuring that delivered solutions meet business needs"
+        },
+        {
+          "job_id": 2149692,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18128653",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18128653",
+          "apply_url": "https://careers.hitachi.com/jobs/18128653",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Provide support during the testing phases, including UAT (User Acceptance Testing), and assist in resolving identified defects."
+        }
+      ]
+    },
+    "process-modeling": {
+      "skills": [
+        "process-modeling"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 58,
+        "jobs_nice": 8,
+        "jobs_any": 66,
+        "pct_must": 0.294,
+        "pct_any": 0.335,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 8,
+          "senior": 16,
+          "lead_plus": 5,
+          "unknown": 37
+        },
+        "by_role": {
+          "Business Analyst": 66
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 40
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 26
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Nắm vững các phương pháp phân tích nghiệp vụ: use case, user story, BPMN, process mapping."
+        },
+        {
+          "job_id": 2471248,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "title": "Chuyên viên/Chuyên viên cao cấp Phân tích nghiệp vụ - (Senior) IT Business Analyst",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qzNlvq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm sử dụng một hoặc nhiều công cụ phân tích như Visio, Bizagi, Draw.io hoặc các công cụ mô hình hóa UML/BPMN ."
+        },
+        {
+          "job_id": 2471281,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-baf5-08def362f64e",
+          "title": "Business Analyst (Data)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-baf5-08def362f64e",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RaawgR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kinh nghiệm trong việc xây dựng tài liệu phân tích nghiệp vụ (BRD, FRD, user story, BPMN, flowchart)."
+        },
+        {
+          "job_id": 2476509,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "itviec-0735",
+          "title": "Business Analyst (Middle)",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-0735",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-middle-saigon-technology-0735",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Analyzing and documenting processes into diagrams (BPMN standard if required)"
+        },
+        {
+          "job_id": 2478201,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4464990645",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4464990645",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464990645",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Knowledge of specific frameworks (BPMN, ERD) to draft URD/BRD documents."
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Use agentic AI tools to accelerate requirements analysis, documentation, process mapping, and stakeholder communication"
+        }
+      ]
+    },
+    "wireframing": {
+      "skills": [
+        "wireframing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 6,
+        "jobs_any": 43,
+        "pct_must": 0.188,
+        "pct_any": 0.218,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 30
+        },
+        "by_role": {
+          "Business Analyst": 43
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 29
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763449,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6aa7d4548b994e001b6dfe96",
+          "title": "Business Analyst, Core",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6aa7d4548b994e001b6dfe96",
+          "apply_url": "https://jobs.everfit.vn/jobs/6aa7d4548b994e001b6dfe96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Create Business Requirement Specifications, UC lists and details, User Stories, and wireframes for complex UCs (when needed)."
+        },
+        {
+          "job_id": 2601696,
+          "company_slug": "abbank",
+          "company_name": "ABBank",
+          "external_id": "11845",
+          "title": "Chuyên gia Phân tích nghiệp vụ số",
+          "url": "https://techjobs.vn/companies/abbank/jobs/11845",
+          "apply_url": "https://abbank.talent.vn/job/chuyen-gia-phan-tich-nghiep-vu-so-11845",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Tài liệu hóa nghiệp vụ thành các tài liệu Phân tích yêu cầu, mô tả/ đặc tả chức năng, quy trình nghiệp vụ (workflows), giao diện mẫu (Prototype, wireframe) bàn giao cho đội phát triển"
+        },
+        {
+          "job_id": 2477027,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148418019",
+          "title": "[SX/EIT-MM] - IJR - SAP Business consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148418019",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148418019",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Use prototyping tool to design mockup/wireframe for application."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Advanced skills in using suitable tools for business modelling, drawing business and technical flows/diagrams, creating mock-ups /wireframes/prototypes, etc."
+        },
+        {
+          "job_id": 2351319,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12892",
+          "title": "Business Analyst Expert/Lead",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12892",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/business-analyst-expertlead-12892",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Xây dựng Prototype/Wireframe nhằm trực quan hóa giải pháp và thống nhất yêu cầu với các bên liên quan."
+        },
+        {
+          "job_id": 1511059,
+          "company_slug": "synodus",
+          "company_name": "Synodus",
+          "external_id": "business-analyst-e-gov-project",
+          "title": "Business Analyst (Vietnam Digital Government)",
+          "url": "https://techjobs.vn/companies/synodus/jobs/business-analyst-e-gov-project",
+          "apply_url": "https://synodus.com/careers/job-offers/business-analyst-e-gov-project",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Develop prototypes and UI mockups for solution presentations and development support."
+        }
+      ]
+    },
+    "figma": {
+      "skills": [
+        "figma"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 9,
+        "jobs_any": 26,
+        "pct_must": 0.086,
+        "pct_any": 0.132,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 4,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 13
+        },
+        "by_role": {
+          "Business Analyst": 26
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2463847,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "A57FC24268",
+          "title": "Business Analyst Intern",
+          "url": "https://techjobs.vn/companies/covergo/jobs/A57FC24268",
+          "apply_url": "https://apply.workable.com/j/A57FC24268",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Familiarity with tools such as Excel, Notion, Jira, or Figma."
+        },
+        {
+          "job_id": 2471297,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-ad7f-666d-6aaa-08dea5c1c8b0",
+          "title": "Business Analyst (Domain HRM)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-ad7f-666d-6aaa-08dea5c1c8b0",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PB792R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Biết sử dụng Figma để vẽ Wireframe trong quá trình phân tích."
+        },
+        {
+          "job_id": 2477027,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148418019",
+          "title": "[SX/EIT-MM] - IJR - SAP Business consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148418019",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148418019",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Developing wireframing, system UI/UX (Figma, Adobe Xd,…)"
+        },
+        {
+          "job_id": 2355038,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "business-analyst",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/business-analyst",
+          "apply_url": "https://gem-corp.tech/careers/business-analyst",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Proficient in Figma (equivalent to a Junior-level Designer)."
+        },
+        {
+          "job_id": 2195565,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44921",
+          "title": "Business Analyst (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44921",
+          "apply_url": "https://careers.amaris.com/jobs/44921",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Proficiency with documentation tools (Confluence, MS Office) and diagramming tools (Figma, Visio, Lucidchart)."
+        },
+        {
+          "job_id": 1512858,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-middle-senior",
+          "title": "BA ( Middle/Senior)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-middle-senior",
+          "apply_url": "https://hblab.vn/job/ba-middle-senior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Thành thạo các công cụ hỗ trợ BA: MS Office, Draw.io, Figma, Jira, Confluence."
+        }
+      ]
+    },
+    "database-design": {
+      "skills": [
+        "database-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.081,
+        "pct_any": 0.081,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 12
+        },
+        "by_role": {
+          "Business Analyst": 16
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1587403,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19102-it-business-analyst-ota-ecfe4b79c2f71d5e51b9fd41087a0c",
+          "title": "IT Business Analyst, OTA",
+          "url": "https://techjobs.vn/companies/momo/jobs/19102-it-business-analyst-ota-ecfe4b79c2f71d5e51b9fd41087a0c",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19102-it-business-analyst-ota-ecfe4b79c2f71d5e51b9fd41087a0c",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "…in UML diagrams (Use Case, Activity, State, Sequence) and ERD;Data-driven, with experience in SQL and data modeling;Experience in fintech or transaction-based systems is a strong advantage;Experience in OTA, e-commerce, or…"
+        },
+        {
+          "job_id": 1318923,
+          "company_slug": "cong-ty-tnhh-nextedge",
+          "company_name": "Cong Ty Tnhh Nextedge",
+          "external_id": "itviec-0143",
+          "title": "IT Business Analyst",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/itviec-0143",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-cong-ty-tnhh-nextedge-0143",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Experience in UML design and data modeling"
+        },
+        {
+          "job_id": 2195570,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44922",
+          "title": "Business Analyst (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44922",
+          "apply_url": "https://careers.amaris.com/jobs/44922",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": null
+        },
+        {
+          "job_id": 1201450,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "cong-tac-vien-business-analyst-leader",
+          "title": "CỘNG TÁC VIÊN BUSINESS ANALYST LEADER",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/cong-tac-vien-business-analyst-leader",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/cong-tac-vien-business-analyst-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": null
+        },
+        {
+          "job_id": 1165269,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "1047",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/urbox/jobs/1047",
+          "apply_url": "https://talent.urbox.vn/job/business-analyst-1047",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": null
+        },
+        {
+          "job_id": 341000,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "55976244",
+          "title": "Giải pháp nghiệp vụ - Chuyên viên Giải pháp nghiệp vụ (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/55976244",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5-Chuy%C3%AAn-vi%C3%AAn-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5/55976244/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": null
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 40,
+        "jobs_nice": 17,
+        "jobs_any": 57,
+        "pct_must": 0.203,
+        "pct_any": 0.289,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
+          "mid": 4,
+          "senior": 14,
+          "lead_plus": 3,
+          "unknown": 32
+        },
+        "by_role": {
+          "Business Analyst": 57
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 29
+          },
+          {
+            "city": "hanoi",
+            "jobs": 27
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772210,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59741144",
+          "title": "Expert, Business Analysis (40000041) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59741144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Business-Analysis-%2840000041%29/59741144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in writing SQL queries and using data visualization techniques and tools"
+        },
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kỹ năng làm việc với dữ liệu (SQL cơ bản, Excel nâng cao, BI/reporting tool là lợi thế)"
+        },
+        {
+          "job_id": 2471280,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-a4e2-08def39a4a27",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-a4e2-08def39a4a27",
+          "apply_url": "https://careers.fptis.com/vi/jobs/q2G0gy",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Basic understanding of APIs, XML/JSON, databases, and basic SQL."
+        },
+        {
+          "job_id": 2488698,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465026622",
+          "title": "Junior Business Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465026622",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465026622",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Have basic SQL knowledge (can write simple SELECT queries)."
+        },
+        {
+          "job_id": 2403587,
+          "company_slug": "hsc",
+          "company_name": "HSC (Ho Chi Minh City Securities)",
+          "external_id": "6a9f892dfd1995d7d4d17860",
+          "title": "Senior Business Analyst",
+          "url": "https://techjobs.vn/companies/hsc/jobs/6a9f892dfd1995d7d4d17860",
+          "apply_url": "https://career.hsc.com.vn/vi/recruitments/6a9f892dfd1995d7d4d17860",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Strong Excel and SQL skills for data analysis and validation; strong log analysis/debuging pracitce"
+        },
+        {
+          "job_id": 2406637,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "business-analyst-specialist-commercial",
+          "title": "Business Analyst Specialist (Commercial)",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/business-analyst-specialist-commercial",
+          "apply_url": "https://careers.ahamove.com/jobs/business-analyst-specialist-commercial",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Advanced SQL — complex joins, CTEs, window functions; clean, efficient queries."
+        }
+      ]
+    },
+    "excel": {
+      "skills": [
+        "excel"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 3,
+        "jobs_any": 40,
+        "pct_must": 0.188,
+        "pct_any": 0.203,
+        "by_seniority": {
+          "intern_fresher": 5,
+          "junior": 5,
+          "mid": 2,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 20
+        },
+        "by_role": {
+          "Business Analyst": 40
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 15
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kỹ năng làm việc với dữ liệu (SQL cơ bản, Excel nâng cao, BI/reporting tool là lợi thế)"
+        },
+        {
+          "job_id": 2463847,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "A57FC24268",
+          "title": "Business Analyst Intern",
+          "url": "https://techjobs.vn/companies/covergo/jobs/A57FC24268",
+          "apply_url": "https://apply.workable.com/j/A57FC24268",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Familiarity with tools such as Excel, Notion, Jira, or Figma."
+        },
+        {
+          "job_id": 2471246,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-b3e8-08defd1af6b8",
+          "title": "Chuyên viên/ Chuyên viên cao cấp Giải pháp Kinh doanh - Business Solution Officer/ Senior Officer - Khối Phát triển Giá trị Khách hàng",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-b3e8-08defd1af6b8",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/PWX2aR",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo Excel/PowerPoint; có kinh nghiệm với Power BI, SQL hoặc các công cụ phân tích dữ liệu là lợi thế."
+        },
+        {
+          "job_id": 2471297,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-ad7f-666d-6aaa-08dea5c1c8b0",
+          "title": "Business Analyst (Domain HRM)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-ad7f-666d-6aaa-08dea5c1c8b0",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PB792R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng ngôn ngữ như Excel, SQL, VBA."
+        },
+        {
+          "job_id": 2488698,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465026622",
+          "title": "Junior Business Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465026622",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465026622",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Familiarity with Jira, Confluence, Office (Work, Excel,…)"
+        },
+        {
+          "job_id": 2399586,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "760302WD",
+          "title": "Associate - Deals Strategy (HAN)",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/760302WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Hanoi/Associate---Deals-Strategy--HAN-_760302WD",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Excel, PowerPoint, and data analysis tools"
+        }
+      ]
+    },
+    "data-analysis": {
+      "skills": [
+        "data-analysis"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 34,
+        "jobs_nice": 4,
+        "jobs_any": 38,
+        "pct_must": 0.173,
+        "pct_any": 0.193,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 9,
+          "lead_plus": 4,
+          "unknown": 20
+        },
+        "by_role": {
+          "Business Analyst": 38
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 18
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2536155,
+          "company_slug": "designveloper-dsv",
+          "company_name": "Designveloper Dsv",
+          "external_id": "itviec-1102",
+          "title": "Business Analyst – Lumin Team (2-3 years, Up to $1800)",
+          "url": "https://techjobs.vn/companies/designveloper-dsv/jobs/itviec-1102",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-lumin-team-2-3-years-up-to-1800-designveloper-dsv-1102",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Good data analysis skills and ability to turn data into meaningful insights."
+        },
+        {
+          "job_id": 2462817,
+          "company_slug": "sacombank",
+          "company_name": "Sacombank",
+          "external_id": "itviec-3642",
+          "title": "Chuyên Viên Phân Tích Giải Pháp (Business Analyst)",
+          "url": "https://techjobs.vn/companies/sacombank/jobs/itviec-3642",
+          "apply_url": "https://itviec.com/viec-lam-it/chuyen-vien-phan-tich-giai-phap-business-analyst-sacombank-3642",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Có kỹ năng phân tích và quản lý yêu cầu, thiết kế giải pháp, phân tích dữ liệu và giải quyết vấn đề."
+        },
+        {
+          "job_id": 2471246,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-3001-5a93-b3e8-08defd1af6b8",
+          "title": "Chuyên viên/ Chuyên viên cao cấp Giải pháp Kinh doanh - Business Solution Officer/ Senior Officer - Khối Phát triển Giá trị Khách hàng",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-3001-5a93-b3e8-08defd1af6b8",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/PWX2aR",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Thành thạo Excel/PowerPoint; có kinh nghiệm với Power BI, SQL hoặc các công cụ phân tích dữ liệu là lợi thế."
+        },
+        {
+          "job_id": 2399586,
+          "company_slug": "pwc-vietnam",
+          "company_name": "PwC Vietnam",
+          "external_id": "760302WD",
+          "title": "Associate - Deals Strategy (HAN)",
+          "url": "https://techjobs.vn/companies/pwc-vietnam/jobs/760302WD",
+          "apply_url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Hanoi/Associate---Deals-Strategy--HAN-_760302WD",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Excel, PowerPoint, and data analysis tools"
+        },
+        {
+          "job_id": 2416953,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148178989",
+          "title": "Senior Demand Planner – ASEAN, Mobility Aftermarket Division",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148178989",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148178989",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Strong analytical skills and ability to translate complex data into clear business recommendations."
+        },
+        {
+          "job_id": 2351882,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037432549",
+          "title": "Electrical & Electronics Business Analyst",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037432549",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037432549",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Perform data analysis and reporting to support decision-making."
+        }
+      ]
+    },
+    "power-bi": {
+      "skills": [
+        "power-bi"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 10,
+        "jobs_any": 19,
+        "pct_must": 0.046,
+        "pct_any": 0.096,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 13
+        },
+        "by_role": {
+          "Business Analyst": 19
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2406637,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "business-analyst-specialist-commercial",
+          "title": "Business Analyst Specialist (Commercial)",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/business-analyst-specialist-commercial",
+          "apply_url": "https://careers.ahamove.com/jobs/business-analyst-specialist-commercial",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Cloud data warehouse (BigQuery preferred), advanced Excel / Sheets, and one BI tool (Power BI, Looker Studio, Metabase)."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Experience in working with PowerBI, PowerQuery on Excel or other data visualisation tools"
+        },
+        {
+          "job_id": 1316970,
+          "company_slug": "phu-hung-securities-phs",
+          "company_name": "Phu Hung Securities Phs",
+          "external_id": "itviec-5253",
+          "title": "Business Analyst (Customer Care Center)",
+          "url": "https://techjobs.vn/companies/phu-hung-securities-phs/jobs/itviec-5253",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-customer-care-center-phu-hung-securities-phs-5253",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Proficiency in data analysis tools (e.g. SQL, Python) and familiarity with visualization tools (e.g., Power BI)."
+        },
+        {
+          "job_id": 1214850,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35ab27e9",
+          "title": "Chuyên Viên/ Chuyên Viên Cao Cấp Phân Tích Nghiệp Vụ (Digital BA)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35ab27e9",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-chuyen-vien-cao-cap-phan-tich-nghiep-vu-digital-ba.35ab27e9.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Kỹ năng phân tích dữ liệu (SQL, Power BI, Tableau)"
+        },
+        {
+          "job_id": 2471149,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0140940",
+          "title": "Semiconductor Business Analyst",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0140940",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Semiconductor-Business-Analyst_R0140940",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-12",
+          "quote": "Proficiency in data analysis tools (e.g., Excel, SQL, Tableau, Power BI) and financial modeling techniques."
+        },
+        {
+          "job_id": 1753503,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000140642816",
+          "title": "[HCM - Thu Duc] (Junior) Business Analyst ",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000140642816",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000140642816",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-30",
+          "quote": "Familiarity with MS Power Platform (Power Apps, Power Automate, Power BI) is an advantage."
+        }
+      ]
+    },
+    "data-visualization": {
+      "skills": [
+        "data-visualization"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 2,
+        "jobs_any": 21,
+        "pct_must": 0.096,
+        "pct_any": 0.107,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 12
+        },
+        "by_role": {
+          "Business Analyst": 21
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2772210,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "59741144",
+          "title": "Expert, Business Analysis (40000041) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/59741144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Business-Analysis-%2840000041%29/59741144/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in writing SQL queries and using data visualization techniques and tools"
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Ensure data quality, consistency, and traceability for reporting purposes in complex environments"
+        },
+        {
+          "job_id": 2355038,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "business-analyst",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/business-analyst",
+          "apply_url": "https://gem-corp.tech/careers/business-analyst",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Collaborate with the UI/UX team to define dashboards and data visualizations."
+        },
+        {
+          "job_id": 1833695,
+          "company_slug": "chotot",
+          "company_name": "Chợ Tốt",
+          "external_id": "744000146110070",
+          "title": "Commercial Business Analyst (Việc Làm Tốt)",
+          "url": "https://techjobs.vn/companies/chotot/jobs/744000146110070",
+          "apply_url": "https://careers.chotot.com/jobs/commercial-business-analyst-viec-lam-tot/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Good data visualization and presentation skill"
+        },
+        {
+          "job_id": 1314086,
+          "company_slug": "cong-ty-tnhh-giai-phap-brain-tech",
+          "company_name": "Cong Ty Tnhh Giai Phap Brain Tech",
+          "external_id": "itviec-1416",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-giai-phap-brain-tech/jobs/itviec-1416",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-cong-ty-tnhh-giai-phap-brain-tech-1416",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Thực hiện tổng hợp, báo cáo định kỳ về tình hình xử lý các yêu cầu, phản hồi, khiếu nại của Khách hàng nhằm tăng chất lượng sản phẩm và dịch vụ."
+        },
+        {
+          "job_id": 136906,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18738-senior-team-leader-sales-rewards-performance-d52494803a273e8ea163444e44117d",
+          "title": "(Senior) Team Leader - Sales Rewards & Performance",
+          "url": "https://techjobs.vn/companies/momo/jobs/18738-senior-team-leader-sales-rewards-performance-d52494803a273e8ea163444e44117d",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18738-senior-team-leader-sales-rewards-performance-d52494803a273e8ea163444e44117d",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-03",
+          "quote": "Hands-on with data/ visualization tools.AI automation mindset: practical experience using AI tools to streamline reporting and analytics, with genuine curiosity to adopt new tools."
+        }
+      ]
+    },
+    "system-integration": {
+      "skills": [
+        "system-integration"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 2,
+        "jobs_any": 20,
+        "pct_must": 0.091,
+        "pct_any": 0.102,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 0,
+          "unknown": 14
+        },
+        "by_role": {
+          "Business Analyst": 20
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2406637,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "business-analyst-specialist-commercial",
+          "title": "Business Analyst Specialist (Commercial)",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/business-analyst-specialist-commercial",
+          "apply_url": "https://careers.ahamove.com/jobs/business-analyst-specialist-commercial",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Automation: Python, low-code tools (Make, n8n, Windmill), or bot/API integration."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Working knowledge of technical concepts (e.g. user interfaces, API, databases, system integration) and dealing with technical stakeholders"
+        },
+        {
+          "job_id": 2195577,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44202",
+          "title": "Business Analyst (Banking) (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44202",
+          "apply_url": "https://careers.amaris.com/jobs/44202",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Analyze system integration requirements between internal and external systems through APIs and middleware."
+        },
+        {
+          "job_id": 2471155,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141942",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141942",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Business-Analyst_R0141942",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Good understanding of system integration and interface concepts (no need to design ICD, but able to interpret and assess impact)"
+        },
+        {
+          "job_id": 1165269,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "1047",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/urbox/jobs/1047",
+          "apply_url": "https://talent.urbox.vn/job/business-analyst-1047",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Support clients in terms of API integration"
+        },
+        {
+          "job_id": 1257979,
+          "company_slug": "coderpush",
+          "company_name": "CoderPush",
+          "external_id": "cmrlqdmsu0bqvlnrfqd4filjl",
+          "title": "Business Analyst - Banking/Trading Platform",
+          "url": "https://techjobs.vn/companies/coderpush/jobs/cmrlqdmsu0bqvlnrfqd4filjl",
+          "apply_url": "https://jobs.coderpush.com/jobs/cmrlqdmsu0bqvlnrfqd4filjl",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-15",
+          "quote": "Experience working with APIs (RESTful/SOAP), reading API documentation, and system integration concepts."
+        }
+      ]
+    },
+    "rest-api": {
+      "skills": [
+        "rest-api"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 4,
+        "jobs_any": 15,
+        "pct_must": 0.056,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 8
+        },
+        "by_role": {
+          "Business Analyst": 15
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471248,
+          "company_slug": "mcredit",
+          "company_name": "Mcredit",
+          "external_id": "01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "title": "Chuyên viên/Chuyên viên cao cấp Phân tích nghiệp vụ - (Senior) IT Business Analyst",
+          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-6f4a-08def6adecb9",
+          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qzNlvq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Kiến thức về hệ thống IT (Database, API, System Architecture...)"
+        },
+        {
+          "job_id": 2471280,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-a4e2-08def39a4a27",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-a4e2-08def39a4a27",
+          "apply_url": "https://careers.fptis.com/vi/jobs/q2G0gy",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Basic understanding of APIs, XML/JSON, databases, and basic SQL."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Working knowledge of technical concepts (e.g. user interfaces, API, databases, system integration) and dealing with technical stakeholders"
+        },
+        {
+          "job_id": 2355038,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "business-analyst",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/business-analyst",
+          "apply_url": "https://gem-corp.tech/careers/business-analyst",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Understand and validate RESTful APIs."
+        },
+        {
+          "job_id": 1214857,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abeea5",
+          "title": "Chuyên Viên/ Chuyên Viên Cao Cấp Phân Tích Nghiệp Vụ Hệ Thống (Backend BA)",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abeea5",
+          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-chuyen-vien-cao-cap-phan-tich-nghiep-vu-he-thong-backend-ba.35abeea5.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Hỗ trợ đơn vị nghiệp vụ và đối tác hiểu và sử dụng tài liệu API đúng cách"
+        },
+        {
+          "job_id": 289731,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "12165",
+          "title": "Business Analyst (GenAI)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12165",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/business-analyst-genai/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Hands-on experience with API tools such as Postman or Swagger/OpenAPI."
+        }
+      ]
+    },
+    "erp": {
+      "skills": [
+        "erp"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 11,
+        "jobs_any": 15,
+        "pct_must": 0.02,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 9
+        },
+        "by_role": {
+          "Business Analyst": 15
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "thu-duc-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kiến thức cơ bản về core banking, các hệ thống hỗ trợ vận hành (HRM, ERP, Risk/AML systems)."
+        },
+        {
+          "job_id": 1512860,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "chuyen-vien-phan-tich-nghiep-vu-erp-ba-netsuite",
+          "title": "Chuyên viên phân tích nghiệp vụ ERP (BA) – NetSuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/chuyen-vien-phan-tich-nghiep-vu-erp-ba-netsuite",
+          "apply_url": "https://hblab.vn/job/chuyen-vien-phan-tich-nghiep-vu-erp-ba-netsuite",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm BA/ERP Consultant hoặc vị trí tương đương"
+        },
+        {
+          "job_id": 289725,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "12391",
+          "title": "Business Analyst (ISDD)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12391",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/business-analyst-isdd/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Minimum 3 years of experience as a Business Analyst, with strong hands-on experience in ERP, CRM, or HRM systems (Mandatory)."
+        },
+        {
+          "job_id": 411689,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000141173229",
+          "title": "[Internship] Logistics Planning & Operations Intern (Japanese speaking)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000141173229",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000141173229",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-03",
+          "quote": "Proficiency in Microsoft Office Suite and demonstrated interest in ERP systems"
+        },
+        {
+          "job_id": 2471295,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-d9fe-96e9-0e50-08ddcd8973d0",
+          "title": "[HCM] Business Analyst",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-d9fe-96e9-0e50-08ddcd8973d0",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qX9wQy",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in ERP, CRM, finance, or e-commerce projects is preferred."
+        },
+        {
+          "job_id": 2351319,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12892",
+          "title": "Business Analyst Expert/Lead",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12892",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/business-analyst-expertlead-12892",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm trong các lĩnh vực Bất động sản, Du lịch, Nghỉ dưỡng, Hospitality, ERP hoặc các hệ thống vận hành quy mô lớn."
+        }
+      ]
+    },
+    "crm": {
+      "skills": [
+        "crm"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 8,
+        "jobs_any": 12,
+        "pct_must": 0.02,
+        "pct_any": 0.061,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 3,
+          "unknown": 6
+        },
+        "by_role": {
+          "Business Analyst": 12
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2133435,
+          "company_slug": "gon-tech",
+          "company_name": "Gon Tech",
+          "external_id": "itviec-5519",
+          "title": "Middle/ Senior Business Analyst (ERP)",
+          "url": "https://techjobs.vn/companies/gon-tech/jobs/itviec-5519",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-business-analyst-erp-gon-tech-5519",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-03",
+          "quote": "3.5+ years of experience in Business Analysis / ERP / CRM"
+        },
+        {
+          "job_id": 939769,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55666",
+          "title": "[HN] Sales Operations",
+          "url": "https://techjobs.vn/companies/base/jobs/55666",
+          "apply_url": "https://careers.base.vn/job/hn-sales-operations-55666",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-13",
+          "quote": "Có kinh nghiệm làm việc với CRM hoặc các hệ thống quản lý dữ liệu."
+        },
+        {
+          "job_id": 289725,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "12391",
+          "title": "Business Analyst (ISDD)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12391",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/business-analyst-isdd/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Minimum 3 years of experience as a Business Analyst, with strong hands-on experience in ERP, CRM, or HRM systems (Mandatory)."
+        },
+        {
+          "job_id": 1286069,
+          "company_slug": "loreal",
+          "company_name": "L'Oréal",
+          "external_id": "251740",
+          "title": "Salesforce Excellence Manager",
+          "url": "https://techjobs.vn/companies/loreal/jobs/251740",
+          "apply_url": "https://careers.loreal.com/en_US/jobs/JobDetail/251740",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-01",
+          "quote": "Partner with the Commercial Director and Category Business Directors to identify, propose, and implement Sales Force Automation (SFA) and Customer Relationship Management (CRM) tools to boost field productivity."
+        },
+        {
+          "job_id": 2471295,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-d9fe-96e9-0e50-08ddcd8973d0",
+          "title": "[HCM] Business Analyst",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-d9fe-96e9-0e50-08ddcd8973d0",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qX9wQy",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in ERP, CRM, finance, or e-commerce projects is preferred."
+        },
+        {
+          "job_id": 1512858,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-middle-senior",
+          "title": "BA ( Middle/Senior)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-middle-senior",
+          "apply_url": "https://hblab.vn/job/ba-middle-senior",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Kinh nghiệm BA từ 4 năm trở lên, ưu tiên trong ngành ô tô, bán lẻ hoặc ERP/CRM."
+        }
+      ]
+    },
+    "jira": {
+      "skills": [
+        "jira"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 20,
+        "jobs_nice": 5,
+        "jobs_any": 25,
+        "pct_must": 0.102,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 4,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Business Analyst": 25
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590841,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "itviec-5117",
+          "title": "Senior IT Business Analyst",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-5117",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-it-business-analyst-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-5117",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Kỹ năng sử dụng Jira, Confluence, MS Project hoặc các công cụ quản lý backlog và dự án."
+        },
+        {
+          "job_id": 2601696,
+          "company_slug": "abbank",
+          "company_name": "ABBank",
+          "external_id": "11845",
+          "title": "Chuyên gia Phân tích nghiệp vụ số",
+          "url": "https://techjobs.vn/companies/abbank/jobs/11845",
+          "apply_url": "https://abbank.talent.vn/job/chuyen-gia-phan-tich-nghiep-vu-so-11845",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Có kinh nghiệm sử dụng các công cụ quản lý quy trình kiểm thử phần mềm như Jira, Confluence;"
+        },
+        {
+          "job_id": 2463847,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "A57FC24268",
+          "title": "Business Analyst Intern",
+          "url": "https://techjobs.vn/companies/covergo/jobs/A57FC24268",
+          "apply_url": "https://apply.workable.com/j/A57FC24268",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Familiarity with tools such as Excel, Notion, Jira, or Figma."
+        },
+        {
+          "job_id": 2488698,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465026622",
+          "title": "Junior Business Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465026622",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465026622",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Familiarity with Jira, Confluence, Office (Work, Excel,…)"
+        },
+        {
+          "job_id": 2195565,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44921",
+          "title": "Business Analyst (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44921",
+          "apply_url": "https://careers.amaris.com/jobs/44921",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Proficiency with documentation tools (Confluence, MS Office) and diagramming tools (Figma, Visio, Lucidchart)."
+        },
+        {
+          "job_id": 1510696,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-96be-6a4c-ae51-08deac01bc16",
+          "title": "IT - Middle/Senior Business Application Analyst (Digital Banking)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-96be-6a4c-ae51-08deac01bc16",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PgAjbq",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Lifecycle Management: Proficiency with Jira/Redmine to track requirements, manage Change Requests (CR), and coordinate with development/QA teams throughout the SDLC."
+        }
+      ]
+    },
+    "ai-coding-tools": {
+      "skills": [
+        "ai-coding-tools"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 1,
+        "jobs_any": 11,
+        "pct_must": 0.051,
+        "pct_any": 0.056,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 2,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "by_role": {
+          "Business Analyst": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2403587,
+          "company_slug": "hsc",
+          "company_name": "HSC (Ho Chi Minh City Securities)",
+          "external_id": "6a9f892dfd1995d7d4d17860",
+          "title": "Senior Business Analyst",
+          "url": "https://techjobs.vn/companies/hsc/jobs/6a9f892dfd1995d7d4d17860",
+          "apply_url": "https://career.hsc.com.vn/vi/recruitments/6a9f892dfd1995d7d4d17860",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Experience using AI Models (ChatGPT, Claude…), Experience in an Agile way of working"
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Demonstrated experience using agentic AI tools (e.g., Claude, Cursor, AI-powered analysis tools) as a productivity multiplier — not limited to basic AI chat"
+        },
+        {
+          "job_id": 1462470,
+          "company_slug": "bcg",
+          "company_name": "Boston Consulting Group (BCG)",
+          "external_id": "BCG1US59140EXTERNALENGLOBAL",
+          "title": "Research Analyst - BCG Vantage",
+          "url": "https://techjobs.vn/companies/bcg/jobs/BCG1US59140EXTERNALENGLOBAL",
+          "apply_url": "https://careers.bcg.com/global/en/job/BCG1US59140EXTERNALENGLOBAL",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Experience using AI tools (for example, ChatGPT, Claude, Gemini, Perplexity, Microsoft Copilot) to enhance research productivity."
+        },
+        {
+          "job_id": 851677,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6831",
+          "title": "Business Analyst, GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6831",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6831-business-analyst-greennode",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-12",
+          "quote": "Hands-on user of AI tools and agents (ChatGPT, Claude, Copilot, Cursor) to accelerate BA work: drafting documents, generating user stories and test cases, summarizing meetings."
+        },
+        {
+          "job_id": 2053,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118127",
+          "title": "Business Analyst (data focus)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118127",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Business-Analyst--data-focus-_JR118127-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-22",
+          "quote": "Familiarity with AI-assisted analysis and productivity tools"
+        },
+        {
+          "job_id": 2472800,
+          "company_slug": "savis",
+          "company_name": "SAVIS",
+          "external_id": "3043",
+          "title": "BUSINESS ANALYST LEADER (Security & AI Driven)",
+          "url": "https://techjobs.vn/companies/savis/jobs/3043",
+          "apply_url": "https://career.savis.vn/business-analyst-leader/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2025-03-13",
+          "quote": "Dẫn dắt AI Adoption trong BA: Thiết lập quy trình sử dụng AI (ChatGPT, Claude, Gemini) để tự động hóa việc soạn thảo tài liệu (BRD, SRS, User Story) và vẽ biểu đồ nghiệp vụ."
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 0,
+        "jobs_any": 36,
+        "pct_must": 0.183,
+        "pct_any": 0.183,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 13,
+          "lead_plus": 4,
+          "unknown": 17
+        },
+        "by_role": {
+          "Business Analyst": 36
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 20
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591460,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920169",
+          "title": "[BD] Senior IT Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920169",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Strong stakeholder management, communication, and presentation skills"
+        },
+        {
+          "job_id": 2471280,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-98e8-22e3-a4e2-08def39a4a27",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-98e8-22e3-a4e2-08def39a4a27",
+          "apply_url": "https://careers.fptis.com/vi/jobs/q2G0gy",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong communication, stakeholder management, and problem-solving skills."
+        },
+        {
+          "job_id": 2397801,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839334",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839334",
+          "apply_url": "https://careers.dxc.com/job/23839334/business-analyst-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Strong analytical, problem-solving, and stakeholder management skills."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "You will collaborate closely with stakeholders to define data scope, metrics, and success criteria, while ensuring data quality, consistency, and traceability across systems."
+        },
+        {
+          "job_id": 2351319,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12892",
+          "title": "Business Analyst Expert/Lead",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12892",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/business-analyst-expertlead-12892",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Làm việc với các đơn vị nghiệp vụ và stakeholder để khai thác, phân tích, làm rõ và chuẩn hóa yêu cầu."
+        },
+        {
+          "job_id": 2351882,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037432549",
+          "title": "Electrical & Electronics Business Analyst",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037432549",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037432549",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Support UAT, product acceptance, and result validation with stakeholders."
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 35,
+        "jobs_nice": 2,
+        "jobs_any": 37,
+        "pct_must": 0.178,
+        "pct_any": 0.188,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 3,
+          "unknown": 23
+        },
+        "by_role": {
+          "Business Analyst": 37
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 24
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763449,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6aa7d4548b994e001b6dfe96",
+          "title": "Business Analyst, Core",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6aa7d4548b994e001b6dfe96",
+          "apply_url": "https://jobs.everfit.vn/jobs/6aa7d4548b994e001b6dfe96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Strong English communication skills (verbal and written)"
+        },
+        {
+          "job_id": 2536155,
+          "company_slug": "designveloper-dsv",
+          "company_name": "Designveloper Dsv",
+          "external_id": "itviec-1102",
+          "title": "Business Analyst – Lumin Team (2-3 years, Up to $1800)",
+          "url": "https://techjobs.vn/companies/designveloper-dsv/jobs/itviec-1102",
+          "apply_url": "https://itviec.com/viec-lam-it/business-analyst-lumin-team-2-3-years-up-to-1800-designveloper-dsv-1102",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "This role requires strong analytical thinking, ownership, communication skills, and the ability to use data and AI effectively."
+        },
+        {
+          "job_id": 2471281,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-baf5-08def362f64e",
+          "title": "Business Analyst (Data)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-baf5-08def362f64e",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RaawgR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp tốt và khả năng làm việc với khách hàng và các nhóm chức năng khác nhau."
+        },
+        {
+          "job_id": 2488698,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465026622",
+          "title": "Junior Business Analyst",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465026622",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465026622",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Soft skills: Communication skills and Problem-solving skills."
+        },
+        {
+          "job_id": 2397801,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839334",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839334",
+          "apply_url": "https://careers.dxc.com/job/23839334/business-analyst-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent communication and presentation skills."
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Solid presentation, communication, and technical writing skills, with the ability to convey simple and complex information to technical and non-technical audiences at any level."
+        }
+      ]
+    },
+    "presentation": {
+      "skills": [
+        "presentation"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 0,
+        "jobs_any": 15,
+        "pct_must": 0.076,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 11
+        },
+        "by_role": {
+          "Business Analyst": 15
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2397801,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23839334",
+          "title": "Business Analyst",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23839334",
+          "apply_url": "https://careers.dxc.com/job/23839334/business-analyst-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent communication and presentation skills."
+        },
+        {
+          "job_id": 2416387,
+          "company_slug": "live-payments",
+          "company_name": "Live Payments",
+          "external_id": "itviec-1134",
+          "title": "IT Business Analyst (Agentic AI)",
+          "url": "https://techjobs.vn/companies/live-payments/jobs/itviec-1134",
+          "apply_url": "https://itviec.com/viec-lam-it/it-business-analyst-agentic-ai-live-payments-1134",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Solid presentation, communication, and technical writing skills, with the ability to convey simple and complex information to technical and non-technical audiences at any level."
+        },
+        {
+          "job_id": 2418916,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118959",
+          "title": "Analyst, Business Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118959",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Analyst--Business-Analyst_JR118959-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent English communication skills (both verbal & written) and strong Presentation capabilities"
+        },
+        {
+          "job_id": 1833695,
+          "company_slug": "chotot",
+          "company_name": "Chợ Tốt",
+          "external_id": "744000146110070",
+          "title": "Commercial Business Analyst (Việc Làm Tốt)",
+          "url": "https://techjobs.vn/companies/chotot/jobs/744000146110070",
+          "apply_url": "https://careers.chotot.com/jobs/commercial-business-analyst-viec-lam-tot/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Good data visualization and presentation skill"
+        },
+        {
+          "job_id": 1611586,
+          "company_slug": "ey",
+          "company_name": "EY",
+          "external_id": "856670901",
+          "title": "Senior Consultant | Transaction Due Diligence | HCMC Office",
+          "url": "https://techjobs.vn/companies/ey/jobs/856670901",
+          "apply_url": "https://careers.ey.com/ey/job/Ho-Chi-Minh-City-Senior-Consultant-Transaction-Due-Diligence-HCMC-Office/856670901/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Strong analytical, presentation and report writing skills"
+        },
+        {
+          "job_id": 1266083,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "538",
+          "title": "Business Analyst English/Korean/Japanese",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/538",
+          "apply_url": "https://career.fpt-software.com/jobs/fpt-software-business-analyst-englishkoreanjapanese",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Have good skills at: Teamwork, Analysis, Design, Communication and Presentation."
+        }
+      ]
+    },
+    "negotiation": {
+      "skills": [
+        "negotiation"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.046,
+        "pct_any": 0.046,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Business Analyst": 9
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471283,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-c2fe-3eb2-7e1d-08debfc48556",
+          "title": "Business Analyst (AI Platform)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-c2fe-3eb2-7e1d-08debfc48556",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yL36wq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp, đàm phán"
+        },
+        {
+          "job_id": 1409404,
+          "company_slug": "jabil",
+          "company_name": "Jabil",
+          "external_id": "J2460363",
+          "title": "MRO Buyer II",
+          "url": "https://techjobs.vn/companies/jabil/jobs/J2460363",
+          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/MRO-Buyer-II_J2460363",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-21",
+          "quote": "Negotiate terms and conditions that protect the best interest of Jabil and its customers. Negotiate liability terms, special stocking arrangements, and other agreements that are outside of standard Jabil terms and conditions."
+        },
+        {
+          "job_id": 1092139,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000033288203",
+          "title": "Senior Business Analyst",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000033288203",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000033288203",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "- Exceptional communication, negotiation, and persuasion skills, with the confidence to present effectively to C-level executives."
+        },
+        {
+          "job_id": 686207,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6623",
+          "title": "Partnership & Strategy Associate (Insurance), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6623",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6623-business-development-executive-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-10",
+          "quote": "…Partnership & Commercial Skills Strong stakeholder management and communication skills Proven ability to negotiate and close deals with external partners Data & Problem Solving Data-driven mindset with the ability to analyze…"
+        },
+        {
+          "job_id": 341016,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "46274944",
+          "title": "Giải pháp nghiệp vụ - Chuyên viên Giải pháp nghiệp vụ (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/46274944",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5-Chuy%C3%AAn-vi%C3%AAn-Gi%E1%BA%A3i-ph%C3%A1p-nghi%E1%BB%87p-v%E1%BB%A5/46274944/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "Có kỹ năng nghiên cứu thị trường, kỹ năng giao tiếp, thuyết trình và đàm phán tốt."
+        },
+        {
+          "job_id": 411724,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000138811205",
+          "title": "[BD] IT Consultant Manager",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000138811205",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000138811205",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-21",
+          "quote": "🤝 Customer-Centric Leadership : You’ll build strong relationships with global stakeholders, negotiate timelines and pricing, and guide them through the adoption of cutting-edge technologies."
+        }
+      ]
+    }
+  }
+}

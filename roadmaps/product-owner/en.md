@@ -1,0 +1,1 @@
+A roadmap for Product Owners in Vietnam, built from the jobs open on techjobs.vn. Agile/Scrum, stakeholder work and backlog management are the core; POs in Vietnam often also do requirements analysis, wireframes and product data analysis.

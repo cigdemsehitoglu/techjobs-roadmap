@@ -1,0 +1,2978 @@
+{
+  "schema_version": 1,
+  "roadmap": "project-manager",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 232,
+  "companies": 97,
+  "jobs_by_seniority": {
+    "intern_fresher": 10,
+    "junior": 7,
+    "mid": 7,
+    "senior": 36,
+    "lead_plus": 60,
+    "unknown": 112
+  },
+  "jobs_by_role": {
+    "Program Manager / PMO": 75,
+    "Project Manager": 143,
+    "Release Manager": 3,
+    "Scrum Master / Agile Coach": 11
+  },
+  "topics": {
+    "project-management": {
+      "skills": [
+        "project-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 124,
+        "jobs_nice": 6,
+        "jobs_any": 130,
+        "pct_must": 0.534,
+        "pct_any": 0.56,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 6,
+          "senior": 19,
+          "lead_plus": 34,
+          "unknown": 65
+        },
+        "by_role": {
+          "Program Manager / PMO": 30,
+          "Project Manager": 99,
+          "Release Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 68
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 50
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 529575,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "chuyen-vien-quan-ly-du-an",
+          "title": "Chuyên viên Quản lý dự án",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-quan-ly-du-an",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-quan-ly-du-an",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-31",
+          "quote": "Có kiến thức về quản lý dự án, quản lý danh mục dự án, quản lý vòng đời sản phẩm và quản lý rủi ro."
+        },
+        {
+          "job_id": 2756309,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149234169",
+          "title": "[SX/BSV] SAP Project Manager",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149234169",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149234169",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Typically 7 years SAP project management experience, minimum 10 years experience in IT services"
+        },
+        {
+          "job_id": 2763606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "563",
+          "title": "Salesforce",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/563",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-1789371851848",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Proven working experience in project management in the information technology sector"
+        },
+        {
+          "job_id": 2527824,
+          "company_slug": "tinh-van-consulting",
+          "company_name": "Tinh Van Consulting",
+          "external_id": "itviec-4757",
+          "title": "Quản lý dự án- Project Manager",
+          "url": "https://techjobs.vn/companies/tinh-van-consulting/jobs/itviec-4757",
+          "apply_url": "https://itviec.com/viec-lam-it/quan-ly-du-an-project-manager-tinh-van-consulting-4757",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm quản lý dự án phát triển giải pháp cho các doanh nghiệp, tổ chức, cộng đồng;"
+        },
+        {
+          "job_id": 2528318,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5551",
+          "title": "[HN] Project Manager - AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5551",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-ai-product-center-5551",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm quản lý dự án AI/ML, LLM, RAG, OCR, AI Agent hoặc Data Platform ."
+        },
+        {
+          "job_id": 2555106,
+          "company_slug": "pixelz",
+          "company_name": "Pixelz",
+          "external_id": "project-manager",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/pixelz/jobs/project-manager",
+          "apply_url": "https://www.pixelz.com/jobs/hanoi/project-manager/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Conduct internal Project Management training sessions to upskill cross-functional teams and promote best practices across the organization."
+        }
+      ]
+    },
+    "sdlc": {
+      "skills": [
+        "sdlc"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 33,
+        "jobs_nice": 0,
+        "jobs_any": 33,
+        "pct_must": 0.142,
+        "pct_any": 0.142,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 3,
+          "lead_plus": 7,
+          "unknown": 19
+        },
+        "by_role": {
+          "Project Manager": 22,
+          "Scrum Master / Agile Coach": 6,
+          "Program Manager / PMO": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 13
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2762074,
+          "company_slug": "shinhan-ds",
+          "company_name": "Shinhan Ds",
+          "external_id": "itviec-5203",
+          "title": "Project Manager (English)",
+          "url": "https://techjobs.vn/companies/shinhan-ds/jobs/itviec-5203",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-english-shinhan-ds-5203",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Excellent understanding of Software Development lifecycle."
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "The ideal candidate has strong project leadership skills, experience managing medium-to-large teams, and solid understanding of software development processes and methodologies."
+        },
+        {
+          "job_id": 2471237,
+          "company_slug": "opencommerce-group",
+          "company_name": "OpenCommerce Group",
+          "external_id": "project-manager-technical-base",
+          "title": "Project Manager (Technical Base)",
+          "url": "https://techjobs.vn/companies/opencommerce-group/jobs/project-manager-technical-base",
+          "apply_url": "https://jobs.opencommercegroup.com/jobs/project-manager-technical-base/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Bridge business and technology by understanding technical requirements, feasibility and SDLC."
+        },
+        {
+          "job_id": 2471275,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-6078-669a-37f0-08def8e0a8d3",
+          "title": "IT Project Manager (Government Sector)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-6078-669a-37f0-08def8e0a8d3",
+          "apply_url": "https://careers.fptis.com/vi/jobs/y3rDOq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of software development lifecycle (SDLC) and government IT systems."
+        },
+        {
+          "job_id": 2140021,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55812",
+          "title": "IT - Project Manager",
+          "url": "https://techjobs.vn/companies/acb/jobs/55812",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-project-manager-55812",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Ensure adherence to SDLC, Agile, Waterfall, or Hybrid project methodologies."
+        },
+        {
+          "job_id": 1842731,
+          "company_slug": "grapecity",
+          "company_name": "GrapeCity",
+          "external_id": "71bba28639ca75f0f96",
+          "title": "Scrum Master",
+          "url": "https://techjobs.vn/companies/grapecity/jobs/71bba28639ca75f0f96",
+          "apply_url": "https://grapecity.vn/careers/#tab-71bba28639ca75f0f96",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Strong understanding of Scrum principles, Agile values, and the SDLC"
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 78,
+        "jobs_nice": 7,
+        "jobs_any": 85,
+        "pct_must": 0.336,
+        "pct_any": 0.366,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 5,
+          "senior": 21,
+          "lead_plus": 16,
+          "unknown": 40
+        },
+        "by_role": {
+          "Project Manager": 62,
+          "Scrum Master / Agile Coach": 10,
+          "Program Manager / PMO": 13
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 40
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 36
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "FinX is looking for a seasoned Project Manager who has deep and broad experience in managing multi-stream programs in fast-paced agile environments, building products customers like."
+        },
+        {
+          "job_id": 2591042,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55878",
+          "title": "TMO - Giám Đốc Sáng Kiến - Digital Lending MSME",
+          "url": "https://techjobs.vn/companies/acb/jobs/55878",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-giam-doc-sang-kien-digital-lending-msme-55878",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Agile Delivery và quản trị các chương trình chuyển đổi quy mô lớn."
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Coordinate all aspects of the project throughout the software development lifecycle using established methodologies (RUP, Agile/Scrum, or Hybrid)."
+        },
+        {
+          "job_id": 2471237,
+          "company_slug": "opencommerce-group",
+          "company_name": "OpenCommerce Group",
+          "external_id": "project-manager-technical-base",
+          "title": "Project Manager (Technical Base)",
+          "url": "https://techjobs.vn/companies/opencommerce-group/jobs/project-manager-technical-base",
+          "apply_url": "https://jobs.opencommercegroup.com/jobs/project-manager-technical-base/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "2+ years of experience as a Project Manager, Scrum Master, Delivery Manager or similar role in a technology/product company."
+        },
+        {
+          "job_id": 2471272,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-1c09-06e4-7592-08df01aea6b3",
+          "title": "Project Manager (Quản trị dự án CNTT)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-1c09-06e4-7592-08df01aea6b3",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yvl83R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Nắm vững kiến thức về quản lý dự án, các phương pháp và công cụ quản lý dự án (Agile, Scrum, PMBOK...)."
+        },
+        {
+          "job_id": 2399248,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "project-manager-middlesenior",
+          "title": "PROJECT MANAGER (MIDDLE/SENIOR)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/project-manager-middlesenior",
+          "apply_url": "https://career.ntq.com.vn/career/project-manager-middlesenior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Hiểu biết sâu sắc về quy trình phát triển phần mềm (Agile/Scrum, Waterfall)."
+        }
+      ]
+    },
+    "waterfall": {
+      "skills": [
+        "waterfall"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 4,
+        "jobs_any": 26,
+        "pct_must": 0.095,
+        "pct_any": 0.112,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 5,
+          "lead_plus": 7,
+          "unknown": 11
+        },
+        "by_role": {
+          "Project Manager": 22,
+          "Program Manager / PMO": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 18
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2399248,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "project-manager-middlesenior",
+          "title": "PROJECT MANAGER (MIDDLE/SENIOR)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/project-manager-middlesenior",
+          "apply_url": "https://career.ntq.com.vn/career/project-manager-middlesenior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Hiểu biết sâu sắc về quy trình phát triển phần mềm (Agile/Scrum, Waterfall)."
+        },
+        {
+          "job_id": 2195618,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "project-manager-2",
+          "title": "Project Manager (Middle)",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/project-manager-2",
+          "apply_url": "https://bravestars.com/vi/job/project-manager-2",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo trong việc áp dụng các phương pháp quản lý dự án như Agile, Waterfall, Hybrid."
+        },
+        {
+          "job_id": 1900544,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "645",
+          "title": "Nhân viên Quản trị dự án",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/645",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-quan-tri-du-an.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-29",
+          "quote": "Có kiến thức và hiểu biết quy trình phát triển sản phẩm công nghệ (Agile/Scrum, Waterfall hoặc hybrid) ở vị trí Project Manager."
+        },
+        {
+          "job_id": 1785152,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366474166",
+          "title": "Project Manager (Retail Banking) (Hà Nội, VE)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366474166",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Project-Manager-%28Retail-Banking%29/1366474166/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "Good understanding of project management methodologies (Agile/Waterfall)"
+        },
+        {
+          "job_id": 1736784,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-2827",
+          "title": "Project Leader/ Project Manager (Japanese N2+)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-2827",
+          "apply_url": "https://itviec.com/viec-lam-it/project-leader-project-manager-japanese-n2-nec-vietnam-2827",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Familiarity with project management methodologies such as Waterfall and Agile/Scrum"
+        },
+        {
+          "job_id": 1738179,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5498",
+          "title": "[HN] Project Manager (ERP)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5498",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-erp-5498",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-26",
+          "quote": "Solid understanding of project management methodologies (Waterfall, Agile, or Hybrid)."
+        }
+      ]
+    },
+    "kanban": {
+      "skills": [
+        "kanban"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 1,
+        "jobs_any": 8,
+        "pct_must": 0.03,
+        "pct_any": 0.034,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Project Manager": 5,
+          "Scrum Master / Agile Coach": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1510704,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-ad7f-666d-f5f4-08dea020a0fd",
+          "title": "IT - Scrum Master (Junior/Middle)",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-ad7f-666d-f5f4-08dea020a0fd",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PxngNq",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Hiểu biết về Agile/Scrum/Kanban và SDLC"
+        },
+        {
+          "job_id": 281057,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-project-manager-web-app-000610",
+          "title": "Senior Project Manager (Web/App)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-project-manager-web-app-000610",
+          "apply_url": "https://vindynamics.net/vi/career/senior-project-manager-web-app-000610.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Proficient in Agile/Scrum/Kanban methodologies."
+        },
+        {
+          "job_id": 411674,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000141631499",
+          "title": "[EMC] NEO Agile Scrum Master (1 Year Contract)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000141631499",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000141631499",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Agile Expertise : Strong foundational knowledge of Agile Methodologies , Kanban Principles , and Scaled Agile Framework (SAFe) ."
+        },
+        {
+          "job_id": 1829,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1874",
+          "title": "MT | Delivery Lead",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1874",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1874/mt-%7c-delivery-lead/job",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "Is well versed in techniques and methodologies such as agile, lean and kanban"
+        },
+        {
+          "job_id": 1987,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118725",
+          "title": "Scrum Master - Group Security",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118725",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Scrum-Master---Group-Security_JR118725",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-25",
+          "quote": "Excellent experience in SDLC methodologies – Scrum, Kanban, etc."
+        },
+        {
+          "job_id": 1092033,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000033288241",
+          "title": "Senior AI Project Manager",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000033288241",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000033288241",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-04",
+          "quote": "- Mastery of modern project management methodologies (Agile, Scrum, Kanban, Waterfall)."
+        }
+      ]
+    },
+    "scope-management": {
+      "skills": [
+        "scope-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 35,
+        "jobs_nice": 0,
+        "jobs_any": 35,
+        "pct_must": 0.151,
+        "pct_any": 0.151,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 21
+        },
+        "by_role": {
+          "Scrum Master / Agile Coach": 3,
+          "Program Manager / PMO": 8,
+          "Project Manager": 23,
+          "Release Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 21
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "can-tho",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2528318,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5551",
+          "title": "[HN] Project Manager - AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5551",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-ai-product-center-5551",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có kinh nghiệm quản lý scope, timeline, resource, risk, dependency và change request ."
+        },
+        {
+          "job_id": 2471163,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0143307",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143307",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Project-Manager_R0143307",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Ability to balance project constraints including scope, schedule, quality, and resources."
+        },
+        {
+          "job_id": 2494333,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18207673",
+          "title": "Project Manager (PGGI)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18207673",
+          "apply_url": "https://careers.hitachi.com/jobs/18207673",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "You will support contract management, change management and claim management activities."
+        },
+        {
+          "job_id": 2418914,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121178",
+          "title": "Senior Project Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121178",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Analyst_JR121178",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Detailed knowledge of how to maintain and manage Risks & Issues Registers and provide governance over Change Control process, providing reporting at project and program level"
+        },
+        {
+          "job_id": 2362463,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45021",
+          "title": "Technical Project Manager (Automotive Electronics)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45021",
+          "apply_url": "https://careers.amaris.com/jobs/45021",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Escalate critical technical topics to the Change Control Board (CCB), management, and/or steering committee when required."
+        },
+        {
+          "job_id": 2295485,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147683449",
+          "title": "[BD] Project Manager /Agile Master with experience in SAP ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147683449",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147683449",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-06",
+          "quote": "Knowledge of industry best practices for project management, change management and business case development, with the ability to apply best practices"
+        }
+      ]
+    },
+    "budget-management": {
+      "skills": [
+        "budget-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 2,
+        "jobs_any": 29,
+        "pct_must": 0.116,
+        "pct_any": 0.125,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 6,
+          "unknown": 14
+        },
+        "by_role": {
+          "Program Manager / PMO": 10,
+          "Project Manager": 19
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 18
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "can-tho",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Establish transparency on the budget and other costs related to the program delivery"
+        },
+        {
+          "job_id": 2418914,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121178",
+          "title": "Senior Project Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121178",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Analyst_JR121178",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Experience working with financial workbooks (i.e. maintain cost plans, actuals, forecasts, reference data) is mandatory for the role."
+        },
+        {
+          "job_id": 1736784,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-2827",
+          "title": "Project Leader/ Project Manager (Japanese N2+)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-2827",
+          "apply_url": "https://itviec.com/viec-lam-it/project-leader-project-manager-japanese-n2-nec-vietnam-2827",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Strong skills in project estimation, quality control, resource management, and risk management"
+        },
+        {
+          "job_id": 1511058,
+          "company_slug": "synodus",
+          "company_name": "Synodus",
+          "external_id": "project-manager-digital-government",
+          "title": "Project Manager (Digital Government)",
+          "url": "https://techjobs.vn/companies/synodus/jobs/project-manager-digital-government",
+          "apply_url": "https://synodus.com/careers/job-offers/project-manager-digital-government",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Experience managing Fixed-Price and project-based engagements , with ownership of project scope, cost, resources, and delivery outcomes."
+        },
+        {
+          "job_id": 1512091,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "pm-middle",
+          "title": "PM (Middle)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/pm-middle",
+          "apply_url": "https://hblab.vn/job/pm-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Chỉ đạo dự án và đảm bảo sản phẩm được giao đúng thời hạn, đạt chất lượng yêu cầu trong kế hoạch budget đã định"
+        },
+        {
+          "job_id": 1322141,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "title": "Project Manager - Supply Chain Operations",
+          "url": "https://techjobs.vn/companies/crossian/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "apply_url": "https://talent.cake.hr/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Proven analytical and data skills (Excel/Sheets, BI tools) for capacity/workload modeling and budgeting."
+        }
+      ]
+    },
+    "risk-management": {
+      "skills": [
+        "risk-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 68,
+        "jobs_nice": 0,
+        "jobs_any": 68,
+        "pct_must": 0.293,
+        "pct_any": 0.293,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 4,
+          "senior": 10,
+          "lead_plus": 12,
+          "unknown": 40
+        },
+        "by_role": {
+          "Scrum Master / Agile Coach": 1,
+          "Program Manager / PMO": 13,
+          "Project Manager": 54
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 31
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 29
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 529575,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "chuyen-vien-quan-ly-du-an",
+          "title": "Chuyên viên Quản lý dự án",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-quan-ly-du-an",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-quan-ly-du-an",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-31",
+          "quote": "Có kiến thức về quản lý dự án, quản lý danh mục dự án, quản lý vòng đời sản phẩm và quản lý rủi ro."
+        },
+        {
+          "job_id": 2762074,
+          "company_slug": "shinhan-ds",
+          "company_name": "Shinhan Ds",
+          "external_id": "itviec-5203",
+          "title": "Project Manager (English)",
+          "url": "https://techjobs.vn/companies/shinhan-ds/jobs/itviec-5203",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-english-shinhan-ds-5203",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Proven experience in project estimation, budget control, people management and risk management."
+        },
+        {
+          "job_id": 2527824,
+          "company_slug": "tinh-van-consulting",
+          "company_name": "Tinh Van Consulting",
+          "external_id": "itviec-4757",
+          "title": "Quản lý dự án- Project Manager",
+          "url": "https://techjobs.vn/companies/tinh-van-consulting/jobs/itviec-4757",
+          "apply_url": "https://itviec.com/viec-lam-it/quan-ly-du-an-project-manager-tinh-van-consulting-4757",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Có khả năng lập kế hoạch, tư duy phân tích, quản lý rủi ro;"
+        },
+        {
+          "job_id": 2473319,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141118",
+          "title": "Project Manager (PGGI)",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141118",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Hanoi-Hanoi-Vietnam/Project-Manager--PGGI-_R0141118",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of project planning, scheduling, risk management, and financial control."
+        },
+        {
+          "job_id": 2531412,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-1232",
+          "title": "Project Manager (Junior - ERP & DMS Software Delivery)",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-1232",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-junior-erp-dms-software-delivery-hqsoft-1232",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp – đàm phán – quản trị rủi ro xuất sắc."
+        },
+        {
+          "job_id": 2399248,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "project-manager-middlesenior",
+          "title": "PROJECT MANAGER (MIDDLE/SENIOR)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/project-manager-middlesenior",
+          "apply_url": "https://career.ntq.com.vn/career/project-manager-middlesenior",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Kỹ năng quản lý dự án, quản lý rủi ro và giải quyết vấn đề xuất sắc."
+        }
+      ]
+    },
+    "ms-project": {
+      "skills": [
+        "ms-project"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 3,
+        "jobs_any": 14,
+        "pct_must": 0.047,
+        "pct_any": 0.06,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 7
+        },
+        "by_role": {
+          "Project Manager": 11,
+          "Program Manager / PMO": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "bac-ninh",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Proficiency in MS Project and MS Office."
+        },
+        {
+          "job_id": 2140021,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55812",
+          "title": "IT - Project Manager",
+          "url": "https://techjobs.vn/companies/acb/jobs/55812",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-project-manager-55812",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Project Management Tools (Jira, MS Project, Trello, Asana)"
+        },
+        {
+          "job_id": 1738179,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5498",
+          "title": "[HN] Project Manager (ERP)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5498",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-erp-5498",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-26",
+          "quote": "Proficiency in project management tools (e.g., MS Project, Jira, Asana, Trello)."
+        },
+        {
+          "job_id": 1247212,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "536",
+          "title": "Project Manager English / Japanese",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/536",
+          "apply_url": "https://career.fpt-software.com/jobs/project-manager-english-japanese",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Proficiency at MS Office, especially Excel, Power Point and MS Project"
+        },
+        {
+          "job_id": 281058,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-project-manager-linux-embedded-000609",
+          "title": "Senior Project Manager (Linux Embedded)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-project-manager-linux-embedded-000609",
+          "apply_url": "https://vindynamics.net/vi/career/senior-project-manager-linux-embedded-000609.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Proficient with project management tools: Jira, Confluence, MS Project, or equivalent."
+        },
+        {
+          "job_id": 237366,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "project-manager",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/project-manager",
+          "apply_url": "https://vinmotion.net/career/project-manager",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "Proficiency in project management tools (e.g., MS Project, Jira, Trello)."
+        }
+      ]
+    },
+    "jira": {
+      "skills": [
+        "jira"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 38,
+        "jobs_nice": 11,
+        "jobs_any": 49,
+        "pct_must": 0.164,
+        "pct_any": 0.211,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 2,
+          "senior": 12,
+          "lead_plus": 8,
+          "unknown": 24
+        },
+        "by_role": {
+          "Project Manager": 34,
+          "Release Manager": 3,
+          "Scrum Master / Agile Coach": 7,
+          "Program Manager / PMO": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 23
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "can-tho",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2418915,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121164",
+          "title": "Senior Project Manager",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121164",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Manager_JR121164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Technically competent with various software programs like Microsoft Office, Excel, Powerpoint, Visio & Sharepoint, JIRA, Confluence Ability to manage financials and project plans"
+        },
+        {
+          "job_id": 2419543,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50787",
+          "title": "Technical Delivery Lead",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50787",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Technical-Delivery-Lead_JR50787",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-08",
+          "quote": "Experience with IT service management tools (Jira, ServiceNow)"
+        },
+        {
+          "job_id": 2140021,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55812",
+          "title": "IT - Project Manager",
+          "url": "https://techjobs.vn/companies/acb/jobs/55812",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-project-manager-55812",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Project Management Tools (Jira, MS Project, Trello, Asana)"
+        },
+        {
+          "job_id": 1988199,
+          "company_slug": "spartan",
+          "company_name": "Spartan",
+          "external_id": "seige-2026-08-001",
+          "title": "Software Engineer Intern (Good English)",
+          "url": "https://techjobs.vn/companies/spartan/jobs/seige-2026-08-001",
+          "apply_url": "https://careers.hirespartan.io/jobs/seige-2026-08-001",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Notion · Slack · Linear · Jira · GitHub · Figma Cursor · Claude · Codex"
+        },
+        {
+          "job_id": 1989658,
+          "company_slug": "ingenico-vietnam",
+          "company_name": "Ingenico Vietnam",
+          "external_id": "itviec-4809",
+          "title": "Tech Project Manager (English speaking)",
+          "url": "https://techjobs.vn/companies/ingenico-vietnam/jobs/itviec-4809",
+          "apply_url": "https://itviec.com/viec-lam-it/tech-project-manager-english-speaking-ingenico-vietnam-4809",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-31",
+          "quote": "Demonstrated experience delivering software products throughout the full project lifecycle. Experience with Jira or similar project management tools"
+        },
+        {
+          "job_id": 1900544,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "645",
+          "title": "Nhân viên Quản trị dự án",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/645",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-quan-tri-du-an.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-29",
+          "quote": "Sử dụng thành thạo Microsoft office, Jira, Confluence. Ứng dụng tốt công cụ AI trong công việc (quản trị dự án, báo cáo, trình bày nội dung)"
+        }
+      ]
+    },
+    "release-management": {
+      "skills": [
+        "release-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.022,
+        "pct_any": 0.022,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "by_role": {
+          "Release Manager": 2,
+          "Scrum Master / Agile Coach": 1,
+          "Program Manager / PMO": 1,
+          "Project Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2137324,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037108391",
+          "title": "ADAS Defect and Release Management Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037108391",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037108391",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-29",
+          "quote": "The ADAS Bug Manager owns the end-to-end defect management process across the ADAS software and system development lifecycle, from requirements implementation through vehicle program release."
+        },
+        {
+          "job_id": 694896,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "product-delivery-team-leader",
+          "title": "Product Delivery Team Leader",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/product-delivery-team-leader",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.8cf4d956c5012e9785393faeb1cfe85d41ed122424023410ecf0b028d1ee918b632c1ebe62a077c3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Oversee service operation including incident, problem, change, and release management."
+        },
+        {
+          "job_id": 1451,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6675",
+          "title": "System Operations Collaborator, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6675",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6675-system-operations-collaborator-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "…vấn đề hạ tầng, signing, hoặc tích hợp SDK Phối hợp với Marketing trong việc cập nhật store assets và lên kế hoạch release theo chiến dịch Đề xuất sáng kiến cải tiến hiệu quả vận hành, không chờ được yêu cầu mới hành động Hỗ trợ các hoạt…"
+        },
+        {
+          "job_id": 1987,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR118725",
+          "title": "Scrum Master - Group Security",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR118725",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Scrum-Master---Group-Security_JR118725",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-25",
+          "quote": "Experience with IT Service Management (e.g. Release Management) and experience with using Service Now or similar."
+        },
+        {
+          "job_id": 2027,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR117453",
+          "title": "Enablement Manager - Personal Bank",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR117453",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Enablement-Manager---Personal-Bank_JR117453",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-22",
+          "quote": "Strong familiarity with technology delivery processes (Agile, dev cycles, release management, risk/vulnerability lifecycle), with the ability to interpret engineering metrics and ask the right questions."
+        }
+      ]
+    },
+    "vendor-management": {
+      "skills": [
+        "vendor-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 1,
+        "jobs_any": 13,
+        "pct_must": 0.052,
+        "pct_any": 0.056,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 2,
+          "unknown": 7
+        },
+        "by_role": {
+          "Program Manager / PMO": 4,
+          "Project Manager": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Manage relationships with service providers and other third-party vendors hired to support the program objectives"
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Manage teams of 20–40 people, including Developers, Sr. Developers, QA, BA, and vendor resources."
+        },
+        {
+          "job_id": 1855560,
+          "company_slug": "pizza-hut-digital-technology",
+          "company_name": "Pizza Hut Digital Technology",
+          "external_id": "55797",
+          "title": "[HCM] IT Project Manager (DTS Business Partner)",
+          "url": "https://techjobs.vn/companies/pizza-hut-digital-technology/jobs/55797",
+          "apply_url": "https://pizzahut.talent.vn/job/hcm-it-project-manager-dts-business-partner-55797",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Experience managing external vendors, service performance, commercial deliverables, and senior stakeholder expectations."
+        },
+        {
+          "job_id": 694896,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "product-delivery-team-leader",
+          "title": "Product Delivery Team Leader",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/product-delivery-team-leader",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.8cf4d956c5012e9785393faeb1cfe85d41ed122424023410ecf0b028d1ee918b632c1ebe62a077c3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Ensure knowledge transfer and process ownership is shifted from vendors to internal team."
+        },
+        {
+          "job_id": 341053,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "51006344",
+          "title": "Quản trị dự án - Chuyên viên Quản trị dự án (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/51006344",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n-Chuy%C3%AAn-vi%C3%AAn-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n/51006344/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "+ Xác định yêu cầu, mong muốn, phạm vi dự án với người BẢO TRỢ dự án và các bên liên quan (Stakeholder) như khách hàng, đối tác, nhà cung cấp..."
+        },
+        {
+          "job_id": 391,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000137363369",
+          "title": "Senior Program Manager, Tech Financial Operations & Automation",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000137363369",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000137363369",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-13",
+          "quote": "Familiarity with procurement processes (RFP, contract negotiation, vendor management) and internal budgeting cycles"
+        }
+      ]
+    },
+    "business-analysis": {
+      "skills": [
+        "business-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 3,
+        "jobs_any": 12,
+        "pct_must": 0.039,
+        "pct_any": 0.052,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 9
+        },
+        "by_role": {
+          "Project Manager": 11,
+          "Program Manager / PMO": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2427995,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18207800",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18207800",
+          "apply_url": "https://careers.hitachi.com/jobs/18207800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "The role requires strong stakeholder management, business analysis, solution consulting, and project execution capabilities."
+        },
+        {
+          "job_id": 2140021,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55812",
+          "title": "IT - Project Manager",
+          "url": "https://techjobs.vn/companies/acb/jobs/55812",
+          "apply_url": "https://www.acbjobs.com.vn/job/it-project-manager-55812",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Business Analysis fundamentals"
+        },
+        {
+          "job_id": 1978130,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18998-senior-executive-project-management-outbound-travel-6e4a9edd5b677dcb21dfa963123830",
+          "title": "(Senior) Executive - Project Management (Outbound Travel)",
+          "url": "https://techjobs.vn/companies/momo/jobs/18998-senior-executive-project-management-outbound-travel-6e4a9edd5b677dcb21dfa963123830",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18998-senior-executive-project-management-outbound-travel-6e4a9edd5b677dcb21dfa963123830",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-31",
+          "quote": "…cầu công việcQualificationsBachelor's degree in Business, Economics, Engineering, Information Systems, or a related field.2 years of experience in Project Management, Business Analysis, Operations, Consulting, Product, or a similar role."
+        },
+        {
+          "job_id": 1512868,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "delivery-manager-bu-tokyo",
+          "title": "Delivery Manager (BU Tokyo)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/delivery-manager-bu-tokyo",
+          "apply_url": "https://hblab.vn/job/delivery-manager-bu-tokyo",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-23",
+          "quote": "Pre-sales: 1 năm, có kỹ năng phân tích nghiệp vụ"
+        },
+        {
+          "job_id": 1461581,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7680",
+          "title": "Project Manager (Japanese skill)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7680",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/project-manager-japanese-skill/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-08-25",
+          "quote": "At Sun*, our Japanese-speaking Project Managers possess well-rounded management capabilities, a strong technical foundation, sharp business analysis skills, and advanced Japanese proficiency."
+        },
+        {
+          "job_id": 286679,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "216",
+          "title": "Chuyên viên Điều phối dự án (mảng nghiệp vụ)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/216",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-chuyen-vien-nhan-vien-dieu-phoi-du-an.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": null
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 72,
+        "jobs_nice": 0,
+        "jobs_any": 72,
+        "pct_must": 0.31,
+        "pct_any": 0.31,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 13,
+          "unknown": 39
+        },
+        "by_role": {
+          "Program Manager / PMO": 20,
+          "Project Manager": 48,
+          "Scrum Master / Agile Coach": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 35
+          },
+          {
+            "city": "hanoi",
+            "jobs": 31
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Experience working with cross-functional teams and supply chain organizations."
+        },
+        {
+          "job_id": 2555106,
+          "company_slug": "pixelz",
+          "company_name": "Pixelz",
+          "external_id": "project-manager",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/pixelz/jobs/project-manager",
+          "apply_url": "https://www.pixelz.com/jobs/hanoi/project-manager/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Demonstrate strong assertiveness and pushing-back skills to align expectations when project timelines or scopes are unrealistic, even with senior stakeholders."
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Communicate project status, risks, and issues effectively to customers, management, and stakeholders."
+        },
+        {
+          "job_id": 2471163,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0143307",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0143307",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Project-Manager_R0143307",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "The role requires strong stakeholder management, business analysis, solution consulting, and project execution capabilities."
+        },
+        {
+          "job_id": 2471237,
+          "company_slug": "opencommerce-group",
+          "company_name": "OpenCommerce Group",
+          "external_id": "project-manager-technical-base",
+          "title": "Project Manager (Technical Base)",
+          "url": "https://techjobs.vn/companies/opencommerce-group/jobs/project-manager-technical-base",
+          "apply_url": "https://jobs.opencommercegroup.com/jobs/project-manager-technical-base/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong stakeholder management, project planning and problem-solving skills."
+        },
+        {
+          "job_id": 2418914,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121178",
+          "title": "Senior Project Analyst",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121178",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Analyst_JR121178",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Strong Stakeholder Management skills with the ability challenge where needed, and to influence positive outcomes."
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 57,
+        "jobs_nice": 3,
+        "jobs_any": 60,
+        "pct_must": 0.246,
+        "pct_any": 0.259,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
+          "mid": 3,
+          "senior": 14,
+          "lead_plus": 16,
+          "unknown": 23
+        },
+        "by_role": {
+          "Program Manager / PMO": 18,
+          "Project Manager": 38,
+          "Scrum Master / Agile Coach": 3,
+          "Release Manager": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 27
+          },
+          {
+            "city": "hanoi",
+            "jobs": 24
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": ": Able to communicate effectively in both technical and non-technical audiences and terms. Ability to structure information in a written form and communicate effectively verbally."
+        },
+        {
+          "job_id": 2762074,
+          "company_slug": "shinhan-ds",
+          "company_name": "Shinhan Ds",
+          "external_id": "itviec-5203",
+          "title": "Project Manager (English)",
+          "url": "https://techjobs.vn/companies/shinhan-ds/jobs/itviec-5203",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-english-shinhan-ds-5203",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Good communication skills: can lead group discussions (public speaking), create teamwork oriented environment, etc."
+        },
+        {
+          "job_id": 2763606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "563",
+          "title": "Salesforce",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/563",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-1789371851848",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Excellent client-facing and internal communication skills"
+        },
+        {
+          "job_id": 2532017,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148669509",
+          "title": "[Bosch HcP – Internship] Admin Intern (SAP Team)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148669509",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148669509",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Good English communication & writing skill."
+        },
+        {
+          "job_id": 2471272,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-1c09-06e4-7592-08df01aea6b3",
+          "title": "Project Manager (Quản trị dự án CNTT)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-1c09-06e4-7592-08df01aea6b3",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yvl83R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp, đàm phán và thuyết trình tốt, làm việc nhóm hiệu quả và biết xây dựng mối quan hệ."
+        },
+        {
+          "job_id": 2494333,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18207673",
+          "title": "Project Manager (PGGI)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18207673",
+          "apply_url": "https://careers.hitachi.com/jobs/18207673",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Excellent communication skills with the ability to work independently and manage multiple priorities."
+        }
+      ]
+    },
+    "leadership": {
+      "skills": [
+        "leadership"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 35,
+        "jobs_nice": 3,
+        "jobs_any": 38,
+        "pct_must": 0.151,
+        "pct_any": 0.164,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 16,
+          "unknown": 15
+        },
+        "by_role": {
+          "Program Manager / PMO": 9,
+          "Project Manager": 24,
+          "Scrum Master / Agile Coach": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 20
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2762074,
+          "company_slug": "shinhan-ds",
+          "company_name": "Shinhan Ds",
+          "external_id": "itviec-5203",
+          "title": "Project Manager (English)",
+          "url": "https://techjobs.vn/companies/shinhan-ds/jobs/itviec-5203",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-english-shinhan-ds-5203",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Proven experience in project estimation, budget control, people management and risk management."
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "The ideal candidate has strong project leadership skills, experience managing medium-to-large teams, and solid understanding of software development processes and methodologies."
+        },
+        {
+          "job_id": 2418915,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121164",
+          "title": "Senior Project Manager",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121164",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Manager_JR121164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Strong leadership and motivational skills and ability to present and negotiate with senior stakeholders"
+        },
+        {
+          "job_id": 1736785,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-2417",
+          "title": "[Danang] Project Management Officer (Japanese N2)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-2417",
+          "apply_url": "https://itviec.com/viec-lam-it/danang-project-management-officer-japanese-n2-nec-vietnam-2417",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Strong leadership, client-facing, presentation, and negotiation skills."
+        },
+        {
+          "job_id": 1512847,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "technical-project-manager",
+          "title": "TECHNICAL PROJECT MANAGER",
+          "url": "https://techjobs.vn/companies/hblab/jobs/technical-project-manager",
+          "apply_url": "https://hblab.vn/job/technical-project-manager",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm quản lý và điều phối đội ngũ kỹ thuật; có khả năng leadership, problem solving và stakeholder management."
+        },
+        {
+          "job_id": 943397,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "10774",
+          "title": "[AY26-27] Program Director – VinCore",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/10774",
+          "apply_url": "https://vinuni.talent.vn/job/ay26-27-program-director-vincore-10774",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-13",
+          "quote": "Guided by its core values (EXCEL) of Empathy, Creativity, Leadership Mindset, Exceptional Capability, and Entrepreneurial Spirit, VinUni develops talent equipped to create meaningful impact in Vietnam and globally."
+        }
+      ]
+    },
+    "negotiation": {
+      "skills": [
+        "negotiation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 1,
+        "jobs_any": 22,
+        "pct_must": 0.091,
+        "pct_any": 0.095,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 4,
+          "unknown": 7
+        },
+        "by_role": {
+          "Program Manager / PMO": 6,
+          "Scrum Master / Agile Coach": 1,
+          "Project Manager": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "bac-ninh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471272,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-1c09-06e4-7592-08df01aea6b3",
+          "title": "Project Manager (Quản trị dự án CNTT)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-1c09-06e4-7592-08df01aea6b3",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yvl83R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp, đàm phán và thuyết trình tốt, làm việc nhóm hiệu quả và biết xây dựng mối quan hệ."
+        },
+        {
+          "job_id": 2531412,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-1232",
+          "title": "Project Manager (Junior - ERP & DMS Software Delivery)",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-1232",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-junior-erp-dms-software-delivery-hqsoft-1232",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp – đàm phán – quản trị rủi ro xuất sắc."
+        },
+        {
+          "job_id": 1736785,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-2417",
+          "title": "[Danang] Project Management Officer (Japanese N2)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-2417",
+          "apply_url": "https://itviec.com/viec-lam-it/danang-project-management-officer-japanese-n2-nec-vietnam-2417",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Strong leadership, client-facing, presentation, and negotiation skills."
+        },
+        {
+          "job_id": 948547,
+          "company_slug": "seedcom",
+          "company_name": "Seedcom",
+          "external_id": "itviec-2917",
+          "title": "Senior Specialist Software Implementation PM(Haraworks)",
+          "url": "https://techjobs.vn/companies/seedcom/jobs/itviec-2917",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-specialist-software-implementation-pm-haraworks-seedcom-2917",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Có khả năng đàm phán, giao tiếp khéo léo và xử lý tình huống hiệu quả;"
+        },
+        {
+          "job_id": 833899,
+          "company_slug": "hybrid-technologies",
+          "company_name": "Hybrid Technologies",
+          "external_id": "itviec-4005",
+          "title": "[HCM] Project Manager (Japanese) | Up to $4000",
+          "url": "https://techjobs.vn/companies/hybrid-technologies/jobs/itviec-4005",
+          "apply_url": "https://itviec.com/viec-lam-it/hcm-project-manager-japanese-up-to-4000-hybrid-technologies-4005",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-12",
+          "quote": "Strong negotiation and communication skills with clients/stakeholders."
+        },
+        {
+          "job_id": 341100,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "58021644",
+          "title": "Quản trị dự án - Chuyên viên Quản trị dự án (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/58021644",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n-Chuy%C3%AAn-vi%C3%AAn-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n/58021644/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "Có kỹ năng đàm phán"
+        }
+      ]
+    },
+    "presentation": {
+      "skills": [
+        "presentation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.082,
+        "pct_any": 0.082,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 10
+        },
+        "by_role": {
+          "Program Manager / PMO": 9,
+          "Project Manager": 9,
+          "Scrum Master / Agile Coach": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 529575,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "chuyen-vien-quan-ly-du-an",
+          "title": "Chuyên viên Quản lý dự án",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-quan-ly-du-an",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-quan-ly-du-an",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-31",
+          "quote": "Kỹ năng: Phân tích và tổng hợp. Quản lý tiến độ và nguồn lực. Điều phối liên đơn vị. Soạn thảo báo cáo, tờ trình và tài liệu quản trị. Xây dựng KPI và Dashboard quản trị. Thuyết trình, tham mưu và đề xuất giải pháp cho lãnh đạo."
+        },
+        {
+          "job_id": 2471272,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-1c09-06e4-7592-08df01aea6b3",
+          "title": "Project Manager (Quản trị dự án CNTT)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-1c09-06e4-7592-08df01aea6b3",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yvl83R",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kỹ năng giao tiếp, đàm phán và thuyết trình tốt, làm việc nhóm hiệu quả và biết xây dựng mối quan hệ."
+        },
+        {
+          "job_id": 1736785,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-2417",
+          "title": "[Danang] Project Management Officer (Japanese N2)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-2417",
+          "apply_url": "https://itviec.com/viec-lam-it/danang-project-management-officer-japanese-n2-nec-vietnam-2417",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Strong leadership, client-facing, presentation, and negotiation skills."
+        },
+        {
+          "job_id": 1594621,
+          "company_slug": "cong-ty-tnhh-nextedge",
+          "company_name": "Cong Ty Tnhh Nextedge",
+          "external_id": "itviec-5544",
+          "title": "Technical Project Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/itviec-5544",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-project-manager-cong-ty-tnhh-nextedge-5544",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Strong leadership with good communication and presentation skills"
+        },
+        {
+          "job_id": 1510846,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366196266",
+          "title": "Change Management Specialist_CVCC Vận hành dịch vụ CNTT_TA165_HN (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366196266",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Change-Management-Specialist_CVCC-V%E1%BA%ADn-h%C3%A0nh-d%E1%BB%8Bch-v%E1%BB%A5-CNTT_TA165_HN/1366196266/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kỹ năng lập báo cáo, đào tạo và thuyết trình"
+        },
+        {
+          "job_id": 948547,
+          "company_slug": "seedcom",
+          "company_name": "Seedcom",
+          "external_id": "itviec-2917",
+          "title": "Senior Specialist Software Implementation PM(Haraworks)",
+          "url": "https://techjobs.vn/companies/seedcom/jobs/itviec-2917",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-specialist-software-implementation-pm-haraworks-seedcom-2917",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Có kỹ năng thuyết trình, kỹ năng viết và trình bày tài liệu chuyên nghiệp;"
+        }
+      ]
+    },
+    "excel": {
+      "skills": [
+        "excel"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 32,
+        "jobs_nice": 3,
+        "jobs_any": 35,
+        "pct_must": 0.138,
+        "pct_any": 0.151,
+        "by_seniority": {
+          "intern_fresher": 7,
+          "junior": 2,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 15
+        },
+        "by_role": {
+          "Program Manager / PMO": 14,
+          "Project Manager": 20,
+          "Scrum Master / Agile Coach": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "bac-ninh",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2532017,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148669509",
+          "title": "[Bosch HcP – Internship] Admin Intern (SAP Team)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148669509",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148669509",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Good at Microsoft Office (Word, Excel, PowerPoint)."
+        },
+        {
+          "job_id": 2412689,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "bltp6pt8cfmuorsndaw",
+          "title": "Project Administrator",
+          "url": "https://techjobs.vn/companies/epam/jobs/bltp6pt8cfmuorsndaw",
+          "apply_url": "https://careers.epam.com/en/vacancy/project-administrator-bltp6pt8cfmuorsndaw_en",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Microsoft Office, including Excel, Word and PowerPoint"
+        },
+        {
+          "job_id": 2415168,
+          "company_slug": "vikki",
+          "company_name": "Vikki Digital Bank",
+          "external_id": "38995",
+          "title": "Trưởng bộ phận Phát triển và Quản lý kinh doanh đề án chuyển đổi",
+          "url": "https://techjobs.vn/companies/vikki/jobs/38995",
+          "apply_url": "https://vikkibank.vn/truong-bo-phan-phat-trien-va-quan-ly-kinh-doanh-de-an-chuyen-doi/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-08",
+          "quote": "Tin học: Thành thạo tin học văn phòng (Word, Power Point, Excel, AI….)."
+        },
+        {
+          "job_id": 2418915,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121164",
+          "title": "Senior Project Manager",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121164",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Project-Manager_JR121164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Technically competent with various software programs like Microsoft Office, Excel, Powerpoint, Visio & Sharepoint, JIRA, Confluence Ability to manage financials and project plans"
+        },
+        {
+          "job_id": 1900544,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "645",
+          "title": "Nhân viên Quản trị dự án",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/645",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-quan-tri-du-an.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-29",
+          "quote": "Sử dụng thành thạo các phần mềm MS Office (Word, Excel, PowerPoint, Outlook)."
+        },
+        {
+          "job_id": 1322141,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "title": "Project Manager - Supply Chain Operations",
+          "url": "https://techjobs.vn/companies/crossian/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "apply_url": "https://talent.cake.hr/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Proven analytical and data skills (Excel/Sheets, BI tools) for capacity/workload modeling and budgeting."
+        }
+      ]
+    },
+    "office-suite": {
+      "skills": [
+        "office-suite"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 37,
+        "jobs_nice": 1,
+        "jobs_any": 38,
+        "pct_must": 0.159,
+        "pct_any": 0.164,
+        "by_seniority": {
+          "intern_fresher": 8,
+          "junior": 2,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 2,
+          "unknown": 20
+        },
+        "by_role": {
+          "Project Manager": 21,
+          "Scrum Master / Agile Coach": 1,
+          "Program Manager / PMO": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 22
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "bac-ninh",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763606,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "563",
+          "title": "Salesforce",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/563",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-1789371851848",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Strong working knowledge of Microsoft Office"
+        },
+        {
+          "job_id": 2532017,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148669509",
+          "title": "[Bosch HcP – Internship] Admin Intern (SAP Team)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148669509",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148669509",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-10",
+          "quote": "Good at Microsoft Office (Word, Excel, PowerPoint)."
+        },
+        {
+          "job_id": 2464013,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23846965",
+          "title": "Servicenow Technical project manager",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23846965",
+          "apply_url": "https://careers.dxc.com/job/23846965/servicenow-technical-project-manager-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Proficiency in MS Project and MS Office."
+        },
+        {
+          "job_id": 2465898,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50613",
+          "title": "Senior Coordinator, Research Proposals",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50613",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Senior-Coordinator--Research-Proposals_JR50613",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-09",
+          "quote": "Demonstrated high level of proficiency in the use of MS Office suite; online systems and information management systems. Experience in working with Elements or other similar research management software is preferred."
+        },
+        {
+          "job_id": 2412689,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "bltp6pt8cfmuorsndaw",
+          "title": "Project Administrator",
+          "url": "https://techjobs.vn/companies/epam/jobs/bltp6pt8cfmuorsndaw",
+          "apply_url": "https://careers.epam.com/en/vacancy/project-administrator-bltp6pt8cfmuorsndaw_en",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in Microsoft Office, including Excel, Word and PowerPoint"
+        },
+        {
+          "job_id": 2415168,
+          "company_slug": "vikki",
+          "company_name": "Vikki Digital Bank",
+          "external_id": "38995",
+          "title": "Trưởng bộ phận Phát triển và Quản lý kinh doanh đề án chuyển đổi",
+          "url": "https://techjobs.vn/companies/vikki/jobs/38995",
+          "apply_url": "https://vikkibank.vn/truong-bo-phan-phat-trien-va-quan-ly-kinh-doanh-de-an-chuyen-doi/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-08",
+          "quote": "Tin học: Thành thạo tin học văn phòng (Word, Power Point, Excel, AI….)."
+        }
+      ]
+    },
+    "data-analysis": {
+      "skills": [
+        "data-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 9,
+        "jobs_any": 27,
+        "pct_must": 0.078,
+        "pct_any": 0.116,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 12,
+          "unknown": 6
+        },
+        "by_role": {
+          "Program Manager / PMO": 17,
+          "Project Manager": 10
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 15
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591042,
+          "company_slug": "acb",
+          "company_name": "ACB",
+          "external_id": "55878",
+          "title": "TMO - Giám Đốc Sáng Kiến - Digital Lending MSME",
+          "url": "https://techjobs.vn/companies/acb/jobs/55878",
+          "apply_url": "https://www.acbjobs.com.vn/job/tmo-giam-doc-sang-kien-digital-lending-msme-55878",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Data Analytics và ứng dụng dữ liệu trong tín dụng."
+        },
+        {
+          "job_id": 110760,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "4939",
+          "title": "Project Operation Senior Executive",
+          "url": "https://techjobs.vn/companies/urbox/jobs/4939",
+          "apply_url": "https://talent.urbox.vn/job/project-operation-senior-executive-4939",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Advanced data analysis and reporting-automation skills."
+        },
+        {
+          "job_id": 1403,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6808",
+          "title": "Associate Partnership Executive (Mobility Services), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6808",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6808-associate-partnership-executive-mobility-services-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-29",
+          "quote": "Excellent project management and organizational skills with attention to detail Proficiency in Excel/Google Sheets, PowerPoint/Slides, and familiarity with data analytics or BI tools."
+        },
+        {
+          "job_id": 1092033,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000033288241",
+          "title": "Senior AI Project Manager",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000033288241",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000033288241",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-04",
+          "quote": "- Experience: Minimum of 7 years of proven experience in IT Project Management, Data Analytics management, or equivalent technology delivery roles."
+        },
+        {
+          "job_id": 317,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "677107",
+          "title": "Chief Of Staff",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/677107",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/chief-of-staff-677107",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2025-09-03",
+          "quote": "Experience in data analysis, budget management, and operations management."
+        },
+        {
+          "job_id": 529575,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "chuyen-vien-quan-ly-du-an",
+          "title": "Chuyên viên Quản lý dự án",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-vien-quan-ly-du-an",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-vien-quan-ly-du-an",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-31",
+          "quote": null
+        }
+      ]
+    },
+    "program-management": {
+      "skills": [
+        "program-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 4,
+        "jobs_any": 19,
+        "pct_must": 0.065,
+        "pct_any": 0.082,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 9,
+          "unknown": 7
+        },
+        "by_role": {
+          "Program Manager / PMO": 16,
+          "Project Manager": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "worldwide",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757481,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4467044220",
+          "title": "Project Manager",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4467044220",
+          "apply_url": "https://www.linkedin.com/jobs/view/4467044220",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Establish a lean program management governance for the program, that best addresses its goals and objectives"
+        },
+        {
+          "job_id": 2405358,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037514060",
+          "title": "Technical Program Manager - Autonomous Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037514060",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037514060",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Minimum 5 years in Technical Program Management, Engineering Program Management, Systems Leadership, or equivalent cross-functional delivery roles."
+        },
+        {
+          "job_id": 1996156,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR117207",
+          "title": "Head of Technology Delivery",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR117207",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Head-of-Technology-Delivery_JR117207",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-31",
+          "quote": "Program and portfolio management expertise, including planning, budget, risk, and dependency management."
+        },
+        {
+          "job_id": 1322141,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "title": "Project Manager - Supply Chain Operations",
+          "url": "https://techjobs.vn/companies/crossian/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "apply_url": "https://talent.cake.hr/jobs/affb0adf-e3a4-401b-b899-7e8a7e4b390c",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Experience in S&OP/supply planning, PMO, or software development projects is a competitive advantage."
+        },
+        {
+          "job_id": 289733,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "11910",
+          "title": "Program Manager (Japan Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/11910",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/program-manager-japan-market/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Program Management"
+        },
+        {
+          "job_id": 844125,
+          "company_slug": "jabil",
+          "company_name": "Jabil",
+          "external_id": "J2459778",
+          "title": "Busisness Unit Program Manager",
+          "url": "https://techjobs.vn/companies/jabil/jobs/J2459778",
+          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/Busisness-Unit-Program-Manager_J2459778",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Strong project and/or program management skills"
+        }
+      ]
+    },
+    "pm-certifications": {
+      "skills": [
+        "pm-certifications"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 4,
+        "jobs_any": 10,
+        "pct_must": 0.026,
+        "pct_any": 0.043,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 3,
+          "unknown": 6
+        },
+        "by_role": {
+          "Project Manager": 10
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 340988,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "47952744",
+          "title": "Quản trị dự án - Chuyên viên Quản trị dự án (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/47952744",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n-Chuy%C3%AAn-vi%C3%AAn-Qu%E1%BA%A3n-tr%E1%BB%8B-d%E1%BB%B1-%C3%A1n/47952744/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "Hiểu biết và nắm rõ về các phương pháp quản lý dự án hiện đại như PMI, Agile."
+        },
+        {
+          "job_id": 2528318,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5551",
+          "title": "[HN] Project Manager - AI Product Center",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5551",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-ai-product-center-5551",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-10",
+          "quote": "Có chứng chỉ PMP, PMI-ACP, PSM hoặc tương đương."
+        },
+        {
+          "job_id": 2471285,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-dc4a-ead0-2237-08def1da8935",
+          "title": "Chuyên Viên Quản Trị Dự Án Hạ Tầng CNTT",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-dc4a-ead0-2237-08def1da8935",
+          "apply_url": "https://careers.fptis.com/vi/jobs/yeam4y",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Ưu tiên có chứng chỉ về quản trị dự án và chứng chỉ công nghệ: PMF, PMP, CCNP, CCDP, MCSE,.…"
+        },
+        {
+          "job_id": 2399248,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "project-manager-middlesenior",
+          "title": "PROJECT MANAGER (MIDDLE/SENIOR)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/project-manager-middlesenior",
+          "apply_url": "https://career.ntq.com.vn/career/project-manager-middlesenior",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Có chứng chỉ PMP, CSM hoặc các chứng chỉ quản lý dự án tương đương."
+        },
+        {
+          "job_id": 433,
+          "company_slug": "naver-vietnam",
+          "company_name": "Naver Vietnam",
+          "external_id": "5737988004",
+          "title": "Service Manager (Korean Speaking) - GSaaS",
+          "url": "https://techjobs.vn/companies/naver-vietnam/jobs/5737988004",
+          "apply_url": "https://job-boards.greenhouse.io/navervietnam/jobs/5737988004",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2025-12-16",
+          "quote": "Relevant certifications (PMP, PSM, PSPO, etc.)"
+        }
+      ]
+    },
+    "ai-fundamentals": {
+      "skills": [
+        "ai-literacy"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 0,
+        "jobs_nice": 9,
+        "jobs_any": 9,
+        "pct_must": 0,
+        "pct_any": 0.039,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 0,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "by_role": {
+          "Program Manager / PMO": 2,
+          "Project Manager": 7
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2531412,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-1232",
+          "title": "Project Manager (Junior - ERP & DMS Software Delivery)",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-1232",
+          "apply_url": "https://itviec.com/viec-lam-it/project-manager-junior-erp-dms-software-delivery-hqsoft-1232",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-09-09",
+          "quote": "Ưu tiên ứng viên có kiến thức/kinh nghiệm áp dụng AI trong phân tích dữ liệu khách hàng, tối ưu quy trình hoặc cải thiện trải nghiệm người dùng."
+        },
+        {
+          "job_id": 1512845,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-middle-senior-lam-viec-tai-ha-noi",
+          "title": "FPM (Middle/Senior) – làm việc tại Hà Nội",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-middle-senior-lam-viec-tai-ha-noi",
+          "apply_url": "https://hblab.vn/job/fpm-middle-senior-lam-viec-tai-ha-noi",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Có kiến thức hoặc kinh nghiệm về AI, Cloud và các công nghệ mới."
+        },
+        {
+          "job_id": 336257,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5436",
+          "title": "[HN] Project Manager - APS/ EAM/ WMS Solutions",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5436",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-aps-eam-wms-solutions-5436",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-06",
+          "quote": "Kinh nghiệm triển khai giải pháp nặng AI/phân tích hoặc Smart Factory."
+        },
+        {
+          "job_id": 281091,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "technical-project-manager-000495",
+          "title": "Technical Project Manager",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/technical-project-manager-000495",
+          "apply_url": "https://vindynamics.net/career/technical-project-manager-000495.html",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Proven ability to work with cross-functional teams (Hardware, Software, AI, QA)."
+        },
+        {
+          "job_id": 289732,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "12119",
+          "title": "Project Manager ( AI Delivery)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12119",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/project-manager-ai-delivery-2/",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "All-in-one Platform: Consolidating FPT Smart Cloud technology and diverse business solutions all in one platform. AI & Cloud services are a Unify eco-system."
+        },
+        {
+          "job_id": 2027,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR117453",
+          "title": "Enablement Manager - Personal Bank",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR117453",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Enablement-Manager---Personal-Bank_JR117453",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-22",
+          "quote": "Experience in working with AI technology, ability to build dashboard using PowerBI or Excel."
+        }
+      ]
+    },
+    "erp": {
+      "skills": [
+        "erp"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 6,
+        "jobs_any": 11,
+        "pct_must": 0.022,
+        "pct_any": 0.047,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 1,
+          "lead_plus": 5,
+          "unknown": 3
+        },
+        "by_role": {
+          "Project Manager": 9,
+          "Program Manager / PMO": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1738179,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5498",
+          "title": "[HN] Project Manager (ERP)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5498",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-project-manager-erp-5498",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-26",
+          "quote": "Minimum 3–5 years of experience in project management, with at least 2–3 years specifically managing ERP implementation projects (e.g., SAP, Oracle, Microsoft Dynamics, NetSuite, Odoo, or similar systems)."
+        },
+        {
+          "job_id": 948547,
+          "company_slug": "seedcom",
+          "company_name": "Seedcom",
+          "external_id": "itviec-2917",
+          "title": "Senior Specialist Software Implementation PM(Haraworks)",
+          "url": "https://techjobs.vn/companies/seedcom/jobs/itviec-2917",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-specialist-software-implementation-pm-haraworks-seedcom-2917",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Tối thiểu 3 năm kinh nghiệm Quản lý Dự án triển khai phần mềm (ERP, CRM, HRM, POS...) cho các doanh nghiệp có quy mô vừa và lớn (Ưu tiên Ứng viên có kinh nghiệm trong ngành Bán lẻ);"
+        },
+        {
+          "job_id": 844125,
+          "company_slug": "jabil",
+          "company_name": "Jabil",
+          "external_id": "J2459778",
+          "title": "Busisness Unit Program Manager",
+          "url": "https://techjobs.vn/companies/jabil/jobs/J2459778",
+          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/Busisness-Unit-Program-Manager_J2459778",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Strong Enterprise Resource Planning (ERP) skills"
+        },
+        {
+          "job_id": 119961,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "438",
+          "title": "Project Manager (ERP/SAP)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/438",
+          "apply_url": "https://career.fpt-software.com/jobs/project-manager-erp-sap",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-06-07",
+          "quote": "We are looking for a skilled Project Manager to lead our ERP/Data projects."
+        },
+        {
+          "job_id": 1855560,
+          "company_slug": "pizza-hut-digital-technology",
+          "company_name": "Pizza Hut Digital Technology",
+          "external_id": "55797",
+          "title": "[HCM] IT Project Manager (DTS Business Partner)",
+          "url": "https://techjobs.vn/companies/pizza-hut-digital-technology/jobs/55797",
+          "apply_url": "https://pizzahut.talent.vn/job/hcm-it-project-manager-dts-business-partner-55797",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Practical exposure to business-critical platforms such as POS, digital ordering, payments, CRM, ERP, HR systems, BI/reporting, integrations, or store infrastructure is an advantage."
+        },
+        {
+          "job_id": 1512845,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-middle-senior-lam-viec-tai-ha-noi",
+          "title": "FPM (Middle/Senior) – làm việc tại Hà Nội",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-middle-senior-lam-viec-tai-ha-noi",
+          "apply_url": "https://hblab.vn/job/fpm-middle-senior-lam-viec-tai-ha-noi",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm trong một hoặc nhiều domain: Retail/POS, Finance, Manufacturing/MES, ERP/CRM."
+        }
+      ]
+    }
+  }
+}

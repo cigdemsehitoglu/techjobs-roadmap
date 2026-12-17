@@ -1,0 +1,2730 @@
+{
+  "schema_version": 1,
+  "roadmap": "product-owner",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 79,
+  "companies": 33,
+  "jobs_by_seniority": {
+    "intern_fresher": 1,
+    "junior": 6,
+    "mid": 2,
+    "senior": 27,
+    "lead_plus": 7,
+    "unknown": 36
+  },
+  "jobs_by_role": {
+    "Product Owner": 79
+  },
+  "topics": {
+    "product-management": {
+      "skills": [
+        "product-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 2,
+        "jobs_any": 24,
+        "pct_must": 0.278,
+        "pct_any": 0.304,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Product Owner": 24
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756913,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "title": "Product Owner - Apparel Product Development",
+          "url": "https://techjobs.vn/companies/crossian/jobs/4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "apply_url": "https://talent.cake.hr/jobs/4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "…data, modelling and validation against real fit sessions and returns, and act as Product Owner for the product development system our Tech team builds around it, so that every new style is developed from the same data, workflow and…"
+        },
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "3+ years of experience in Product Management, Growth Strategy, or related roles within consumer technology;"
+        },
+        {
+          "job_id": 1844027,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "33066",
+          "title": "Product Owner – ConnectPOS",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/33066",
+          "apply_url": "https://careers.smartosc.com/job/product-owner-connectpos/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-28",
+          "quote": "3+ years of experience in Product Management, Product Operations, Delivery Management, Technical Program Management, or related cross-functional leadership roles within SaaS environments."
+        },
+        {
+          "job_id": 1877696,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "title": "Product Owner, Technical - AI Neobank",
+          "url": "https://techjobs.vn/companies/bjak/jobs/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Experience as Product Manager, Product Owner, founder, growth/product operator or similar role."
+        },
+        {
+          "job_id": 1806012,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "technical-product-owner-000726",
+          "title": "Technical Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/technical-product-owner-000726",
+          "apply_url": "https://vindynamics.net/vi/career/technical-product-owner-000726.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-27",
+          "quote": "5+ years as Product Owner, Business Analyst, Product Manager, or Domain Specialist for marketplace, SaaS, e-commerce, data/API product, AI platform, or enterprise systems"
+        },
+        {
+          "job_id": 1268908,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6845",
+          "title": "Senior Product Owner, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6845",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6845-senior-product-owner-vnggames",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "Technical background 5+ years of experience in Product Management - or if you believe you’re strong enough without these years."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 29,
+        "jobs_nice": 3,
+        "jobs_any": 32,
+        "pct_must": 0.367,
+        "pct_any": 0.405,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 17
+        },
+        "by_role": {
+          "Product Owner": 32
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 22
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2532270,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "195",
+          "title": "Technical Product Owner",
+          "url": "https://techjobs.vn/companies/cake/jobs/195",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Technical-Product-Owner",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Experience working in Agile/Scrum environments."
+        },
+        {
+          "job_id": 2534458,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1115",
+          "title": "Product Owner (Business Analyst)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1115",
+          "apply_url": "https://careers.onemount.com/jobs/1115",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Proven ability to create clear user documentation (manuals, workflows) and detailed Agile artifacts (use cases, user stories with security, compliance, and performance considerations)."
+        },
+        {
+          "job_id": 2483441,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465021681",
+          "title": "(Senior) Product Owner",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465021681",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465021681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of Agile methodologies, user story writing, and backlog grooming."
+        },
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "thành thạo Agile/Scrum, Kanban."
+        },
+        {
+          "job_id": 1406898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "703",
+          "title": "Nhân viên phát triển sản phẩm dữ liệu (PO)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/703",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham-du-lieu-po.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Có hiểu biết về mô hình Agile, có khả năng làm việc trong môi trường có nhịp độ nhanh, theo thời hạn và mục tiêu."
+        },
+        {
+          "job_id": 1256076,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121191",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121191",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR121191",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Strong stakeholder management, analytical, problem-solving, and communication skills, with solid MarTech and Agile delivery experience."
+        }
+      ]
+    },
+    "kanban": {
+      "skills": [
+        "kanban"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 0,
+        "jobs_any": 4,
+        "pct_must": 0.051,
+        "pct_any": 0.051,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "thành thạo Agile/Scrum, Kanban."
+        },
+        {
+          "job_id": 1820,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1954",
+          "title": "Senior AI Product Owner",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1954",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1954/senior-ai-product-owner/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Frameworks: Mastery of Agile methodologies (Scrum/Kanban); experience with Scaled Agile Framework (SAFe) is highly preferred."
+        },
+        {
+          "job_id": 2082,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120195",
+          "title": "Product Owner - Workplace",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120195",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR120195-1",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-21",
+          "quote": "Strong understanding of Agile methodologies and ways of working (Scrum/Kanban)"
+        },
+        {
+          "job_id": 2423615,
+          "company_slug": "keyloop",
+          "company_name": "Keyloop",
+          "external_id": "201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/keyloop/jobs/201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "apply_url": "https://jobs.lever.co/keyloop/201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-07",
+          "quote": "Proven experience managing a team backlog, writing user stories, and working with Scrum/Kanban/SAFe."
+        }
+      ]
+    },
+    "sdlc": {
+      "skills": [
+        "sdlc"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 0,
+        "jobs_any": 3,
+        "pct_must": 0.038,
+        "pct_any": 0.038,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2031,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120024",
+          "title": "Lead Product Owner - Payments",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120024",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Lead-Product-Owner---Payments_JR120024",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-22",
+          "quote": "Project delivery and knowledge of the software development cycle"
+        },
+        {
+          "job_id": 2534458,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1115",
+          "title": "Product Owner (Business Analyst)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1115",
+          "apply_url": "https://careers.onemount.com/jobs/1115",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": null
+        }
+      ]
+    },
+    "backlog-management": {
+      "skills": [
+        "backlog-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 0,
+        "jobs_any": 18,
+        "pct_must": 0.228,
+        "pct_any": 0.228,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 10
+        },
+        "by_role": {
+          "Product Owner": 18
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2532270,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "195",
+          "title": "Technical Product Owner",
+          "url": "https://techjobs.vn/companies/cake/jobs/195",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Technical-Product-Owner",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Act as Technical Product Owner in Agile/Scrum teams and manage the product backlog."
+        },
+        {
+          "job_id": 2483441,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465021681",
+          "title": "(Senior) Product Owner",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465021681",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465021681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of Agile methodologies, user story writing, and backlog grooming."
+        },
+        {
+          "job_id": 2195706,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/lutech/jobs/ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Quản lý và ưu tiên product backlog , đảm bảo tối đa giá trị kinh doanh."
+        },
+        {
+          "job_id": 2199636,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-000608",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-000608",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-000608.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Manage product backlog and release planning"
+        },
+        {
+          "job_id": 1256076,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121191",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121191",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR121191",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Own and prioritise the squad backlog, ensuring alignment with business goals, product roadmap, and architecture vision."
+        },
+        {
+          "job_id": 1268907,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6844",
+          "title": "Product Owner, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6844",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6844-product-owner-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "This role is a candidate to help drive that — so we care as much about your product instincts, technical curiosity, and data fluency as your backlog hygiene."
+        }
+      ]
+    },
+    "user-stories": {
+      "skills": [
+        "user-stories"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 1,
+        "jobs_any": 14,
+        "pct_must": 0.165,
+        "pct_any": 0.177,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 8
+        },
+        "by_role": {
+          "Product Owner": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2532270,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "195",
+          "title": "Technical Product Owner",
+          "url": "https://techjobs.vn/companies/cake/jobs/195",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Technical-Product-Owner",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Translate business and customer needs into user stories, acceptance criteria, product flows, and requirements ."
+        },
+        {
+          "job_id": 2534458,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1115",
+          "title": "Product Owner (Business Analyst)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1115",
+          "apply_url": "https://careers.onemount.com/jobs/1115",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Proven ability to create clear user documentation (manuals, workflows) and detailed Agile artifacts (use cases, user stories with security, compliance, and performance considerations)."
+        },
+        {
+          "job_id": 2483441,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465021681",
+          "title": "(Senior) Product Owner",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465021681",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465021681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of Agile methodologies, user story writing, and backlog grooming."
+        },
+        {
+          "job_id": 2195706,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/lutech/jobs/ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Viết user stories, acceptance criteria rõ ràng, khả thi và sát technical."
+        },
+        {
+          "job_id": 281059,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-1-000607",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-1-000607",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-1-000607.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Product Ownership & Business Analysis: Strong experience creating BRD, user stories, acceptance criteria, process flows, data fields, and product backlog."
+        },
+        {
+          "job_id": 286666,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "690",
+          "title": "Nhân viên Phát triển sản phẩm",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/690",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Có khả năng viết tài liệu nghiệp vụ (BRD/PRD, user story, user flow, wireframe) rõ ràng, logic; hiểu biết quy trình phát triển phần mềm và mô hình Agile/Scrum;"
+        }
+      ]
+    },
+    "requirements-documentation": {
+      "skills": [
+        "requirements-documentation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.114,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Product Owner": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756913,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "title": "Product Owner - Apparel Product Development",
+          "url": "https://techjobs.vn/companies/crossian/jobs/4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "apply_url": "https://talent.cake.hr/jobs/4521a53c-a119-4f4e-a141-11ea24097a6b",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Ability to write clear requirements, specifications and documentation, and to explain a model in plain language to non-technical colleagues (designers, merchandisers, factories) and to engineers."
+        },
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Execute features development, including mockups with navigations, UX/UI, and layouts with a user-centric mindset. Compose product requirement docs (PRD);"
+        },
+        {
+          "job_id": 1624806,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4455876124",
+          "title": "Senior Product Owner - Driver APP",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4455876124",
+          "apply_url": "https://www.linkedin.com/jobs/view/4455876124",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Strong experience in developing and executing product roadmaps from ideation to execution plan, writing Product Requirement Documents (PRD), including managing timelines and project milestones."
+        },
+        {
+          "job_id": 1406898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "703",
+          "title": "Nhân viên phát triển sản phẩm dữ liệu (PO)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/703",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham-du-lieu-po.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Xây dựng yêu cầu, tài liệu PRD, thiết kế, mock up đề xuất tính năng của sản phẩm"
+        },
+        {
+          "job_id": 1268907,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6844",
+          "title": "Product Owner, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6844",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6844-product-owner-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Run discovery → PRD → delivery: align stakeholders, write docs engineers actually use, follow through to shipped."
+        },
+        {
+          "job_id": 281059,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-1-000607",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-1-000607",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-1-000607.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Product Ownership & Business Analysis: Strong experience creating BRD, user stories, acceptance criteria, process flows, data fields, and product backlog."
+        }
+      ]
+    },
+    "requirements-analysis": {
+      "skills": [
+        "requirements-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.076,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2534458,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1115",
+          "title": "Product Owner (Business Analyst)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1115",
+          "apply_url": "https://careers.onemount.com/jobs/1115",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "In-depth understanding of the software production process, the requirements process, and the analysis,design, and implementation process, within the financial and payments sectors."
+        },
+        {
+          "job_id": 919540,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6834",
+          "title": "Associate Product Owner (User Platform), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6834",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6834-associate-product-owner-user-platform-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-13",
+          "quote": "What You Will Do Turn Problems into Clear Product Requirements Work with the Product Owner and stakeholders to understand business, user, and system problems before jumping into solutions Break down requirements into clear flows, system…"
+        },
+        {
+          "job_id": 199228,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58481144",
+          "title": "Senior Product Owner (40000667) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58481144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Product-Owner-%2840000667%29/58481144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "English proficiency requirements are pursuant to Techcombank's policy."
+        },
+        {
+          "job_id": 2054,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119946",
+          "title": "Senior Technical Business Analyst (AI)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119946",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/Senior-Technical-Business-Analyst--AI-_JR119946",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-22",
+          "quote": "Strong ability to translate business and risk requirements into technical specifications, including system interactions, APIs, data flows and workflows"
+        },
+        {
+          "job_id": 2423615,
+          "company_slug": "keyloop",
+          "company_name": "Keyloop",
+          "external_id": "201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/keyloop/jobs/201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "apply_url": "https://jobs.lever.co/keyloop/201dfead-d7f1-4385-ada6-61439d2c7cde",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-07",
+          "quote": "Strong ability to translate customer needs into actionable requirements and acceptance criteria."
+        },
+        {
+          "job_id": 1406898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "703",
+          "title": "Nhân viên phát triển sản phẩm dữ liệu (PO)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/703",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham-du-lieu-po.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": null
+        }
+      ]
+    },
+    "uat": {
+      "skills": [
+        "uat"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.076,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "Product Owner": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Perform user acceptance tests before releasing each build;"
+        },
+        {
+          "job_id": 1256076,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121191",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121191",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR121191",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Participate in Agile ceremonies and coordinate UAT to ensure high-quality delivery outcomes."
+        },
+        {
+          "job_id": 281059,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-1-000607",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-1-000607",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-1-000607.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Experience working with development teams/vendors with agile methodology, UAT, release, and change management."
+        },
+        {
+          "job_id": 540,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02121851",
+          "title": "(Senior) Product Operations Associate - Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02121851",
+          "apply_url": "https://careers.shopee.vn/job-detail/132549",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Collaborate closely with cross-functional teams to conduct User Acceptance Testing (UAT), ensuring critical business requirements are met and edge cases are thoroughly addressed."
+        },
+        {
+          "job_id": 1673,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "33326751-887e-80cc-81a3-f78048bc03d6",
+          "title": "KyberSwap is hiring a Product Associate",
+          "url": "https://techjobs.vn/companies/kyber/jobs/33326751-887e-80cc-81a3-f78048bc03d6",
+          "apply_url": "https://careers.kyberswap.com/KyberSwap_is_hiring_a_Product_Associate-33326751887e80cc81a3f78048bc03d6",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-29",
+          "quote": "Quality Assurance & user research: Conduct User Acceptance Testing and validate data tracking prior to feature releases to ensure the final output matches the requested idea, quality standards and user sastisfactions."
+        },
+        {
+          "job_id": 313,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "701231",
+          "title": "Senior Product Owner (Personal Finance Platform)",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/701231",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-product-owner-personal-finance-platform-701231",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-06",
+          "quote": "Strong requirement craft - user stories, acceptance criteria, edge-case thinking, and UAT discipline."
+        }
+      ]
+    },
+    "release-management": {
+      "skills": [
+        "release-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.076,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2483441,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465021681",
+          "title": "(Senior) Product Owner",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465021681",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465021681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Understanding of release management, version control, and production readiness practices."
+        },
+        {
+          "job_id": 1844027,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "33066",
+          "title": "Product Owner – ConnectPOS",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/33066",
+          "apply_url": "https://careers.smartosc.com/job/product-owner-connectpos/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-28",
+          "quote": "Treat platform stability and release quality as core operational responsibilities."
+        },
+        {
+          "job_id": 625121,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "638dea7f-c5c9-4d78-ae52-93e9ec4ac91d",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/crossian/jobs/638dea7f-c5c9-4d78-ae52-93e9ec4ac91d",
+          "apply_url": "https://talent.cake.hr/jobs/638dea7f-c5c9-4d78-ae52-93e9ec4ac91d",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-09",
+          "quote": "Takes initiative, but knows when to slow down: Understands safe release practices (staging, UAT, canary/rollout) and knows to check risk before touching anything live in production."
+        },
+        {
+          "job_id": 281059,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-1-000607",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-1-000607",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-1-000607.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Experience working with development teams/vendors with agile methodology, UAT, release, and change management."
+        },
+        {
+          "job_id": 2026,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120041",
+          "title": "Technical Product Owner - Core Engineering",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120041",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Technical-Product-Owner---Core-Engineering_JR120041",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-22",
+          "quote": "Experience with CICD, Infrastructure & release management"
+        },
+        {
+          "job_id": 2054,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119946",
+          "title": "Senior Technical Business Analyst (AI)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119946",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/Senior-Technical-Business-Analyst--AI-_JR119946",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-22",
+          "quote": "Understanding of modern software engineering practices including CI/CD, testing, DevOps and release management"
+        }
+      ]
+    },
+    "product-roadmap": {
+      "skills": [
+        "product-roadmap"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 0,
+        "jobs_any": 17,
+        "pct_must": 0.215,
+        "pct_any": 0.215,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Product Owner": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763820,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430624733",
+          "title": "Senior Product Owner (Entitlement Management & Agentic AI) (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430624733",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Product-Owner-%28Entitlement-Management-&-Agentic-AI%29-700000/1430624733/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "You will work closely with Product, Operations, Technology, Risk, Security, architects, Business Analysts, and engineering teams to translate business strategy into a clear product roadmap and deliver scalable platform capabilities."
+        },
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Own the product roadmap and priorities"
+        },
+        {
+          "job_id": 2606629,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "product-owner-leader",
+          "title": "Product Owner Leader",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/product-owner-leader",
+          "apply_url": "https://bravestars.com/vi/job/product-owner-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Xây dựng và quản lý Product Roadmap; ưu tiên các vấn đề/sáng kiến dựa trên mức độ ảnh hưởng, bằng chứng và nguồn lực."
+        },
+        {
+          "job_id": 2331106,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "title": "Product Executive, Credit Tech",
+          "url": "https://techjobs.vn/companies/momo/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Conduct market and competitor analysis to uncover user needs, identify market gaps, and explore innovation opportunities that inform the product vision, strategy, and roadmap."
+        },
+        {
+          "job_id": 2195706,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/lutech/jobs/ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Quản lý và ưu tiên product backlog , đảm bảo tối đa giá trị kinh doanh."
+        },
+        {
+          "job_id": 2199636,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-000608",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-000608",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-000608.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Define product features and roadmap based on market and customer needs"
+        }
+      ]
+    },
+    "market-research": {
+      "skills": [
+        "market-research"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 0,
+        "jobs_any": 13,
+        "pct_must": 0.165,
+        "pct_any": 0.165,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Product Owner": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606425,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-specialist-monetization-zcloud",
+          "title": "Senior Product Specialist, Monetization, zCloud",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-monetization-zcloud",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-monetization-zcloud-n-KKR-1Ew98bIC_Uzc",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Conduct market research and analysis to identify new monetization opportunities;"
+        },
+        {
+          "job_id": 2606629,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "product-owner-leader",
+          "title": "Product Owner Leader",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/product-owner-leader",
+          "apply_url": "https://bravestars.com/vi/job/product-owner-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Nghiên cứu thị trường, đối thủ và xu hướng sản phẩm để tìm kiếm cơ hội phát triển sản phẩm."
+        },
+        {
+          "job_id": 2331106,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "title": "Product Executive, Credit Tech",
+          "url": "https://techjobs.vn/companies/momo/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Conduct market and competitor analysis to uncover user needs, identify market gaps, and explore innovation opportunities that inform the product vision, strategy, and roadmap."
+        },
+        {
+          "job_id": 2195706,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/lutech/jobs/ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Nghiên cứu thị trường mobile app toàn cầu, phân tích đối thủ và hành vi người dùng."
+        },
+        {
+          "job_id": 286666,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "690",
+          "title": "Nhân viên Phát triển sản phẩm",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/690",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Nghiên cứu thị trường, thu thập và phân tích yêu cầu từ các phòng ban; đánh giá tính khả thi, mức độ ưu tiên để đề xuất phát triển/cải tiến tính năng trên các sản phẩm công nghệ, ứng dụng do phòng phụ trách;"
+        },
+        {
+          "job_id": 110746,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "33164",
+          "title": "HCM – PRODUCT OWNER – HYBIRD WORKING – AI UNLIMITED",
+          "url": "https://techjobs.vn/companies/vexere/jobs/33164",
+          "apply_url": "https://careers.vexere.com/?post_type=noo_job&p=33164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Strong knowledge of product development processes . Including Agile working process, build the product road-map, market research, user-interview, product launching , product operations,.."
+        }
+      ]
+    },
+    "user-research": {
+      "skills": [
+        "user-research"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 2,
+        "jobs_any": 12,
+        "pct_must": 0.127,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Product Owner": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2331106,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "title": "Product Executive, Credit Tech",
+          "url": "https://techjobs.vn/companies/momo/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19320-product-executive-credit-tech-95201cbe099e58691b31e353e720f6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Mô tả công việcProduct development planning:Conduct user research and analyze user feedback to generate insights and propose continuous improvements that enhance financial products and user experience."
+        },
+        {
+          "job_id": 110753,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "35693",
+          "title": "HCM – SENIOR PRODUCT OWNER OTA – HYBRID WORKING, AI UNLIMITED (New Hires)",
+          "url": "https://techjobs.vn/companies/vexere/jobs/35693",
+          "apply_url": "https://careers.vexere.com/?post_type=noo_job&p=35693",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Strong knowledge of product development processes . Including Agile working process, build the product road-map, market research, user-interview, product launching , product operations,.."
+        },
+        {
+          "job_id": 301,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "700852",
+          "title": "Senior Product Owner/Associate Product Manager",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/700852",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-product-ownerassociate-product-manager-700852",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Lead customer discovery through user research, interviews, partner research, and rapid prototyping / experimentation."
+        },
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": null
+        },
+        {
+          "job_id": 1877696,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "title": "Product Owner, Technical - AI Neobank",
+          "url": "https://techjobs.vn/companies/bjak/jobs/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": null
+        },
+        {
+          "job_id": 1624806,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4455876124",
+          "title": "Senior Product Owner - Driver APP",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4455876124",
+          "apply_url": "https://www.linkedin.com/jobs/view/4455876124",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "4+ years of experience in consumer-facing product management, including data analysis and user research."
+        }
+      ]
+    },
+    "go-to-market": {
+      "skills": [
+        "go-to-market"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 0,
+        "jobs_any": 10,
+        "pct_must": 0.127,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Identify opportunities to improve user growth, engagement, and monetization through product experiences, pricing, packaging, and customer journeys."
+        },
+        {
+          "job_id": 199228,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58481144",
+          "title": "Senior Product Owner (40000667) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58481144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Product-Owner-%2840000667%29/58481144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Experience in planning and launching of product go-to-market strategy"
+        },
+        {
+          "job_id": 110746,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "33164",
+          "title": "HCM – PRODUCT OWNER – HYBIRD WORKING – AI UNLIMITED",
+          "url": "https://techjobs.vn/companies/vexere/jobs/33164",
+          "apply_url": "https://careers.vexere.com/?post_type=noo_job&p=33164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "In charge of all product lifecycle processes, including product research, market research, competitive analysis, positioning, roadmap development, planning, requirement development, product launch, and product operation"
+        },
+        {
+          "job_id": 1673,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "33326751-887e-80cc-81a3-f78048bc03d6",
+          "title": "KyberSwap is hiring a Product Associate",
+          "url": "https://techjobs.vn/companies/kyber/jobs/33326751-887e-80cc-81a3-f78048bc03d6",
+          "apply_url": "https://careers.kyberswap.com/KyberSwap_is_hiring_a_Product_Associate-33326751887e80cc81a3f78048bc03d6",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-29",
+          "quote": "The ideal candidate combines product thinking with hands-on growth, go-to-market, and communication skills, with a strong understanding of how to bring features to users through the right channels and initiatives."
+        },
+        {
+          "job_id": 2606425,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-specialist-monetization-zcloud",
+          "title": "Senior Product Specialist, Monetization, zCloud",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-monetization-zcloud",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-monetization-zcloud-n-KKR-1Ew98bIC_Uzc",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Define monetization product strategy including targeted segment, key selling point, pricing & packaging;"
+        }
+      ]
+    },
+    "wireframing": {
+      "skills": [
+        "wireframing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 1,
+        "jobs_any": 15,
+        "pct_must": 0.177,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 0,
+          "unknown": 7
+        },
+        "by_role": {
+          "Product Owner": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "Thành thạo công cụ wireframe/prototype và công cụ quản lý backlog."
+        },
+        {
+          "job_id": 1268907,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6844",
+          "title": "Product Owner, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6844",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6844-product-owner-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Hands-on with AI coding / prototyping tools;"
+        },
+        {
+          "job_id": 281059,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-1-000607",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-1-000607",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-1-000607.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Translate requirements into BRD, user stories, workflow, wireframe input, data dictionary, and acceptance criteria for VSF/engineering."
+        },
+        {
+          "job_id": 286666,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "690",
+          "title": "Nhân viên Phát triển sản phẩm",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/690",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Có khả năng viết tài liệu nghiệp vụ (BRD/PRD, user story, user flow, wireframe) rõ ràng, logic; hiểu biết quy trình phát triển phần mềm và mô hình Agile/Scrum;"
+        },
+        {
+          "job_id": 110750,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "36072",
+          "title": "HCM – Junior Product Owner – Flight/Train/Ferry (Hybrid Working, AI Unlimited)",
+          "url": "https://techjobs.vn/companies/vexere/jobs/36072",
+          "apply_url": "https://careers.vexere.com/jobs/hcm-junior-product-owner-saas/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-02",
+          "quote": "Able to use mockup software (i.e. Balsamiq, Axure RP, Adobe XD, Figma) to design UX/UI, layout and navigation flows. Working experience with a design system is a plus."
+        },
+        {
+          "job_id": 110766,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "4406",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/urbox/jobs/4406",
+          "apply_url": "https://talent.urbox.vn/job/product-owner-4406",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Build user flows, wireframes, and write PRDs, user stories, and acceptance criteria."
+        }
+      ]
+    },
+    "figma": {
+      "skills": [
+        "figma"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 2,
+        "jobs_any": 12,
+        "pct_must": 0.127,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Product Owner": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Able to use mockup software (i.e. Figma, Miro) to design UX/UI, layout, and navigation flows"
+        },
+        {
+          "job_id": 1406898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "703",
+          "title": "Nhân viên phát triển sản phẩm dữ liệu (PO)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/703",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham-du-lieu-po.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-21",
+          "quote": "Có khả năng sử dụng các công cụ để vẽ mockup tính năng sản phẩm như Axure, Figma, Whimsical"
+        },
+        {
+          "job_id": 1214858,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abf806",
+          "title": "Product Owner - Digital Solution",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abf806",
+          "apply_url": "https://vndirectcareers.com/viec-lam/product-owner-digital-solution.35abf806.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Sử dụng thành thạo các phần mềm hỗ trợ công việc (Jira, Postman, Figma, Power BI) và các ứng dụng AI như Monica, chat GPT."
+        },
+        {
+          "job_id": 919540,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6834",
+          "title": "Associate Product Owner (User Platform), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6834",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6834-associate-product-owner-user-platform-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-13",
+          "quote": "…decisions clearly in both Vietnamese and English Product visualization & AI-enabled working: Comfortable turning ideas into simple flows, wireframes, or visual concepts using tools such as Figma, and explaining them clearly to others."
+        },
+        {
+          "job_id": 110750,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "36072",
+          "title": "HCM – Junior Product Owner – Flight/Train/Ferry (Hybrid Working, AI Unlimited)",
+          "url": "https://techjobs.vn/companies/vexere/jobs/36072",
+          "apply_url": "https://careers.vexere.com/jobs/hcm-junior-product-owner-saas/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-02",
+          "quote": "Able to use mockup software (i.e. Balsamiq, Axure RP, Adobe XD, Figma) to design UX/UI, layout and navigation flows. Working experience with a design system is a plus."
+        },
+        {
+          "job_id": 1710,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "74",
+          "title": "Tech Product Owner (Payment)",
+          "url": "https://techjobs.vn/companies/cake/jobs/74",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Technical-Product-Manager-Payment-Core",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-08-29",
+          "quote": "Comfortable working in Agile environments with tools like Jira, Figma, Confluence."
+        }
+      ]
+    },
+    "data-analysis": {
+      "skills": [
+        "data-analysis"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 24,
+        "jobs_nice": 3,
+        "jobs_any": 27,
+        "pct_must": 0.304,
+        "pct_any": 0.342,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 9,
+          "lead_plus": 4,
+          "unknown": 13
+        },
+        "by_role": {
+          "Product Owner": 27
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1256076,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121191",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121191",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR121191",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Strong understanding of data analysis, data requirements, and database concepts ."
+        },
+        {
+          "job_id": 1189226,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "3418",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/urbox/jobs/3418",
+          "apply_url": "https://talent.urbox.vn/job/senior-product-owner-3418",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong analytical skills to translate complex business rules into product logic"
+        },
+        {
+          "job_id": 625119,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "title": "Fulfillment Team Lead - Supply Chain Operations (Total Annual Compensation up-to 50,000 USD)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "apply_url": "https://talent.cake.hr/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Data analytics & visualization skills (Excel/Sheets, BI tools); data-driven decision-making mindset."
+        },
+        {
+          "job_id": 286666,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "690",
+          "title": "Nhân viên Phát triển sản phẩm",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/690",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Theo dõi vận hành sau triển khai, phân tích dữ liệu sử dụng, ghi nhận phản hồi và đề xuất cải tiến sản phẩm; thực hiện các nhiệm vụ khác theo phân công của Ban lãnh đạo và Quản lý phòng"
+        },
+        {
+          "job_id": 110746,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "33164",
+          "title": "HCM – PRODUCT OWNER – HYBIRD WORKING – AI UNLIMITED",
+          "url": "https://techjobs.vn/companies/vexere/jobs/33164",
+          "apply_url": "https://careers.vexere.com/?post_type=noo_job&p=33164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Strong analytical skills and Data-driven mindset. Strong organizational acumen – ability to work on a high degree of cross-functional collaboration."
+        },
+        {
+          "job_id": 1820,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1954",
+          "title": "Senior AI Product Owner",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1954",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1954/senior-ai-product-owner/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Familiarity with modern AI platform capabilities such as LLM-powered services, semantic search or knowledge retrieval systems, and AI-driven data analysis."
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 6,
+        "jobs_any": 15,
+        "pct_must": 0.114,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Owner": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city-hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2531578,
+          "company_slug": "xtech-ai",
+          "company_name": "Xtech Ai",
+          "external_id": "itviec-1023",
+          "title": "Product Owner (Monetization)",
+          "url": "https://techjobs.vn/companies/xtech-ai/jobs/itviec-1023",
+          "apply_url": "https://itviec.com/viec-lam-it/product-owner-monetization-xtech-ai-1023",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "Track and analyze monetization performance using Firebase, Google Analytics / GA4, BigQuery / SQL and MMPs (Adjust, AppsFlyer); turn data into prioritized optimization actions."
+        },
+        {
+          "job_id": 2125561,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "192",
+          "title": "Technical Product Owner - Lending",
+          "url": "https://techjobs.vn/companies/cake/jobs/192",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Tech-Product-Manager-Lending",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Comfortable with SQL and analytics tools for portfolio analysis and dashboarding"
+        },
+        {
+          "job_id": 2137319,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037291333",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037291333",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037291333",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "· Pull and sanity-check your own numbers — working SQL, comfort with a BI or notebook tool."
+        },
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "Đọc hiểu và phân tích dữ liệu: GA4, Firebase, AppsFlyer, BigQuery/SQL cơ bản."
+        },
+        {
+          "job_id": 1268907,
+          "company_slug": "vnggames",
+          "company_name": "VNGGames",
+          "external_id": "6844",
+          "title": "Product Owner, VNGGames",
+          "url": "https://techjobs.vn/companies/vnggames/jobs/6844",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6844-product-owner-vnggames",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Strong data literacy: comfortable with SQL, metrics definitions (retention, LTV, ARPU, conversion), and reading dashboards critically - you can tell when a number is wrong."
+        },
+        {
+          "job_id": 110766,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "4406",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/urbox/jobs/4406",
+          "apply_url": "https://talent.urbox.vn/job/product-owner-4406",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Strong analytical capability with SQL (BigQuery), GA4, Firebase, PowerBI"
+        }
+      ]
+    },
+    "ab-testing": {
+      "skills": [
+        "ab-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 2,
+        "jobs_any": 13,
+        "pct_must": 0.139,
+        "pct_any": 0.165,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Owner": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with experimentation methodologies, growth frameworks, and product analytics;"
+        },
+        {
+          "job_id": 2606629,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "product-owner-leader",
+          "title": "Product Owner Leader",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/product-owner-leader",
+          "apply_url": "https://bravestars.com/vi/job/product-owner-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Có tư duy vững về Product Thinking & Problem Solving : đã áp dụng thực tế quy trình từ Problem → Root Cause → Hypothesis → Solution/Experiment → Result."
+        },
+        {
+          "job_id": 2531578,
+          "company_slug": "xtech-ai",
+          "company_name": "Xtech Ai",
+          "external_id": "itviec-1023",
+          "title": "Product Owner (Monetization)",
+          "url": "https://techjobs.vn/companies/xtech-ai/jobs/itviec-1023",
+          "apply_url": "https://itviec.com/viec-lam-it/product-owner-monetization-xtech-ai-1023",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "…end-to-end: ad placement and frequency rules, ad-flow and ad-serving scripts, mediation and waterfall / in-app bidding setup, and continuous A/B testing — maximizing eCPM, ARPDAU and LTV while protecting user experience and retention."
+        },
+        {
+          "job_id": 2195706,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/lutech/jobs/ac0a2c39-adc4-4ed1-ade4-77fdd67a97a5",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-04",
+          "quote": "Lập kế hoạch release, rollout và A/B testing để tối ưu hiệu quả sản phẩm."
+        },
+        {
+          "job_id": 2125561,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "192",
+          "title": "Technical Product Owner - Lending",
+          "url": "https://techjobs.vn/companies/cake/jobs/192",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Tech-Product-Manager-Lending",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hands-on experimentation experience (A/B testing, incrementality measurement)"
+        },
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "Vận hành A/B testing và các thử nghiệm sản phẩm;"
+        }
+      ]
+    },
+    "product-analytics": {
+      "skills": [
+        "product-analytics"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 0,
+        "jobs_any": 10,
+        "pct_must": 0.127,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with experimentation methodologies, growth frameworks, and product analytics;"
+        },
+        {
+          "job_id": 2606629,
+          "company_slug": "bravestars",
+          "company_name": "Bravestars Games",
+          "external_id": "product-owner-leader",
+          "title": "Product Owner Leader",
+          "url": "https://techjobs.vn/companies/bravestars/jobs/product-owner-leader",
+          "apply_url": "https://bravestars.com/vi/job/product-owner-leader",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-11",
+          "quote": "Hiểu và áp dụng được các phương pháp phân tích như Funnel, Cohort, A/B Testing và các chỉ số Retention, Conversion, ARPU/ARPPU, LTV."
+        },
+        {
+          "job_id": 2531578,
+          "company_slug": "xtech-ai",
+          "company_name": "Xtech Ai",
+          "external_id": "itviec-1023",
+          "title": "Product Owner (Monetization)",
+          "url": "https://techjobs.vn/companies/xtech-ai/jobs/itviec-1023",
+          "apply_url": "https://itviec.com/viec-lam-it/product-owner-monetization-xtech-ai-1023",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "Familiarity with analytics tools (Firebase, Google Analytics / GA4) and MMPs (Adjust, AppsFlyer); data-driven decision making."
+        },
+        {
+          "job_id": 2040186,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sr-product-owner",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sr-product-owner",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sr-product-owner",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-01",
+          "quote": "Đọc hiểu và phân tích dữ liệu: GA4, Firebase, AppsFlyer, BigQuery/SQL cơ bản."
+        },
+        {
+          "job_id": 110766,
+          "company_slug": "urbox",
+          "company_name": "UrBox",
+          "external_id": "4406",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/urbox/jobs/4406",
+          "apply_url": "https://talent.urbox.vn/job/product-owner-4406",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Familiar with funnel analysis, retention metrics, segmentation, and lifecycle marketing."
+        },
+        {
+          "job_id": 2152,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6814",
+          "title": "Associate Product Owner (OTA), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6814",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6814-associate-product-owner-ota-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-30",
+          "quote": "Data-driven mindset with experience using product metrics to support decision-making and product improvements."
+        }
+      ]
+    },
+    "jira": {
+      "skills": [
+        "jira"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.089,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Product Owner": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2125561,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "192",
+          "title": "Technical Product Owner - Lending",
+          "url": "https://techjobs.vn/companies/cake/jobs/192",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Tech-Product-Manager-Lending",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Proficient with Jira, Confluence, and agile tools for backlog management"
+        },
+        {
+          "job_id": 2137319,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000037291333",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000037291333",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000037291333",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "· Advanced Jira and Confluence;"
+        },
+        {
+          "job_id": 1214858,
+          "company_slug": "vndirect",
+          "company_name": "VNDIRECT",
+          "external_id": "35abf806",
+          "title": "Product Owner - Digital Solution",
+          "url": "https://techjobs.vn/companies/vndirect/jobs/35abf806",
+          "apply_url": "https://vndirectcareers.com/viec-lam/product-owner-digital-solution.35abf806.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Sử dụng thành thạo các phần mềm hỗ trợ công việc (Jira, Postman, Figma, Power BI) và các ứng dụng AI như Monica, chat GPT."
+        },
+        {
+          "job_id": 919540,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6834",
+          "title": "Associate Product Owner (User Platform), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6834",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6834-associate-product-owner-user-platform-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-13",
+          "quote": "We operate in disciplined sprint cycles using Jira and Confluence, supported by daily stand-ups, backlog grooming, sprint planning, sprint reviews, quarterly planning, and outcome tracking."
+        },
+        {
+          "job_id": 286666,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "690",
+          "title": "Nhân viên Phát triển sản phẩm",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/690",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-phat-trien-san-pham.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Thành tạo tin học văn phòng; sử dụng tốt các công cụ quản lý công việc, dự án (Jira; confluence hoặc tương đương)"
+        },
+        {
+          "job_id": 1318651,
+          "company_slug": "8seneca",
+          "company_name": "8Seneca",
+          "external_id": "itviec-5750",
+          "title": "PO/BA Intern",
+          "url": "https://techjobs.vn/companies/8seneca/jobs/itviec-5750",
+          "apply_url": "https://itviec.com/viec-lam-it/po-ba-intern-8seneca-5750",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-19",
+          "quote": "Exposure to SQL, APIs, Figma, Jira, or Linear is a plus."
+        }
+      ]
+    },
+    "stakeholder-management": {
+      "skills": [
+        "stakeholder-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 30,
+        "jobs_nice": 0,
+        "jobs_any": 30,
+        "pct_must": 0.38,
+        "pct_any": 0.38,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 13
+        },
+        "by_role": {
+          "Product Owner": 30
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763820,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430624733",
+          "title": "Senior Product Owner (Entitlement Management & Agentic AI) (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430624733",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-Product-Owner-%28Entitlement-Management-&-Agentic-AI%29-700000/1430624733/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong stakeholder management, influencing, facilitation, and negotiation skills."
+        },
+        {
+          "job_id": 2606424,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-monetization-zstyle",
+          "title": "Senior Product Owner, Monetization, zStyle",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-monetization-zstyle",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-monetization-zstyle-n-NxOU0DG20rkuXYvY",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience defining product roadmaps, writing product requirements, and managing cross-functional execution;"
+        },
+        {
+          "job_id": 2483441,
+          "company_slug": "galaxy-finx",
+          "company_name": "Galaxy FinX",
+          "external_id": "li-4465021681",
+          "title": "(Senior) Product Owner",
+          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4465021681",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465021681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Effective communication and stakeholder management skills across business and tech roles."
+        },
+        {
+          "job_id": 2199636,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-product-owner-000608",
+          "title": "Senior Product Owner",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-product-owner-000608",
+          "apply_url": "https://vindynamics.net/vi/career/senior-product-owner-000608.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Having experience in design flow chart and basic understanding of cross-functional chart"
+        },
+        {
+          "job_id": 1844027,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "33066",
+          "title": "Product Owner – ConnectPOS",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/33066",
+          "apply_url": "https://careers.smartosc.com/job/product-owner-connectpos/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-28",
+          "quote": "As our platform continues to scale globally, we are looking for a Product Operations Lead to strengthen product execution, operational stability, and cross-functional delivery across teams and regions."
+        },
+        {
+          "job_id": 1877696,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "title": "Product Owner, Technical - AI Neobank",
+          "url": "https://techjobs.vn/companies/bjak/jobs/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/e17ad1d9-9406-42d3-8df9-11a588422fc5",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Strong writing, prioritization and stakeholder management."
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 0,
+        "jobs_any": 13,
+        "pct_must": 0.165,
+        "pct_any": 0.165,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Product Owner": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Good at product skillset, user insight, communication, critical thinking, and problem-solving skills"
+        },
+        {
+          "job_id": 1624806,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4455876124",
+          "title": "Senior Product Owner - Driver APP",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4455876124",
+          "apply_url": "https://www.linkedin.com/jobs/view/4455876124",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Strong communication and collaboration skills, with experience managing cross-functional teams."
+        },
+        {
+          "job_id": 1256076,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121191",
+          "title": "Product Owner",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121191",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Product-Owner_JR121191",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Strong stakeholder management, analytical, problem-solving, and communication skills, with solid MarTech and Agile delivery experience."
+        },
+        {
+          "job_id": 625119,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "title": "Fulfillment Team Lead - Supply Chain Operations (Total Annual Compensation up-to 50,000 USD)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "apply_url": "https://talent.cake.hr/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Excellent communication, problem-solving, and collaboration skills."
+        },
+        {
+          "job_id": 110746,
+          "company_slug": "vexere",
+          "company_name": "VeXeRe",
+          "external_id": "33164",
+          "title": "HCM – PRODUCT OWNER – HYBIRD WORKING – AI UNLIMITED",
+          "url": "https://techjobs.vn/companies/vexere/jobs/33164",
+          "apply_url": "https://careers.vexere.com/?post_type=noo_job&p=33164",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Excellent communication, strong ability to connect with both internal partners and external prospects/customers, and synthesize their feedback"
+        },
+        {
+          "job_id": 2152,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6814",
+          "title": "Associate Product Owner (OTA), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6814",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6814-associate-product-owner-ota-zalopay",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-30",
+          "quote": "Excellent communication skills – clear, structured, and transparent across both verbal and written forms."
+        }
+      ]
+    },
+    "project-management": {
+      "skills": [
+        "project-management"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.089,
+        "pct_any": 0.089,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "Product Owner": 7
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606423,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-owner-zbusiness",
+          "title": "Senior Product Owner, zBusiness",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-owner-zbusiness",
+          "apply_url": "https://zalo.careers/job/senior-product-owner-zbusiness-n-Jv_5FYNdznHPIWOO",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Project management: coordinate with other development teams (Android, iOS, PC…) to ensure the correctness of the features and project timeline;"
+        },
+        {
+          "job_id": 625119,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "title": "Fulfillment Team Lead - Supply Chain Operations (Total Annual Compensation up-to 50,000 USD)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "apply_url": "https://talent.cake.hr/jobs/a58e23bb-9f0c-4174-8f7e-bf6ae37ff981",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Project management skills (planning, execution, follow-up)."
+        },
+        {
+          "job_id": 199228,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58481144",
+          "title": "Senior Product Owner (40000667) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58481144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Product-Owner-%2840000667%29/58481144/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "10 years of relevant experience in project management in a financial institution, with 3 years of experience in leading sprints"
+        },
+        {
+          "job_id": 894,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "17039-senior-product-owner-marketing-ai-118a01d12bb9fb6b58c9d3ae30b157",
+          "title": "(Senior) Product Owner - Marketing AI",
+          "url": "https://techjobs.vn/companies/momo/jobs/17039-senior-product-owner-marketing-ai-118a01d12bb9fb6b58c9d3ae30b157",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/17039-senior-product-owner-marketing-ai-118a01d12bb9fb6b58c9d3ae30b157",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": "Yêu cầu công việcEducation background: Bachelor’s degree in Marketing, Business or TechnologyExperience:2–3 years inProduct Ownership,Strategic Project Management, orMarketing Operationswithin a fast-paced tech environment."
+        },
+        {
+          "job_id": 625120,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "54a1ccee-2494-480d-b842-4e9fa20e6369",
+          "title": "Production Team Lead (Merchandise) - Supply Chain Operations (Total Annual Compensation up-to 50,000 USD)",
+          "url": "https://techjobs.vn/companies/crossian/jobs/54a1ccee-2494-480d-b842-4e9fa20e6369",
+          "apply_url": "https://talent.cake.hr/jobs/54a1ccee-2494-480d-b842-4e9fa20e6369",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-09",
+          "quote": "Strong project management skills (planning, execution, follow-up)."
+        },
+        {
+          "job_id": 199230,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58480844",
+          "title": "Product Owner (40000669) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58480844",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Product-Owner-%2840000669%29/58480844/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-04",
+          "quote": "8 years of relevant experience in project management in a financial institution, with 2 years of experience in leading sprints"
+        }
+      ]
+    }
+  }
+}

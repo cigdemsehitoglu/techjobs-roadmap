@@ -1,0 +1,1 @@
+Lộ trình cho Business Analyst (IT BA) tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Phân tích nghiệp vụ, Agile, SQL và làm việc với các bên liên quan là các yêu cầu hàng đầu; BA ở Việt Nam thường tự vẽ quy trình (BPMN, UML) và wireframe, viết BRD/SRS và hỗ trợ UAT.

@@ -1,0 +1,1 @@
+A roadmap for IT Business Analysts in Vietnam, built from the jobs open on techjobs.vn. Business analysis, Agile, SQL and stakeholder work lead the requirements; BAs in Vietnam usually draw their own process models (BPMN, UML) and wireframes, write BRDs/SRSs and support UAT.

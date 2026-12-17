@@ -1,0 +1,1 @@
+Lộ trình cho Fullstack Developer tại Việt Nam, dựng từ các job fullstack đang tuyển trên techjobs.vn. Tổ hợp hay gặp nhất là React ở frontend với Java/Spring Boot hoặc Node.js ở backend, cùng TypeScript, SQL, Docker và CI/CD. Bạn cần vững một phía trước, rồi mở rộng sang phía còn lại.

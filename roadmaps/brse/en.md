@@ -1,0 +1,1 @@
+A roadmap for Bridge System Engineers (BrSE) in Vietnam, built from the jobs open on techjobs.vn. A BrSE sits between a Japanese client and the development team: Japanese at N2 or above, Japanese work culture, requirements analysis, design documents and schedule management, on top of solid programming. It is built from few jobs, so the numbers can move.

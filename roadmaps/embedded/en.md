@@ -1,0 +1,1 @@
+A roadmap for Embedded and Firmware Engineers in Vietnam, built from the jobs open on techjobs.vn. C and C++ are mandatory; automotive (CAN, AUTOSAR, ISO 26262, ASPICE) hires the most, followed by electronics, IoT and chip design. Go from the languages and microcontrollers to embedded operating systems, then specialise in automotive or hardware.

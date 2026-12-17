@@ -1,0 +1,1 @@
+A roadmap for Mobile Developers in Vietnam, built from the mobile jobs open on techjobs.vn. Native still dominates: Kotlin for Android and Swift for iOS, with MVVM and Clean Architecture. Flutter and React Native are the popular cross-platform choices at startups and outsourcing companies.

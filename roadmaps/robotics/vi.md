@@ -1,0 +1,1 @@
+Lộ trình cho Robotics Software Engineer tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Python, C++ và ROS 2 là bộ ba nền tảng; các công ty robot hình người và tay máy đang tuyển thêm mô phỏng, reinforcement learning và imitation learning. Đi từ lập trình và toán, tới ROS, cảm nhận, điều khiển rồi robot learning.

@@ -1,0 +1,237 @@
+{
+  "slug": "mobile",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "oop",
+          "skills": [
+            "oop"
+          ]
+        },
+        {
+          "topic": "data-structures",
+          "skills": [
+            "data-structures"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "android",
+      "title": {
+        "vi": "Android",
+        "en": "Android"
+      },
+      "topics": [
+        {
+          "topic": "kotlin",
+          "skills": [
+            "kotlin"
+          ]
+        },
+        {
+          "topic": "android",
+          "skills": [
+            "android"
+          ]
+        },
+        {
+          "topic": "jetpack-compose",
+          "skills": [
+            "jetpack-compose"
+          ]
+        },
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ios",
+      "title": {
+        "vi": "iOS",
+        "en": "iOS"
+      },
+      "topics": [
+        {
+          "topic": "swift",
+          "skills": [
+            "swift"
+          ]
+        },
+        {
+          "topic": "ios",
+          "skills": [
+            "ios"
+          ]
+        },
+        {
+          "topic": "swiftui",
+          "skills": [
+            "swiftui"
+          ]
+        },
+        {
+          "topic": "objective-c",
+          "skills": [
+            "objective-c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cross-platform",
+      "title": {
+        "vi": "Cross-platform",
+        "en": "Cross-platform"
+      },
+      "topics": [
+        {
+          "topic": "flutter",
+          "skills": [
+            "flutter",
+            "dart"
+          ]
+        },
+        {
+          "topic": "react-native",
+          "skills": [
+            "react-native"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "vi": "Kiến trúc ứng dụng",
+        "en": "App architecture"
+      },
+      "topics": [
+        {
+          "topic": "mobile-architecture",
+          "skills": [
+            "mobile-architecture"
+          ]
+        },
+        {
+          "topic": "clean-architecture",
+          "skills": [
+            "clean-architecture"
+          ]
+        },
+        {
+          "topic": "design-patterns",
+          "skills": [
+            "design-patterns",
+            "solid-principles"
+          ]
+        },
+        {
+          "topic": "coroutines",
+          "skills": [
+            "coroutines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "vi": "Dữ liệu và dịch vụ",
+        "en": "Data and services"
+      },
+      "topics": [
+        {
+          "topic": "rest-api",
+          "skills": [
+            "rest-api"
+          ]
+        },
+        {
+          "topic": "graphql",
+          "skills": [
+            "graphql"
+          ]
+        },
+        {
+          "topic": "firebase",
+          "skills": [
+            "firebase"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": {
+        "vi": "Chất lượng",
+        "en": "Quality"
+      },
+      "topics": [
+        {
+          "topic": "unit-testing",
+          "skills": [
+            "unit-testing"
+          ]
+        },
+        {
+          "topic": "mobile-testing",
+          "skills": [
+            "mobile-testing"
+          ]
+        },
+        {
+          "topic": "mobile-performance",
+          "skills": [
+            "performance-optimization",
+            "memory-management"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": {
+        "vi": "Phát hành và cách làm việc",
+        "en": "Release and ways of working"
+      },
+      "topics": [
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "mobile-release",
+          "skills": [
+            "mobile-release"
+          ]
+        },
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        }
+      ]
+    }
+  ]
+}

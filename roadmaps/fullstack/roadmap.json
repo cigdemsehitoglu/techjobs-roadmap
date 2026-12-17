@@ -1,0 +1,359 @@
+{
+  "slug": "fullstack",
+  "sections": [
+    {
+      "id": "web-basics",
+      "title": {
+        "vi": "Nền tảng web",
+        "en": "Web fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "html",
+          "skills": [
+            "html"
+          ]
+        },
+        {
+          "topic": "css",
+          "skills": [
+            "css"
+          ]
+        },
+        {
+          "topic": "javascript",
+          "skills": [
+            "javascript"
+          ]
+        },
+        {
+          "topic": "typescript",
+          "skills": [
+            "typescript"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": {
+        "vi": "Frontend (chọn một)",
+        "en": "Frontend (pick one)"
+      },
+      "topics": [
+        {
+          "topic": "react",
+          "skills": [
+            "react"
+          ]
+        },
+        {
+          "topic": "angular",
+          "skills": [
+            "angular"
+          ]
+        },
+        {
+          "topic": "vue",
+          "skills": [
+            "vue"
+          ]
+        },
+        {
+          "topic": "next-js",
+          "skills": [
+            "next-js"
+          ]
+        },
+        {
+          "topic": "state-management",
+          "skills": [
+            "redux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": {
+        "vi": "Backend (chọn một)",
+        "en": "Backend (pick one)"
+      },
+      "topics": [
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        },
+        {
+          "topic": "spring-boot",
+          "skills": [
+            "spring-boot"
+          ]
+        },
+        {
+          "topic": "nodejs",
+          "skills": [
+            "node-js",
+            "nestjs"
+          ]
+        },
+        {
+          "topic": "csharp",
+          "skills": [
+            "csharp"
+          ]
+        },
+        {
+          "topic": "aspnet-core",
+          "skills": [
+            "dotnet"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "go",
+          "skills": [
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "vi": "Cơ sở dữ liệu",
+        "en": "Databases"
+      },
+      "topics": [
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "postgresql",
+          "skills": [
+            "postgresql"
+          ]
+        },
+        {
+          "topic": "mysql",
+          "skills": [
+            "mysql"
+          ]
+        },
+        {
+          "topic": "mongodb",
+          "skills": [
+            "mongodb",
+            "nosql"
+          ]
+        },
+        {
+          "topic": "redis",
+          "skills": [
+            "redis",
+            "caching"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apis",
+      "title": {
+        "vi": "API và bảo mật",
+        "en": "APIs and security"
+      },
+      "topics": [
+        {
+          "topic": "rest-api",
+          "skills": [
+            "rest-api",
+            "api-design"
+          ]
+        },
+        {
+          "topic": "graphql",
+          "skills": [
+            "graphql"
+          ]
+        },
+        {
+          "topic": "auth",
+          "skills": [
+            "oauth2"
+          ]
+        },
+        {
+          "topic": "web-security",
+          "skills": [
+            "web-security"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "vi": "Kiến trúc",
+        "en": "Architecture"
+      },
+      "topics": [
+        {
+          "topic": "microservices",
+          "skills": [
+            "microservices"
+          ]
+        },
+        {
+          "topic": "design-patterns",
+          "skills": [
+            "design-patterns",
+            "solid-principles"
+          ]
+        },
+        {
+          "topic": "oop",
+          "skills": [
+            "oop"
+          ]
+        },
+        {
+          "topic": "system-design",
+          "skills": [
+            "system-design"
+          ]
+        },
+        {
+          "topic": "rabbitmq",
+          "skills": [
+            "rabbitmq",
+            "message-queues"
+          ]
+        },
+        {
+          "topic": "kafka",
+          "skills": [
+            "kafka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "title": {
+        "vi": "Kiểm thử",
+        "en": "Testing"
+      },
+      "topics": [
+        {
+          "topic": "unit-testing",
+          "skills": [
+            "unit-testing"
+          ]
+        },
+        {
+          "topic": "integration-testing",
+          "skills": [
+            "integration-testing"
+          ]
+        },
+        {
+          "topic": "frontend-testing",
+          "skills": [
+            "jest"
+          ]
+        },
+        {
+          "topic": "e2e-testing",
+          "skills": [
+            "playwright",
+            "cypress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "vi": "Triển khai",
+        "en": "Shipping"
+      },
+      "topics": [
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ways-of-working",
+      "title": {
+        "vi": "Cách làm việc và AI",
+        "en": "Ways of working and AI"
+      },
+      "topics": [
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        },
+        {
+          "topic": "ai-coding-tools",
+          "skills": [
+            "ai-coding-tools"
+          ]
+        },
+        {
+          "topic": "llm",
+          "skills": [
+            "llm",
+            "prompt-engineering"
+          ]
+        }
+      ]
+    }
+  ]
+}

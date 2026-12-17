@@ -1,0 +1,168 @@
+{
+  "slug": "robotics",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "cpp",
+          "skills": [
+            "cpp"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "mathematics",
+          "skills": [
+            "mathematics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middleware",
+      "title": {
+        "vi": "Middleware",
+        "en": "Middleware"
+      },
+      "topics": [
+        {
+          "topic": "ros",
+          "skills": [
+            "ros"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perception",
+      "title": {
+        "vi": "Cảm nhận",
+        "en": "Perception"
+      },
+      "topics": [
+        {
+          "topic": "sensor-fusion",
+          "skills": [
+            "sensor-fusion"
+          ]
+        },
+        {
+          "topic": "slam",
+          "skills": [
+            "slam"
+          ]
+        },
+        {
+          "topic": "computer-vision",
+          "skills": [
+            "computer-vision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planning-control",
+      "title": {
+        "vi": "Lập kế hoạch và điều khiển",
+        "en": "Planning and control"
+      },
+      "topics": [
+        {
+          "topic": "motion-planning",
+          "skills": [
+            "motion-planning"
+          ]
+        },
+        {
+          "topic": "control-systems",
+          "skills": [
+            "control-systems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "title": {
+        "vi": "Mô phỏng và robot learning",
+        "en": "Simulation and robot learning"
+      },
+      "topics": [
+        {
+          "topic": "robot-simulation",
+          "skills": [
+            "robot-simulation"
+          ]
+        },
+        {
+          "topic": "reinforcement-learning",
+          "skills": [
+            "reinforcement-learning"
+          ]
+        },
+        {
+          "topic": "robot-learning",
+          "skills": [
+            "robot-learning"
+          ]
+        },
+        {
+          "topic": "deep-learning",
+          "skills": [
+            "deep-learning",
+            "pytorch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": {
+        "vi": "Kỹ thuật phần mềm",
+        "en": "Software engineering"
+      },
+      "topics": [
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "concurrency",
+          "skills": [
+            "concurrency"
+          ]
+        }
+      ]
+    }
+  ]
+}

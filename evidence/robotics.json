@@ -1,0 +1,2128 @@
+{
+  "schema_version": 1,
+  "roadmap": "robotics",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 55,
+  "companies": 11,
+  "jobs_by_seniority": {
+    "intern_fresher": 4,
+    "junior": 6,
+    "mid": 3,
+    "senior": 13,
+    "lead_plus": 8,
+    "unknown": 21
+  },
+  "jobs_by_role": {
+    "Robotics Software Engineer": 55
+  },
+  "topics": {
+    "cpp": {
+      "skills": [
+        "cpp"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 34,
+        "jobs_nice": 2,
+        "jobs_any": 36,
+        "pct_must": 0.618,
+        "pct_any": 0.655,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 3,
+          "senior": 11,
+          "lead_plus": 5,
+          "unknown": 10
+        },
+        "by_role": {
+          "Robotics Software Engineer": 36
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761414,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "2",
+          "title": "Robotics Software Engineer - SLAM",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/2",
+          "apply_url": "https://eunobase.com/company/careers/2",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: ROS2, SLAM, C++, Point Cloud Processing"
+        },
+        {
+          "job_id": 2132116,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7897",
+          "title": "Senior Simulation Engineer (Gz-Sim, ROS2)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7897",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Simulation-Engineer--Gz-Sim--ROS2-_R7897",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Languages: Mastery of C++ and Python. (Bonus point for C# and JS)"
+        },
+        {
+          "job_id": 2155590,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-intern-000778",
+          "title": "AI Manipulation Intern",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-intern-000778",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-intern-000778.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-03",
+          "quote": "Proficiency in Python and C++."
+        },
+        {
+          "job_id": 1836695,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-solution-software-engineer",
+          "title": "Robotics Solution/Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-solution-software-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-solution-software-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Strong proficiency in Python (for API design/backend logic) and C++ (for performance-critical nodes)."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Proficiency in C/C++ and Python programming for embedded platforms."
+        },
+        {
+          "job_id": 237349,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "engineering-internship",
+          "title": "Engineering Internship",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/engineering-internship",
+          "apply_url": "https://vinmotion.net/career/engineering-internship",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-04",
+          "quote": "Basic programming knowledge in Python, C++, or Java."
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 33,
+        "jobs_nice": 3,
+        "jobs_any": 36,
+        "pct_must": 0.6,
+        "pct_any": 0.655,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 2,
+          "senior": 11,
+          "lead_plus": 4,
+          "unknown": 12
+        },
+        "by_role": {
+          "Robotics Software Engineer": 36
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 19
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761417,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "5",
+          "title": "Junior Robotics Engineer",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/5",
+          "apply_url": "https://eunobase.com/company/careers/5",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: C++, Python, Linux, ROS Basics"
+        },
+        {
+          "job_id": 2132116,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7897",
+          "title": "Senior Simulation Engineer (Gz-Sim, ROS2)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7897",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Simulation-Engineer--Gz-Sim--ROS2-_R7897",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Languages: Mastery of C++ and Python. (Bonus point for C# and JS)"
+        },
+        {
+          "job_id": 2155590,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-intern-000778",
+          "title": "AI Manipulation Intern",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-intern-000778",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-intern-000778.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-03",
+          "quote": "Proficiency in Python and C++."
+        },
+        {
+          "job_id": 1836695,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-solution-software-engineer",
+          "title": "Robotics Solution/Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-solution-software-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-solution-software-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-28",
+          "quote": "Strong proficiency in Python (for API design/backend logic) and C++ (for performance-critical nodes)."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Proficiency in C/C++ and Python programming for embedded platforms."
+        },
+        {
+          "job_id": 237349,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "engineering-internship",
+          "title": "Engineering Internship",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/engineering-internship",
+          "apply_url": "https://vinmotion.net/career/engineering-internship",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-04",
+          "quote": "Basic programming knowledge in Python, C++, or Java."
+        }
+      ]
+    },
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.291,
+        "pct_any": 0.291,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Robotics Software Engineer": 16
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761417,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "5",
+          "title": "Junior Robotics Engineer",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/5",
+          "apply_url": "https://eunobase.com/company/careers/5",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: C++, Python, Linux, ROS Basics"
+        },
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong experience with ROS2 and Linux-based development environments."
+        },
+        {
+          "job_id": 281040,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-robot-intergration-engineer-000614",
+          "title": "Senior Robot Intergration Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-robot-intergration-engineer-000614",
+          "apply_url": "https://vindynamics.net/vi/career/senior-robot-intergration-engineer-000614.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Linux: Deep understanding of Linux systems (Ubuntu/Debian); comfortable with systemd, networking, shell scripting (Bash), and system diagnostics."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Linux Development: Experience with Ubuntu, Bash scripting, system administration, and debugging tools."
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "Linux, Git and CMake."
+        },
+        {
+          "job_id": 331163,
+          "company_slug": "viettel-ai",
+          "company_name": "Viettel AI",
+          "external_id": "3",
+          "title": "Kỹ sư Robotics",
+          "url": "https://techjobs.vn/companies/viettel-ai/jobs/3",
+          "apply_url": "https://viettelai.vn/tim-job/3",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2023-04-13",
+          "quote": "Có kinh nghiệm sử dụng Linux, Github, ROS; - Nắm được các kiến thức cơ bản về cảm biến như camera, LiDAR, siêu âm ... - Có kỹ năng lập trình cơ bản (Python, C++, Matlab); - Đã từng học các khóa học liên quan đến Robotics. Yêu cầu ưu tiên"
+        }
+      ]
+    },
+    "mathematics": {
+      "skills": [
+        "mathematics"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 1,
+        "jobs_any": 6,
+        "pct_must": 0.091,
+        "pct_any": 0.109,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "by_role": {
+          "Robotics Software Engineer": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2155590,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-intern-000778",
+          "title": "AI Manipulation Intern",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-intern-000778",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-intern-000778.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-03",
+          "quote": "A working understanding of linear algebra and three-dimensional geometry, including coordinate transformations and camera models."
+        },
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Good knowledge of control theory, linear algebra, numerical methods, and optimization."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Algorithms & Mathematics: Understanding of linear algebra, optimization, and probability theory related to SLAM."
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "Requirements Education and experience MUST HAVE: · Bachelor’s, Master’s or PhD in Control Engineering, Automation, Mechatronics, Robotics, Automotive or Aerospace Engineering, Applied Mathematics or Computer Science."
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong knowledge of control theory, linear algebra, numerical methods, and optimization."
+        },
+        {
+          "job_id": 237355,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "job-description",
+          "title": "Robotics Perception Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/job-description",
+          "apply_url": "https://vinmotion.net/career/job-description",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-04",
+          "quote": "Mathematical Foundations: Understanding of linear algebra, probability, and optimization for perception algorithms."
+        }
+      ]
+    },
+    "ros": {
+      "skills": [
+        "ros"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 31,
+        "jobs_nice": 3,
+        "jobs_any": 34,
+        "pct_must": 0.564,
+        "pct_any": 0.618,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 3,
+          "senior": 13,
+          "lead_plus": 4,
+          "unknown": 9
+        },
+        "by_role": {
+          "Robotics Software Engineer": 34
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761414,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "2",
+          "title": "Robotics Software Engineer - SLAM",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/2",
+          "apply_url": "https://eunobase.com/company/careers/2",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: ROS2, SLAM, C++, Point Cloud Processing"
+        },
+        {
+          "job_id": 2132116,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7897",
+          "title": "Senior Simulation Engineer (Gz-Sim, ROS2)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7897",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Simulation-Engineer--Gz-Sim--ROS2-_R7897",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Primary Stack: Professional Gz -Sim & ROS2 expertise"
+        },
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong experience with ROS2 and Linux-based development environments."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with at least one open-source flight control stack (PX4, ArduPilot) or robotics middleware (ROS/ROS2)."
+        },
+        {
+          "job_id": 281040,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-robot-intergration-engineer-000614",
+          "title": "Senior Robot Intergration Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-robot-intergration-engineer-000614",
+          "apply_url": "https://vindynamics.net/vi/career/senior-robot-intergration-engineer-000614.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "ROS2: Proficient in ROS2 architecture — node lifecycle, DDS/middleware configuration, launch systems, custom interfaces, and multi-robot coordination."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Robotics Frameworks: Experience with ROS2 (Robot Operating System), Gazebo, OpenCV, PCL."
+        }
+      ]
+    },
+    "sensor-fusion": {
+      "skills": [
+        "sensor-fusion"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 4,
+        "jobs_any": 22,
+        "pct_must": 0.327,
+        "pct_any": 0.4,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 7
+        },
+        "by_role": {
+          "Robotics Software Engineer": 22
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Contribute to localization, navigation, motion planning, manipulation, perception, sensor fusion, behavior planning, or multi-robot coordination capabilities."
+        },
+        {
+          "job_id": 1206005,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11044",
+          "title": "[AY26-27] Postdoctoral Researcher – A Brain-Driven Closed-Loop Hybrid Soft–Hard Hand and Wrist Robotic System for Stroke Rehabilitation – Innovations in Health Sciences (IHS)",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11044",
+          "apply_url": "https://vinuni.talent.vn/job/ay26-27-postdoctoral-researcher-a-brain-driven-closed-loop-hybrid-soft-hard-hand-and-wrist-robotic-system-for-stroke-rehabilitation-innovations-in-health-sciences-ihs-11044",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "To address this hypothesis, we will develop and evaluate an integrated neuro-robotic system that fuses EEG–EMG signals with IMU-based kinematics and embedded force sensing to control a hybrid soft–hard hand and wrist device in real time."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Familiarity with flight control concepts, sensor fusion, or autonomous navigation."
+        },
+        {
+          "job_id": 281041,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-autonomy-humanoid-robot-000549",
+          "title": "Head of Autonomy (Humanoid robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-autonomy-humanoid-robot-000549",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-autonomy-humanoid-robot-000549.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Solid understanding of perception and sensor fusion (LiDAR, cameras, IMU), localization, and state estimation."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "SLAM Knowledge: Understanding of SLAM techniques (e.g., Visual SLAM, LiDAR SLAM, Graph-Based SLAM)."
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "· Define and maintain the interfaces between control and its neighbours: motion planning, vehicle state estimation, and the steering, powertrain and brake actuators."
+        }
+      ]
+    },
+    "slam": {
+      "skills": [
+        "slam"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 1,
+        "jobs_any": 12,
+        "pct_must": 0.2,
+        "pct_any": 0.218,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Robotics Software Engineer": 12
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761414,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "2",
+          "title": "Robotics Software Engineer - SLAM",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/2",
+          "apply_url": "https://eunobase.com/company/careers/2",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: ROS2, SLAM, C++, Point Cloud Processing"
+        },
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Improve localization accuracy, navigation efficiency, trajectory quality, manipulation performance, fleet throughput, and system reliability."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Familiarity with flight control concepts, sensor fusion, or autonomous navigation."
+        },
+        {
+          "job_id": 281041,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-autonomy-humanoid-robot-000549",
+          "title": "Head of Autonomy (Humanoid robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-autonomy-humanoid-robot-000549",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-autonomy-humanoid-robot-000549.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Solid understanding of perception and sensor fusion (LiDAR, cameras, IMU), localization, and state estimation."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "SLAM Knowledge: Understanding of SLAM techniques (e.g., Visual SLAM, LiDAR SLAM, Graph-Based SLAM)."
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Experience with ROS2 Navigation, MoveIt, ros2_control, BehaviorTree.CPP, Open-RMF, or equivalent frameworks."
+        }
+      ]
+    },
+    "computer-vision": {
+      "skills": [
+        "computer-vision"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 4,
+        "jobs_any": 13,
+        "pct_must": 0.164,
+        "pct_any": 0.236,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 6,
+          "unknown": 1
+        },
+        "by_role": {
+          "Robotics Software Engineer": 13
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1186144,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-perception-engineer",
+          "title": "[FASD] Senior Robotics Perception Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-perception-engineer",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-perception-engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Expertise in object detection, 6D pose estimation, tracking, and scene understanding."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Robotics Frameworks: Experience with ROS2 (Robot Operating System), Gazebo, OpenCV, PCL."
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "This is an opportunity to contribute at the intersection of deep learning, computer vision, robotics, and system engineering, while collaborating with a world-class team of researchers and engineers."
+        },
+        {
+          "job_id": 281073,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-mobility-000558",
+          "title": "Head of Mobility",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-mobility-000558",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-mobility-000558.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": null
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Exposure to computer vision, SLAM, or machine learning in robotics."
+        },
+        {
+          "job_id": 1186149,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-team-lead-manipulation",
+          "title": "[FASD] Senior Robotics Team Lead - Manipulation",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-team-lead-manipulation",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-team-lead-manipulation",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": "The ideal candidate will bring deep technical expertise in robotic manipulation and computer vision, combined with strong leadership abilities to guide a cross-functional team through all project phases from conceptualization to deployment."
+        }
+      ]
+    },
+    "motion-planning": {
+      "skills": [
+        "motion-planning"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 3,
+        "jobs_any": 21,
+        "pct_must": 0.327,
+        "pct_any": 0.382,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 6,
+          "unknown": 6
+        },
+        "by_role": {
+          "Robotics Software Engineer": 21
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Improve localization accuracy, navigation efficiency, trajectory quality, manipulation performance, fleet throughput, and system reliability."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Autonomous Features: Contribute to path planning, obstacle avoidance, and mission execution modules for UAVs and robotics platforms."
+        },
+        {
+          "job_id": 281041,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-autonomy-humanoid-robot-000549",
+          "title": "Head of Autonomy (Humanoid robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-autonomy-humanoid-robot-000549",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-autonomy-humanoid-robot-000549.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Strong knowledge of autonomous navigation, motion planning, and behavior design paradigms."
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Experience with Mixed-Integer Programming, vehicle routing, graph optimization, trajectory optimization, or Model Predictive Control."
+        },
+        {
+          "job_id": 1186143,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-manipulation-engineer",
+          "title": "[FASD] Senior Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "This role requires strong technical expertise in motion planning, grasping, and robotic control, along with the ability to collaborate effectively across multidisciplinary engineering teams."
+        },
+        {
+          "job_id": 1186149,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-team-lead-manipulation",
+          "title": "[FASD] Senior Robotics Team Lead - Manipulation",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-team-lead-manipulation",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-team-lead-manipulation",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": "Strong background in motion planning and grasp synthesis techniques"
+        }
+      ]
+    },
+    "control-systems": {
+      "skills": [
+        "control-systems"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 3,
+        "jobs_any": 14,
+        "pct_must": 0.2,
+        "pct_any": 0.255,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "by_role": {
+          "Robotics Software Engineer": 14
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Good knowledge of control theory, linear algebra, numerical methods, and optimization."
+        },
+        {
+          "job_id": 281061,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-controls-engineer-000600",
+          "title": "Senior Controls Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-controls-engineer-000600",
+          "apply_url": "https://vindynamics.net/vi/career/senior-controls-engineer-000600.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Strong background in robot dynamics and control theory, including rigid-body dynamics, optimal control, and nonlinear systems."
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "Control engineering fundamentals – required · Classical and modern control — PID, state-space design, pole placement, LQR/LQG, and a clear understanding of the trade-offs between them."
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong knowledge of control theory, linear algebra, numerical methods, and optimization."
+        },
+        {
+          "job_id": 1186147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "senior-robotics-software-engineer",
+          "title": "Senior Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/senior-robotics-software-engineer",
+          "apply_url": "https://vinrobotics.net/career/senior-robotics-software-engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Deep knowledge of control theory and optimization techniques."
+        },
+        {
+          "job_id": 1186154,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-junior-robotics-engineer",
+          "title": "[FASD] Junior Robotics Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-junior-robotics-engineer",
+          "apply_url": "https://vinrobotics.net/career/fasd-junior-robotics-engineer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Understanding of control theory and its application to robotic systems"
+        }
+      ]
+    },
+    "robot-simulation": {
+      "skills": [
+        "robot-simulation"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 13,
+        "jobs_any": 28,
+        "pct_must": 0.273,
+        "pct_any": 0.509,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 2,
+          "senior": 11,
+          "lead_plus": 6,
+          "unknown": 5
+        },
+        "by_role": {
+          "Robotics Software Engineer": 28
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1186143,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-manipulation-engineer",
+          "title": "[FASD] Senior Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience using simulation environments such as Isaac Sim, Mujoco, PyBullet, or Gazebo."
+        },
+        {
+          "job_id": 281061,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-controls-engineer-000600",
+          "title": "Senior Controls Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-controls-engineer-000600",
+          "apply_url": "https://vindynamics.net/vi/career/senior-controls-engineer-000600.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "Experience with dynamic simulation tools (e.g., Gazebo, PyBullet, MuJoCo, Drake, RaiSim)."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Robotics Frameworks: Experience with ROS2 (Robot Operating System), Gazebo, OpenCV, PCL."
+        },
+        {
+          "job_id": 691047,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1399",
+          "title": "UAV/ Robotics Engineer (Middle or Senior level)",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1399",
+          "apply_url": "https://careers.qualgo.net/jobs/embedded-software-engineer-uav-applications-en-1399",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Experience with simulation tools (Gazebo, SITL, HIL) for UAV or robotics development."
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "simulators such as CARLA or Gazebo;"
+        },
+        {
+          "job_id": 1186176,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "senior-robotics-application-developer",
+          "title": "Senior Robotics Application Developer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/senior-robotics-application-developer",
+          "apply_url": "https://vinrobotics.net/career/senior-robotics-application-developer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Proficiency in simulation and offline programming tools and robotics simulation"
+        }
+      ]
+    },
+    "reinforcement-learning": {
+      "skills": [
+        "reinforcement-learning"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 4,
+        "jobs_any": 13,
+        "pct_must": 0.164,
+        "pct_any": 0.236,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "by_role": {
+          "Robotics Software Engineer": 13
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2155590,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-intern-000778",
+          "title": "AI Manipulation Intern",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-intern-000778",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-intern-000778.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-03",
+          "quote": "Build, fine-tune, and deploy vision-language-action models (VLA s ), world-action models (WAM s ), and reinforcement learning ( RL) algorithms for manipulation."
+        },
+        {
+          "job_id": 1186138,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-manipulation-engineer",
+          "title": "Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Hands-on experience training and deploying learning-based manipulation policies (e.g. imitation learning, reinforcement learning, diffusion policies) on real hardware."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Machine Learning in SLAM: Experience with deep learning-based SLAM (e.g., DeepVO, DROID-SLAM, SuperGlue, reinforcement learning)"
+        },
+        {
+          "job_id": 281073,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-mobility-000558",
+          "title": "Head of Mobility",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-mobility-000558",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-mobility-000558.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Advanced experience with reinforcement learning and imitation learning for mobility and locomotion"
+        },
+        {
+          "job_id": 281088,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-engineer-000506",
+          "title": "AI Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-engineer-000506",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-engineer-000506.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Experience with RL training, reward engineering, and simulation environments."
+        },
+        {
+          "job_id": 281100,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "reinforcement-learning-engineer-000485",
+          "title": "Reinforcement Learning Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/reinforcement-learning-engineer-000485",
+          "apply_url": "https://vindynamics.net/career/reinforcement-learning-engineer-000485.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Solid background in Reinforcement Learning (Deep RL, Policy Gradient, Model-based RL, Imitation Learning, etc.)."
+        }
+      ]
+    },
+    "robot-learning": {
+      "skills": [
+        "robot-learning"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 1,
+        "jobs_any": 7,
+        "pct_must": 0.109,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "by_role": {
+          "Robotics Software Engineer": 7
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1186138,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-manipulation-engineer",
+          "title": "Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Hands-on experience training and deploying learning-based manipulation policies (e.g. imitation learning, reinforcement learning, diffusion policies) on real hardware."
+        },
+        {
+          "job_id": 281073,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-mobility-000558",
+          "title": "Head of Mobility",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-mobility-000558",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-mobility-000558.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Advanced experience with reinforcement learning and imitation learning for mobility and locomotion"
+        },
+        {
+          "job_id": 1186150,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-robotics-team-lead-precision-assembly-automation",
+          "title": "[FASD] Senior Robotics Team Lead - Precision Assembly Automation",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-robotics-team-lead-precision-assembly-automation",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-robotics-team-lead-precision-assembly-automation",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with learning from demonstration techniques and imitation learning"
+        },
+        {
+          "job_id": 281100,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "reinforcement-learning-engineer-000485",
+          "title": "Reinforcement Learning Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/reinforcement-learning-engineer-000485",
+          "apply_url": "https://vindynamics.net/career/reinforcement-learning-engineer-000485.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Solid background in Reinforcement Learning (Deep RL, Policy Gradient, Model-based RL, Imitation Learning, etc.)."
+        },
+        {
+          "job_id": 281115,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-manipulation-and-perception-humanoid-robot-000469",
+          "title": "Head of Manipulation and Perception (Humanoid Robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-manipulation-and-perception-humanoid-robot-000469",
+          "apply_url": "https://vindynamics.net/career/head-of-manipulation-and-perception-humanoid-robot-000469.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Reinforcement learning, imitation learning"
+        },
+        {
+          "job_id": 281063,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "robotics-simulation-engineer-000596",
+          "title": "Robotics Simulation Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/robotics-simulation-engineer-000596",
+          "apply_url": "https://vindynamics.net/vi/career/robotics-simulation-engineer-000596.html",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Experience supporting learning-based robotics (RL, imitation learning, diffusion models)."
+        }
+      ]
+    },
+    "deep-learning": {
+      "skills": [
+        "deep-learning",
+        "pytorch"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 4,
+        "jobs_any": 11,
+        "pct_must": 0.127,
+        "pct_any": 0.2,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "by_role": {
+          "Robotics Software Engineer": 11
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2155590,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-intern-000778",
+          "title": "AI Manipulation Intern",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-intern-000778",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-intern-000778.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-03",
+          "quote": "Practical experience with PyTorch or an equivalent deep learning framework, acquired through coursework, thesis work, or personal projects."
+        },
+        {
+          "job_id": 1186138,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-manipulation-engineer",
+          "title": "Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Familiarity with deep learning fundamentals and at least one major framework (PyTorch or TensorFlow)."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Machine Learning in SLAM: Experience with deep learning-based SLAM (e.g., DeepVO, DROID-SLAM, SuperGlue, reinforcement learning)"
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "This is an opportunity to contribute at the intersection of deep learning, computer vision, robotics, and system engineering, while collaborating with a world-class team of researchers and engineers."
+        },
+        {
+          "job_id": 281088,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "ai-manipulation-engineer-000506",
+          "title": "AI Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/ai-manipulation-engineer-000506",
+          "apply_url": "https://vindynamics.net/vi/career/ai-manipulation-engineer-000506.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Strong programming skills in Python and/or C++; experience with ML frameworks (PyTorch, TensorFlow)."
+        },
+        {
+          "job_id": 237355,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "job-description",
+          "title": "Robotics Perception Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/job-description",
+          "apply_url": "https://vinmotion.net/career/job-description",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-04",
+          "quote": "Machine Learning & Deep Learning: Basic knowledge of CNNs, object detection (YOLO, Faster R-CNN), and segmentation techniques."
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 2,
+        "jobs_any": 11,
+        "pct_must": 0.164,
+        "pct_any": 0.2,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Robotics Software Engineer": 11
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Good knowledge of multithreading, concurrency, software design patterns, version control, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 281041,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-autonomy-humanoid-robot-000549",
+          "title": "Head of Autonomy (Humanoid robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-autonomy-humanoid-robot-000549",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-autonomy-humanoid-robot-000549.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Hands-on experience with ROS / ROS2 , Linux, and modern software development workflows (Git, CI/CD)."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Version Control: Familiarity with Git, GitHub/GitLab, and CI/CD workflows"
+        },
+        {
+          "job_id": 1092098,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035126784",
+          "title": "Vehicle Motion Control  Engineer (Junior/Senior)",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035126784",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035126784",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-07-31",
+          "quote": "Linux, Git and CMake."
+        },
+        {
+          "job_id": 331163,
+          "company_slug": "viettel-ai",
+          "company_name": "Viettel AI",
+          "external_id": "3",
+          "title": "Kỹ sư Robotics",
+          "url": "https://techjobs.vn/companies/viettel-ai/jobs/3",
+          "apply_url": "https://viettelai.vn/tim-job/3",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2023-04-13",
+          "quote": "Có kinh nghiệm sử dụng Linux, Github, ROS; - Nắm được các kiến thức cơ bản về cảm biến như camera, LiDAR, siêu âm ... - Có kỹ năng lập trình cơ bản (Python, C++, Matlab); - Đã từng học các khóa học liên quan đến Robotics. Yêu cầu ưu tiên"
+        },
+        {
+          "job_id": 1186138,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-manipulation-engineer",
+          "title": "Robotics Manipulation Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-manipulation-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-manipulation-engineer",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Comfortable using Git in a team development environment."
+        }
+      ]
+    },
+    "docker": {
+      "skills": [
+        "docker"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 6,
+        "jobs_any": 10,
+        "pct_must": 0.073,
+        "pct_any": 0.182,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Robotics Software Engineer": 10
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 281040,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-robot-intergration-engineer-000614",
+          "title": "Senior Robot Intergration Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-robot-intergration-engineer-000614",
+          "apply_url": "https://vindynamics.net/vi/career/senior-robot-intergration-engineer-000614.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "DevOps: Practical knowledge of containerization (Docker), configuration management, environment reproducibility, and infrastructure-as-code principles applied to robotics deployments."
+        },
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Experience with Docker, Kubernetes, CUDA, embedded Linux, real-time systems, cybersecurity, or high-availability architectures."
+        },
+        {
+          "job_id": 331163,
+          "company_slug": "viettel-ai",
+          "company_name": "Viettel AI",
+          "external_id": "3",
+          "title": "Kỹ sư Robotics",
+          "url": "https://techjobs.vn/companies/viettel-ai/jobs/3",
+          "apply_url": "https://viettelai.vn/tim-job/3",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2023-04-13",
+          "quote": "Có kinh nghiệm làm việc với Docker"
+        },
+        {
+          "job_id": 281054,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "slam-and-navigation-engineer-000618",
+          "title": "SLAM & Navigation Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/slam-and-navigation-engineer-000618",
+          "apply_url": "https://vindynamics.net/vi/career/slam-and-navigation-engineer-000618.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Experience with Linux, Git, Docker, CI/CD."
+        },
+        {
+          "job_id": 281094,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-robot-intergration-engineer-000492",
+          "title": "Senior Robot Intergration Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-robot-intergration-engineer-000492",
+          "apply_url": "https://vindynamics.net/career/senior-robot-intergration-engineer-000492.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "DevOps : Practical knowledge of containerization (Docker), configuration management, environment reproducibility, and infrastructure-as-code principles applied to robotics deployments."
+        },
+        {
+          "job_id": 1186142,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-system-engineer",
+          "title": "Robotics System Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-system-engineer",
+          "apply_url": "https://vinrobotics.net/career/robotics-system-engineer",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with CI/CD pipelines and Docker-based workflows."
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 1,
+        "jobs_any": 9,
+        "pct_must": 0.145,
+        "pct_any": 0.164,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Robotics Software Engineer": 9
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Good knowledge of multithreading, concurrency, software design patterns, version control, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 281041,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "head-of-autonomy-humanoid-robot-000549",
+          "title": "Head of Autonomy (Humanoid robot)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-autonomy-humanoid-robot-000549",
+          "apply_url": "https://vindynamics.net/vi/career/head-of-autonomy-humanoid-robot-000549.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-05",
+          "quote": "Hands-on experience with ROS / ROS2 , Linux, and modern software development workflows (Git, CI/CD)."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "Version Control: Familiarity with Git, GitHub/GitLab, and CI/CD workflows"
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong knowledge of multithreading, concurrency, distributed systems, software design patterns, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 281054,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "slam-and-navigation-engineer-000618",
+          "title": "SLAM & Navigation Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/slam-and-navigation-engineer-000618",
+          "apply_url": "https://vindynamics.net/vi/career/slam-and-navigation-engineer-000618.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Experience with Linux, Git, Docker, CI/CD."
+        },
+        {
+          "job_id": 281094,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "senior-robot-intergration-engineer-000492",
+          "title": "Senior Robot Intergration Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-robot-intergration-engineer-000492",
+          "apply_url": "https://vindynamics.net/career/senior-robot-intergration-engineer-000492.html",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-05",
+          "quote": "CI/CD : Experience building pipelines using tools such as GitLab CI, or Jenkins; familiar with automated testing strategies for robotics software."
+        }
+      ]
+    },
+    "concurrency": {
+      "skills": [
+        "concurrency"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.091,
+        "pct_any": 0.091,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Robotics Software Engineer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "ha-noi-ho-chi-minh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1425147,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-1",
+          "title": "Robotics Software Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-1",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-1",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-21",
+          "quote": "Good knowledge of multithreading, concurrency, software design patterns, version control, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 237351,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "robotics-system-expert",
+          "title": "Robotics System Expert",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-system-expert",
+          "apply_url": "https://vinmotion.net/career/robotics-system-expert",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-04",
+          "quote": "High-Performance Computing: Knowledge of multithreading, GPU acceleration (CUDA, OpenCL)"
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "Experience programming C/C++ software, including modern C/C++ (C++11/14) and multithreading Experience or familiarity with Computer Vision & related software concepts Experience with performant software design, object-oriented C++ and/or…"
+        },
+        {
+          "job_id": 1425148,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "robotics-software-engineer-lead",
+          "title": "Robotics Software Engineer Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-software-engineer-lead",
+          "apply_url": "https://vinrobotics.net/career/robotics-software-engineer-lead",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong knowledge of multithreading, concurrency, distributed systems, software design patterns, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 237355,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "job-description",
+          "title": "Robotics Perception Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/job-description",
+          "apply_url": "https://vinmotion.net/career/job-description",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-04",
+          "quote": "High-Performance Computing: Knowledge of multithreading, GPU acceleration (CUDA, OpenCL)."
+        }
+      ]
+    }
+  }
+}

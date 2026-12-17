@@ -1,0 +1,1 @@
+A roadmap for ERP/CRM consultants and developers in Vietnam, built from the jobs open on techjobs.vn. SAP S/4HANA leads on the ERP side, Salesforce and ServiceNow on CRM and service management. The role needs both business process understanding and configuration, coding and integration skills.

@@ -1,0 +1,1 @@
+Lộ trình cho tư vấn và lập trình viên ERP/CRM tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. SAP S/4HANA dẫn đầu ở mảng ERP, Salesforce và ServiceNow ở mảng CRM và quản lý dịch vụ. Vai trò này cần cả hiểu quy trình nghiệp vụ lẫn kỹ năng cấu hình, lập trình và tích hợp.

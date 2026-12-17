@@ -1,0 +1,1355 @@
+{
+  "schema_version": 1,
+  "roadmap": "brse",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 24,
+  "companies": 12,
+  "jobs_by_seniority": {
+    "intern_fresher": 1,
+    "junior": 1,
+    "mid": 2,
+    "senior": 3,
+    "lead_plus": 1,
+    "unknown": 16
+  },
+  "jobs_by_role": {
+    "Bridge System Engineer": 24
+  },
+  "topics": {
+    "japanese": {
+      "skills": [
+        "japanese"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.208,
+        "pct_any": 0.208,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Bridge System Engineer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2469592,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "it-comtor",
+          "title": "IT COMTOR",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-comtor",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-comtor",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Tiếng Nhật từ N2 trở lên."
+        },
+        {
+          "job_id": 1512843,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-middle",
+          "title": "BRSE/FPM (Middle | Dự án AI)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-middle",
+          "apply_url": "https://hblab.vn/job/brse-fpm-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Tiếng Nhật tối thiểu N2, giao tiếp tốt trong môi trường công việc. Có khả năng: Dẫn dắt cuộc họp, trao đổi trực tiếp với khách hàng Nhật, trình bày, báo cáo và thảo luận nghiệp vụ/kỹ thuật bằng tiếng Nhật. N1 là lợi thế lớn."
+        },
+        {
+          "job_id": 1461582,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7613",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7613",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/brse-hn-dn-hcm/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-08-20",
+          "quote": "Japanese proficiency equivalent to JLPT N2 or above, with strong communication skills"
+        },
+        {
+          "job_id": 1133446,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "title": "KỸ SƯ CẦU NỐI (BrSE Japan)  (DỰ ÁN PHÁT TRIỂN PHẦN MỀM)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Tiếng Nhật tối thiểu N2, tự tin trao đổi trực tiếp trong môi trường công việc/business (báo cáo, trao đổi tình huống, không chỉ giao tiếp đời sống)."
+        },
+        {
+          "job_id": 1461586,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7175",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7175",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2024-12-19",
+          "quote": "Đội ngũ cầu nối ở Sun* hội tụ đầy đủ năng lực quản lý, nền tảng kiến thức kỹ thuật tốt, năng lực phân tích business sản phẩm và trình độ tiếng Nhật cao cấp."
+        }
+      ]
+    },
+    "japanese-business": {
+      "skills": [
+        "japanese-business"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 2,
+        "jobs_any": 6,
+        "pct_must": 0.167,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Bridge System Engineer": 6
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527297,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-0225",
+          "title": "Associate Product Owner (IT Comtor, Japanese N1)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-0225",
+          "apply_url": "https://itviec.com/viec-lam-it/associate-product-owner-it-comtor-japanese-n1-mynavi-techtus-vietnam-0225",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-10",
+          "quote": "Experience working in a Japanese business environment, with an understanding of Japanese culture and working style to help maintain strong client relationships."
+        },
+        {
+          "job_id": 1512844,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-salesforce",
+          "title": "BrSE/FPM Salesforce",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-salesforce",
+          "apply_url": "https://hblab.vn/job/fpm-salesforce",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": null
+        },
+        {
+          "job_id": 1461575,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8133",
+          "title": "BrSE Partner Network",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8133",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse-partner-network/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-04-21",
+          "quote": null
+        },
+        {
+          "job_id": 1316977,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-4040",
+          "title": "APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-4040",
+          "apply_url": "https://itviec.com/viec-lam-it/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-4040",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": null
+        },
+        {
+          "job_id": 1461582,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7613",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7613",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/brse-hn-dn-hcm/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2025-08-20",
+          "quote": null
+        },
+        {
+          "job_id": 1461586,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7175",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7175",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2024-12-19",
+          "quote": null
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.208,
+        "pct_any": 0.208,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Bridge System Engineer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "japan",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2364771,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18212708",
+          "title": "Senior Technical Bridge Software Engineer (in Vietnam)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18212708",
+          "apply_url": "https://careers.hitachi.com/jobs/18212708",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong communication, stakeholder management, and problem-solving skills."
+        },
+        {
+          "job_id": 1512878,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-front-pm-lam-viec-tai-nhat-ban",
+          "title": "BrSE/Front PM làm việc tại Nhật Bản",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-front-pm-lam-viec-tai-nhat-ban",
+          "apply_url": "https://hblab.vn/job/brse-front-pm-lam-viec-tai-nhat-ban",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Kỹ năng giao tiếp, trình bày và điều phối công việc tốt."
+        },
+        {
+          "job_id": 1133446,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "title": "KỸ SƯ CẦU NỐI (BrSE Japan)  (DỰ ÁN PHÁT TRIỂN PHẦN MỀM)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Kỹ năng giao tiếp tốt, năng động; làm việc độc lập và làm việc nhóm tốt; chịu được áp lực khi làm việc trực tiếp với khách hàng."
+        },
+        {
+          "job_id": 1682331,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "390",
+          "title": "Bridge Software Engineer (JPN N2+)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/390",
+          "apply_url": "https://career.fpt-software.com/jobs/bridge-software-engineer-jpn-n2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-03",
+          "quote": "Strong communication, analysis, and presentation skills"
+        },
+        {
+          "job_id": 1461575,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8133",
+          "title": "BrSE Partner Network",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8133",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse-partner-network/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-04-21",
+          "quote": "Kỹ năng communication tốt, có khả năng làm cầu nối giữa khách hàng và team phát triển"
+        }
+      ]
+    },
+    "requirements-analysis": {
+      "skills": [
+        "requirements-analysis"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 0,
+        "jobs_any": 13,
+        "pct_must": 0.542,
+        "pct_any": 0.542,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 10
+        },
+        "by_role": {
+          "Bridge System Engineer": 13
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2612414,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-nagoya",
+          "title": "BrSE/FPM (Nagoya)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-nagoya",
+          "apply_url": "https://hblab.vn/job/brse-fpm-nagoya",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Có khả năng phân tích yêu cầu, xử lý các yêu cầu chưa rõ ràng (Ambiguity)."
+        },
+        {
+          "job_id": 2533084,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "557",
+          "title": "Bridge System Engineer N2",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/557",
+          "apply_url": "https://career.fpt-software.com/jobs/bridge-system-engineer-n2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Receive, analyze, and communicate requirements from the Japanese headquarters to the development team in Vietnam"
+        },
+        {
+          "job_id": 2364795,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18030320",
+          "title": "Senior Technical Bridge Software Engineer (in Vietnam)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18030320",
+          "apply_url": "https://careers.hitachi.com/jobs/18030320",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "We don’t expect you to ‘fit’ every requirement – your life experience, character, perspective, and passion for achieving great things in the world are equally as important to us."
+        },
+        {
+          "job_id": 1133446,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "title": "KỸ SƯ CẦU NỐI (BrSE Japan)  (DỰ ÁN PHÁT TRIỂN PHẦN MỀM)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Ứng viên có kinh nghiệm làm tài liệu Requirement Definition, Basic Design (nhóm có nền tảng IT)."
+        },
+        {
+          "job_id": 522893,
+          "company_slug": "zigexn-ventura",
+          "company_name": "ZIGExN VeNtura",
+          "external_id": "12",
+          "title": "BrSE (N1 JLPT)",
+          "url": "https://techjobs.vn/companies/zigexn-ventura/jobs/12",
+          "apply_url": "https://zigexnventura.talent.vn/careers/job/5029",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Analytical skills for both business and system requirements"
+        },
+        {
+          "job_id": 1461575,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8133",
+          "title": "BrSE Partner Network",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8133",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse-partner-network/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-04-21",
+          "quote": "Kỹ năng phân tích yêu cầu hệ thống và nghiệp vụ tốt"
+        }
+      ]
+    },
+    "requirements-documentation": {
+      "skills": [
+        "requirements-documentation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 1,
+        "jobs_any": 4,
+        "pct_must": 0.125,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Bridge System Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "japan",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2469592,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "it-comtor",
+          "title": "IT COMTOR",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-comtor",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-comtor",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Đọc hiểu spec, tài liệu kỹ thuật, viết được meeting minutes/ Q&A sheet/ spec confirmation chuẩn ngữ cảnh dự án - không chỉ dịch từng câu."
+        },
+        {
+          "job_id": 1512844,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-salesforce",
+          "title": "BrSE/FPM Salesforce",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-salesforce",
+          "apply_url": "https://hblab.vn/job/fpm-salesforce",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm phân tích yêu cầu và xây dựng tài liệu đặc tả như Requirement Definition, Basic Design…"
+        },
+        {
+          "job_id": 1512878,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-front-pm-lam-viec-tai-nhat-ban",
+          "title": "BrSE/Front PM làm việc tại Nhật Bản",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-front-pm-lam-viec-tai-nhat-ban",
+          "apply_url": "https://hblab.vn/job/brse-front-pm-lam-viec-tai-nhat-ban",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm xây dựng tài liệu BRD, SRS, Functional Design, Wireframe."
+        },
+        {
+          "job_id": 1512843,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-middle",
+          "title": "BRSE/FPM (Middle | Dự án AI)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-middle",
+          "apply_url": "https://hblab.vn/job/brse-fpm-middle",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm viết tài liệu requirement, basic design, backlog là lợi thế."
+        }
+      ]
+    },
+    "business-analysis": {
+      "skills": [
+        "business-analysis"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 2,
+        "jobs_any": 4,
+        "pct_must": 0.083,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "by_role": {
+          "Bridge System Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512092,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fba-middle",
+          "title": "FBA (Middle)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fba-middle",
+          "apply_url": "https://hblab.vn/job/fba-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Có kỹ năng phân tích nghiệp vụ"
+        },
+        {
+          "job_id": 1133446,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "title": "KỸ SƯ CẦU NỐI (BrSE Japan)  (DỰ ÁN PHÁT TRIỂN PHẦN MỀM)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/ky-su-cau-noi-brse-japan-du-phat-trien-phan-mem",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": null
+        },
+        {
+          "job_id": 2527297,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-0225",
+          "title": "Associate Product Owner (IT Comtor, Japanese N1)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-0225",
+          "apply_url": "https://itviec.com/viec-lam-it/associate-product-owner-it-comtor-japanese-n1-mynavi-techtus-vietnam-0225",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-09-10",
+          "quote": "Background or experience in Business Analysis (BA), Testing, or Project Management."
+        },
+        {
+          "job_id": 1316977,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-4040",
+          "title": "APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-4040",
+          "apply_url": "https://itviec.com/viec-lam-it/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-4040",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Have experience in software development, Testing, Business Analysis, or Project Management."
+        }
+      ]
+    },
+    "project-management": {
+      "skills": [
+        "project-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 7,
+        "jobs_any": 17,
+        "pct_must": 0.417,
+        "pct_any": 0.708,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 10
+        },
+        "by_role": {
+          "Bridge System Engineer": 17
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2469592,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "it-comtor",
+          "title": "IT COMTOR",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-comtor",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-comtor",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Kiểm soát tiến độ thực hiện dự án, phối hợp với khách hàng và giám đốc dự án trong việc quản lý dự án."
+        },
+        {
+          "job_id": 2364771,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18212708",
+          "title": "Senior Technical Bridge Software Engineer (in Vietnam)",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18212708",
+          "apply_url": "https://careers.hitachi.com/jobs/18212708",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Combine BrSE and project management responsibilities to ensure smooth delivery and communication."
+        },
+        {
+          "job_id": 1512843,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-middle",
+          "title": "BRSE/FPM (Middle | Dự án AI)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-middle",
+          "apply_url": "https://hblab.vn/job/brse-fpm-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Nắm vững QCDS trong quản lý dự án."
+        },
+        {
+          "job_id": 760241,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000142790330",
+          "title": "[EMN] Bridge Hardware Engineer (Japanese/Chinese Speaking) - Open for Fresher",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000142790330",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000142790330",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-11",
+          "quote": "Good at project coordination"
+        },
+        {
+          "job_id": 522893,
+          "company_slug": "zigexn-ventura",
+          "company_name": "ZIGExN VeNtura",
+          "external_id": "12",
+          "title": "BrSE (N1 JLPT)",
+          "url": "https://techjobs.vn/companies/zigexn-ventura/jobs/12",
+          "apply_url": "https://zigexnventura.talent.vn/careers/job/5029",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Project management skills (planning, execution, coordination)"
+        },
+        {
+          "job_id": 1461582,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7613",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7613",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/brse-hn-dn-hcm/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-08-20",
+          "quote": "Solid experience in overall project management (planning, monitoring, and control within project scope)"
+        }
+      ]
+    },
+    "sdlc": {
+      "skills": [
+        "sdlc"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 1,
+        "jobs_any": 7,
+        "pct_must": 0.25,
+        "pct_any": 0.292,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "by_role": {
+          "Bridge System Engineer": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "japan",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2469592,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "it-comtor",
+          "title": "IT COMTOR",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-comtor",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-comtor",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Từng tham gia dự án phần mềm thực tế, hiểu luồng SDLC cơ bản, đọc được spec/wireframe/ERD. Có khả năng phát hiện gap, miscommunication giữa 2 phía dev và khách hàng."
+        },
+        {
+          "job_id": 1316977,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-4040",
+          "title": "APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-4040",
+          "apply_url": "https://itviec.com/viec-lam-it/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-4040",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Have experience working in the IT field and a good understanding of software development processes and IT terminology."
+        },
+        {
+          "job_id": 344106,
+          "company_slug": "rakuten-fintech-vn",
+          "company_name": "Rakuten Fintech Vietnam",
+          "external_id": "bridge-engineer",
+          "title": "Bridge Software Engineer",
+          "url": "https://techjobs.vn/companies/rakuten-fintech-vn/jobs/bridge-engineer",
+          "apply_url": "mailto:rfv-rs_recruitment@rakuten.com?subject=Bridge%20Software%20Engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-06",
+          "quote": "Good understanding of software development process with hands-on experience in programming skill"
+        },
+        {
+          "job_id": 522893,
+          "company_slug": "zigexn-ventura",
+          "company_name": "ZIGExN VeNtura",
+          "external_id": "12",
+          "title": "BrSE (N1 JLPT)",
+          "url": "https://techjobs.vn/companies/zigexn-ventura/jobs/12",
+          "apply_url": "https://zigexnventura.talent.vn/careers/job/5029",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Basic knowledge of software development processes"
+        },
+        {
+          "job_id": 2612414,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-nagoya",
+          "title": "BrSE/FPM (Nagoya)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-nagoya",
+          "apply_url": "https://hblab.vn/job/brse-fpm-nagoya",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": null
+        },
+        {
+          "job_id": 1512878,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-front-pm-lam-viec-tai-nhat-ban",
+          "title": "BrSE/Front PM làm việc tại Nhật Bản",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-front-pm-lam-viec-tai-nhat-ban",
+          "apply_url": "https://hblab.vn/job/brse-front-pm-lam-viec-tai-nhat-ban",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": null
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 3,
+        "jobs_any": 5,
+        "pct_must": 0.083,
+        "pct_any": 0.208,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Bridge System Engineer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512843,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-middle",
+          "title": "BRSE/FPM (Middle | Dự án AI)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-middle",
+          "apply_url": "https://hblab.vn/job/brse-fpm-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": "Am hiểu và triển khai dự án theo Agile/Scrum."
+        },
+        {
+          "job_id": 330988,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32950",
+          "title": "Business Analyst/ BrSE (Japanese)",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32950",
+          "apply_url": "https://careers.smartosc.com/job/senior-bridge-software-engineer-japanese/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Strong grasp of the full software development lifecycle and common methodologies (Agile/Scrum, Waterfall)."
+        },
+        {
+          "job_id": 1461575,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8133",
+          "title": "BrSE Partner Network",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8133",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse-partner-network/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-04-21",
+          "quote": "Có kinh nghiệm làm việc với mô hình Agile/Scrum là một lợi thế"
+        },
+        {
+          "job_id": 1461582,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7613",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7613",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/brse-hn-dn-hcm/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2025-08-20",
+          "quote": "Experience with Agile/Scrum methodologies is an advantage"
+        }
+      ]
+    },
+    "waterfall": {
+      "skills": [
+        "waterfall"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 1,
+        "jobs_nice": 0,
+        "jobs_any": 1,
+        "pct_must": 0.042,
+        "pct_any": 0.042,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "by_role": {
+          "Bridge System Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 330988,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32950",
+          "title": "Business Analyst/ BrSE (Japanese)",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32950",
+          "apply_url": "https://careers.smartosc.com/job/senior-bridge-software-engineer-japanese/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Strong grasp of the full software development lifecycle and common methodologies (Agile/Scrum, Waterfall)."
+        }
+      ]
+    },
+    "manual-testing": {
+      "skills": [
+        "manual-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 0,
+        "jobs_nice": 2,
+        "jobs_any": 2,
+        "pct_must": 0,
+        "pct_any": 0.083,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Bridge System Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527297,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-0225",
+          "title": "Associate Product Owner (IT Comtor, Japanese N1)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-0225",
+          "apply_url": "https://itviec.com/viec-lam-it/associate-product-owner-it-comtor-japanese-n1-mynavi-techtus-vietnam-0225",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-09-10",
+          "quote": "Background or experience in Business Analysis (BA), Testing, or Project Management."
+        },
+        {
+          "job_id": 1316977,
+          "company_slug": "mynavi-techtus-vietnam",
+          "company_name": "Mynavi Techtus Vietnam",
+          "external_id": "itviec-4040",
+          "title": "APO Leader (Japanese IT Comtor, Bridge Engineer, BrSE)",
+          "url": "https://techjobs.vn/companies/mynavi-techtus-vietnam/jobs/itviec-4040",
+          "apply_url": "https://itviec.com/viec-lam-it/apo-leader-japanese-it-comtor-bridge-engineer-brse-mynavi-techtus-vietnam-4040",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-19",
+          "quote": "Have experience in software development, Testing, Business Analysis, or Project Management."
+        }
+      ]
+    },
+    "java": {
+      "skills": [
+        "java"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 2,
+        "jobs_any": 5,
+        "pct_must": 0.125,
+        "pct_any": 0.208,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Bridge System Engineer": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512875,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-front-pm-lam-viec-tai-viet-nam",
+          "title": "BrSE/ Front PM làm việc tại Việt Nam",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-front-pm-lam-viec-tai-viet-nam",
+          "apply_url": "https://hblab.vn/job/brse-front-pm-lam-viec-tai-viet-nam",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Ít nhất 1 năm kinh nghiệm làm việc với một trong các công nghệ: NodeJS, ReactJS, Java, SalesForce, .Net, Ruby,… hoặc ít nhất 1 năm kinh nghiệm ở vị trí Comtor/BA tiếng Nhật,…"
+        },
+        {
+          "job_id": 330988,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32950",
+          "title": "Business Analyst/ BrSE (Japanese)",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32950",
+          "apply_url": "https://careers.smartosc.com/job/senior-bridge-software-engineer-japanese/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Good hands-on engineering background in one or more of: [Java /.NET / PHP / JavaScript / mobile / etc.], with the ability to read code and understand system architecture."
+        },
+        {
+          "job_id": 1461586,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7175",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7175",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2024-12-19",
+          "quote": "Kiểm soát tiến độ, quản lý các loại hình dự án như: Các hệ thống web-application (sử dụng ngôn ngữ Ruby, PHP, Java, C++, C#). Các ứng dụng trên nền smartphone (iOS, Android, Unity)"
+        },
+        {
+          "job_id": 1512844,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-salesforce",
+          "title": "BrSE/FPM Salesforce",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-salesforce",
+          "apply_url": "https://hblab.vn/job/fpm-salesforce",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có background phát triển Web như Java, .NET, NodeJS; hiểu kiến trúc hệ thống và có khả năng trao đổi kỹ thuật với team Dev."
+        },
+        {
+          "job_id": 1461582,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "7613",
+          "title": "BrSE (HN/ĐN/HCM)",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/7613",
+          "apply_url": "https://sun-asterisk.vn/en/recruitment/brse-hn-dn-hcm/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2025-08-20",
+          "quote": "Web applications (Ruby, PHP, Java, C++, C#)"
+        }
+      ]
+    },
+    "aspnet-core": {
+      "skills": [
+        "dotnet"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 2,
+        "jobs_any": 4,
+        "pct_must": 0.083,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Bridge System Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512875,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-front-pm-lam-viec-tai-viet-nam",
+          "title": "BrSE/ Front PM làm việc tại Việt Nam",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-front-pm-lam-viec-tai-viet-nam",
+          "apply_url": "https://hblab.vn/job/brse-front-pm-lam-viec-tai-viet-nam",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Ít nhất 1 năm kinh nghiệm làm việc với một trong các công nghệ: NodeJS, ReactJS, Java, SalesForce, .Net, Ruby,… hoặc ít nhất 1 năm kinh nghiệm ở vị trí Comtor/BA tiếng Nhật,…"
+        },
+        {
+          "job_id": 330988,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32950",
+          "title": "Business Analyst/ BrSE (Japanese)",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32950",
+          "apply_url": "https://careers.smartosc.com/job/senior-bridge-software-engineer-japanese/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Good hands-on engineering background in one or more of: [Java /.NET / PHP / JavaScript / mobile / etc.], with the ability to read code and understand system architecture."
+        },
+        {
+          "job_id": 1682331,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "390",
+          "title": "Bridge Software Engineer (JPN N2+)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/390",
+          "apply_url": "https://career.fpt-software.com/jobs/bridge-software-engineer-jpn-n2",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-05-03",
+          "quote": "Experience with .NET, Angular, SQL"
+        },
+        {
+          "job_id": 1512844,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "fpm-salesforce",
+          "title": "BrSE/FPM Salesforce",
+          "url": "https://techjobs.vn/companies/hblab/jobs/fpm-salesforce",
+          "apply_url": "https://hblab.vn/job/fpm-salesforce",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có background phát triển Web như Java, .NET, NodeJS; hiểu kiến trúc hệ thống và có khả năng trao đổi kỹ thuật với team Dev."
+        }
+      ]
+    },
+    "system-design": {
+      "skills": [
+        "system-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 1,
+        "jobs_any": 4,
+        "pct_must": 0.125,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Bridge System Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2533084,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "557",
+          "title": "Bridge System Engineer N2",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/557",
+          "apply_url": "https://career.fpt-software.com/jobs/bridge-system-engineer-n2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": null
+        },
+        {
+          "job_id": 1512843,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "brse-fpm-middle",
+          "title": "BRSE/FPM (Middle | Dự án AI)",
+          "url": "https://techjobs.vn/companies/hblab/jobs/brse-fpm-middle",
+          "apply_url": "https://hblab.vn/job/brse-fpm-middle",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-23",
+          "quote": null
+        },
+        {
+          "job_id": 1133451,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "ky-su-cau-noi-brse-tieng-nhat",
+          "title": "KỸ SƯ CẦU NỐI (BRSE TIẾNG NHẬT)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/ky-su-cau-noi-brse-tieng-nhat",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/ky-su-cau-noi-brse-tieng-nhat",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": null
+        },
+        {
+          "job_id": 1461575,
+          "company_slug": "sun-asterisk",
+          "company_name": "Sun* (Sun Asterisk)",
+          "external_id": "8133",
+          "title": "BrSE Partner Network",
+          "url": "https://techjobs.vn/companies/sun-asterisk/jobs/8133",
+          "apply_url": "https://sun-asterisk.vn/recruitment/brse-partner-network/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-04-21",
+          "quote": "Có nền tảng kỹ thuật tốt (Coding, System Design, Cloud...) là một lợi thế"
+        }
+      ]
+    }
+  }
+}

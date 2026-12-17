@@ -1,0 +1,3383 @@
+{
+  "schema_version": 1,
+  "roadmap": "embedded",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 256,
+  "companies": 34,
+  "jobs_by_seniority": {
+    "intern_fresher": 22,
+    "junior": 7,
+    "mid": 6,
+    "senior": 54,
+    "lead_plus": 42,
+    "unknown": 125
+  },
+  "jobs_by_role": {
+    "Embedded Engineer": 202,
+    "Real-Time Systems Engineer": 1,
+    "Firmware Engineer": 10,
+    "Hardware-Software Integration Engineer": 43
+  },
+  "topics": {
+    "c-lang": {
+      "skills": [
+        "c"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 103,
+        "jobs_nice": 2,
+        "jobs_any": 105,
+        "pct_must": 0.402,
+        "pct_any": 0.41,
+        "by_seniority": {
+          "intern_fresher": 17,
+          "junior": 5,
+          "mid": 3,
+          "senior": 21,
+          "lead_plus": 4,
+          "unknown": 55
+        },
+        "by_role": {
+          "Embedded Engineer": 92,
+          "Real-Time Systems Engineer": 1,
+          "Firmware Engineer": 9,
+          "Hardware-Software Integration Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 49
+          },
+          {
+            "city": "hanoi",
+            "jobs": 29
+          },
+          {
+            "city": "vietnam",
+            "jobs": 10
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "As an Embedded Software Engineer, you’ll apply your C/C++, AUTOSAR, and CAN knowledge to automotive software development—from requirements analysis and design to integration and testing."
+        },
+        {
+          "job_id": 2756308,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149236759",
+          "title": "[Internship Program Q4] Embedded Software Intern (C/C++/Linux)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149236759",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149236759",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-14",
+          "quote": "Strong in C/C++ programming language"
+        },
+        {
+          "job_id": 2761413,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "1",
+          "title": "Senior Embedded Systems Engineer",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/1",
+          "apply_url": "https://eunobase.com/company/careers/1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: C/C++, RTOS, ARM Architecture, FreeRTOS"
+        },
+        {
+          "job_id": 2763297,
+          "company_slug": "endava",
+          "company_name": "Endava",
+          "external_id": "744000149279979",
+          "title": "Junior Software Engineer (C/C++, Linux)",
+          "url": "https://techjobs.vn/companies/endava/jobs/744000149279979",
+          "apply_url": "https://jobs.smartrecruiters.com/Endava/744000149279979",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "C/C++ software development passion;"
+        },
+        {
+          "job_id": 2650885,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000016957588",
+          "title": "Embedded Software Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000016957588",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000016957588",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-12",
+          "quote": "…Strong knowledge across the embedded stack, from driver to application Strong embedded programming skills in C/C++ Hands-on experience with microcontrollers Hands-on experience with embedded Linux or QNX Able to coordinate…"
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience programming in one or more of C, C++, Rust, Golang, or Python ."
+        }
+      ]
+    },
+    "cpp": {
+      "skills": [
+        "cpp"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 98,
+        "jobs_nice": 3,
+        "jobs_any": 101,
+        "pct_must": 0.383,
+        "pct_any": 0.395,
+        "by_seniority": {
+          "intern_fresher": 15,
+          "junior": 4,
+          "mid": 3,
+          "senior": 19,
+          "lead_plus": 4,
+          "unknown": 56
+        },
+        "by_role": {
+          "Embedded Engineer": 90,
+          "Real-Time Systems Engineer": 1,
+          "Firmware Engineer": 7,
+          "Hardware-Software Integration Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 53
+          },
+          {
+            "city": "hanoi",
+            "jobs": 30
+          },
+          {
+            "city": "vietnam",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "As an Embedded Software Engineer, you’ll apply your C/C++, AUTOSAR, and CAN knowledge to automotive software development—from requirements analysis and design to integration and testing."
+        },
+        {
+          "job_id": 2756308,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149236759",
+          "title": "[Internship Program Q4] Embedded Software Intern (C/C++/Linux)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149236759",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149236759",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-14",
+          "quote": "Strong in C/C++ programming language"
+        },
+        {
+          "job_id": 2761413,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "1",
+          "title": "Senior Embedded Systems Engineer",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/1",
+          "apply_url": "https://eunobase.com/company/careers/1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: C/C++, RTOS, ARM Architecture, FreeRTOS"
+        },
+        {
+          "job_id": 2763297,
+          "company_slug": "endava",
+          "company_name": "Endava",
+          "external_id": "744000149279979",
+          "title": "Junior Software Engineer (C/C++, Linux)",
+          "url": "https://techjobs.vn/companies/endava/jobs/744000149279979",
+          "apply_url": "https://jobs.smartrecruiters.com/Endava/744000149279979",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "C/C++ software development passion;"
+        },
+        {
+          "job_id": 2650885,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000016957588",
+          "title": "Embedded Software Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000016957588",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000016957588",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-12",
+          "quote": "…Strong knowledge across the embedded stack, from driver to application Strong embedded programming skills in C/C++ Hands-on experience with microcontrollers Hands-on experience with embedded Linux or QNX Able to coordinate across…"
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience programming in one or more of C, C++, Rust, Golang, or Python ."
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 54,
+        "jobs_nice": 30,
+        "jobs_any": 84,
+        "pct_must": 0.211,
+        "pct_any": 0.328,
+        "by_seniority": {
+          "intern_fresher": 10,
+          "junior": 2,
+          "mid": 3,
+          "senior": 23,
+          "lead_plus": 8,
+          "unknown": 38
+        },
+        "by_role": {
+          "Embedded Engineer": 71,
+          "Real-Time Systems Engineer": 1,
+          "Hardware-Software Integration Engineer": 9,
+          "Firmware Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 49
+          },
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "vietnam",
+            "jobs": 9
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753842,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000149230999",
+          "title": "Senior EDA Physical Design (PnR) Engineer ",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000149230999",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000149230999",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Proficiency in scripting and automation using Tcl, Python, or shell scripting in a Linux or Unix environment."
+        },
+        {
+          "job_id": 2759070,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446721078153",
+          "title": "SoC Design Verification Engineer (Up to Principal Level)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446721078153",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446721078153",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with scripting or automation using Python, Perl, Tcl, Shell, or similar languages."
+        },
+        {
+          "job_id": 2761302,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465713275",
+          "title": "Embedded Software Engineer (CAN/Diag)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465713275",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465713275",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Strong in C/C++ Programming for Embedded Software, Compiler, make file, Python."
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience programming in one or more of C, C++, Rust, Golang, or Python ."
+        },
+        {
+          "job_id": 2568162,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1366831055",
+          "title": "Senior Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1366831055",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Design-Lead/1366831055/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Scripting: Basic comfort working in a Linux environment and using scripting languages like Python, Tcl, or Perl for automation."
+        },
+        {
+          "job_id": 2416954,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148171889",
+          "title": "[ETA] Embedded Software Developer - Flash Bootloader ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148171889",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148171889",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Good coding skills in C programing language and scripting languages (CAPL, Python,...)"
+        }
+      ]
+    },
+    "scripting-perl-tcl": {
+      "skills": [
+        "perl",
+        "tcl",
+        "bash"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 39,
+        "jobs_nice": 22,
+        "jobs_any": 61,
+        "pct_must": 0.152,
+        "pct_any": 0.238,
+        "by_seniority": {
+          "intern_fresher": 5,
+          "junior": 2,
+          "mid": 2,
+          "senior": 18,
+          "lead_plus": 9,
+          "unknown": 25
+        },
+        "by_role": {
+          "Embedded Engineer": 52,
+          "Hardware-Software Integration Engineer": 7,
+          "Firmware Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 39
+          },
+          {
+            "city": "vietnam",
+            "jobs": 9
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753842,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000149230999",
+          "title": "Senior EDA Physical Design (PnR) Engineer ",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000149230999",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000149230999",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Proficiency in scripting and automation using Tcl, Python, or shell scripting in a Linux or Unix environment."
+        },
+        {
+          "job_id": 2759070,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446721078153",
+          "title": "SoC Design Verification Engineer (Up to Principal Level)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446721078153",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446721078153",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with scripting or automation using Python, Perl, Tcl, Shell, or similar languages."
+        },
+        {
+          "job_id": 2568162,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1366831055",
+          "title": "Senior Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1366831055",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Design-Lead/1366831055/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Experience in Perl/Shell scripting"
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong programming skills in C/C++ for HW Drivers, Linux Kernel, Embedded Software, Compiler, Bash/Shell Script and Makefile."
+        },
+        {
+          "job_id": 2125110,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4455863272",
+          "title": "(Fresher/Junior/Senior) Embedded Linux Middleware Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4455863272",
+          "apply_url": "https://www.linkedin.com/jobs/view/4455863272",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Basic scripting skills using Python or Bash."
+        },
+        {
+          "job_id": 2204105,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "100174818384",
+          "title": "RTL Design Sr Staff Engineer",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/100174818384",
+          "apply_url": "https://careers.synopsys.com/job/ho-chi-minh-city/rtl-design-sr-staff-engineer/44408/100174818384",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-03",
+          "quote": "Experience with scripting languages such as Python, Perl, or Tcl for design automation"
+        }
+      ]
+    },
+    "embedded-systems": {
+      "skills": [
+        "embedded-systems"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 41,
+        "jobs_nice": 8,
+        "jobs_any": 49,
+        "pct_must": 0.16,
+        "pct_any": 0.191,
+        "by_seniority": {
+          "intern_fresher": 7,
+          "junior": 2,
+          "mid": 2,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 28
+        },
+        "by_role": {
+          "Embedded Engineer": 42,
+          "Real-Time Systems Engineer": 1,
+          "Hardware-Software Integration Engineer": 5,
+          "Firmware Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 25
+          },
+          {
+            "city": "hanoi",
+            "jobs": 15
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756308,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149236759",
+          "title": "[Internship Program Q4] Embedded Software Intern (C/C++/Linux)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149236759",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149236759",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-14",
+          "quote": "Embedded knowledge is a must"
+        },
+        {
+          "job_id": 2551720,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45077",
+          "title": "Embedded System Engineer (Middle level)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45077",
+          "apply_url": "https://careers.amaris.com/jobs/45077",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "Develop and maintain information models for automotive embedded systems projects"
+        },
+        {
+          "job_id": 2338531,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4462925050",
+          "title": "(Junior/Senior) Embedded Firmware Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4462925050",
+          "apply_url": "https://www.linkedin.com/jobs/view/4462925050",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "As an Embedded Software Engineer, you will have the chance to experience the full development cycle including requirement analysis, driver/software design, coding, and testing."
+        },
+        {
+          "job_id": 2184330,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000147450499",
+          "title": "Staff Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000147450499",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000147450499",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Experience working with cross-platform embedded systems (e.g., QNX, Linux, FreeRTOS, Android)"
+        },
+        {
+          "job_id": 2097147,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1358674355",
+          "title": "Senior Embedded C Developer (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1358674355",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Embedded-C-Developer/1358674355/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-02",
+          "quote": "Embedded C Program Development with Debugger Environment, Unit test."
+        },
+        {
+          "job_id": 2046581,
+          "company_slug": "datalogic-viet-nam",
+          "company_name": "Datalogic Viet Nam",
+          "external_id": "itviec-3818",
+          "title": "Software System Engineer",
+          "url": "https://techjobs.vn/companies/datalogic-viet-nam/jobs/itviec-3818",
+          "apply_url": "https://itviec.com/viec-lam-it/software-system-engineer-datalogic-viet-nam-3818",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Experience with embedded software development and integration of enterprise/industrial peripherals driver (2D imagers, UHF RFID, UWB, serial UART accessories, custom I/O…)."
+        }
+      ]
+    },
+    "microcontrollers": {
+      "skills": [
+        "microcontrollers"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 51,
+        "jobs_nice": 4,
+        "jobs_any": 55,
+        "pct_must": 0.199,
+        "pct_any": 0.215,
+        "by_seniority": {
+          "intern_fresher": 8,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 39
+        },
+        "by_role": {
+          "Embedded Engineer": 48,
+          "Hardware-Software Integration Engineer": 3,
+          "Firmware Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 24
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Good in CANprotocol/ Diagnostic/ Microcontroller/ sensor/ IO/ Serial knowledge."
+        },
+        {
+          "job_id": 2650885,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000016957588",
+          "title": "Embedded Software Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000016957588",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000016957588",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-12",
+          "quote": "…stack, from driver to application Strong embedded programming skills in C/C++ Hands-on experience with microcontrollers Hands-on experience with embedded Linux or QNX Able to coordinate across teams to identify issues and drive…"
+        },
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Good understanding of microcontrollers, low‑level drivers, and embedded RTOS concepts."
+        },
+        {
+          "job_id": 2527441,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10535656",
+          "title": "Hardware Development Engineer, Amazon Ring VDC",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10535656",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10535656/hardware-development-engineer-amazon-ring-vdc",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Basic knowledge of FW operation, MCU structure, OTA, GPIO settings"
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Minimum 2 years of experienced working with MCU (UART, SPI, I2C, ADC/DAC, PWM, Timer, Interrupt...) or RTOS (BSP, HAL driver, task scheduling, multiple process, kernel/user space, RPC, IPC... )."
+        },
+        {
+          "job_id": 2471154,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0142038",
+          "title": "Embedded Engineering Software Internship",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0142038",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Embedded-Internship_R0142038",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-27",
+          "quote": "Have EMB domain knowledge: MCU, RTOS, CPU Architectrure, Communication protocol(UART, I2C, SPI…)."
+        }
+      ]
+    },
+    "peripheral-protocols": {
+      "skills": [
+        "peripheral-protocols"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 52,
+        "jobs_nice": 4,
+        "jobs_any": 56,
+        "pct_must": 0.203,
+        "pct_any": 0.219,
+        "by_seniority": {
+          "intern_fresher": 4,
+          "junior": 3,
+          "mid": 0,
+          "senior": 12,
+          "lead_plus": 1,
+          "unknown": 36
+        },
+        "by_role": {
+          "Embedded Engineer": 51,
+          "Hardware-Software Integration Engineer": 2,
+          "Firmware Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 27
+          },
+          {
+            "city": "hanoi",
+            "jobs": 19
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761302,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465713275",
+          "title": "Embedded Software Engineer (CAN/Diag)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465713275",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465713275",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledge in Microcontrollers or Microprocessors, sensor / IO / UART."
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Understanding of common embedded peripherals and interfaces such as I2C, SPI, UART, GPIO, USB, and Ethernet ."
+        },
+        {
+          "job_id": 2527441,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10535656",
+          "title": "Hardware Development Engineer, Amazon Ring VDC",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10535656",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10535656/hardware-development-engineer-amazon-ring-vdc",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Basic knowledge of FW operation, MCU structure, OTA, GPIO settings"
+        },
+        {
+          "job_id": 2568162,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1366831055",
+          "title": "Senior Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1366831055",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Design-Lead/1366831055/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Protocols: Deep, authoritative knowledge of high-speed protocols (e.g., SPI, I2C,PCIe, NVMe, Ethernet, USB) or complex bus architectures (e.g., AMBA AXI/CHI/ACE).\""
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with communication protocols such as I2C, SPI, CAN, LIN, FlexRay and Ethernet."
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Minimum 2 years of experienced working with MCU (UART, SPI, I2C, ADC/DAC, PWM, Timer, Interrupt...) or RTOS (BSP, HAL driver, task scheduling, multiple process, kernel/user space, RPC, IPC... )."
+        }
+      ]
+    },
+    "embedded-debugging": {
+      "skills": [
+        "debugging",
+        "lab-instruments"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 46,
+        "jobs_nice": 4,
+        "jobs_any": 50,
+        "pct_must": 0.18,
+        "pct_any": 0.195,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 0,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 30
+        },
+        "by_role": {
+          "Embedded Engineer": 42,
+          "Hardware-Software Integration Engineer": 4,
+          "Firmware Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 30
+          },
+          {
+            "city": "hanoi",
+            "jobs": 14
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Support board bring-up, hardware integration, and debugging in partnership with Electrical Engineering."
+        },
+        {
+          "job_id": 2536587,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4464180522",
+          "title": "Embedded Software Engineer (AUTOSAR/CAN/BSW)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4464180522",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464180522",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Familiarity with debugging and hardware test equipment."
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with emulators, simulators, debugging and test equipment."
+        },
+        {
+          "job_id": 2204106,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "100174818368",
+          "title": "Digital Verification Senior Staff Engineer",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/100174818368",
+          "apply_url": "https://careers.synopsys.com/job/ho-chi-minh-city/digital-verification-senior-staff-engineer/44408/100174818368",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-03",
+          "quote": "5+ years of hands-on experience in ASIC RTL design flow with strong focus on verification and debugging"
+        },
+        {
+          "job_id": 1411125,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "electronics-engineer-highspeed-power-000695",
+          "title": "Electronics Engineer (Highspeed Power)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/electronics-engineer-highspeed-power-000695",
+          "apply_url": "https://vindynamics.net/vi/career/electronics-engineer-highspeed-power-000695.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Hands-on experience designing and debugging high-speed interfaces, including:"
+        },
+        {
+          "job_id": 1417333,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144727099",
+          "title": "[EMN] Senior IP Design Verification Engineer (5-10 YoE)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144727099",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144727099",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Strong root cause analysis and debugging skills with the ability to isolate issues across testbench, integration, and IP boundaries."
+        }
+      ]
+    },
+    "rtos": {
+      "skills": [
+        "rtos"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 38,
+        "jobs_nice": 7,
+        "jobs_any": 45,
+        "pct_must": 0.148,
+        "pct_any": 0.176,
+        "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 2,
+          "mid": 1,
+          "senior": 13,
+          "lead_plus": 5,
+          "unknown": 18
+        },
+        "by_role": {
+          "Embedded Engineer": 39,
+          "Firmware Engineer": 5,
+          "Hardware-Software Integration Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 25
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761302,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465713275",
+          "title": "Embedded Software Engineer (CAN/Diag)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465713275",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465713275",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledge in Real Time Operating System (RTOS), automation control, testing with debugger."
+        },
+        {
+          "job_id": 2761413,
+          "company_slug": "eunobase",
+          "company_name": "Eunobase",
+          "external_id": "1",
+          "title": "Senior Embedded Systems Engineer",
+          "url": "https://techjobs.vn/companies/eunobase/jobs/1",
+          "apply_url": "https://eunobase.com/company/careers/1",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Skills: C/C++, RTOS, ARM Architecture, FreeRTOS"
+        },
+        {
+          "job_id": 2650885,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000016957588",
+          "title": "Embedded Software Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000016957588",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000016957588",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-12",
+          "quote": "…programming skills in C/C++ Hands-on experience with microcontrollers Hands-on experience with embedded Linux or QNX Able to coordinate across teams to identify issues and drive them to a solution Able to lead a project: estimate and…"
+        },
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Good understanding of microcontrollers, low‑level drivers, and embedded RTOS concepts."
+        },
+        {
+          "job_id": 2184330,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000147450499",
+          "title": "Staff Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000147450499",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000147450499",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Experienced in Linux, Android, QNX, FreeRTOS SW development and familiar with standard frameworks, such as, Linux/V4L2/libcamera/GStreamer, Android/VideoCamera, QNX/Sensor Camera framework."
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Minimum 2 years of experienced working with MCU (UART, SPI, I2C, ADC/DAC, PWM, Timer, Interrupt...) or RTOS (BSP, HAL driver, task scheduling, multiple process, kernel/user space, RPC, IPC... )."
+        }
+      ]
+    },
+    "embedded-linux": {
+      "skills": [
+        "embedded-linux"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 26,
+        "jobs_nice": 7,
+        "jobs_any": 33,
+        "pct_must": 0.102,
+        "pct_any": 0.129,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 22
+        },
+        "by_role": {
+          "Embedded Engineer": 29,
+          "Firmware Engineer": 3,
+          "Hardware-Software Integration Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "worldwide",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2650885,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000016957588",
+          "title": "Embedded Software Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000016957588",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000016957588",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-12",
+          "quote": "…Strong embedded programming skills in C/C++ Hands-on experience with microcontrollers Hands-on experience with embedded Linux or QNX Able to coordinate across teams to identify issues and drive them to a solution Able to lead a project:…"
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Having knowledge of Embedded Linux , including kernel and user-space concepts; experience with Yocto, Buildroot, OpenWRT, or similar environments is a plus."
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with Embedded Linux Driver/Kernel/UBOOT development."
+        },
+        {
+          "job_id": 2338532,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4461857811",
+          "title": "Embedded Linux (Kernel/ BSP) Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4461857811",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461857811",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on exposure to embedded Linux systems and ARM-based processors."
+        },
+        {
+          "job_id": 2365252,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65718",
+          "title": "Senior Staff Embedded AI Engineer (C++, Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65718",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-Staff-Embedded-AI-Engineer--C----Computer-Vision-_R65718",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Strong hands-on expertise in Linux and Embedded Linux environments."
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Minimum 2 years of experienced working with MCU (UART, SPI, I2C, ADC/DAC, PWM, Timer, Interrupt...) or RTOS (BSP, HAL driver, task scheduling, multiple process, kernel/user space, RPC, IPC... )."
+        }
+      ]
+    },
+    "linux-kernel": {
+      "skills": [
+        "linux-kernel"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 18,
+        "jobs_nice": 3,
+        "jobs_any": 21,
+        "pct_must": 0.07,
+        "pct_any": 0.082,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 15
+        },
+        "by_role": {
+          "Embedded Engineer": 18,
+          "Firmware Engineer": 2,
+          "Hardware-Software Integration Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong programming skills in C/C++ for HW Drivers, Linux Kernel, Embedded Software, Compiler, Bash/Shell Script and Makefile."
+        },
+        {
+          "job_id": 2338532,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4461857811",
+          "title": "Embedded Linux (Kernel/ BSP) Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4461857811",
+          "apply_url": "https://www.linkedin.com/jobs/view/4461857811",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on exposure to U-Boot, Linux kernel configuration, device tree, and device drivers."
+        },
+        {
+          "job_id": 1408062,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144682489",
+          "title": "[EMN] Expert for High-Performance SoC BSP Integration (POSIX kernel, device drivers)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144682489",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144682489",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "With hands-on expertise spanning bootloaders, Linux kernel, device drivers, and SoC architecture , you will contribute to the performance, scalability, and technical excellence of Bosch’s Automotive Chiplet Systems (ACS) project."
+        },
+        {
+          "job_id": 920308,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "6076942",
+          "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware",
+          "url": "https://techjobs.vn/companies/canonical/jobs/6076942",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/6076942",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2024-06-27",
+          "quote": "Experience with Linux kernel patching and debugging"
+        },
+        {
+          "job_id": 1261482,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26155",
+          "title": "AI Engineer (Edge AI Engineer - HN)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26155",
+          "apply_url": "https://fptjobs.com/ai-engineer-edge-ai-engineer-hn-26155",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": null
+        },
+        {
+          "job_id": 1408063,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144682049",
+          "title": "[EMN] Software-Hardware Integration Verification and Validation Engineer ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144682049",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144682049",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "You will work at the intersection of hardware and software, covering board bring-up, BSP and device driver integration, bootloader and Linux configuration, hardware interface debugging, and system-level validation ."
+        }
+      ]
+    },
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 46,
+        "jobs_nice": 3,
+        "jobs_any": 49,
+        "pct_must": 0.18,
+        "pct_any": 0.191,
+        "by_seniority": {
+          "intern_fresher": 10,
+          "junior": 2,
+          "mid": 1,
+          "senior": 12,
+          "lead_plus": 3,
+          "unknown": 21
+        },
+        "by_role": {
+          "Embedded Engineer": 43,
+          "Firmware Engineer": 3,
+          "Hardware-Software Integration Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 29
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "worldwide",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753842,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000149230999",
+          "title": "Senior EDA Physical Design (PnR) Engineer ",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000149230999",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000149230999",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Proficiency in scripting and automation using Tcl, Python, or shell scripting in a Linux or Unix environment."
+        },
+        {
+          "job_id": 2763297,
+          "company_slug": "endava",
+          "company_name": "Endava",
+          "external_id": "744000149279979",
+          "title": "Junior Software Engineer (C/C++, Linux)",
+          "url": "https://techjobs.vn/companies/endava/jobs/744000149279979",
+          "apply_url": "https://jobs.smartrecruiters.com/Endava/744000149279979",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledge about embedded system, Realtime OS, Linux and Telecommunication is an advantage."
+        },
+        {
+          "job_id": 2595225,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148921389",
+          "title": "[EMC] Japanese-Speaking Embedded SW Developer (C/C++/Linux) (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148921389",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148921389",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Knowledge in Linux based system."
+        },
+        {
+          "job_id": 2568162,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1366831055",
+          "title": "Senior Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1366831055",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Design-Lead/1366831055/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "Scripting: Basic comfort working in a Linux environment and using scripting languages like Python, Tcl, or Perl for automation."
+        },
+        {
+          "job_id": 2416757,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4463260154",
+          "title": "Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4463260154",
+          "apply_url": "https://www.linkedin.com/jobs/view/4463260154",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Advance your expertise in embedded development, RTOS, and Linux while working on a development phase and module matched to your technical strengths and domain experience."
+        },
+        {
+          "job_id": 2365252,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65718",
+          "title": "Senior Staff Embedded AI Engineer (C++, Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65718",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-Staff-Embedded-AI-Engineer--C----Computer-Vision-_R65718",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Strong hands-on expertise in Linux and Embedded Linux environments."
+        }
+      ]
+    },
+    "concurrency": {
+      "skills": [
+        "concurrency"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 4,
+        "jobs_any": 15,
+        "pct_must": 0.043,
+        "pct_any": 0.059,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 4,
+          "unknown": 9
+        },
+        "by_role": {
+          "Embedded Engineer": 13,
+          "Firmware Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with embedded operating systems, concurrency, IPC, networking, and computer architecture ."
+        },
+        {
+          "job_id": 2365252,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65718",
+          "title": "Senior Staff Embedded AI Engineer (C++, Computer Vision)",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65718",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-Staff-Embedded-AI-Engineer--C----Computer-Vision-_R65718",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-07",
+          "quote": "Deep understanding of memory management, multi-threading, concurrency, and performance profiling."
+        },
+        {
+          "job_id": 2125110,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4455863272",
+          "title": "(Fresher/Junior/Senior) Embedded Linux Middleware Engineer",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4455863272",
+          "apply_url": "https://www.linkedin.com/jobs/view/4455863272",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Understanding of multi-threading and inter-process communication (IPC) concepts."
+        },
+        {
+          "job_id": 411677,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000141630199",
+          "title": "[EMC] HMI Software Engineer (C++/Qt) (BSH) (1 Year Contract)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000141630199",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000141630199",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Knowledge in Linux based system, Multithread programming"
+        },
+        {
+          "job_id": 175345,
+          "company_slug": "ominext",
+          "company_name": "Ominext",
+          "external_id": "japanese-embedded-leader",
+          "title": "エンベデッドリーダー (Embedded Leader)",
+          "url": "https://techjobs.vn/companies/ominext/jobs/japanese-embedded-leader",
+          "apply_url": "https://tuyendung.omigroup.vn/r/japanese-embedded-leader.html",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-03",
+          "quote": "並行処理（Concurrency）、同期制御（Synchronization）、優先度逆転（Priority Inversion）に関する知識および実務経験をお持ちの方"
+        },
+        {
+          "job_id": 68172,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446720181216",
+          "title": "Staff, Engineer – Product Integration & Commercialization (PSIC)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446720181216",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446720181216",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "Experience with multitasking, multithreading, and operating system concepts."
+        }
+      ]
+    },
+    "automotive-networks": {
+      "skills": [
+        "automotive-networks"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 66,
+        "jobs_nice": 9,
+        "jobs_any": 75,
+        "pct_must": 0.258,
+        "pct_any": 0.293,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 1,
+          "senior": 11,
+          "lead_plus": 9,
+          "unknown": 49
+        },
+        "by_role": {
+          "Embedded Engineer": 63,
+          "Hardware-Software Integration Engineer": 9,
+          "Firmware Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 34
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 31
+          },
+          {
+            "city": "vietnam",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in Networking protocols such as CAN, LIN etc."
+        },
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "AUTOSAR modules: Diagnostic Error Management (DEM), Diagnostic Communication Management (DCM), Communication Stack (CAN\\Ethernet\\LIN protocol)"
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with communication protocols such as I2C, SPI, CAN, LIN, FlexRay and Ethernet."
+        },
+        {
+          "job_id": 2411175,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45025",
+          "title": "Embedded Software Engineer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45025",
+          "apply_url": "https://careers.amaris.com/jobs/45025",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of automotive communication and diagnostic protocols, including CAN, LIN, Ethernet, TCP/IP, and UDS."
+        },
+        {
+          "job_id": 1091739,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000004044317",
+          "title": "Component Management Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000004044317",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000004044317",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-15",
+          "quote": "…accountable and not afraid to make decisions based on the facts available Degree in Electronics/Electrical, Mechatronics, Software, Automotive Engineering or similar Expertise in communication protocols such as CAN/LIN/Flexray etc."
+        },
+        {
+          "job_id": 529616,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "title": "Kỹ sư chính Thiết kế phần cứng (Hardware Engineer)",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-31",
+          "quote": null
+        }
+      ]
+    },
+    "autosar": {
+      "skills": [
+        "autosar"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 10,
+        "jobs_any": 25,
+        "pct_must": 0.059,
+        "pct_any": 0.098,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 18
+        },
+        "by_role": {
+          "Embedded Engineer": 23,
+          "Hardware-Software Integration Engineer": 1,
+          "Firmware Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "As an Embedded Software Engineer, you’ll apply your C/C++, AUTOSAR, and CAN knowledge to automotive software development—from requirements analysis and design to integration and testing."
+        },
+        {
+          "job_id": 2471162,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141806",
+          "title": "Automotive Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141806",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Automotive-Embedded-Software-Engineer_R0141806",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with any AUTOSAR Classic Platform module (MCAL, BSW, ASW, BLE)."
+        },
+        {
+          "job_id": 2416954,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148171889",
+          "title": "[ETA] Embedded Software Developer - Flash Bootloader ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148171889",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148171889",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Familiar with AUTOSAR architecture (COM, Diag and Security), especially familiar with UDS ISO144229, experience with FBL (Flash Bootloader) is much more preferred."
+        },
+        {
+          "job_id": 1092108,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035351643",
+          "title": "PWT Design Quality Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035351643",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035351643",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "…Diagnostics and Service Functions Strong knowledge of: CAN / CAN-FD LIN Automotive Ethernet UDS Diagnostics AUTOSAR Architecture Experience defining system requirements, interface management, and vehicle-level integration…"
+        },
+        {
+          "job_id": 1061306,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1356755355",
+          "title": "Senior Developer - AutoSAR, Canoe, C (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1356755355",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Developer-AutoSAR%2C-Canoe%2C-C/1356755355/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-15",
+          "quote": null
+        },
+        {
+          "job_id": 2411175,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45025",
+          "title": "Embedded Software Engineer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45025",
+          "apply_url": "https://careers.amaris.com/jobs/45025",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Experience with AUTOSAR is preferred."
+        }
+      ]
+    },
+    "uds": {
+      "skills": [
+        "uds"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.051,
+        "pct_any": 0.063,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 13
+        },
+        "by_role": {
+          "Embedded Engineer": 15,
+          "Hardware-Software Integration Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2761302,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465713275",
+          "title": "Embedded Software Engineer (CAN/Diag)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465713275",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465713275",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Deepen your expertise in CAN, KWP, and UDS through hands-on development, technical problem-solving, and testing in an automotive simulation lab."
+        },
+        {
+          "job_id": 2411175,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45025",
+          "title": "Embedded Software Engineer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45025",
+          "apply_url": "https://careers.amaris.com/jobs/45025",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Good understanding of automotive communication and diagnostic protocols, including CAN, LIN, Ethernet, TCP/IP, and UDS."
+        },
+        {
+          "job_id": 2338736,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147832649",
+          "title": "[EMC] Automotive Diagnostic Software Engineer (MA) 1 year contract",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147832649",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147832649",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-07",
+          "quote": "Sound knowledge on CAN, CAN FD, DoIP, UDS, J1939."
+        },
+        {
+          "job_id": 1092108,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035351643",
+          "title": "PWT Design Quality Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035351643",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035351643",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "…Network Architecture Diagnostics and Service Functions Strong knowledge of: CAN / CAN-FD LIN Automotive Ethernet UDS Diagnostics AUTOSAR Architecture Experience defining system requirements, interface management, and vehicle-level…"
+        },
+        {
+          "job_id": 1371581,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119742",
+          "title": "Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119742",
+          "apply_url": "https://careers.hitachi.com/jobs/18119742",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": null
+        },
+        {
+          "job_id": 2471150,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0141796",
+          "title": "Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0141796",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Embedded-Software-Engineer_R0141796",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": null
+        }
+      ]
+    },
+    "vector-tools": {
+      "skills": [
+        "vector-tools"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 6,
+        "jobs_any": 19,
+        "pct_must": 0.051,
+        "pct_any": 0.074,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 4,
+          "unknown": 8
+        },
+        "by_role": {
+          "Embedded Engineer": 16,
+          "Hardware-Software Integration Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledge & experience in Automotive Domain and tools (CANoe, CANalyser & CAPL programming)."
+        },
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Familiarity with CANoe, CANalyzer, and issue/requirement tracking tools (e.g., Jira, DOORS/ or similar)."
+        },
+        {
+          "job_id": 2411175,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45025",
+          "title": "Embedded Software Engineer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45025",
+          "apply_url": "https://careers.amaris.com/jobs/45025",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Experience with simulation and development tools, such as Vector CANoe."
+        },
+        {
+          "job_id": 1061306,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1356755355",
+          "title": "Senior Developer - AutoSAR, Canoe, C (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1356755355",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Developer-AutoSAR%2C-Canoe%2C-C/1356755355/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-15",
+          "quote": "2. Experience with canoe tool for testing and simulation"
+        },
+        {
+          "job_id": 1091739,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000004044317",
+          "title": "Component Management Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000004044317",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000004044317",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-15",
+          "quote": "…supplier and/or cross-functional teams Experience working for a Development or R&D center for an Automotive OEM or a Tier1 Supplier Expertise in automotive toolchains including Diagnostic Tools, Vector Tools, CANalyzer and CANoe etc."
+        },
+        {
+          "job_id": 1371582,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119741",
+          "title": "Senior Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119741",
+          "apply_url": "https://careers.hitachi.com/jobs/18119741",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": null
+        }
+      ]
+    },
+    "functional-safety": {
+      "skills": [
+        "functional-safety"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 14,
+        "jobs_any": 33,
+        "pct_must": 0.074,
+        "pct_any": 0.129,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 8,
+          "unknown": 16
+        },
+        "by_role": {
+          "Embedded Engineer": 26,
+          "Hardware-Software Integration Engineer": 6,
+          "Firmware Engineer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 17
+          },
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Ensure compliance with ISO 26262 (functional safety) and Automotive SPICE processes contribute to work products and assessments."
+        },
+        {
+          "job_id": 2184330,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000147450499",
+          "title": "Staff Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000147450499",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000147450499",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Experienced in SW development process: ISO26262, Automotive SPICE, CMMI, Agile/Scrum."
+        },
+        {
+          "job_id": 1371582,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119741",
+          "title": "Senior Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119741",
+          "apply_url": "https://careers.hitachi.com/jobs/18119741",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "Functional safety awareness"
+        },
+        {
+          "job_id": 1397415,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000036426941",
+          "title": "Deputy Chief Engineer – ADAS L4 Vehicle Integration",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000036426941",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000036426941",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-20",
+          "quote": "Safety and Compliance Leadership Ensure compliance with Functional Safety and ADS-related regulations."
+        },
+        {
+          "job_id": 1061256,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1357136455",
+          "title": "Senior Embedded C Developer (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1357136455",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Embedded-C-Developer/1357136455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-15",
+          "quote": "• ASIL SW development"
+        },
+        {
+          "job_id": 2125109,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4460452050",
+          "title": "Embedded Software Engineer (MCAL, AUTOSAR, BSW)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4460452050",
+          "apply_url": "https://www.linkedin.com/jobs/view/4460452050",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Knowledge on CAN, ISO14229, ISO26262, J1939 & UDS standards."
+        }
+      ]
+    },
+    "aspice": {
+      "skills": [
+        "aspice"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 11,
+        "jobs_any": 28,
+        "pct_must": 0.066,
+        "pct_any": 0.109,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 2,
+          "senior": 5,
+          "lead_plus": 4,
+          "unknown": 16
+        },
+        "by_role": {
+          "Embedded Engineer": 24,
+          "Hardware-Software Integration Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 17
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with AUTOSAR Classic architecture and BSW and ASPICE know-how."
+        },
+        {
+          "job_id": 2536587,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4464180522",
+          "title": "Embedded Software Engineer (AUTOSAR/CAN/BSW)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4464180522",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464180522",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Knowledge of Software Development Lifecycle (V-model)."
+        },
+        {
+          "job_id": 2184330,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000147450499",
+          "title": "Staff Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000147450499",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000147450499",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Experienced in SW development process: ISO26262, Automotive SPICE, CMMI, Agile/Scrum."
+        },
+        {
+          "job_id": 1371582,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119741",
+          "title": "Senior Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119741",
+          "apply_url": "https://careers.hitachi.com/jobs/18119741",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "ASPICE awareness or experience"
+        },
+        {
+          "job_id": 1091739,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000004044317",
+          "title": "Component Management Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000004044317",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000004044317",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-15",
+          "quote": "…Documentation of DFMEA, DVP, Timing Plans, Minutes and Actions of Meetings Experience working with A-SPICE and V-model to manage system/components requirements Strong track record of delivering significant high value business and…"
+        },
+        {
+          "job_id": 2551720,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45077",
+          "title": "Embedded System Engineer (Middle level)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45077",
+          "apply_url": "https://careers.amaris.com/jobs/45077",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "Knowledge of the V-Model is preferred"
+        }
+      ]
+    },
+    "pcb-design": {
+      "skills": [
+        "pcb-design"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 1,
+        "jobs_any": 26,
+        "pct_must": 0.098,
+        "pct_any": 0.102,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 20
+        },
+        "by_role": {
+          "Embedded Engineer": 24,
+          "Hardware-Software Integration Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 19
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527441,
+          "company_slug": "amazon",
+          "company_name": "Amazon",
+          "external_id": "10535656",
+          "title": "Hardware Development Engineer, Amazon Ring VDC",
+          "url": "https://techjobs.vn/companies/amazon/jobs/10535656",
+          "apply_url": "https://www.amazon.jobs/en/jobs/10535656/hardware-development-engineer-amazon-ring-vdc",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Experience in schematic design, PCB layout and basic knowledge of EE CAD design tools"
+        },
+        {
+          "job_id": 1411125,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "electronics-engineer-highspeed-power-000695",
+          "title": "Electronics Engineer (Highspeed Power)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/electronics-engineer-highspeed-power-000695",
+          "apply_url": "https://vindynamics.net/vi/career/electronics-engineer-highspeed-power-000695.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Proficiency in schematic capture and PCB design using Altium Designer."
+        },
+        {
+          "job_id": 1186165,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "hand-hardware-design-engineer-junior",
+          "title": "[Hand] Hardware Design Engineer - Junior",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/hand-hardware-design-engineer-junior",
+          "apply_url": "https://vinrobotics.net/career/hand-hardware-design-engineer-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience using schematic tools (Altium or Cadence)."
+        },
+        {
+          "job_id": 237360,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "electrical-engineer",
+          "title": "Electrical Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/electrical-engineer",
+          "apply_url": "https://vinmotion.net/career/electrical-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-04",
+          "quote": "3+ years of experience in PCB design, preferably for robotics or embedded systems."
+        },
+        {
+          "job_id": 68144,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "52264344",
+          "title": "Kỹ sư Thiết kế phần cứng điều khiển (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/viettel/jobs/52264344",
+          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-Thi%E1%BA%BFt-k%E1%BA%BF-ph%E1%BA%A7n-c%E1%BB%A9ng-%C4%91i%E1%BB%81u-khi%E1%BB%83n/52264344/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-01",
+          "quote": "Thiết kế PCB (layout, routing) đảm bảo yêu cầu về nhiễu, độ tin cậy và môi trường làm việc khắc nghiệt."
+        },
+        {
+          "job_id": 945839,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2009324",
+          "title": "Electrical Engineer",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2009324",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Electrical-Engineer_2009324",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-14",
+          "quote": "Solid foundation in electrical engineering with experience in DFx, schematic, CAD, and CAE tools."
+        }
+      ]
+    },
+    "signal-integrity": {
+      "skills": [
+        "signal-integrity"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 3,
+        "jobs_any": 18,
+        "pct_must": 0.059,
+        "pct_any": 0.07,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 4,
+          "unknown": 11
+        },
+        "by_role": {
+          "Embedded Engineer": 14,
+          "Hardware-Software Integration Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2097178,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1364015455",
+          "title": "Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1364015455",
+          "apply_url": "https://careers.hcltech.com/job/Design-Lead/1364015455/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-02",
+          "quote": "The role includes floorplanning, place & route, timing closure, power integrity, and physical verification , ensuring high‑quality, tape‑out‑ready silicon"
+        },
+        {
+          "job_id": 1411125,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "electronics-engineer-highspeed-power-000695",
+          "title": "Electronics Engineer (Highspeed Power)",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/electronics-engineer-highspeed-power-000695",
+          "apply_url": "https://vindynamics.net/vi/career/electronics-engineer-highspeed-power-000695.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Experience with Signal Integrity (SI) and Power Integrity (PI) simulation tools such as HyperLynx, Sigrity, ADS, or equivalent."
+        },
+        {
+          "job_id": 1437649,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "99541956048",
+          "title": "ASIC Physical Design, Staff Engineer",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/99541956048",
+          "apply_url": "https://careers.synopsys.com/job/da-nang/asic-physical-design-staff-engineer/44408/99541956048",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-20",
+          "quote": "Proven ability to close timing, power, and signal integrity on complex mixed-signal designs in 16nm or below"
+        },
+        {
+          "job_id": 1336455,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2022082",
+          "title": "Failure Analysis Engineer",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2022082",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Failure-Analysis-Engineer_2022082",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Experience with high-speed SERDES (>=25G) system design, signal integrity issues, and power distribution techniques"
+        },
+        {
+          "job_id": 237360,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "electrical-engineer",
+          "title": "Electrical Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/electrical-engineer",
+          "apply_url": "https://vinmotion.net/career/electrical-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-04",
+          "quote": "Design, develop, and optimize PCBA for humanoid robots, ensuring reliability, signal integrity, and power efficiency."
+        },
+        {
+          "job_id": 1188854,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "99329031680",
+          "title": "ASIC Physical Design, Staff Engineer - 18156",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/99329031680",
+          "apply_url": "https://careers.synopsys.com/job/ho-chi-minh-city/asic-physical-design-staff-engineer-18156/44408/99329031680",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-16",
+          "quote": "Drive physical and electrical verification using Synopsys IC Validator, resolving DRC, LVS, ERC, antenna, EM, IR-drop, and signal integrity issues"
+        }
+      ]
+    },
+    "asic-verification": {
+      "skills": [
+        "asic-verification",
+        "systemverilog",
+        "verilog"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 39,
+        "jobs_nice": 0,
+        "jobs_any": 39,
+        "pct_must": 0.152,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 0,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 12,
+          "unknown": 7
+        },
+        "by_role": {
+          "Embedded Engineer": 35,
+          "Hardware-Software Integration Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 26
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2753842,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000149230999",
+          "title": "Senior EDA Physical Design (PnR) Engineer ",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000149230999",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000149230999",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-14",
+          "quote": "Strong hands-on experience with synthesis, floorplanning, placement, clock tree synthesis, routing, timing closure, congestion mitigation, and power and area optimization."
+        },
+        {
+          "job_id": 2759069,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446721078152",
+          "title": "SoC RTL Design Engineer (Up to Principal Level)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446721078152",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446721078152",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience with Verilog or SystemVerilog RTL development and hierarchical design integration."
+        },
+        {
+          "job_id": 2568162,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1366831055",
+          "title": "Senior Design Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1366831055",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Design-Lead/1366831055/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-10",
+          "quote": "1.Expertise & hands-on experience in OVM/UVM methodologies using SV"
+        },
+        {
+          "job_id": 2204104,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "100174818480",
+          "title": "Design Verification Sr Engineer in Ha Noi",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/100174818480",
+          "apply_url": "https://careers.synopsys.com/job/hanoi/design-verification-sr-engineer-in-ha-noi/44408/100174818480",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency with SystemVerilog , UVM, and industry-standard verification methodologies"
+        },
+        {
+          "job_id": 1417333,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144727099",
+          "title": "[EMN] Senior IP Design Verification Engineer (5-10 YoE)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144727099",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144727099",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-21",
+          "quote": "Hands-on experience with OVM/UVM methodologies using System Verilog."
+        },
+        {
+          "job_id": 1261481,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26152",
+          "title": "IP-based ASIC Design and Verification (DV)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26152",
+          "apply_url": "https://fptjobs.com/ip-based-asic-design-and-verification-dv-26152",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Design and implement scalable, automated verification environments using SystemVerilog and UVM (Universal Verification Methodology)."
+        }
+      ]
+    },
+    "power-electronics": {
+      "skills": [
+        "power-electronics"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 23,
+        "jobs_nice": 6,
+        "jobs_any": 29,
+        "pct_must": 0.09,
+        "pct_any": 0.113,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 15
+        },
+        "by_role": {
+          "Embedded Engineer": 20,
+          "Hardware-Software Integration Engineer": 6,
+          "Firmware Engineer": 3
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1186165,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "hand-hardware-design-engineer-junior",
+          "title": "[Hand] Hardware Design Engineer - Junior",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/hand-hardware-design-engineer-junior",
+          "apply_url": "https://vinrobotics.net/career/hand-hardware-design-engineer-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Strong foundation in power electronics design, including switch-mode power supplies, gate drivers, MOSFET/IGBT selection, thermal management, and power circuit protection."
+        },
+        {
+          "job_id": 281069,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "motor-hardware-design-engineer-000580",
+          "title": "Motor Hardware Design Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/motor-hardware-design-engineer-000580",
+          "apply_url": "https://vindynamics.net/vi/career/motor-hardware-design-engineer-000580.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "At least 2-3 years of experience in schematic design and PCB layout for motor control circuits (e.g., PanTilt systems, HMI with motor integration, or power electronics)."
+        },
+        {
+          "job_id": 237347,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "motor-control-engineer",
+          "title": "Motor Control Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/motor-control-engineer",
+          "apply_url": "https://vinmotion.net/career/motor-control-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-04",
+          "quote": "We are looking for a skilled Motor Control Engineer to create high-performance, durable, and efficient humanoid robots."
+        },
+        {
+          "job_id": 1092108,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035351643",
+          "title": "PWT Design Quality Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035351643",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035351643",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "…Act as the technical SME for: Electric Drive Unit (EDU) E-Motor Systems Inverters Battery Systems Power Electronics Charging Systems Power Distribution Systems Vehicle Control Functions Drivetrain Control Systems Lead EE…"
+        },
+        {
+          "job_id": 529616,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "title": "Kỹ sư chính Thiết kế phần cứng (Hardware Engineer)",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/ky-su-thiet-ke-phan-cung-hardware-engineer",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-31",
+          "quote": null
+        },
+        {
+          "job_id": 2591213,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7992162003",
+          "title": "Firmware Engineer I",
+          "url": "https://techjobs.vn/companies/axon/jobs/7992162003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7992162003",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-09-11",
+          "quote": "Develop firmware for battery, power, and thermal-management subsystems with a strong focus on reliability and safety."
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 31,
+        "jobs_nice": 8,
+        "jobs_any": 39,
+        "pct_must": 0.121,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 4,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 17
+        },
+        "by_role": {
+          "Embedded Engineer": 34,
+          "Firmware Engineer": 3,
+          "Hardware-Software Integration Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 20
+          },
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2606180,
+          "company_slug": "vmo",
+          "company_name": "VMO Group",
+          "external_id": "6aa37f2829dd049afb3c5642",
+          "title": "PreSenior - Baseband (PHY) Software Design Engineer  - Telecom Industry",
+          "url": "https://techjobs.vn/companies/vmo/jobs/6aa37f2829dd049afb3c5642",
+          "apply_url": "https://vmogroup.com/recruitment/presenior-baseband-phy-software-design-engineer-telecom-industry",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-11",
+          "quote": "Experience working in a git/gerrit based development flow"
+        },
+        {
+          "job_id": 2551720,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45077",
+          "title": "Embedded System Engineer (Middle level)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45077",
+          "apply_url": "https://careers.amaris.com/jobs/45077",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-10",
+          "quote": "Skills in version control and baseline management"
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Fluent Git, experience with Application Life Cycle Management tool (e.g., Jira, CodeBeamer, Polarion, etc.)"
+        },
+        {
+          "job_id": 2046581,
+          "company_slug": "datalogic-viet-nam",
+          "company_name": "Datalogic Viet Nam",
+          "external_id": "itviec-3818",
+          "title": "Software System Engineer",
+          "url": "https://techjobs.vn/companies/datalogic-viet-nam/jobs/itviec-3818",
+          "apply_url": "https://itviec.com/viec-lam-it/software-system-engineer-datalogic-viet-nam-3818",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Strong experience with Git and CI/CD systems supporting Android builds and automated testing."
+        },
+        {
+          "job_id": 1615590,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4456870165",
+          "title": "(All Level) Embedded Linux/ Linux Middleware/ Firmware Engineer (HCMC)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4456870165",
+          "apply_url": "https://www.linkedin.com/jobs/view/4456870165",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": ", Git, and Linux development environment."
+        },
+        {
+          "job_id": 1408061,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000144698549",
+          "title": "[SX/EIT-MM] Embedded C++ Engineer (1-year contract)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000144698549",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144698549",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Experienced with version control system, especially Git."
+        }
+      ]
+    },
+    "unit-testing": {
+      "skills": [
+        "unit-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 7,
+        "jobs_any": 24,
+        "pct_must": 0.066,
+        "pct_any": 0.094,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 15
+        },
+        "by_role": {
+          "Embedded Engineer": 20,
+          "Hardware-Software Integration Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2591459,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000148920529",
+          "title": "[EEC] Automotive AUTOSAR Base SW Developer (all levels)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000148920529",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000148920529",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Develop and execute unit tests and integration tests; support SIL/HIL testing and vehicle testing as needed."
+        },
+        {
+          "job_id": 2536587,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4464180522",
+          "title": "Embedded Software Engineer (AUTOSAR/CAN/BSW)",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4464180522",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464180522",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-10",
+          "quote": "Experience with unit testing and validation processes."
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Good knowledge about OOP, Data Structure, Algorithms, Design Patterns, TDD, Unit Test, MISRA/Static"
+        },
+        {
+          "job_id": 2097147,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1358674355",
+          "title": "Senior Embedded C Developer (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1358674355",
+          "apply_url": "https://careers.hcltech.com/job/Senior-Embedded-C-Developer/1358674355/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-02",
+          "quote": "Embedded C Program Development with Debugger Environment, Unit test."
+        },
+        {
+          "job_id": 1371581,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119742",
+          "title": "Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119742",
+          "apply_url": "https://careers.hitachi.com/jobs/18119742",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-20",
+          "quote": "Perform unit testing, debugging, and software integration"
+        },
+        {
+          "job_id": 1261482,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26155",
+          "title": "AI Engineer (Edge AI Engineer - HN)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26155",
+          "apply_url": "https://fptjobs.com/ai-engineer-edge-ai-engineer-hn-26155",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-18",
+          "quote": "Testing & Debugging: Perform unit testing, integration testing, and debugging to ensure system reliability."
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 9,
+        "jobs_any": 16,
+        "pct_must": 0.027,
+        "pct_any": 0.063,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 0,
+          "unknown": 7
+        },
+        "by_role": {
+          "Embedded Engineer": 14,
+          "Hardware-Software Integration Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2421758,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4463265181",
+          "title": "Embedded Software Integration",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4463265181",
+          "apply_url": "https://www.linkedin.com/jobs/view/4463265181",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Advance your expertise in AUTOSAR, embedded C, and CI/CD while collaborating with engineering teams and technology partners to solve practical system challenges."
+        },
+        {
+          "job_id": 2046581,
+          "company_slug": "datalogic-viet-nam",
+          "company_name": "Datalogic Viet Nam",
+          "external_id": "itviec-3818",
+          "title": "Software System Engineer",
+          "url": "https://techjobs.vn/companies/datalogic-viet-nam/jobs/itviec-3818",
+          "apply_url": "https://itviec.com/viec-lam-it/software-system-engineer-datalogic-viet-nam-3818",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Strong experience with Git and CI/CD systems supporting Android builds and automated testing."
+        },
+        {
+          "job_id": 411662,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000141852480",
+          "title": "[ETA] Senior AUTOSAR Embedded Software Developer (C/C++, AUTOSAR, firmware, middleware)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000141852480",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000141852480",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "Establish CI/CD pipelines for build, analysis, and automated testing; manage configuration baselines and releases."
+        },
+        {
+          "job_id": 52185,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000134923729",
+          "title": "Senior/Staff Embedded Software Engineer – RCar Platform (Robotics)",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000134923729",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000134923729",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-06-30",
+          "quote": "Proficient with Git, GitLab, CI/CD pipelines, and Docker containerization."
+        },
+        {
+          "job_id": 2587064,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2024203-1",
+          "title": "Structural Test Engineer",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2024203-1",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Structural-Test-Engineer_2024203-1",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-11",
+          "quote": "Experience with advanced version control and CI/CD pipelines (e.g., Git/GitLab) in a hardware testing environment."
+        },
+        {
+          "job_id": 1371582,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "18119741",
+          "title": "Senior Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18119741",
+          "apply_url": "https://careers.hitachi.com/jobs/18119741",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-20",
+          "quote": "CI/CD environments"
+        }
+      ]
+    },
+    "simulink": {
+      "skills": [
+        "simulink"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 5,
+        "jobs_any": 16,
+        "pct_must": 0.043,
+        "pct_any": 0.063,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 4,
+          "unknown": 9
+        },
+        "by_role": {
+          "Embedded Engineer": 12,
+          "Hardware-Software Integration Engineer": 2,
+          "Firmware Engineer": 2
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 529590,
+          "company_slug": "viettel-hightech",
+          "company_name": "Viettel High Tech",
+          "external_id": "chuyen-gia-sieu-cao-tan-va-tac-chien-dien-tu",
+          "title": "Chuyên gia Siêu cao tần và Tác chiến điện tử",
+          "url": "https://techjobs.vn/companies/viettel-hightech/jobs/chuyen-gia-sieu-cao-tan-va-tac-chien-dien-tu",
+          "apply_url": "https://viettelhightech.vn/tuyen-dung/chuyen-gia-sieu-cao-tan-va-tac-chien-dien-tu",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-31",
+          "quote": "Nắm rõ các phần mềm mô phỏng hệ thống cao cấp như CST Studio Suite, Keysight ADS, HFSS, MATLAB/Simulink, hoặc tương đương"
+        },
+        {
+          "job_id": 281070,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "motor-control-engineer-000579",
+          "title": "Motor Control Engineer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/motor-control-engineer-000579",
+          "apply_url": "https://vindynamics.net/vi/career/motor-control-engineer-000579.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Proficiency in tools: MATLAB/Simulink, C/C++, embedded programming; knowledge of hardware (FPGA, ADC/DAC)."
+        },
+        {
+          "job_id": 237347,
+          "company_slug": "vinmotion",
+          "company_name": "VinMotion",
+          "external_id": "motor-control-engineer",
+          "title": "Motor Control Engineer",
+          "url": "https://techjobs.vn/companies/vinmotion/jobs/motor-control-engineer",
+          "apply_url": "https://vinmotion.net/career/motor-control-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-04",
+          "quote": "Proficiency in MATLAB/Simulink, C, C++, and embedded programming."
+        },
+        {
+          "job_id": 1092108,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000035351643",
+          "title": "PWT Design Quality Lead Engineer",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000035351643",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000035351643",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-04",
+          "quote": "…Safety (ISO 26262) Cybersecurity (ISO/SAE 21434) EMC/EMI Electrical Reliability and Validation Experience working with development and validation tools such as: CANoe CANalyzer INCA ETAS Toolchain MATLAB/Simulink Vector Tools JIRA Po"
+        },
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledge & experience in Matlab/Simulink is plus."
+        },
+        {
+          "job_id": 1186167,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "hand-embedded-software-engineer-senior",
+          "title": "[Hand] Embedded Software Engineer - Senior",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/hand-embedded-software-engineer-senior",
+          "apply_url": "https://vinrobotics.net/career/hand-embedded-software-engineer-senior",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Familiarity with simulation and modeling tools (MATLAB/Simulink, PLECS) for controller design validation and algorithm prototyping."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 13,
+        "jobs_any": 18,
+        "pct_must": 0.02,
+        "pct_any": 0.07,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 10
+        },
+        "by_role": {
+          "Embedded Engineer": 14,
+          "Hardware-Software Integration Engineer": 4
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2168993,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000147408139",
+          "title": "Embedded Software Architect",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000147408139",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000147408139",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "SDLC with agile methodologies and practices"
+        },
+        {
+          "job_id": 2184330,
+          "company_slug": "renesas",
+          "company_name": "Renesas Electronics",
+          "external_id": "744000147450499",
+          "title": "Staff Embedded Software Engineer",
+          "url": "https://techjobs.vn/companies/renesas/jobs/744000147450499",
+          "apply_url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000147450499",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-04",
+          "quote": "Experienced in SW development process: ISO26262, Automotive SPICE, CMMI, Agile/Scrum."
+        },
+        {
+          "job_id": 68172,
+          "company_slug": "qualcomm",
+          "company_name": "Qualcomm",
+          "external_id": "446720181216",
+          "title": "Staff, Engineer – Product Integration & Commercialization (PSIC)",
+          "url": "https://techjobs.vn/companies/qualcomm/jobs/446720181216",
+          "apply_url": "https://careers.qualcomm.com/careers/job/446720181216",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "Hands-on experience with Agile methodologies and tools such as JIRA."
+        },
+        {
+          "job_id": 2756102,
+          "company_slug": "ban-vien",
+          "company_name": "Ban Vien Corporation",
+          "external_id": "li-4465489800",
+          "title": "Embedded Software Engineer (AUTOSAR, CAN Tools, BSW))",
+          "url": "https://techjobs.vn/companies/ban-vien/jobs/li-4465489800",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465489800",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "SDLC and Software Development Models (Water Fall/ Agile)."
+        },
+        {
+          "job_id": 2186041,
+          "company_slug": "lg-electronics-development-vietnam-lgedv",
+          "company_name": "Lg Electronics Development Vietnam Lgedv",
+          "external_id": "itviec-5734",
+          "title": "Embedded Software Engineer (MCU, RTOS)",
+          "url": "https://techjobs.vn/companies/lg-electronics-development-vietnam-lgedv/jobs/itviec-5734",
+          "apply_url": "https://itviec.com/viec-lam-it/embedded-software-engineer-mcu-rtos-lg-electronics-development-vietnam-lgedv-5734",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Experienced with Agile (Scrum/Kanban/SAFe) working methods is preferred"
+        },
+        {
+          "job_id": 1336455,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2022082",
+          "title": "Failure Analysis Engineer",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2022082",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Failure-Analysis-Engineer_2022082",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Experience in unit test methodologies and agile working environment along with sophisticated CPU design and bring-up is a plus."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2942 @@
+{
+  "schema_version": 1,
+  "roadmap": "mobile",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 79,
+  "companies": 46,
+  "jobs_by_seniority": {
+    "intern_fresher": 1,
+    "junior": 4,
+    "mid": 6,
+    "senior": 23,
+    "lead_plus": 10,
+    "unknown": 35
+  },
+  "jobs_by_role": {
+    "Mobile Application Developer": 75,
+    "Mobile": 4
+  },
+  "topics": {
+    "oop": {
+      "skills": [
+        "oop"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 0,
+        "jobs_any": 12,
+        "pct_must": 0.152,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "by_role": {
+          "Mobile Application Developer": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512841,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "flutter-developer-2",
+          "title": "Flutter Developer",
+          "url": "https://techjobs.vn/companies/hblab/jobs/flutter-developer-2",
+          "apply_url": "https://hblab.vn/job/flutter-developer-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kiến thức về OOP, Design Patterns, Clean Code và kiến trúc ứng dụng."
+        },
+        {
+          "job_id": 954679,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-android-zalo-social",
+          "title": "(Senior) Software Engineer Android, Zalo Social",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-android-zalo-social",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-android-zalo-social-n-FwVzMPeINakMXPKg",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Strong foundation in Object-Oriented Programming, Design Patterns, and Data Structures & Algorithms;"
+        },
+        {
+          "job_id": 110807,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "13520",
+          "title": "Mobile Engineer",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/13520",
+          "apply_url": "https://galaxyholdings.co/en/job/mobile-engineer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-01-13",
+          "quote": "Familiarity with MVP, MVVM, MVC, OOP."
+        },
+        {
+          "job_id": 2472796,
+          "company_slug": "savis",
+          "company_name": "SAVIS",
+          "external_id": "3329",
+          "title": "LẬP TRÌNH VIÊN IOS",
+          "url": "https://techjobs.vn/companies/savis/jobs/3329",
+          "apply_url": "https://career.savis.vn/lap-trinh-vien-ios/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-09-10",
+          "quote": "Có kiến thức vững về OOP, Desgin Patterns, các vững mô hình MVC, MVP, MVVM"
+        },
+        {
+          "job_id": 102964,
+          "company_slug": "ikame",
+          "company_name": "iKame",
+          "external_id": "13868",
+          "title": "Android Developer",
+          "url": "https://techjobs.vn/companies/ikame/jobs/13868",
+          "apply_url": "https://ikame.talent.vn/job/android-developer-13868",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": null
+        },
+        {
+          "job_id": 954723,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-zalo",
+          "title": "Senior Software Engineer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-zalo-n-YRhkLPvxFt0b-ESS",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "Solid knowledge of algorithms, data structures, and OOP;"
+        }
+      ]
+    },
+    "data-structures": {
+      "skills": [
+        "data-structures"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.114,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "by_role": {
+          "Mobile Application Developer": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 768499,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-android-native-engineer-kotlin-3558",
+          "title": "Principal Android Native Engineer (Kotlin)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-android-native-engineer-kotlin-3558",
+          "apply_url": "https://andpad.vn/job/principal-android-native-engineer-kotlin-3558",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Excellent algorithms, analytical, problem-solving skills and improving application performance"
+        },
+        {
+          "job_id": 954679,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-android-zalo-social",
+          "title": "(Senior) Software Engineer Android, Zalo Social",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-android-zalo-social",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-android-zalo-social-n-FwVzMPeINakMXPKg",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Strong foundation in Object-Oriented Programming, Design Patterns, and Data Structures & Algorithms;"
+        },
+        {
+          "job_id": 102964,
+          "company_slug": "ikame",
+          "company_name": "iKame",
+          "external_id": "13868",
+          "title": "Android Developer",
+          "url": "https://techjobs.vn/companies/ikame/jobs/13868",
+          "apply_url": "https://ikame.talent.vn/job/android-developer-13868",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": null
+        },
+        {
+          "job_id": 954723,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-zalo",
+          "title": "Senior Software Engineer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-zalo-n-YRhkLPvxFt0b-ESS",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "Solid knowledge of algorithms, data structures, and OOP;"
+        },
+        {
+          "job_id": 954719,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-ios-core",
+          "title": "Senior Software Engineer, iOS, Core",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-ios-core",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-ios-core-n-mVewSCs2q4a-GTa0",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-08",
+          "quote": "Strong foundation in Data Structures & Algorithms, OOP, Design Patterns, Memory Management, and Data Persistence;"
+        },
+        {
+          "job_id": 954698,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-software-engineer-ios-comm-feature",
+          "title": "Lead Software Engineer, iOS, Comm Feature",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-software-engineer-ios-comm-feature",
+          "apply_url": "https://zalo.careers/job/lead-software-engineer-ios-comm-feature-n-yAVPDDlXlpqPS5Ow",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-04-13",
+          "quote": "Strong foundation in Data Structures & Algorithms, OOP principles, Design Patterns, Memory Management, and Computer Architecture;"
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 1,
+        "jobs_any": 20,
+        "pct_must": 0.241,
+        "pct_any": 0.253,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 3,
+          "lead_plus": 5,
+          "unknown": 9
+        },
+        "by_role": {
+          "Mobile Application Developer": 20
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471277,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-645a-08def3c2d2ba",
+          "title": "Mobile Developer (React native)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-645a-08def3c2d2ba",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qNa0JR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Thành tạo các công cụ quản lý như Git, Gitlab, ..."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Git, CI/CD, và các công cụ phát triển như Xcode."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Sử dụng thành thạo git"
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "DevOps/Collaboration: Daily usage of Git/GitLab and Jira/Redmine. You are comfortable with branching strategies (GitFlow/Trunk-based), code review workflows, and CI/CD practices."
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Experience with CI/CD pipelines, Git workflows, and agile development (Scrum/Kanban)"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Has proficient experience with Git for source control."
+        }
+      ]
+    },
+    "kotlin": {
+      "skills": [
+        "kotlin"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 38,
+        "jobs_nice": 7,
+        "jobs_any": 45,
+        "pct_must": 0.481,
+        "pct_any": 0.57,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 3,
+          "senior": 14,
+          "lead_plus": 7,
+          "unknown": 19
+        },
+        "by_role": {
+          "Mobile Application Developer": 45
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 23
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Design and ship feature modules in Kotlin and Jetpack Compose, from API contract to release."
+        },
+        {
+          "job_id": 2343051,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1937",
+          "title": "Senior Flutter Software Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1937",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-flutter-software-engineer-epos-vietnam-1937",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "6+ years of experience in Flutter , with a background in Native (Kotlin/Java) as a plus"
+        },
+        {
+          "job_id": 2195707,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "392b806c-efa7-4708-a784-25ecf5b0d4c9",
+          "title": "Intern Android Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/392b806c-efa7-4708-a784-25ecf5b0d4c9",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Android Kotlin cơ bản"
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "At least 5 years of experience in mobile application development , with strong expertise in iOS (Swift) and/or Android (Java/Kotlin)."
+        },
+        {
+          "job_id": 1790768,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bc17ed8833f55d54430e",
+          "title": "Android Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bc17ed8833f55d54430e",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bc17ed8833f55d54430e",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "3–5 years of professional Android development experience with strong proficiency in Kotlin (Java experience is a plus)"
+        },
+        {
+          "job_id": 1621812,
+          "company_slug": "geocomply",
+          "company_name": "GeoComply",
+          "external_id": "ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "title": "Staff Mobile Engineer, Client Platforms",
+          "url": "https://techjobs.vn/companies/geocomply/jobs/ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "apply_url": "https://www.geocomply.com/careers/all-jobs/ho-chi-minh-staff-mobile-engineer-client-platforms/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Strong experience in Android development (Kotlin, Java, Android SDK, Google Play policies)"
+        }
+      ]
+    },
+    "android": {
+      "skills": [
+        "android"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 44,
+        "jobs_nice": 1,
+        "jobs_any": 45,
+        "pct_must": 0.557,
+        "pct_any": 0.57,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 2,
+          "senior": 13,
+          "lead_plus": 7,
+          "unknown": 20
+        },
+        "by_role": {
+          "Mobile Application Developer": 44,
+          "Mobile": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 22
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Jetpack Compose in production: state hoisting, recomposition scope, stability and skipping, remember vs"
+        },
+        {
+          "job_id": 2471277,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-645a-08def3c2d2ba",
+          "title": "Mobile Developer (React native)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-645a-08def3c2d2ba",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qNa0JR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Sử dụng Xcode hoặc Android Studio và các công cụ hỗ trợ: Simulator, Instrument"
+        },
+        {
+          "job_id": 2476827,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55860",
+          "title": "[HN] Product Engineer (AI Hardware & Mobile)",
+          "url": "https://techjobs.vn/companies/base/jobs/55860",
+          "apply_url": "https://careers.base.vn/job/hn-product-engineer-ai-hardware-mobile-55860",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience with React Native or native iOS/Android development."
+        },
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Good understanding of Android and iOS platform fundamentals."
+        },
+        {
+          "job_id": 2343051,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1937",
+          "title": "Senior Flutter Software Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1937",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-flutter-software-engineer-epos-vietnam-1937",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Hands-on experience in independently completing or participating in large-scale Android projects"
+        },
+        {
+          "job_id": 2195707,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "392b806c-efa7-4708-a784-25ecf5b0d4c9",
+          "title": "Intern Android Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/392b806c-efa7-4708-a784-25ecf5b0d4c9",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Android Kotlin cơ bản"
+        }
+      ]
+    },
+    "jetpack-compose": {
+      "skills": [
+        "jetpack-compose"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 0,
+        "jobs_any": 13,
+        "pct_must": 0.165,
+        "pct_any": 0.165,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Mobile Application Developer": 13
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 5
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Jetpack Compose in production: state hoisting, recomposition scope, stability and skipping, remember vs"
+        },
+        {
+          "job_id": 768499,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-android-native-engineer-kotlin-3558",
+          "title": "Principal Android Native Engineer (Kotlin)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-android-native-engineer-kotlin-3558",
+          "apply_url": "https://andpad.vn/job/principal-android-native-engineer-kotlin-3558",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Experience in Clean Architecture design with SOLID principles, Jetpack Compose (as the modern UI toolkit), frameworks, and technologies selection based on application requirements"
+        },
+        {
+          "job_id": 1826,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1939",
+          "title": "Android Native TV Developer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1939",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1939/android-native-tv-developer/job",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Experience building UI with Jetpack Compose"
+        },
+        {
+          "job_id": 1877612,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "title": "Mobile Application Developer - AI Neobank App",
+          "url": "https://techjobs.vn/companies/bjak/jobs/a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Jetpack Compose"
+        },
+        {
+          "job_id": 76844,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "114429",
+          "title": "Senior Software Engineer, Android",
+          "url": "https://techjobs.vn/companies/timo/jobs/114429",
+          "apply_url": "https://timo.vn/career/senior-android/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-11",
+          "quote": "Experience with Jetpack Compose"
+        },
+        {
+          "job_id": 290,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "7624224003",
+          "title": "Senior Mobile Software Engineer I (Android)",
+          "url": "https://techjobs.vn/companies/axon/jobs/7624224003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7624224003",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-02-23",
+          "quote": "Experience demonstrating learning and application in one or more of the latest native technologies presented at Google I/O: Jetpack Compose, Room, CameraX, ExoPlayer, and Android 15."
+        }
+      ]
+    },
+    "java": {
+      "skills": [
+        "java"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 7,
+        "jobs_any": 24,
+        "pct_must": 0.215,
+        "pct_any": 0.304,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 11,
+          "lead_plus": 5,
+          "unknown": 3
+        },
+        "by_role": {
+          "Mobile Application Developer": 23,
+          "Mobile": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "At least 5 years of experience in mobile application development , with strong expertise in iOS (Swift) and/or Android (Java/Kotlin)."
+        },
+        {
+          "job_id": 1621812,
+          "company_slug": "geocomply",
+          "company_name": "GeoComply",
+          "external_id": "ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "title": "Staff Mobile Engineer, Client Platforms",
+          "url": "https://techjobs.vn/companies/geocomply/jobs/ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "apply_url": "https://www.geocomply.com/careers/all-jobs/ho-chi-minh-staff-mobile-engineer-client-platforms/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Strong experience in Android development (Kotlin, Java, Android SDK, Google Play policies)"
+        },
+        {
+          "job_id": 1379194,
+          "company_slug": "ingenico-vietnam",
+          "company_name": "Ingenico Vietnam",
+          "external_id": "itviec-4937",
+          "title": "All level-Android Developer (Java, Kotlin, Git, API)",
+          "url": "https://techjobs.vn/companies/ingenico-vietnam/jobs/itviec-4937",
+          "apply_url": "https://itviec.com/viec-lam-it/android-developer-ingenico-vietnam-4937",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-20",
+          "quote": "Proficiency in Kotlin and/or Java."
+        },
+        {
+          "job_id": 344108,
+          "company_slug": "rakuten-fintech-vn",
+          "company_name": "Rakuten Fintech Vietnam",
+          "external_id": "mobile-developer",
+          "title": "Middle / Senior Mobile Developer",
+          "url": "https://techjobs.vn/companies/rakuten-fintech-vn/jobs/mobile-developer",
+          "apply_url": "mailto:rfv-rs_recruitment@rakuten.com?subject=Middle%20/%20Senior%20Mobile%20Developer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-06",
+          "quote": "At least 3+ years working in iOS(Swift) or Java/Kotlin application development using WebAPI"
+        },
+        {
+          "job_id": 102964,
+          "company_slug": "ikame",
+          "company_name": "iKame",
+          "external_id": "13868",
+          "title": "Android Developer",
+          "url": "https://techjobs.vn/companies/ikame/jobs/13868",
+          "apply_url": "https://ikame.talent.vn/job/android-developer-13868",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Thành thạo Java, hiểu sâu về lập trình hướng đối tượng"
+        },
+        {
+          "job_id": 102978,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "573",
+          "title": "Senior Software Engineer (Mobile) - Android",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/573",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-software-engineer-mobile-android-en-573",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Extensive experience with Kotlin (preferred) and Java."
+        }
+      ]
+    },
+    "swift": {
+      "skills": [
+        "swift"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 6,
+        "jobs_any": 33,
+        "pct_must": 0.342,
+        "pct_any": 0.418,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 9,
+          "lead_plus": 7,
+          "unknown": 13
+        },
+        "by_role": {
+          "Mobile Application Developer": 33
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 22
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Swift, có kinh nghiệm với Objective-C là một lợi thế."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Có kinh nghiệm từ 1 năm trở lên về lập trình Mobile sử dụng ngôn ngữ Swift/ Objective-C"
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "At least 5 years of experience in mobile application development , with strong expertise in iOS (Swift) and/or Android (Java/Kotlin)."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Experience: 5+ years of professional iOS development experience using Swift."
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "3–5 years of professional iOS development experience, with strong proficiency in Swift and Cocoa Touch"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "This is a hands-on role requiring strong proficiency in Swift and modern iOS development practices. Experience with SwiftUI, UIKit, Combine, and Apple's ecosystem is highly desirable."
+        }
+      ]
+    },
+    "ios": {
+      "skills": [
+        "ios"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 3,
+        "jobs_any": 28,
+        "pct_must": 0.316,
+        "pct_any": 0.354,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 13
+        },
+        "by_role": {
+          "Mobile Application Developer": 28
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471277,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-645a-08def3c2d2ba",
+          "title": "Mobile Developer (React native)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-645a-08def3c2d2ba",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qNa0JR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Sử dụng Xcode hoặc Android Studio và các công cụ hỗ trợ: Simulator, Instrument"
+        },
+        {
+          "job_id": 2476827,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55860",
+          "title": "[HN] Product Engineer (AI Hardware & Mobile)",
+          "url": "https://techjobs.vn/companies/base/jobs/55860",
+          "apply_url": "https://careers.base.vn/job/hn-product-engineer-ai-hardware-mobile-55860",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience with React Native or native iOS/Android development."
+        },
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Good understanding of Android and iOS platform fundamentals."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Tối thiểu 1,5 năm kinh nghiệm phát triển ứng dụng iOS."
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "At least 5 years of experience in mobile application development , with strong expertise in iOS (Swift) and/or Android (Java/Kotlin)."
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "As an iOS Developer, you'll work on and solve some of the many interesting challenges we are facing, learn new ways of working, and build delightful, high-quality mobile experiences for our customers."
+        }
+      ]
+    },
+    "swiftui": {
+      "skills": [
+        "swiftui"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 0,
+        "jobs_any": 12,
+        "pct_must": 0.152,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Mobile Application Developer": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 2
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Nắm vững các framework phổ biến như UIKit, SwiftUI, Combine."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Modern Swift: Deep expertise in Combine, Swift Concurrency (Async/Await), and Diffable DataSources."
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "With deep industry expertise, cutting-edge technology, and a strong partner ecosystem, GFT delivers responsible AI-centric solutions that combine engineering excellence, high-performance delivery, and cost efficiency."
+        },
+        {
+          "job_id": 1558306,
+          "company_slug": "spartan",
+          "company_name": "Spartan",
+          "external_id": "ie-2026-08-001",
+          "title": "iOS Engineer (Junior - Mid-Level)",
+          "url": "https://techjobs.vn/companies/spartan/jobs/ie-2026-08-001",
+          "apply_url": "https://careers.hirespartan.io/jobs/ie-2026-08-001",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-23",
+          "quote": "Hands-on experience with SwiftUI"
+        },
+        {
+          "job_id": 1703,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-ios-native-engineer-swift-4940",
+          "title": "Principal iOS Native Engineer (Swift)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-ios-native-engineer-swift-4940",
+          "apply_url": "https://andpad.vn/job/principal-ios-native-engineer-swift-4940",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "Experience in UIKit and SwiftUI"
+        },
+        {
+          "job_id": 1877621,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "0ed019ed-2a3e-4d42-9d84-a0c2fac612f7",
+          "title": "iOS Developer - AI Finance Agent",
+          "url": "https://techjobs.vn/companies/bjak/jobs/0ed019ed-2a3e-4d42-9d84-a0c2fac612f7",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/0ed019ed-2a3e-4d42-9d84-a0c2fac612f7",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Good understanding of SwiftUI, UIKit, async/await and iOS architecture patterns."
+        }
+      ]
+    },
+    "objective-c": {
+      "skills": [
+        "objective-c"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 2,
+        "jobs_any": 12,
+        "pct_must": 0.127,
+        "pct_any": 0.152,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "by_role": {
+          "Mobile Application Developer": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Có kinh nghiệm từ 1 năm trở lên về lập trình Mobile sử dụng ngôn ngữ Swift/ Objective-C"
+        },
+        {
+          "job_id": 1621811,
+          "company_slug": "geocomply",
+          "company_name": "GeoComply",
+          "external_id": "ho-chi-minh-senior-ios-engineer",
+          "title": "Senior iOS Engineer",
+          "url": "https://techjobs.vn/companies/geocomply/jobs/ho-chi-minh-senior-ios-engineer",
+          "apply_url": "https://www.geocomply.com/careers/all-jobs/ho-chi-minh-senior-ios-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Computer Science background with 5+ years of experience in programming languages, with a preference for iOS development proficiency (Both Objective-C and Swift)."
+        },
+        {
+          "job_id": 954723,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-zalo",
+          "title": "Senior Software Engineer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-zalo",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-zalo-n-YRhkLPvxFt0b-ESS",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-14",
+          "quote": "Strong proficiency in either Android (Java/Kotlin, Android SDK, app/framework internals, tooling) or iOS (Swift/Objective-C, iOS SDK, runtime fundamentals, tooling);"
+        },
+        {
+          "job_id": 1753579,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840021",
+          "title": "Senior Mobile Engineer, Flutter",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840021",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840021-senior-mobile-engineer-flutter",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Reads and patches native plugin code in Kotlin and Swift, and Objective-C where needed. This is the bar for senior Flutter on this team, not a separate role."
+        },
+        {
+          "job_id": 1351760,
+          "company_slug": "axon",
+          "company_name": "Axon",
+          "external_id": "6608719003",
+          "title": "(Junior/Senior) Mobile iOS Engineer ",
+          "url": "https://techjobs.vn/companies/axon/jobs/6608719003",
+          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/6608719003",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-06-13",
+          "quote": "Deep expertise in Swift , with working knowledge of Objective-C ."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Swift, có kinh nghiệm với Objective-C là một lợi thế."
+        }
+      ]
+    },
+    "flutter": {
+      "skills": [
+        "flutter",
+        "dart"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 7,
+        "jobs_any": 14,
+        "pct_must": 0.089,
+        "pct_any": 0.177,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "by_role": {
+          "Mobile Application Developer": 14
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Solid practical experience with Flutter and Dart in production environments."
+        },
+        {
+          "job_id": 2343051,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1937",
+          "title": "Senior Flutter Software Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1937",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-flutter-software-engineer-epos-vietnam-1937",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "6+ years of experience in Flutter , with a background in Native (Kotlin/Java) as a plus"
+        },
+        {
+          "job_id": 1512841,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "flutter-developer-2",
+          "title": "Flutter Developer",
+          "url": "https://techjobs.vn/companies/hblab/jobs/flutter-developer-2",
+          "apply_url": "https://hblab.vn/job/flutter-developer-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Từ 2 năm kinh nghiệm phát triển mobile, trong đó có kinh nghiệm thực tế với Flutter."
+        },
+        {
+          "job_id": 509039,
+          "company_slug": "raksul-vn",
+          "company_name": "Raksul Vietnam",
+          "external_id": "j305wvzdow",
+          "title": "Mobile Flutter Engineer (Banking)",
+          "url": "https://techjobs.vn/companies/raksul-vn/jobs/j305wvzdow",
+          "apply_url": "https://recruit-vn.raksul.com/career/j305wvzdow",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Experience developing and releasing mobile apps with Flutter/Dart."
+        },
+        {
+          "job_id": 1753579,
+          "company_slug": "xenith",
+          "company_name": "Xenith",
+          "external_id": "7840021",
+          "title": "Senior Mobile Engineer, Flutter",
+          "url": "https://techjobs.vn/companies/xenith/jobs/7840021",
+          "apply_url": "https://careers.xenithpay.com/jobs/7840021-senior-mobile-engineer-flutter",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-02",
+          "quote": "Design, develop, and maintain scalable mobile applications using Flutter and Dart, with a strong emphasis on code quality and maintainability"
+        },
+        {
+          "job_id": 110807,
+          "company_slug": "galaxy-holdings",
+          "company_name": "Galaxy Holdings",
+          "external_id": "13520",
+          "title": "Mobile Engineer",
+          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/13520",
+          "apply_url": "https://galaxyholdings.co/en/job/mobile-engineer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-01-13",
+          "quote": "Analyze requirements, design, develop, and maintain mobile application features (native or cross-platform such as Flutter or React Native)."
+        }
+      ]
+    },
+    "react-native": {
+      "skills": [
+        "react-native"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 7,
+        "jobs_any": 16,
+        "pct_must": 0.114,
+        "pct_any": 0.203,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 5,
+          "unknown": 5
+        },
+        "by_role": {
+          "Mobile Application Developer": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471277,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-645a-08def3c2d2ba",
+          "title": "Mobile Developer (React native)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-645a-08def3c2d2ba",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qNa0JR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hiểu biết về HTML, CSS, JAVASCRIPT ES6, Có kiến thức về REACTJS, REACT NATIVE (Functional Programming, Hooks)."
+        },
+        {
+          "job_id": 2476827,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55860",
+          "title": "[HN] Product Engineer (AI Hardware & Mobile)",
+          "url": "https://techjobs.vn/companies/base/jobs/55860",
+          "apply_url": "https://careers.base.vn/job/hn-product-engineer-ai-hardware-mobile-55860",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience with React Native or native iOS/Android development."
+        },
+        {
+          "job_id": 1329862,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "540",
+          "title": "React Native Lead",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/540",
+          "apply_url": "https://career.fpt-software.com/jobs/react-native-lead-1787127469308",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-18",
+          "quote": "5+ years of experience in React Native development."
+        },
+        {
+          "job_id": 1814,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1986",
+          "title": "Senior iOS Engineer (Apple TV / tvOS Experience Preferred)",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1986",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1986/senior-ios-engineer-%28apple-tv---tvos-experience-preferred%29/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Experienced with Swift and React Native (using both of them to code)"
+        },
+        {
+          "job_id": 359,
+          "company_slug": "employment-hero",
+          "company_name": "Employment Hero",
+          "external_id": "1fd8a77d-aedf-46b4-81e5-04e78b9f0f51",
+          "title": "Mobile Engineer (React Native) - Remote, Vietnam",
+          "url": "https://techjobs.vn/companies/employment-hero/jobs/1fd8a77d-aedf-46b4-81e5-04e78b9f0f51",
+          "apply_url": "https://employmenthero.com/jobs/position/employment-hero-mobile-engineer-react-native-remote-vietnam-7ega8",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-20",
+          "quote": "5+ years of experience designing and building scalable software systems, with strong hands-on experience building and maintaining React Native applications in production."
+        },
+        {
+          "job_id": 2484045,
+          "company_slug": "larion",
+          "company_name": "LARION",
+          "external_id": "23312",
+          "title": "Mobile Engineer",
+          "url": "https://techjobs.vn/companies/larion/jobs/23312",
+          "apply_url": "https://larion.com/jobs/middle-mobile-developer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-28",
+          "quote": "Strong experience with React Native (JavaScript/TypeScript)"
+        }
+      ]
+    },
+    "mobile-architecture": {
+      "skills": [
+        "mobile-architecture"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 32,
+        "jobs_nice": 1,
+        "jobs_any": 33,
+        "pct_must": 0.405,
+        "pct_any": 0.418,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 16,
+          "lead_plus": 5,
+          "unknown": 7
+        },
+        "by_role": {
+          "Mobile Application Developer": 33
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 24
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Clean Architecture with MVVM or MVI. You can say where a rule belongs — view model, use case, or repository — and defend it."
+        },
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Strong knowledge of mobile architecture, app structure, and maintainable design patterns."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hiểu biết về mô hình kiến trúc MVVM, VIPER hoặc Clean Architecture."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hiểu và làm việc được với các mô hình MVC/MVP/MVVM. Có hiểu biết về Clean Architecture, Dependency Injection."
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Strong knowledge of Mobile Architecture, Clean Architecture, SOLID Principles, and Design Patterns."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Architecture: Mastery of MVVM and Coordinator patterns. Proficient in Clean Architecture and large-scale Modularization (dynamic frameworks/libraries)."
+        }
+      ]
+    },
+    "clean-architecture": {
+      "skills": [
+        "clean-architecture"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 27,
+        "jobs_nice": 2,
+        "jobs_any": 29,
+        "pct_must": 0.342,
+        "pct_any": 0.367,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 14,
+          "lead_plus": 6,
+          "unknown": 6
+        },
+        "by_role": {
+          "Mobile Application Developer": 29
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Clean Architecture with MVVM or MVI. You can say where a rule belongs — view model, use case, or repository — and defend it."
+        },
+        {
+          "job_id": 2343051,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1937",
+          "title": "Senior Flutter Software Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1937",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-flutter-software-engineer-epos-vietnam-1937",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "As an Android Software Engineer, you will work on building scalable, high-performance applications with a focus on performance optimization and clean architecture."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hiểu biết về mô hình kiến trúc MVVM, VIPER hoặc Clean Architecture."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Hiểu và làm việc được với các mô hình MVC/MVP/MVVM. Có hiểu biết về Clean Architecture, Dependency Injection."
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Strong knowledge of Mobile Architecture, Clean Architecture, SOLID Principles, and Design Patterns."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Architecture: Mastery of MVVM and Coordinator patterns. Proficient in Clean Architecture and large-scale Modularization (dynamic frameworks/libraries)."
+        }
+      ]
+    },
+    "design-patterns": {
+      "skills": [
+        "design-patterns",
+        "solid-principles"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 1,
+        "jobs_any": 18,
+        "pct_must": 0.215,
+        "pct_any": 0.228,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 4
+        },
+        "by_role": {
+          "Mobile Application Developer": 18
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2471277,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-4513-6ea4-645a-08def3c2d2ba",
+          "title": "Mobile Developer (React native)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-4513-6ea4-645a-08def3c2d2ba",
+          "apply_url": "https://careers.fptis.com/vi/jobs/qNa0JR",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hiểu biết về nguyên tắc SOLID (Single Responsibility Principle)."
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Strong knowledge of Mobile Architecture, Clean Architecture, SOLID Principles, and Design Patterns."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Code Health: Deep application of SOLID, YAGNI, and KISS principles. Strict adherence to coding conventions and documentation standards."
+        },
+        {
+          "job_id": 1621812,
+          "company_slug": "geocomply",
+          "company_name": "GeoComply",
+          "external_id": "ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "title": "Staff Mobile Engineer, Client Platforms",
+          "url": "https://techjobs.vn/companies/geocomply/jobs/ho-chi-minh-staff-mobile-engineer-client-platforms",
+          "apply_url": "https://www.geocomply.com/careers/all-jobs/ho-chi-minh-staff-mobile-engineer-client-platforms/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Software Design Proficiency: Excellent understanding of design patterns and architectural best practices for building scalable and maintainable mobile applications"
+        },
+        {
+          "job_id": 1512841,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "flutter-developer-2",
+          "title": "Flutter Developer",
+          "url": "https://techjobs.vn/companies/hblab/jobs/flutter-developer-2",
+          "apply_url": "https://hblab.vn/job/flutter-developer-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kiến thức về OOP, Design Patterns, Clean Code và kiến trúc ứng dụng."
+        },
+        {
+          "job_id": 768499,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-android-native-engineer-kotlin-3558",
+          "title": "Principal Android Native Engineer (Kotlin)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-android-native-engineer-kotlin-3558",
+          "apply_url": "https://andpad.vn/job/principal-android-native-engineer-kotlin-3558",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Experience in Clean Architecture design with SOLID principles, Jetpack Compose (as the modern UI toolkit), frameworks, and technologies selection based on application requirements"
+        }
+      ]
+    },
+    "coroutines": {
+      "skills": [
+        "coroutines"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 0,
+        "jobs_any": 22,
+        "pct_must": 0.278,
+        "pct_any": 0.278,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 11
+        },
+        "by_role": {
+          "Mobile Application Developer": 22
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 6
+          },
+          {
+            "city": "vietnam",
+            "jobs": 4
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Migrate RxJava flows to Coroutines and Flow, keeping Rx and Coroutines working side by side during the move."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Modern Swift: Deep expertise in Combine, Swift Concurrency (Async/Await), and Diffable DataSources."
+        },
+        {
+          "job_id": 1558306,
+          "company_slug": "spartan",
+          "company_name": "Spartan",
+          "external_id": "ie-2026-08-001",
+          "title": "iOS Engineer (Junior - Mid-Level)",
+          "url": "https://techjobs.vn/companies/spartan/jobs/ie-2026-08-001",
+          "apply_url": "https://careers.hirespartan.io/jobs/ie-2026-08-001",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-23",
+          "quote": "Experience with Swift Concurrency (async/await) or Combine"
+        },
+        {
+          "job_id": 954679,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-android-zalo-social",
+          "title": "(Senior) Software Engineer Android, Zalo Social",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-android-zalo-social",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-android-zalo-social-n-FwVzMPeINakMXPKg",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Strong understanding of Kotlin Coroutines and Flow for asynchronous programming and reactive state management;"
+        },
+        {
+          "job_id": 1826,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "1939",
+          "title": "Android Native TV Developer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/1939",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/1939/android-native-tv-developer/job",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Strong knowledge of Kotlin Coroutines for asynchronous programming"
+        },
+        {
+          "job_id": 1877612,
+          "company_slug": "bjak",
+          "company_name": "BJAK",
+          "external_id": "a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "title": "Mobile Application Developer - AI Neobank App",
+          "url": "https://techjobs.vn/companies/bjak/jobs/a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "apply_url": "https://jobs.ashbyhq.com/bjakcareer/a784dd4e-0638-444a-919f-b99cdd830dd6",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Good knowledge of Jetpack, Coroutines, Flow and modern Android architecture."
+        }
+      ]
+    },
+    "rest-api": {
+      "skills": [
+        "rest-api"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 28,
+        "jobs_nice": 2,
+        "jobs_any": 30,
+        "pct_must": 0.354,
+        "pct_any": 0.38,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 6,
+          "unknown": 16
+        },
+        "by_role": {
+          "Mobile Application Developer": 30
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 15
+          },
+          {
+            "city": "remote-vietnam",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2476827,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55860",
+          "title": "[HN] Product Engineer (AI Hardware & Mobile)",
+          "url": "https://techjobs.vn/companies/base/jobs/55860",
+          "apply_url": "https://careers.base.vn/job/hn-product-engineer-ai-hardware-mobile-55860",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience building backend APIs and web frontend applications."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Tích hợp API và làm việc với các hệ thống backend."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Có kinh nghiệm làm việc với RESTful API, JSON, XML."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Testing Culture: Hands-on experience writing Unit Tests, Automated UI Tests, and API Mocks/Stubs. You prioritize testable code over \"quick fixes.\""
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Strong knowledge of RESTful APIs, WebSockets/SocketIO, and integrating with backend services"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Is familiar with RESTful APIs and integrating mobile applications with back-end services. Experience with GraphQL would be a bonus."
+        }
+      ]
+    },
+    "graphql": {
+      "skills": [
+        "graphql"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 2,
+        "jobs_nice": 6,
+        "jobs_any": 8,
+        "pct_must": 0.025,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 6,
+          "unknown": 1
+        },
+        "by_role": {
+          "Mobile Application Developer": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 768499,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-android-native-engineer-kotlin-3558",
+          "title": "Principal Android Native Engineer (Kotlin)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-android-native-engineer-kotlin-3558",
+          "apply_url": "https://andpad.vn/job/principal-android-native-engineer-kotlin-3558",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Familiar with Restful / GraphQL API"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Is familiar with RESTful APIs and integrating mobile applications with back-end services. Experience with GraphQL would be a bonus."
+        },
+        {
+          "job_id": 1558306,
+          "company_slug": "spartan",
+          "company_name": "Spartan",
+          "external_id": "ie-2026-08-001",
+          "title": "iOS Engineer (Junior - Mid-Level)",
+          "url": "https://techjobs.vn/companies/spartan/jobs/ie-2026-08-001",
+          "apply_url": "https://careers.hirespartan.io/jobs/ie-2026-08-001",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-08-23",
+          "quote": "REST APIs or GraphQL"
+        },
+        {
+          "job_id": 1329862,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "540",
+          "title": "React Native Lead",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/540",
+          "apply_url": "https://career.fpt-software.com/jobs/react-native-lead-1787127469308",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-18",
+          "quote": "Experience with GraphQL."
+        },
+        {
+          "job_id": 2005,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120554",
+          "title": "Senior Quality Engineer (Automation Test)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120554",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Quality-Engineer--Automation-Test-_JR120554",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-24",
+          "quote": "Some experience in backend technologies as well as RESTful JSON APIs, GraphQL , Microservices"
+        }
+      ]
+    },
+    "firebase": {
+      "skills": [
+        "firebase"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 5,
+        "jobs_any": 9,
+        "pct_must": 0.051,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "by_role": {
+          "Mobile Application Developer": 9
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Ecosystem: Experience integrating and maintaining 3rd-party SDKs (e.g., Firebase, Analytics, Marketing tools like AppsFlyer, and UI frameworks like SnapKit/libraries across Android and iOS ecosystems)."
+        },
+        {
+          "job_id": 509039,
+          "company_slug": "raksul-vn",
+          "company_name": "Raksul Vietnam",
+          "external_id": "j305wvzdow",
+          "title": "Mobile Flutter Engineer (Banking)",
+          "url": "https://techjobs.vn/companies/raksul-vn/jobs/j305wvzdow",
+          "apply_url": "https://recruit-vn.raksul.com/career/j305wvzdow",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Mobile frontend: Dart, Flutter, Firebase, Codemagic, Maestro"
+        },
+        {
+          "job_id": 2484045,
+          "company_slug": "larion",
+          "company_name": "LARION",
+          "external_id": "23312",
+          "title": "Mobile Engineer",
+          "url": "https://techjobs.vn/companies/larion/jobs/23312",
+          "apply_url": "https://larion.com/jobs/middle-mobile-developer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-28",
+          "quote": "Experience working with RESTful APIs, HTTP networking, and backend integrations (e.g., Firebase)"
+        },
+        {
+          "job_id": 834316,
+          "company_slug": "tyme",
+          "company_name": "Tyme / GoTymeX",
+          "external_id": "23DF3FF226",
+          "title": "Android Engineer (Kotlin)",
+          "url": "https://techjobs.vn/companies/tyme/jobs/23DF3FF226",
+          "apply_url": "https://apply.workable.com/j/23DF3FF226",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-22",
+          "quote": "Having experience integrating mobile apps with web services, such as Firebase."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Hiểu biết về các công cụ theo dõi lỗi và phân tích dữ liệu như Firebase, Sentry."
+        },
+        {
+          "job_id": 2128898,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "500",
+          "title": "Lập trình viên iOS",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/500",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-ios.html",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-03",
+          "quote": "Có biết qua về Firebase, Realm, SQLite."
+        }
+      ]
+    },
+    "unit-testing": {
+      "skills": [
+        "unit-testing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 1,
+        "jobs_any": 17,
+        "pct_must": 0.203,
+        "pct_any": 0.215,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 2,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "by_role": {
+          "Mobile Application Developer": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2656800,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4464291053",
+          "title": "Senior Android Engineer",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464291053",
+          "apply_url": "https://www.linkedin.com/jobs/view/4464291053",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-12",
+          "quote": "Testing as a habit: unit tests for domain logic, fakes over heavy mocks, Compose UI tests on critical paths."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Testing Culture: Hands-on experience writing Unit Tests, Automated UI Tests, and API Mocks/Stubs. You prioritize testable code over \"quick fixes.\""
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Hands-on experience with unit testing, UI testing practices"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Write unit tests and integration tests to ensure code quality and reliability."
+        },
+        {
+          "job_id": 281131,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "android-developer-000450",
+          "title": "Android Developer",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/android-developer-000450",
+          "apply_url": "https://vindynamics.net/career/android-developer-000450.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-05",
+          "quote": "Expert in TDD, Unittest, instrumented test"
+        },
+        {
+          "job_id": 2005,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120554",
+          "title": "Senior Quality Engineer (Automation Test)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120554",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Quality-Engineer--Automation-Test-_JR120554",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-24",
+          "quote": "Experienced with Unit tests, UI Tests, API Testing: Mocks, Stubs;"
+        }
+      ]
+    },
+    "mobile-testing": {
+      "skills": [
+        "mobile-testing"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 1,
+        "jobs_nice": 0,
+        "jobs_any": 1,
+        "pct_must": 0.013,
+        "pct_any": 0.013,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "by_role": {
+          "Mobile Application Developer": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Good understanding of mobile testing, automation, and CI/CD practices."
+        }
+      ]
+    },
+    "mobile-performance": {
+      "skills": [
+        "performance-optimization",
+        "memory-management"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 23,
+        "jobs_nice": 0,
+        "jobs_any": 23,
+        "pct_must": 0.291,
+        "pct_any": 0.291,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 12,
+          "lead_plus": 5,
+          "unknown": 3
+        },
+        "by_role": {
+          "Mobile Application Developer": 23
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 19
+          },
+          {
+            "city": "da-nang",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2343051,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-1937",
+          "title": "Senior Flutter Software Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-1937",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-flutter-software-engineer-epos-vietnam-1937",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-07",
+          "quote": "Good understanding of framework principles, and practical experience in performance optimization for low-end device models, including but not limited to startup, memory, network, etc"
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Experience in source code review, design review, refactoring, and performance optimization."
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Solid experience working with offline storage, concurrency/threading, and performance optimization"
+        },
+        {
+          "job_id": 1512841,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "flutter-developer-2",
+          "title": "Flutter Developer",
+          "url": "https://techjobs.vn/companies/hblab/jobs/flutter-developer-2",
+          "apply_url": "https://hblab.vn/job/flutter-developer-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm debug và tối ưu hiệu năng ứng dụng Flutter."
+        },
+        {
+          "job_id": 1329862,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "540",
+          "title": "React Native Lead",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/540",
+          "apply_url": "https://career.fpt-software.com/jobs/react-native-lead-1787127469308",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-18",
+          "quote": "Experience with debugging and performance optimization."
+        },
+        {
+          "job_id": 954679,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-software-engineer-android-zalo-social",
+          "title": "(Senior) Software Engineer Android, Zalo Social",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-software-engineer-android-zalo-social",
+          "apply_url": "https://zalo.careers/job/senior-software-engineer-android-zalo-social-n-FwVzMPeINakMXPKg",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Strong understanding of Android fundamentals, including lifecycle, concurrency, networking, memory management, and UI rendering;"
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 20,
+        "jobs_nice": 6,
+        "jobs_any": 26,
+        "pct_must": 0.253,
+        "pct_any": 0.329,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 12,
+          "lead_plus": 7,
+          "unknown": 5
+        },
+        "by_role": {
+          "Mobile Application Developer": 26
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "da-nang",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2543668,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "chapter-lead-gma",
+          "title": "Chapter Lead GMA",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/chapter-lead-gma",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.4c0ad3f984df04440d11010f07648c41a339feffac4a20879bedaa7a55dcdfb5a57c9e2f3b384ff3",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-09",
+          "quote": "Good understanding of mobile testing, automation, and CI/CD practices."
+        },
+        {
+          "job_id": 2195704,
+          "company_slug": "lutech",
+          "company_name": "Lutech",
+          "external_id": "c4f44fc0-1583-4d70-9455-2d8341473174",
+          "title": "iOS Developer",
+          "url": "https://techjobs.vn/companies/lutech/jobs/c4f44fc0-1583-4d70-9455-2d8341473174",
+          "apply_url": "https://lutech.vn/career",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-04",
+          "quote": "Thành thạo Git, CI/CD, và các công cụ phát triển như Xcode."
+        },
+        {
+          "job_id": 1849814,
+          "company_slug": "nec-vietnam",
+          "company_name": "Nec Vietnam",
+          "external_id": "itviec-5834",
+          "title": "Senior Mobile Developer (Native iOS & Android)",
+          "url": "https://techjobs.vn/companies/nec-vietnam/jobs/itviec-5834",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-mobile-developer-native-ios-android-nec-vietnam-5834",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Familiarity with CI/CD, build automation, and cloud platforms (AWS, Azure, or GCP)."
+        },
+        {
+          "job_id": 1849827,
+          "company_slug": "ngan-hang-tmcp-phuong-dong-ocb",
+          "company_name": "Ngan Hang Tmcp Phuong Dong Ocb",
+          "external_id": "itviec-0704",
+          "title": "Middle/ Senior IOS Developer (Swift)",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-phuong-dong-ocb/jobs/itviec-0704",
+          "apply_url": "https://itviec.com/viec-lam-it/middle-senior-ios-developer-swift-ngan-hang-tmcp-phuong-dong-ocb-0704",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-28",
+          "quote": "Familiarity with CI/CD pipelines."
+        },
+        {
+          "job_id": 1790762,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bd79ed8833f55d54430f",
+          "title": "iOS Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bd79ed8833f55d54430f",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bd79ed8833f55d54430f",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Experience with CI/CD pipelines, Git workflows, and agile development (Scrum/Kanban)"
+        },
+        {
+          "job_id": 1747730,
+          "company_slug": "gft",
+          "company_name": "GFT",
+          "external_id": "1430215033",
+          "title": "iOS Developer (Ho Chi Minh City, VN, 700000)",
+          "url": "https://techjobs.vn/companies/gft/jobs/1430215033",
+          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-iOS-Developer-700000/1430215033/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Is familiar with continuous integration and deployment (CI/CD) practices. Experience with Harness would be a bonus."
+        }
+      ]
+    },
+    "mobile-release": {
+      "skills": [
+        "mobile-release"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 1,
+        "jobs_any": 4,
+        "pct_must": 0.038,
+        "pct_any": 0.051,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "by_role": {
+          "Mobile Application Developer": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1703,
+          "company_slug": "andpad",
+          "company_name": "ANDPAD Vietnam",
+          "external_id": "principal-ios-native-engineer-swift-4940",
+          "title": "Principal iOS Native Engineer (Swift)",
+          "url": "https://techjobs.vn/companies/andpad/jobs/principal-ios-native-engineer-swift-4940",
+          "apply_url": "https://andpad.vn/job/principal-ios-native-engineer-swift-4940",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-29",
+          "quote": "CI/CD: CircleCI / Bitrise / Fastlane / GitHub Actions"
+        },
+        {
+          "job_id": 2005,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120554",
+          "title": "Senior Quality Engineer (Automation Test)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120554",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Quality-Engineer--Automation-Test-_JR120554",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-24",
+          "quote": "Experienced in build management tools including continuous integration and delivery practices and tools (Gradle, FastLane/Jenkins/Git);"
+        },
+        {
+          "job_id": 1558306,
+          "company_slug": "spartan",
+          "company_name": "Spartan",
+          "external_id": "ie-2026-08-001",
+          "title": "iOS Engineer (Junior - Mid-Level)",
+          "url": "https://techjobs.vn/companies/spartan/jobs/ie-2026-08-001",
+          "apply_url": "https://careers.hirespartan.io/jobs/ie-2026-08-001",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-08-23",
+          "quote": "Experience publishing or maintaining apps on the App Store"
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 1,
+        "jobs_any": 10,
+        "pct_must": 0.114,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Mobile Application Developer": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1790768,
+          "company_slug": "everfit",
+          "company_name": "Everfit",
+          "external_id": "6646bc17ed8833f55d54430e",
+          "title": "Android Engineer",
+          "url": "https://techjobs.vn/companies/everfit/jobs/6646bc17ed8833f55d54430e",
+          "apply_url": "https://jobs.everfit.vn/jobs/6646bc17ed8833f55d54430e",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-27",
+          "quote": "Agile/Scrum development experience"
+        },
+        {
+          "job_id": 1511795,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-net-maui-developer",
+          "title": "Senior .NET (MAUI) Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-net-maui-developer",
+          "apply_url": "https://gem-corp.tech/careers/senior-net-maui-developer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Experience working in Agile/Scrum sprint-based teams"
+        },
+        {
+          "job_id": 344108,
+          "company_slug": "rakuten-fintech-vn",
+          "company_name": "Rakuten Fintech Vietnam",
+          "external_id": "mobile-developer",
+          "title": "Middle / Senior Mobile Developer",
+          "url": "https://techjobs.vn/companies/rakuten-fintech-vn/jobs/mobile-developer",
+          "apply_url": "mailto:rfv-rs_recruitment@rakuten.com?subject=Middle%20/%20Senior%20Mobile%20Developer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-06",
+          "quote": "Good experience with Agile development"
+        },
+        {
+          "job_id": 102978,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "573",
+          "title": "Senior Software Engineer (Mobile) - Android",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/573",
+          "apply_url": "https://careers.qualgo.net/jobs/senior-software-engineer-mobile-android-en-573",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-02",
+          "quote": "Experience working in an Agile environment."
+        },
+        {
+          "job_id": 359,
+          "company_slug": "employment-hero",
+          "company_name": "Employment Hero",
+          "external_id": "1fd8a77d-aedf-46b4-81e5-04e78b9f0f51",
+          "title": "Mobile Engineer (React Native) - Remote, Vietnam",
+          "url": "https://techjobs.vn/companies/employment-hero/jobs/1fd8a77d-aedf-46b4-81e5-04e78b9f0f51",
+          "apply_url": "https://employmenthero.com/jobs/position/employment-hero-mobile-engineer-react-native-remote-vietnam-7ega8",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-20",
+          "quote": "Championing Agile methodologies, and presenting and communicating effectively with stakeholders, senior management, and 3rd party vendors."
+        },
+        {
+          "job_id": 2484045,
+          "company_slug": "larion",
+          "company_name": "LARION",
+          "external_id": "23312",
+          "title": "Mobile Engineer",
+          "url": "https://techjobs.vn/companies/larion/jobs/23312",
+          "apply_url": "https://larion.com/jobs/middle-mobile-developer/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-28",
+          "quote": "Familiarity with Git and Agile/Scrum development processes"
+        }
+      ]
+    }
+  }
+}

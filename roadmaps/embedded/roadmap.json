@@ -1,0 +1,233 @@
+{
+  "slug": "embedded",
+  "sections": [
+    {
+      "id": "languages",
+      "title": {
+        "vi": "Ngôn ngữ",
+        "en": "Languages"
+      },
+      "topics": [
+        {
+          "topic": "c-lang",
+          "skills": [
+            "c"
+          ]
+        },
+        {
+          "topic": "cpp",
+          "skills": [
+            "cpp"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "scripting-perl-tcl",
+          "skills": [
+            "perl",
+            "tcl",
+            "bash"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng nhúng",
+        "en": "Embedded fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "embedded-systems",
+          "skills": [
+            "embedded-systems"
+          ]
+        },
+        {
+          "topic": "microcontrollers",
+          "skills": [
+            "microcontrollers"
+          ]
+        },
+        {
+          "topic": "peripheral-protocols",
+          "skills": [
+            "peripheral-protocols"
+          ]
+        },
+        {
+          "topic": "embedded-debugging",
+          "skills": [
+            "debugging",
+            "lab-instruments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os",
+      "title": {
+        "vi": "Hệ điều hành nhúng",
+        "en": "Embedded operating systems"
+      },
+      "topics": [
+        {
+          "topic": "rtos",
+          "skills": [
+            "rtos"
+          ]
+        },
+        {
+          "topic": "embedded-linux",
+          "skills": [
+            "embedded-linux"
+          ]
+        },
+        {
+          "topic": "linux-kernel",
+          "skills": [
+            "linux-kernel"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "concurrency",
+          "skills": [
+            "concurrency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automotive",
+      "title": {
+        "vi": "Chuyên sâu ô tô",
+        "en": "Automotive track"
+      },
+      "topics": [
+        {
+          "topic": "automotive-networks",
+          "skills": [
+            "automotive-networks"
+          ]
+        },
+        {
+          "topic": "autosar",
+          "skills": [
+            "autosar"
+          ]
+        },
+        {
+          "topic": "uds",
+          "skills": [
+            "uds"
+          ]
+        },
+        {
+          "topic": "vector-tools",
+          "skills": [
+            "vector-tools"
+          ]
+        },
+        {
+          "topic": "functional-safety",
+          "skills": [
+            "functional-safety"
+          ]
+        },
+        {
+          "topic": "aspice",
+          "skills": [
+            "aspice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "title": {
+        "vi": "Chuyên sâu phần cứng",
+        "en": "Hardware track"
+      },
+      "topics": [
+        {
+          "topic": "pcb-design",
+          "skills": [
+            "pcb-design"
+          ]
+        },
+        {
+          "topic": "signal-integrity",
+          "skills": [
+            "signal-integrity"
+          ]
+        },
+        {
+          "topic": "asic-verification",
+          "skills": [
+            "asic-verification",
+            "systemverilog",
+            "verilog"
+          ]
+        },
+        {
+          "topic": "power-electronics",
+          "skills": [
+            "power-electronics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "vi": "Công cụ và quy trình",
+        "en": "Tools and process"
+      },
+      "topics": [
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        },
+        {
+          "topic": "unit-testing",
+          "skills": [
+            "unit-testing"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "simulink",
+          "skills": [
+            "simulink"
+          ]
+        },
+        {
+          "topic": "agile-scrum",
+          "skills": [
+            "agile",
+            "scrum"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1760 @@
+{
+  "schema_version": 1,
+  "roadmap": "erp-crm-developer",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 58,
+  "companies": 23,
+  "jobs_by_seniority": {
+    "intern_fresher": 4,
+    "junior": 4,
+    "mid": 4,
+    "senior": 22,
+    "lead_plus": 2,
+    "unknown": 22
+  },
+  "jobs_by_role": {
+    "Enterprise Application Developer (CRM)": 25,
+    "ERP Consultant": 33
+  },
+  "topics": {
+    "erp": {
+      "skills": [
+        "erp"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.103,
+        "pct_any": 0.103,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 1,
+          "ERP Consultant": 5
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "nha-trang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1512846,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-fpm-netsuite",
+          "title": "BA/FPM Netsuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-fpm-netsuite",
+          "apply_url": "https://hblab.vn/job/ba-fpm-netsuite",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có kinh nghiệm thực tế với Oracle NetSuite ở level Senior hoặc vị trí tương đương"
+        },
+        {
+          "job_id": 1133442,
+          "company_slug": "gmo-z-com-runsystem",
+          "company_name": "GMO-Z.com RUNSYSTEM",
+          "external_id": "chuyen-vien-kinh-doanh-giai-phap-chuyen-doi-so-smes",
+          "title": "CHUYÊN VIÊN KINH DOANH GIẢI PHÁP CHUYỂN ĐỔI SỐ (SMEs)",
+          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/chuyen-vien-kinh-doanh-giai-phap-chuyen-doi-so-smes",
+          "apply_url": "https://runsystem.net/vi/tuyen-dung/chuyen-vien-kinh-doanh-giai-phap-chuyen-doi-so-smes",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-16",
+          "quote": "Tư vấn và kinh doanh các giải pháp Chuyển đổi số như ERP, CRM, HRM, AI, Chatbot, eOffice... cho doanh nghiệp SMEs."
+        },
+        {
+          "job_id": 1061295,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1357242355",
+          "title": "Technical Consultant (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1357242355",
+          "apply_url": "https://careers.hcltech.com/job/Technical-Consultant/1357242355/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-15",
+          "quote": "1. To analyze |define and design technical solution for ERP productâs enhancement and work towards continuous improvement during product implementation and production support stages."
+        },
+        {
+          "job_id": 522359,
+          "company_slug": "gravity-global",
+          "company_name": "Gravity Global",
+          "external_id": "487034",
+          "title": "NetSuite Developer",
+          "url": "https://techjobs.vn/companies/gravity-global/jobs/487034",
+          "apply_url": "https://gravityglobal.pinpointhq.com/en/postings/a7936763-f7c1-405b-8839-7ddb91f9a997",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-08",
+          "quote": "The NetSuite Technical Consultant will help design, shape and deliver high-quality NetSuite solutions."
+        },
+        {
+          "job_id": 119979,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "11",
+          "title": "Administrator CRM - One of the UK leading financial services companies",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/11",
+          "apply_url": "https://career.fpt-software.com/jobs/administrator-crm-one-of-the-uks-leading-financial-services-companies",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-09-22",
+          "quote": "Experience in CRM administration and configuration, particularly with Microsoft Dynamics 365."
+        }
+      ]
+    },
+    "business-analysis": {
+      "skills": [
+        "business-analysis"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 0,
+        "jobs_any": 3,
+        "pct_must": 0.052,
+        "pct_any": 0.052,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 1,
+          "ERP Consultant": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527247,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-4648",
+          "title": "Nhân viên triển khai phần mềm ERP/DMS",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-4648",
+          "apply_url": "https://itviec.com/viec-lam-it/nhan-vien-trien-khai-phan-mem-erp-dms-hqsoft-4648",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "At least 2 years of experience in Business Analysis, Software Implementation, or IT Consulting"
+        },
+        {
+          "job_id": 1512846,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-fpm-netsuite",
+          "title": "BA/FPM Netsuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-fpm-netsuite",
+          "apply_url": "https://hblab.vn/job/ba-fpm-netsuite",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Khảo sát yêu cầu, thực hiện Business Analysis / Fit & Gap Analysis và đề xuất giải pháp phù hợp với nghiệp vụ khách hàng."
+        },
+        {
+          "job_id": 1461944,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726966",
+          "title": "T&T Consultant - ETP As A Service/Operate - (SFDC Admin with Japanese Language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726966",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-ETP-As-A-ServiceOperate-%28SFDC-Admin-with-Japanese-Language%29-SEA-Ho-C/1355726966/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Project management and business analysis skills"
+        }
+      ]
+    },
+    "requirements-documentation": {
+      "skills": [
+        "requirements-documentation"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.103,
+        "pct_any": 0.103,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "ERP Consultant": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2751047,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149227870",
+          "title": "[SX/BSV-VN] SAP FICO Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149227870",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149227870",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Create functional specification and work with technical team for change requests."
+        },
+        {
+          "job_id": 2527247,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-4648",
+          "title": "Nhân viên triển khai phần mềm ERP/DMS",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-4648",
+          "apply_url": "https://itviec.com/viec-lam-it/nhan-vien-trien-khai-phan-mem-erp-dms-hqsoft-4648",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Strong understanding of business analysis methodologies and documentation"
+        },
+        {
+          "job_id": 1191410,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12772",
+          "title": "SAP FICO CONSULTANT",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12772",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/sap-fico-consultant-12772",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Viết Functional Specification (FS) cho các yêu cầu phát triển/tuỳ biến (report, form, enhancement, interface) và làm việc với team ABAP để triển khai."
+        },
+        {
+          "job_id": 119969,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "265",
+          "title": "SAP (MM/SD) Functional Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/265",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-mm-sd-functional-consultant",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-18",
+          "quote": "Collaborate with project teams, prepare documentation, test scripts, and assist with user training."
+        },
+        {
+          "job_id": 1190165,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143739654",
+          "title": "[SX/EIT-MM] Junior SAP SD Consultant ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143739654",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143739654",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Develop user manuals, training materials, and process documentation as per Bosch quality standards."
+        }
+      ]
+    },
+    "sap": {
+      "skills": [
+        "sap"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 6,
+        "jobs_any": 16,
+        "pct_must": 0.172,
+        "pct_any": 0.276,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 1,
+          "senior": 10,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "ERP Consultant": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "long-thanh",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1461914,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726866",
+          "title": "T&T Consultant - SAP MM (Japanese language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726866",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-SAP-MM-%28Japanese-language%29-SEA-Ho-C/1355726866/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Have at least 3-5 years’ experience working with the SAP S/4HANA or SAP ECC as a support team member, implementation team member of SAP MM"
+        },
+        {
+          "job_id": 1190164,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143740199",
+          "title": "[SX/EIT-MM] Senior SAP SD Consultant - Joining Bonus Available",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143740199",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143740199",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "5+yrs experience in SAP Order-to-Cash (O2C) process on both SAP R/3 and SAP S/4HANA."
+        },
+        {
+          "job_id": 1191410,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12772",
+          "title": "SAP FICO CONSULTANT",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12772",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/sap-fico-consultant-12772",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Kinh nghiệm triển khai SAP S/4HANA (đã từng làm rollout ECC → S/4HANA)."
+        },
+        {
+          "job_id": 119969,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "265",
+          "title": "SAP (MM/SD) Functional Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/265",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-mm-sd-functional-consultant",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-18",
+          "quote": "Experience with SAP S/4HANA full lifecycle."
+        },
+        {
+          "job_id": 109080,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5175",
+          "title": "[HN] Middle SAP LOG Consultant (AMS)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5175",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-middle-sap-log-consultant-ams-5175",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-02",
+          "quote": null
+        },
+        {
+          "job_id": 1512846,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-fpm-netsuite",
+          "title": "BA/FPM Netsuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-fpm-netsuite",
+          "apply_url": "https://hblab.vn/job/ba-fpm-netsuite",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": null
+        }
+      ]
+    },
+    "sap-modules": {
+      "skills": [
+        "sap-modules"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 16,
+        "jobs_nice": 0,
+        "jobs_any": 16,
+        "pct_must": 0.276,
+        "pct_any": 0.276,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "ERP Consultant": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2751047,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149227870",
+          "title": "[SX/BSV-VN] SAP FICO Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149227870",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149227870",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Experience in business printing, preparing functional documents, preparing testing scenarios and configuring SAP FI/CO."
+        },
+        {
+          "job_id": 1461914,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726866",
+          "title": "T&T Consultant - SAP MM (Japanese language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726866",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-SAP-MM-%28Japanese-language%29-SEA-Ho-C/1355726866/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Have at least 3-5 years’ experience working with the SAP S/4HANA or SAP ECC as a support team member, implementation team member of SAP MM"
+        },
+        {
+          "job_id": 1191410,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12772",
+          "title": "SAP FICO CONSULTANT",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12772",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/sap-fico-consultant-12772",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Chúng tôi đang tìm kiếm một SAP FICO Consultant có tối thiểu 5 năm kinh nghiệm triển khai/hỗ trợ vận hành hệ thống SAP (ECC/S4HANA) ở mảng Tài chính"
+        },
+        {
+          "job_id": 749749,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5178",
+          "title": "[HN] SAP LOG CONSULTANT",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5178",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-sap-log-consultant-5178",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": "Minimum 5-7 years of experience in SAP Logistics module implementation/support (MM, SD, WM/EWM, PP, etc.)."
+        },
+        {
+          "job_id": 2471140,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0131001",
+          "title": "SAP SD Consultant",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0131001",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/SAP-SD-Consultant_R0131001",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Mandatory skills : SAP SD"
+        },
+        {
+          "job_id": 104488,
+          "company_slug": "accenture",
+          "company_name": "Accenture",
+          "external_id": "R00317995",
+          "title": "SAP FICO / JVA Consultant – Oil & Gas",
+          "url": "https://techjobs.vn/companies/accenture/jobs/R00317995",
+          "apply_url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Ho-ChiMinh-Viettel-Building/Senior-SAP-BPE-Consultant--S-4HANA-O2C-_R00317995",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-03",
+          "quote": "We are seeking an experienced SAP FICO / Joint Venture Accounting (JVA) Consultant to join our team on-site, supporting financial operations within the Oil & Gas sector."
+        }
+      ]
+    },
+    "sap-technical": {
+      "skills": [
+        "sap-technical"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 0,
+        "jobs_any": 6,
+        "pct_must": 0.103,
+        "pct_any": 0.103,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "ERP Consultant": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2751047,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000149227870",
+          "title": "[SX/BSV-VN] SAP FICO Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000149227870",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000149227870",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-14",
+          "quote": "Knowledgeable of SAP ABAP, iDocs, LSWM, BAPIs, Enhancement framework."
+        },
+        {
+          "job_id": 109081,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5174",
+          "title": "[HN] SAP Technical Consultant (AMS)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5174",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-sap-technical-consultant-ams-5174",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Strong knowledge of ABAP Cloud development standards"
+        },
+        {
+          "job_id": 119969,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "265",
+          "title": "SAP (MM/SD) Functional Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/265",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-mm-sd-functional-consultant",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-18",
+          "quote": "Support FPT teams with SAP integration expertise (excluding configuration changes)."
+        },
+        {
+          "job_id": 1461914,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726866",
+          "title": "T&T Consultant - SAP MM (Japanese language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726866",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-SAP-MM-%28Japanese-language%29-SEA-Ho-C/1355726866/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": null
+        },
+        {
+          "job_id": 119973,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "277",
+          "title": "SAP Fiori Technical Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/277",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-fiori-technical-consultant",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-03-04",
+          "quote": "Strong experience in SAP Fiori development with SAPUI5, JavaScript, HTML5, CSS3."
+        },
+        {
+          "job_id": 1461942,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355734066",
+          "title": "T&T Consultant - SAP EWM/TM (Japanese language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355734066",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-SAP-EWMTM-%28Japanese-language%29-SEA-Ho-C/1355734066/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": null
+        }
+      ]
+    },
+    "salesforce": {
+      "skills": [
+        "salesforce"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.121,
+        "pct_any": 0.121,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi-da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757386,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "561",
+          "title": "Salesforce Engineer (Middle up)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/561",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-engineer-middle-up",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-13",
+          "quote": "Minimum 3–5 years of experience in Salesforce development."
+        },
+        {
+          "job_id": 2339917,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "middle-salesforce-developer",
+          "title": "Middle Salesforce Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/middle-salesforce-developer",
+          "apply_url": "https://gem-corp.tech/careers/middle-salesforce-developer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-07",
+          "quote": "3+ years of experience developing on the Salesforce platform using Apex and Lightning Web Components (LWC)."
+        },
+        {
+          "job_id": 2195554,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44605",
+          "title": "Salesforce Developer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44605",
+          "apply_url": "https://careers.amaris.com/jobs/44605",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "From 4+ years’ hands-on experience with Salesforce development , including a good understanding of the Salesforce ecosystem."
+        },
+        {
+          "job_id": 1461944,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726966",
+          "title": "T&T Consultant - ETP As A Service/Operate - (SFDC Admin with Japanese Language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726966",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-ETP-As-A-ServiceOperate-%28SFDC-Admin-with-Japanese-Language%29-SEA-Ho-C/1355726966/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "3-5 years of experience as a Salesforce administrator in a similar environment"
+        },
+        {
+          "job_id": 175328,
+          "company_slug": "ominext",
+          "company_name": "Ominext",
+          "external_id": "salesforce-developer",
+          "title": "セールスフォースデベロッパー (Salesforce Developer）",
+          "url": "https://techjobs.vn/companies/ominext/jobs/salesforce-developer",
+          "apply_url": "https://tuyendung.omigroup.vn/r/salesforce-developer.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "セールスフォースデベロッパー (Salesforce Developer）"
+        },
+        {
+          "job_id": 330983,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32999",
+          "title": "Senior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32999",
+          "apply_url": "https://careers.smartosc.com/job/senior-salesforce-developer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Provide Salesforce technology expertise for solution design and technical implementation"
+        }
+      ]
+    },
+    "servicenow": {
+      "skills": [
+        "servicenow"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 1,
+        "jobs_any": 10,
+        "pct_must": 0.155,
+        "pct_any": 0.172,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 9,
+          "ERP Consultant": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2477762,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23847262",
+          "title": "ServiceNow Fresher",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23847262",
+          "apply_url": "https://careers.dxc.com/job/23847262/servicenow-fresher-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "DXC Vietnam is seeking passionate and talented graduates to join our ServiceNow team as part of the DXC Early Career Professional (DECP) Program ."
+        },
+        {
+          "job_id": 1511803,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-servicenow-hcm",
+          "title": "Senior ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-servicenow-hcm",
+          "apply_url": "https://gem-corp.tech/careers/senior-servicenow-hcm",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Documentation : Document ServiceNow applications, configurations, and processes to ensure proper knowledge transfer and maintenance."
+        },
+        {
+          "job_id": 119977,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "272",
+          "title": "Middle Up SAP Workday Intergration",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/272",
+          "apply_url": "https://career.fpt-software.com/jobs/middle-up-sap-workday-intergration",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-03-04",
+          "quote": null
+        },
+        {
+          "job_id": 1511815,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "servicenow-developer-japanese-n3",
+          "title": "ServiceNow Developer – Japanese N3+",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/servicenow-developer-japanese-n3",
+          "apply_url": "https://gem-corp.tech/careers/servicenow-developer-japanese-n3",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "1-2+ year of experience in ServiceNow Core Platform development with a good understanding of ITSM processes."
+        },
+        {
+          "job_id": 684222,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23683704",
+          "title": "SeviceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23683704",
+          "apply_url": "https://careers.dxc.com/job/23683704/sevicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "We are seeking a talented and experienced ServiceNow Developer to join our team."
+        },
+        {
+          "job_id": 68186,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23578384",
+          "title": "ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23578384",
+          "apply_url": "https://careers.dxc.com/job/23578384/servicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-09",
+          "quote": "✅ Minimum 3+ years of experience in JavaScript and ServiceNow platform"
+        }
+      ]
+    },
+    "itil": {
+      "skills": [
+        "itil"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.121,
+        "pct_any": 0.121,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1511803,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-servicenow-hcm",
+          "title": "Senior ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-servicenow-hcm",
+          "apply_url": "https://gem-corp.tech/careers/senior-servicenow-hcm",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "5+ years of hands-on development experience with ServiceNow, including core platform and one or more advanced modules (e.g. ITSM, ITOM, ITAM)"
+        },
+        {
+          "job_id": 684222,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23683704",
+          "title": "SeviceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23683704",
+          "apply_url": "https://careers.dxc.com/job/23683704/sevicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Knowledge of ITIL processes and best practices."
+        },
+        {
+          "job_id": 1511815,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "servicenow-developer-japanese-n3",
+          "title": "ServiceNow Developer – Japanese N3+",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/servicenow-developer-japanese-n3",
+          "apply_url": "https://gem-corp.tech/careers/servicenow-developer-japanese-n3",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "1-2+ year of experience in ServiceNow Core Platform development with a good understanding of ITSM processes."
+        }
+      ]
+    },
+    "javascript": {
+      "skills": [
+        "javascript"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 1,
+        "jobs_any": 13,
+        "pct_must": 0.207,
+        "pct_any": 0.224,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 12,
+          "ERP Consultant": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2477762,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23847262",
+          "title": "ServiceNow Fresher",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23847262",
+          "apply_url": "https://careers.dxc.com/job/23847262/servicenow-fresher-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Knowledge of JavaScript."
+        },
+        {
+          "job_id": 1511803,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-servicenow-hcm",
+          "title": "Senior ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-servicenow-hcm",
+          "apply_url": "https://gem-corp.tech/careers/senior-servicenow-hcm",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Expert-level knowledge of JavaScript, Glide Record, Glide Form, AngularJS, HTML, CSS, and other web technologies relevant to ServiceNow development."
+        },
+        {
+          "job_id": 37839,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120667",
+          "title": "Senior Adobe Campaign Engineer - Martech",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120667",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Adobe-Campaign-Engineer---Martech_JR120667",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Strong skills in using XML, Java, Javascript"
+        },
+        {
+          "job_id": 119973,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "277",
+          "title": "SAP Fiori Technical Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/277",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-fiori-technical-consultant",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-03-04",
+          "quote": "Strong experience in SAP Fiori development with SAPUI5, JavaScript, HTML5, CSS3."
+        },
+        {
+          "job_id": 944648,
+          "company_slug": "avepoint",
+          "company_name": "AvePoint",
+          "external_id": "6923685",
+          "title": "Junior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/avepoint/jobs/6923685",
+          "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6923685",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Nice to have: Platform Developer II , Sales Cloud Consultant, Service Cloud Consultant, JavaScript Developer I, Sharing & Visibility Designer, Integration Architect"
+        },
+        {
+          "job_id": 1511815,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "servicenow-developer-japanese-n3",
+          "title": "ServiceNow Developer – Japanese N3+",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/servicenow-developer-japanese-n3",
+          "apply_url": "https://gem-corp.tech/careers/servicenow-developer-japanese-n3",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Good working knowledge of HTML, CSS, and basic JavaScript."
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 2,
+        "jobs_any": 7,
+        "pct_must": 0.086,
+        "pct_any": 0.121,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 5,
+          "ERP Consultant": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 684222,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23683704",
+          "title": "SeviceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23683704",
+          "apply_url": "https://careers.dxc.com/job/23683704/sevicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Proficiency in SQL and database management systems."
+        },
+        {
+          "job_id": 2527247,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-4648",
+          "title": "Nhân viên triển khai phần mềm ERP/DMS",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-4648",
+          "apply_url": "https://itviec.com/viec-lam-it/nhan-vien-trien-khai-phan-mem-erp-dms-hqsoft-4648",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with SQL or data querying tools is a plus"
+        },
+        {
+          "job_id": 109081,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5174",
+          "title": "[HN] SAP Technical Consultant (AMS)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5174",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-sap-technical-consultant-ams-5174",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Understanding of Database administration (SAP Hana, SQL, Oracle, DB2..) and Operating system administration (relevant Windows, Unix/AIX) is a plus."
+        }
+      ]
+    },
+    "system-integration": {
+      "skills": [
+        "system-integration",
+        "soap",
+        "rest-api"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 1,
+        "jobs_any": 11,
+        "pct_must": 0.172,
+        "pct_any": 0.19,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 10,
+          "ERP Consultant": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1511803,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-servicenow-hcm",
+          "title": "Senior ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-servicenow-hcm",
+          "apply_url": "https://gem-corp.tech/careers/senior-servicenow-hcm",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Testing and Deployment : Perform thorough testing, including unit testing, integration testing, and user acceptance testing, to ensure the quality and reliability of developed solutions. Coordinate and execute deployment activities."
+        },
+        {
+          "job_id": 684222,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23683704",
+          "title": "SeviceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23683704",
+          "apply_url": "https://careers.dxc.com/job/23683704/sevicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Testing and Deployment: Perform thorough testing, including unit testing, integration testing, and user acceptance testing, to ensure the quality and reliability of developed solutions. Coordinate and execute deployment activities."
+        },
+        {
+          "job_id": 109081,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "5174",
+          "title": "[HN] SAP Technical Consultant (AMS)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/5174",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-sap-technical-consultant-ams-5174",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-02",
+          "quote": "Hands-on experience with RAP (ABAP RESTful Programming Model) to build OData services."
+        },
+        {
+          "job_id": 119979,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "11",
+          "title": "Administrator CRM - One of the UK leading financial services companies",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/11",
+          "apply_url": "https://career.fpt-software.com/jobs/administrator-crm-one-of-the-uks-leading-financial-services-companies",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-09-22",
+          "quote": "Knowledge of system integration and API connectivity between CRM and other platforms."
+        },
+        {
+          "job_id": 944648,
+          "company_slug": "avepoint",
+          "company_name": "AvePoint",
+          "external_id": "6923685",
+          "title": "Junior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/avepoint/jobs/6923685",
+          "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6923685",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Familiarity with or exposure to Salesforce integrations with external systems (REST/SOAP APIs, middleware)."
+        },
+        {
+          "job_id": 762018,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120663",
+          "title": "Senior Adobe Workfront Engineer - Martech",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120663",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Adobe-Workfront-Engineer---Martech_JR120663",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": null
+        }
+      ]
+    },
+    "uat": {
+      "skills": [
+        "uat"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.086,
+        "pct_any": 0.086,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "ERP Consultant": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527247,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-4648",
+          "title": "Nhân viên triển khai phần mềm ERP/DMS",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-4648",
+          "apply_url": "https://itviec.com/viec-lam-it/nhan-vien-trien-khai-phan-mem-erp-dms-hqsoft-4648",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Participate in and support User Acceptance Testing (UAT) with clients and QC teams"
+        },
+        {
+          "job_id": 1512846,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-fpm-netsuite",
+          "title": "BA/FPM Netsuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-fpm-netsuite",
+          "apply_url": "https://hblab.vn/job/ba-fpm-netsuite",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có khả năng phối hợp với Dev trong quá trình phát triển, kiểm thử, UAT và triển khai hệ thống"
+        },
+        {
+          "job_id": 1190165,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143739654",
+          "title": "[SX/EIT-MM] Junior SAP SD Consultant ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143739654",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143739654",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Support Business Users in executing test cases during test cycles like Integration testing & UAT Create/Support in creating test defects and follow until defect resolution Understand the existing cutover list and task execute as per…"
+        },
+        {
+          "job_id": 1191410,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12772",
+          "title": "SAP FICO CONSULTANT",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12772",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/sap-fico-consultant-12772",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Có kinh nghiệm viết Functional Specification, thực hiện Unit Test/Integration Test, và hỗ trợ UAT."
+        }
+      ]
+    },
+    "user-training": {
+      "skills": [
+        "user-training"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 0,
+        "jobs_any": 3,
+        "pct_must": 0.052,
+        "pct_any": 0.052,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "ERP Consultant": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2527247,
+          "company_slug": "hqsoft",
+          "company_name": "Hqsoft",
+          "external_id": "itviec-4648",
+          "title": "Nhân viên triển khai phần mềm ERP/DMS",
+          "url": "https://techjobs.vn/companies/hqsoft/jobs/itviec-4648",
+          "apply_url": "https://itviec.com/viec-lam-it/nhan-vien-trien-khai-phan-mem-erp-dms-hqsoft-4648",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Conduct user training sessions and prepare user manuals/documentation"
+        },
+        {
+          "job_id": 1512846,
+          "company_slug": "hblab",
+          "company_name": "HBLAB",
+          "external_id": "ba-fpm-netsuite",
+          "title": "BA/FPM Netsuite",
+          "url": "https://techjobs.vn/companies/hblab/jobs/ba-fpm-netsuite",
+          "apply_url": "https://hblab.vn/job/ba-fpm-netsuite",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Có khả năng training và hỗ trợ user trong quá trình vận hành, xử lý các vấn đề phát sinh"
+        },
+        {
+          "job_id": 119969,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "265",
+          "title": "SAP (MM/SD) Functional Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/265",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-mm-sd-functional-consultant",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-18",
+          "quote": "Participate in SAP S/4HANA implementation and rollout projects, including preparation, realization, and Go-Live."
+        }
+      ]
+    },
+    "agile-scrum": {
+      "skills": [
+        "agile",
+        "scrum"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 0,
+        "jobs_any": 13,
+        "pct_must": 0.224,
+        "pct_any": 0.224,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 10,
+          "ERP Consultant": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1511803,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "senior-servicenow-hcm",
+          "title": "Senior ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/senior-servicenow-hcm",
+          "apply_url": "https://gem-corp.tech/careers/senior-servicenow-hcm",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-23",
+          "quote": "Familiarity with Agile/Scrum delivery frameworks and tools."
+        },
+        {
+          "job_id": 1461914,
+          "company_slug": "deloitte-vietnam",
+          "company_name": "Deloitte Vietnam",
+          "external_id": "1355726866",
+          "title": "T&T Consultant - SAP MM (Japanese language) - SEA (Ho Chi Minh City, Ho Chi Minh City, VN)",
+          "url": "https://techjobs.vn/companies/deloitte-vietnam/jobs/1355726866",
+          "apply_url": "https://jobs.sea.deloitte.com/job/Ho-Chi-Minh-City-T&T-Consultant-SAP-MM-%28Japanese-language%29-SEA-Ho-C/1355726866/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-22",
+          "quote": "Have experience working on traditional waterfall and/or Agile delivery approach"
+        },
+        {
+          "job_id": 684222,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23683704",
+          "title": "SeviceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23683704",
+          "apply_url": "https://careers.dxc.com/job/23683704/sevicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Familiarity with agile development methodologies and DevOps practices."
+        },
+        {
+          "job_id": 37839,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120667",
+          "title": "Senior Adobe Campaign Engineer - Martech",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120667",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Adobe-Campaign-Engineer---Martech_JR120667",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Agile development practices"
+        },
+        {
+          "job_id": 119973,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "277",
+          "title": "SAP Fiori Technical Consultant",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/277",
+          "apply_url": "https://career.fpt-software.com/jobs/sap-fiori-technical-consultant",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-03-04",
+          "quote": "Familiarity with SAP BTP and Agile methodologies."
+        },
+        {
+          "job_id": 944648,
+          "company_slug": "avepoint",
+          "company_name": "AvePoint",
+          "external_id": "6923685",
+          "title": "Junior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/avepoint/jobs/6923685",
+          "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6923685",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Experience with Agile/Scrum methodologies."
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 1,
+        "jobs_any": 6,
+        "pct_must": 0.086,
+        "pct_any": 0.103,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi-da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757386,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "561",
+          "title": "Salesforce Engineer (Middle up)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/561",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-engineer-middle-up",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-13",
+          "quote": "Experience with Salesforce CLI, Git, CI/CD, and multi-environment deployment (Dev / UAT / Prod)."
+        },
+        {
+          "job_id": 1725179,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119944",
+          "title": "Senior Analyst, Engineer",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119944",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Analyst--Engineer_JR119944",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-26",
+          "quote": "Experience working with CI/CD, automated testing and deployment pipelines"
+        },
+        {
+          "job_id": 330983,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32999",
+          "title": "Senior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32999",
+          "apply_url": "https://careers.smartosc.com/job/senior-salesforce-developer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "DevOps: Experience with Git, SFDX, and CI/CD pipelines (Copado, Gearset, or Azure DevOps)."
+        },
+        {
+          "job_id": 868,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18242-software-engineer-ii-f05245a6063e46de780738fad1b3e4",
+          "title": "Software Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/18242-software-engineer-ii-f05245a6063e46de780738fad1b3e4",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18242-software-engineer-ii-f05245a6063e46de780738fad1b3e4",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-07-27",
+          "quote": "Optimize Operations Infrastructure: Share your expertise in modern deployment practices (CI/CD) and container orchestration with the team, fostering a culture of continuous learning and system stability."
+        },
+        {
+          "job_id": 944648,
+          "company_slug": "avepoint",
+          "company_name": "AvePoint",
+          "external_id": "6923685",
+          "title": "Junior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/avepoint/jobs/6923685",
+          "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6923685",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Familiarity with CI/CD tools for Salesforce (Gearset, Copado, Jenkins, etc.)."
+        },
+        {
+          "job_id": 37839,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120667",
+          "title": "Senior Adobe Campaign Engineer - Martech",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120667",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Adobe-Campaign-Engineer---Martech_JR120667",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "CI/CD tools, Jenkins preferred"
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 0,
+        "jobs_any": 5,
+        "pct_must": 0.086,
+        "pct_any": 0.086,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "Enterprise Application Developer (CRM)": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi-da-nang",
+            "jobs": 1
+          },
+          {
+            "city": "tokyo",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2757386,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "561",
+          "title": "Salesforce Engineer (Middle up)",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/561",
+          "apply_url": "https://career.fpt-software.com/jobs/salesforce-engineer-middle-up",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-13",
+          "quote": "Experience with Salesforce CLI, Git, CI/CD, and multi-environment deployment (Dev / UAT / Prod)."
+        },
+        {
+          "job_id": 2195554,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "44605",
+          "title": "Salesforce Developer (Middle/Senior)",
+          "url": "https://techjobs.vn/companies/amaris/jobs/44605",
+          "apply_url": "https://careers.amaris.com/jobs/44605",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Familiarity with DevOps tools and practices, including source control (e.g., Git, Bitbucket, SVN), Jira, Jenkins, and cloud solutions like AWS services (Step Functions, Lambda, DB)."
+        },
+        {
+          "job_id": 175328,
+          "company_slug": "ominext",
+          "company_name": "Ominext",
+          "external_id": "salesforce-developer",
+          "title": "セールスフォースデベロッパー (Salesforce Developer）",
+          "url": "https://techjobs.vn/companies/ominext/jobs/salesforce-developer",
+          "apply_url": "https://tuyendung.omigroup.vn/r/salesforce-developer.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-03",
+          "quote": "Git、SVNなどのバージョン管理ツールの利用経験"
+        },
+        {
+          "job_id": 37839,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120667",
+          "title": "Senior Adobe Campaign Engineer - Martech",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120667",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-Adobe-Campaign-Engineer---Martech_JR120667",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "Rally, Confluence and git"
+        },
+        {
+          "job_id": 330983,
+          "company_slug": "smartosc",
+          "company_name": "SmartOSC",
+          "external_id": "32999",
+          "title": "Senior Salesforce Developer",
+          "url": "https://techjobs.vn/companies/smartosc/jobs/32999",
+          "apply_url": "https://careers.smartosc.com/job/senior-salesforce-developer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-31",
+          "quote": "DevOps: Experience with Git, SFDX, and CI/CD pipelines (Copado, Gearset, or Azure DevOps)."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+A roadmap for Robotics Software Engineers in Vietnam, built from the jobs open on techjobs.vn. Python, C++ and ROS 2 are the base trio; humanoid and manipulator companies now also hire for simulation, reinforcement learning and imitation learning. Go from programming and maths to ROS, perception, control, then robot learning.

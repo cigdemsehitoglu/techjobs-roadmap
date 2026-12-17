@@ -1,0 +1,1 @@
+A roadmap for Network Engineers in Vietnam, built from the jobs open on techjobs.vn. The base is TCP/IP, routing and switching, firewalls and VPNs, with monitoring and ITIL-style troubleshooting. Python for network automation is an increasingly common plus. It is built from few jobs, so the numbers can move.

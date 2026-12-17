@@ -1,0 +1,1 @@
+Lộ trình cho IT Support và hỗ trợ kỹ thuật khách hàng tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Kỹ năng xử lý sự cố đứng đầu, đi cùng Windows, Linux, mạng cơ bản và giao tiếp với người dùng. Các vị trí hỗ trợ sản phẩm phần mềm còn cần đọc log, SQL và hiểu cloud.

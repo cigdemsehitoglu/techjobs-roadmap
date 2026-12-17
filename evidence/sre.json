@@ -1,0 +1,2716 @@
+{
+  "schema_version": 1,
+  "roadmap": "sre",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 48,
+  "companies": 28,
+  "jobs_by_seniority": {
+    "intern_fresher": 0,
+    "junior": 1,
+    "mid": 4,
+    "senior": 25,
+    "lead_plus": 5,
+    "unknown": 13
+  },
+  "jobs_by_role": {
+    "Site Reliability Engineer (SRE)": 48
+  },
+  "topics": {
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 23,
+        "jobs_nice": 0,
+        "jobs_any": 23,
+        "pct_must": 0.479,
+        "pct_any": 0.479,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 14,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 23
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Strong Linux/Unix internals knowledge and a firm grasp of networking protocols (TCP/IP, DNS, HTTP/3)."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Experience with administering Linux systems and writing scripts to facilitate operation."
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thông thạo quản trị hệ điều hành Linux."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kiến thức tốt về Linux, Networking, HTTP/API, DNS, TCP/IP, Load Balancing và các thành phần hạ tầng phổ biến."
+        },
+        {
+          "job_id": 1133718,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12567",
+          "title": "Senior Application Operations & Support Specialist",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12567",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/senior-application-operations-support-specialist-12567",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-16",
+          "quote": "Có kiến thức về Linux/Windows Server , API, Web Services và tích hợp hệ thống."
+        },
+        {
+          "job_id": 1032524,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6838",
+          "title": "Technical Support Engineer, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6838",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6838-technical-support-engineer-zalopay",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "…of experience in relevant position (technical support, infrastructure operations) Basic knowledge of Network and Linux Operating System In-depth knowledge of standard monitoring systems and observability practices Hands-on experience…"
+        }
+      ]
+    },
+    "networking": {
+      "skills": [
+        "networking",
+        "tcp-ip",
+        "dns-dhcp",
+        "routing-switching",
+        "load-balancing"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 0,
+        "jobs_any": 19,
+        "pct_must": 0.396,
+        "pct_any": 0.396,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 10,
+          "lead_plus": 1,
+          "unknown": 6
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 19
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Solid understanding of the OSI model and networking underlying."
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Strong Linux/Unix internals knowledge and a firm grasp of networking protocols (TCP/IP, DNS, HTTP/3)."
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kiến thức vững về TCP/IP, HTTP/1-2, DNS, gRPC, VPC peering, Cloud VPN và kết nối giữa các môi trường cloud."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kiến thức tốt về Linux, Networking, HTTP/API, DNS, TCP/IP, Load Balancing và các thành phần hạ tầng phổ biến."
+        },
+        {
+          "job_id": 1032524,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6838",
+          "title": "Technical Support Engineer, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6838",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6838-technical-support-engineer-zalopay",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "…least 1 year of experience in relevant position (technical support, infrastructure operations) Basic knowledge of Network and Linux Operating System In-depth knowledge of standard monitoring systems and observability practices Hands-on…"
+        },
+        {
+          "job_id": 757483,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-0837",
+          "title": "CVCC Vận hành Ứng dụng (AppOps)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-0837",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-van-hanh-ung-dung-appops-cong-ty-co-phan-thanh-toan-so-mobifone-0837",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": "Có kiến thức nền tảng tốt về Linux, Network, Database (Oracle, Postgresql, TiDB) và hiểu quy trình CI/CD."
+        }
+      ]
+    },
+    "bash": {
+      "skills": [
+        "bash"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 19,
+        "jobs_nice": 3,
+        "jobs_any": 22,
+        "pct_must": 0.396,
+        "pct_any": 0.458,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 12,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 22
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Scripting experience for operational tasks (e.g. Bash, Python, or similar)"
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent at coding one of the programming/scripting languages: Go, Python, Nodejs, Bash."
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Proficiency in object oriented and scripting programming languages"
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Practical skills in at least one scripting language (Python, Bash, or Go) for automation and tooling"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng Python, Bash hoặc Go để xây dựng các script/tool hỗ trợ incident response và vận hành."
+        },
+        {
+          "job_id": 659909,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "title": "Operations Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Scripting AI: Solid foundation in Python, Bash, or Go;"
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 26,
+        "jobs_nice": 3,
+        "jobs_any": 29,
+        "pct_must": 0.542,
+        "pct_any": 0.604,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 16,
+          "lead_plus": 2,
+          "unknown": 8
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 29
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 14
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Scripting experience for operational tasks (e.g. Bash, Python, or similar)"
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent at coding one of the programming/scripting languages: Go, Python, Nodejs, Bash."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Proficiency in programming languages such as Go, Python, Java, or similar."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Practical skills in at least one scripting language (Python, Bash, or Go) for automation and tooling"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng Python, Bash hoặc Go để xây dựng các script/tool hỗ trợ incident response và vận hành."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working on programming languages such as Java or .Net , an understanding of cloud platforms such as AWS, Azure or GCP and scripting languages such as Python or Powershell."
+        }
+      ]
+    },
+    "go": {
+      "skills": [
+        "go"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 0,
+        "jobs_any": 12,
+        "pct_must": 0.25,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Excellent at coding one of the programming/scripting languages: Go, Python, Nodejs, Bash."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Proficiency in programming languages such as Go, Python, Java, or similar."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Practical skills in at least one scripting language (Python, Bash, or Go) for automation and tooling"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng Python, Bash hoặc Go để xây dựng các script/tool hỗ trợ incident response và vận hành."
+        },
+        {
+          "job_id": 931860,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000143235030",
+          "title": "Senior Software Engineer, Observability platform",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000143235030",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000143235030",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Proficiency in a programming languages (Go, Python, Java, or similar)"
+        },
+        {
+          "job_id": 659909,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "title": "Operations Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Scripting AI: Solid foundation in Python, Bash, or Go;"
+        }
+      ]
+    },
+    "docker": {
+      "skills": [
+        "docker"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 1,
+        "jobs_any": 12,
+        "pct_must": 0.229,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 0
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficient in using and working with K8s and container technologies."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency with containers and orchestration technologies (Docker, Kubernetes)"
+        },
+        {
+          "job_id": 2040191,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-expert",
+          "title": "SRE Expert",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-expert",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-expert",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-01",
+          "quote": "Thành thạo Kubernetes (đặc biệt GKE) và công nghệ container ở mức production."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm với Docker, Kubernetes và container orchestration."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working with containerization tools such as Docker and CI/CD tools such as Jenkins and Azure pipelines."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experience in building CI/CD pipeline automation , tooling ( Github, Jenkins, Artifactory, and Docker ) and Compliance as code;"
+        }
+      ]
+    },
+    "kubernetes": {
+      "skills": [
+        "kubernetes"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 26,
+        "jobs_nice": 5,
+        "jobs_any": 31,
+        "pct_must": 0.542,
+        "pct_any": 0.646,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 8
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 31
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 18
+          },
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Thành thạo Terraform, Kubernetes, Service Mesh, CI/CD, Observability Platforms và Distributed Systems."
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Proficient in using and working with K8s and container technologies."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong proficiency with containers and orchestration technologies (Docker, Kubernetes)"
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm với container và Kubernetes, đặc biệt là GKE."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm với Docker, Kubernetes và container orchestration."
+        },
+        {
+          "job_id": 765340,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120841",
+          "title": "Lead Site Reliability Engineer - Payments",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120841",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Lead-Site-Reliability-Engineer---Payments_JR120841-2",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Experience with Kubernetes"
+        }
+      ]
+    },
+    "terraform": {
+      "skills": [
+        "terraform"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 2,
+        "jobs_any": 24,
+        "pct_must": 0.458,
+        "pct_any": 0.5,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 13,
+          "lead_plus": 4,
+          "unknown": 6
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 24
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Thành thạo Terraform, Kubernetes, Service Mesh, CI/CD, Observability Platforms và Distributed Systems."
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "You will lead the charge in Infrastructure as Code (IaC) and build self-healing systems and automated remediation workflows that detect and fix issues before a human ever sees an alert."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Experience with Infrastructure-as-Code tools like Terraform, Helm, and orchestration languages like Ansible."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Skilled in Infrastructure as Code and automation tooling (Terraform, Ansible)"
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm provisioning và quản lý hạ tầng bằng IaC: Terraform, Ansible."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experience hands-on Infrastructure as Code abilities e.g. Terraform, Ansible, Packer, Python."
+        }
+      ]
+    },
+    "ansible": {
+      "skills": [
+        "ansible"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 8,
+        "jobs_nice": 0,
+        "jobs_any": 8,
+        "pct_must": 0.167,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 8
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Experience with Infrastructure-as-Code tools like Terraform, Helm, and orchestration languages like Ansible."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Skilled in Infrastructure as Code and automation tooling (Terraform, Ansible)"
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm provisioning và quản lý hạ tầng bằng IaC: Terraform, Ansible."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experience hands-on Infrastructure as Code abilities e.g. Terraform, Ansible, Packer, Python."
+        },
+        {
+          "job_id": 1032524,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6838",
+          "title": "Technical Support Engineer, Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6838",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6838-technical-support-engineer-zalopay",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "…in using AI tools in daily work tasks for enhanced productivity and problem-solving Knowledge of Ansible automation for infrastructure configuration management and deployment Experience writing and maintaining technical documentation"
+        },
+        {
+          "job_id": 931860,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000143235030",
+          "title": "Senior Software Engineer, Observability platform",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000143235030",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000143235030",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Experience with Infrastructure-as-Code tools like Terraform, and orchestration languages like Ansible."
+        }
+      ]
+    },
+    "aws": {
+      "skills": [
+        "aws"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 5,
+        "jobs_any": 27,
+        "pct_must": 0.458,
+        "pct_any": 0.563,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 5,
+          "unknown": 4
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 27
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 16
+          },
+          {
+            "city": "hanoi",
+            "jobs": 10
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "*AWS, Google Cloud Platform và Huawei Cloud**"
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong knowledge of distributed systems, microservices architecture, and cloud platforms (e.g., AWS, GCP, Azure)."
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Solid experience running cloud platforms (AWS/GCP/Azure) at scale, with a willingness to work with AliCloud"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm vận hành và troubleshooting trên GCP, AWS, Azure hoặc Private Cloud."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working on programming languages such as Java or .Net , an understanding of cloud platforms such as AWS, Azure or GCP and scripting languages such as Python or Powershell."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experienced in Azure or AWS cloud technologies"
+        }
+      ]
+    },
+    "azure": {
+      "skills": [
+        "azure"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.271,
+        "pct_any": 0.333,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 16
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong knowledge of distributed systems, microservices architecture, and cloud platforms (e.g., AWS, GCP, Azure)."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm vận hành và troubleshooting trên GCP, AWS, Azure hoặc Private Cloud."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working on programming languages such as Java or .Net , an understanding of cloud platforms such as AWS, Azure or GCP and scripting languages such as Python or Powershell."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experienced in Azure or AWS cloud technologies"
+        },
+        {
+          "job_id": 954667,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "lead-site-reliability-engineer-zalo",
+          "title": "Lead Site Reliability Engineer, Zalo",
+          "url": "https://techjobs.vn/companies/zalo/jobs/lead-site-reliability-engineer-zalo",
+          "apply_url": "https://zalo.careers/job/lead-site-reliability-engineer-zalo-n-em4t8tpIAatiuYrP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-07",
+          "quote": "Strong understanding of cloud platforms (AWS, Google Cloud, Azure) and their database services (e.g., RDS, Aurora, Cloud SQL);"
+        },
+        {
+          "job_id": 11474,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "blt04ozgp2tc933e3b2",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epam/jobs/blt04ozgp2tc933e3b2",
+          "apply_url": "https://careers.epam.com/en/vacancy/senior-site-reliability-engineer-blt04ozgp2tc933e3b2_en",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Working knowledge of Kubernetes and Azure cloud environments"
+        }
+      ]
+    },
+    "gcp": {
+      "skills": [
+        "gcp"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 0,
+        "jobs_any": 17,
+        "pct_must": 0.354,
+        "pct_any": 0.354,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 5,
+          "unknown": 2
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 17
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "*AWS, Google Cloud Platform và Huawei Cloud**"
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Familiar with serverless architectures, GCP cloud, and cloud-native stack."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong knowledge of distributed systems, microservices architecture, and cloud platforms (e.g., AWS, GCP, Azure)."
+        },
+        {
+          "job_id": 2040191,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-expert",
+          "title": "SRE Expert",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-expert",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-expert",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-01",
+          "quote": "DatVietVAC Group Holdings đang tìm kiếm SRE Expert phụ trách kiến trúc hạ tầng và độ tin cậy của nền tảng Fan Commerce trên hai môi trường Google Cloud (compute/scaling) và CMC Cloud (lưu trú dữ liệu trong nước)."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Có kinh nghiệm vận hành và troubleshooting trên GCP, AWS, Azure hoặc Private Cloud."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working on programming languages such as Java or .Net , an understanding of cloud platforms such as AWS, Azure or GCP and scripting languages such as Python or Powershell."
+        }
+      ]
+    },
+    "ci-cd": {
+      "skills": [
+        "ci-cd"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 25,
+        "jobs_nice": 1,
+        "jobs_any": 26,
+        "pct_must": 0.521,
+        "pct_any": 0.542,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 26
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 17
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "Thành thạo Terraform, Kubernetes, Service Mesh, CI/CD, Observability Platforms và Distributed Systems."
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Familiar with CI/CD flow, daily monitoring, system security, and optimizing complex systems with millions of requests per second."
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "You will design and implement world-class Continuous Integration and Deployment frameworks."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Proficiency in CI/CD tools (Jenkins, GitLab, etc.)"
+        },
+        {
+          "job_id": 2040191,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-expert",
+          "title": "SRE Expert",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-expert",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-expert",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-01",
+          "quote": "Thành thạo IaC và CI/CD: Terraform, Ansible, Git, GitHub Actions/Jenkins."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experience in building CI/CD pipeline automation , tooling ( Github, Jenkins, Artifactory, and Docker ) and Compliance as code;"
+        }
+      ]
+    },
+    "gitops": {
+      "skills": [
+        "argocd"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 1,
+        "jobs_any": 12,
+        "pct_must": 0.229,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 3
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "remote-worldwide",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm triển khai CI/CD: Git, GitHub Actions, ArgoCD hoặc tương đương."
+        },
+        {
+          "job_id": 765340,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR120841",
+          "title": "Lead Site Reliability Engineer - Payments",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120841",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Lead-Site-Reliability-Engineer---Payments_JR120841-2",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-11",
+          "quote": "Experience building scalable deployment pipelines using tools like ArgoCD, GitHub, and Terraform"
+        },
+        {
+          "job_id": 794,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6696",
+          "title": "Senior Platform Engineer (AI Inference & Agent Platform), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6696",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6696-senior-platform-engineer-ai-inference-agent-platform-greennode",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Proficiency with CI/CD, GitOps, Helm, Terraform, ArgoCD, or comparable toolchains."
+        },
+        {
+          "job_id": 1400,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6812",
+          "title": "Senior Site Reliability Engineer (K8s), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6812",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6812-senior-site-reliability-engineer-zalopay",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "• Expertise in CI/CD and automation tools (e.g., Jenkins, GitLab CI, Terraform, ArgoCD, Prometheus, Grafana)."
+        },
+        {
+          "job_id": 1678,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "1dd26751-887e-81ad-9296-e987be62e7f4",
+          "title": "KyberSwap is hiring a Site reliability engineering",
+          "url": "https://techjobs.vn/companies/kyber/jobs/1dd26751-887e-81ad-9296-e987be62e7f4",
+          "apply_url": "https://careers.kyberswap.com/KyberSwap_is_hiring_a_Site_reliability_engineering-1dd26751887e81ad9296e987be62e7f4",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Deep understanding of major DevOps tools (e.g., Terraform, Helm, ArgoCD, GitOps workflows)."
+        },
+        {
+          "job_id": 1805,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "2011",
+          "title": "hipages | Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/2011",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/2011/hipages-%7c-senior-site-reliability-engineer/job",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Deep hands-on expertise with AWS, Kubernetes (pref EKS), and Terraform, and modern CI/CD tooling (e.g. GitHub Actions, ArgoCD)."
+        }
+      ]
+    },
+    "git": {
+      "skills": [
+        "git"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 1,
+        "jobs_any": 10,
+        "pct_must": 0.188,
+        "pct_any": 0.208,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 10
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "remote-worldwide",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm triển khai CI/CD: Git, GitHub Actions, ArgoCD hoặc tương đương."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Experience in building CI/CD pipeline automation , tooling ( Github, Jenkins, Artifactory, and Docker ) and Compliance as code;"
+        },
+        {
+          "job_id": 68224,
+          "company_slug": "moneyforward",
+          "company_name": "Money Forward Vietnam",
+          "external_id": "74",
+          "title": "[Hanoi] Senior Platform SRE (DevOps, AWS)",
+          "url": "https://techjobs.vn/companies/moneyforward/jobs/74",
+          "apply_url": "https://careers.moneyforward.vn/job/hanoi-senior-platform-sre-devops-aws",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-01",
+          "quote": "・Development experience through mutual review using Pull Requests with Git"
+        },
+        {
+          "job_id": 11474,
+          "company_slug": "epam",
+          "company_name": "EPAM",
+          "external_id": "blt04ozgp2tc933e3b2",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epam/jobs/blt04ozgp2tc933e3b2",
+          "apply_url": "https://careers.epam.com/en/vacancy/senior-site-reliability-engineer-blt04ozgp2tc933e3b2_en",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Experience with CI/CD pipelines and deployments (e.g., Octopus Deploy, TeamCity and Git/Bitbucket)"
+        },
+        {
+          "job_id": 920301,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "3737190",
+          "title": "Sustaining Operations Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/3737190",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/3737190",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2021-12-13",
+          "quote": "Familiarity with git source code repositories and branches"
+        },
+        {
+          "job_id": 1794,
+          "company_slug": "gfg",
+          "company_name": "Global Fashion Group",
+          "external_id": "job_20260630094046_XM6E21FBNEAQ6VLY",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/gfg/jobs/job_20260630094046_XM6E21FBNEAQ6VLY",
+          "apply_url": "https://jobs.global-fashion-group.com/job/Senior%20Site%20Reliability%20Engineer/o2xgiXAkHc",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-06-30",
+          "quote": "Experience integrating with Datadog, PagerDuty, GitHub, Jira, Slack, or OpenSearch APIs."
+        }
+      ]
+    },
+    "prometheus-grafana": {
+      "skills": [
+        "prometheus",
+        "monitoring"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 36,
+        "jobs_nice": 0,
+        "jobs_any": 36,
+        "pct_must": 0.75,
+        "pct_any": 0.75,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 19,
+          "lead_plus": 3,
+          "unknown": 10
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 36
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "hanoi",
+            "jobs": 11
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Monitoring & Observability"
+        },
+        {
+          "job_id": 2412168,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "194",
+          "title": "Sr. Site Reliability Engineer (GCP)",
+          "url": "https://techjobs.vn/companies/cake/jobs/194",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Sr-SRE",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Familiar with CI/CD flow, daily monitoring, system security, and optimizing complex systems with millions of requests per second."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Plan and execute infrastructure projects that improve observability tools and platforms, including metrics, logging, distributed tracing, dashboarding, alerting, application performance management"
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong hands-on experience building and maintaining monitoring, logging, and alerting systems (Prometheus, Grafana, ELK, or similar)"
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Kinh nghiệm giám sát, phân tích hiệu năng hệ thống và ứng dụng."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Theo dõi tình trạng hoạt động của hạ tầng, nền tảng và các dịch vụ dùng chung thông qua hệ thống monitoring/observability."
+        }
+      ]
+    },
+    "logging": {
+      "skills": [
+        "elk"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 0,
+        "jobs_any": 17,
+        "pct_must": 0.354,
+        "pct_any": 0.354,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 10,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 17
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hands-on experience with log analysis, dashboarding, and alerting (e.g. ELK/OpenSearch, Splunk, CloudWatch, or equivalent)"
+        },
+        {
+          "job_id": 2133419,
+          "company_slug": "epos-vietnam",
+          "company_name": "Epos Vietnam",
+          "external_id": "itviec-3340",
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/epos-vietnam/jobs/itviec-3340",
+          "apply_url": "https://itviec.com/viec-lam-it/senior-site-reliability-engineer-epos-vietnam-3340",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-03",
+          "quote": "Strong hands-on experience building and maintaining monitoring, logging, and alerting systems (Prometheus, Grafana, ELK, or similar)"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Vận hành và khai thác các hệ thống monitoring, logging và observability như Splunk, ELK, Grafana, Prometheus, Zabbix, New Relic."
+        },
+        {
+          "job_id": 1133718,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12567",
+          "title": "Senior Application Operations & Support Specialist",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12567",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/senior-application-operations-support-specialist-12567",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-16",
+          "quote": "Sử dụng các công cụ giám sát như Zabbix, Grafana, ELK, APM hoặc tương đương để phát hiện và xử lý sớm các vấn đề."
+        },
+        {
+          "job_id": 757483,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-0837",
+          "title": "CVCC Vận hành Ứng dụng (AppOps)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-0837",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-van-hanh-ung-dung-appops-cong-ty-co-phan-thanh-toan-so-mobifone-0837",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": "Có kỹ năng sử dụng thành thạo các công cụ giám sát hiệu năng ứng dụng (APM) và phân tích log (Splunk, ELK, New Relic, Grafana,...)."
+        },
+        {
+          "job_id": 659909,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "title": "Operations Engineer II",
+          "url": "https://techjobs.vn/companies/momo/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18858-operations-engineer-ii-cbd3901afe8731bb06149e813e6779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-10",
+          "quote": "Monitoring: Proficient with Grafana, Splunk, or equivalent tools."
+        }
+      ]
+    },
+    "observability": {
+      "skills": [
+        "observability"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 31,
+        "jobs_nice": 0,
+        "jobs_any": 31,
+        "pct_must": 0.646,
+        "pct_any": 0.646,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 15,
+          "lead_plus": 4,
+          "unknown": 9
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 31
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 19
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "4. Observability & Incident Readiness"
+        },
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Monitoring & Observability"
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Performance Tuning & Observability: Build the \"eyes and ears\" of our systems. You will implement advanced telemetry, distributed tracing, and automated alerting to maintain high availability and peak performance."
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Plan and execute infrastructure projects that improve observability tools and platforms, including metrics, logging, distributed tracing, dashboarding, alerting, application performance management"
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Thiết lập, duy trì hệ thống giám sát và cảnh báo (Prometheus, Grafana, Cloud Ops, Datadog);"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Theo dõi tình trạng hoạt động của hạ tầng, nền tảng và các dịch vụ dùng chung thông qua hệ thống monitoring/observability."
+        }
+      ]
+    },
+    "incident-management": {
+      "skills": [
+        "incident-management",
+        "root-cause-analysis"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 0,
+        "jobs_any": 17,
+        "pct_must": 0.354,
+        "pct_any": 0.354,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 7
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 17
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 8
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2489606,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121615",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121615",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121615",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience with incident and change management processes (e.g. ServiceNow or equivalent ITSM tooling)"
+        },
+        {
+          "job_id": 2413868,
+          "company_slug": "motorola-solutions",
+          "company_name": "Motorola Solutions",
+          "external_id": "R65722",
+          "title": "System Development Engineer",
+          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65722",
+          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/System-Development-Engineer_R65722",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "…& Reliability: Act as the \"Engineer’s Engineer.\" You provide support for complex distributed systems failures, performing deep-dive root cause analysis (RCA) and writing code to ensure the same failure mode never happens twice."
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Sử dụng Python, Bash hoặc Go để xây dựng các script/tool hỗ trợ incident response và vận hành."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You will contribute significantly to operational success, refine your expertise in incident management and DevOps and leave a lasting impact on the delivery of inventive solutions to our clients."
+        },
+        {
+          "job_id": 1133718,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12567",
+          "title": "Senior Application Operations & Support Specialist",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12567",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/senior-application-operations-support-specialist-12567",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-16",
+          "quote": "Phân tích log, dữ liệu, luồng tích hợp để xác định nguyên nhân gốc rễ (Root Cause Analysis)."
+        },
+        {
+          "job_id": 3781,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "49882644",
+          "title": "Expert, Site Reliability Engineering (Techcom Life) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/49882644",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Expert%2C-Site-Reliability-Engineering-%28Techcom-Life%29/49882644/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Root cause analysis (RCA) after each incident, recommending preventive measures and process improvements. Coordinate with relevant teams to minimize downtime and improve system availability."
+        }
+      ]
+    },
+    "sre-practices": {
+      "skills": [
+        "capacity-planning",
+        "disaster-recovery"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.146,
+        "pct_any": 0.146,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 7
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2040191,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-expert",
+          "title": "SRE Expert",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-expert",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-expert",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-01",
+          "quote": "Chủ trì capacity planning và load test cho các đợt mở bán cao điểm;"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Hiểu về High Availability, Scalability, Fault Tolerance, Disaster Recovery và System Resilience."
+        },
+        {
+          "job_id": 77542,
+          "company_slug": "synopsys",
+          "company_name": "Synopsys",
+          "external_id": "98572441664",
+          "title": "Site Reliability Senior Staff",
+          "url": "https://techjobs.vn/companies/synopsys/jobs/98572441664",
+          "apply_url": "https://careers.synopsys.com/job/ho-chi-minh-city/site-reliability-senior-staff/44408/98572441664",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "perform capacity planning, performance troubleshooting, and vendor/customer coordination at customer sites."
+        },
+        {
+          "job_id": 77570,
+          "company_slug": "razer",
+          "company_name": "Razer",
+          "external_id": "JR2025005670",
+          "title": "Senior Site Reliability Engineer (Night Shift 5PM-2AM)",
+          "url": "https://techjobs.vn/companies/razer/jobs/JR2025005670",
+          "apply_url": "https://razer.wd3.myworkdayjobs.com/en-US/Careers/job/Bangsar-South/Site-Reliability---Engineering-3_JR2025005670",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-02",
+          "quote": "Strong understanding and experience for Disaster Recovery (DR)."
+        },
+        {
+          "job_id": 920282,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "5517891",
+          "title": "Senior Site Reliability / Gitops Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/5517891",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/5517891",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2023-11-20",
+          "quote": "Develop skills in troubleshooting, capacity planning, and performance investigation, Setting up, maintaining and using observability tools such as Prometheus, Grafana, and Elasticsearch;"
+        }
+      ]
+    },
+    "distributed-systems": {
+      "skills": [
+        "distributed-systems"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 3,
+        "jobs_any": 14,
+        "pct_must": 0.229,
+        "pct_any": 0.292,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 14
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "kuala-lumpur",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "6. High Availability & Disaster Recovery"
+        },
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong knowledge of distributed systems, microservices architecture, and cloud platforms (e.g., AWS, GCP, Azure)."
+        },
+        {
+          "job_id": 1668673,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121235",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121235",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121235",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Ability to troubleshoot issues in high-availability production environments"
+        },
+        {
+          "job_id": 1622937,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1104",
+          "title": "Senior Incident Responder (Platform) (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1104",
+          "apply_url": "https://careers.onemount.com/jobs/1104",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-24",
+          "quote": "Hiểu về High Availability, Scalability, Fault Tolerance, Disaster Recovery và System Resilience."
+        },
+        {
+          "job_id": 931860,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000143235030",
+          "title": "Senior Software Engineer, Observability platform",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000143235030",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000143235030",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Join with the team to define and implement observability standards (e.g., SLIs, SLOs, monitors, alerts, dashboards) that ensure high availability and performance."
+        },
+        {
+          "job_id": 794,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6696",
+          "title": "Senior Platform Engineer (AI Inference & Agent Platform), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6696",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6696-senior-platform-engineer-ai-inference-agent-platform-greennode",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "In this role, you will be a key contributor to building and running AI-native platforms centered on large-scale LLM inference, GPU acceleration, and agent workloads — with a relentless focus on stability, performance, and scalability."
+        }
+      ]
+    },
+    "microservices": {
+      "skills": [
+        "microservices"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 2,
+        "jobs_any": 12,
+        "pct_must": 0.208,
+        "pct_any": 0.25,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 12
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2362234,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1366978666",
+          "title": "DevOps Engineer (Junior/Middle level)_TA165_Hanoi (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1366978666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-DevOps-Engineer-%28JuniorMiddle-level%29_TA165_Hanoi/1366978666/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-07",
+          "quote": "Strong knowledge of distributed systems, microservices architecture, and cloud platforms (e.g., AWS, GCP, Azure)."
+        },
+        {
+          "job_id": 2040190,
+          "company_slug": "datvietvac",
+          "company_name": "DatVietVAC",
+          "external_id": "sre-engineer",
+          "title": "SRE Engineer",
+          "url": "https://techjobs.vn/companies/datvietvac/jobs/sre-engineer",
+          "apply_url": "https://careers.datvietvac.vn/jobs/sre-engineer",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-01",
+          "quote": "Nắm vững mô hình Cluster/Replication, Microservices, Failover, cân bằng tải (HTTP và gRPC)."
+        },
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have a high-level understanding of various architectures such as monolithic, N-tier, layered, microservices and serverless."
+        },
+        {
+          "job_id": 1029017,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121078",
+          "title": "Senior Analyst, Engineer (SRE)",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121078",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Senior-Analyst--Engineer--SRE-_JR121078",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Have an in-depth understanding of miniapps and microservice architecture, API management, and distributed systems concepts;"
+        },
+        {
+          "job_id": 757483,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-0837",
+          "title": "CVCC Vận hành Ứng dụng (AppOps)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-0837",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-van-hanh-ung-dung-appops-cong-ty-co-phan-thanh-toan-so-mobifone-0837",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": "Có kinh nghiệm phát triển, vận hành, tối ưu các ứng dụng Java/Spring Boot, Microservices."
+        },
+        {
+          "job_id": 1400,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6812",
+          "title": "Senior Site Reliability Engineer (K8s), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6812",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6812-senior-site-reliability-engineer-zalopay",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "• Familiarity with microservices architecture, observability, service mesh, and API gateways."
+        }
+      ]
+    },
+    "postgresql": {
+      "skills": [
+        "postgresql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 4,
+        "jobs_nice": 4,
+        "jobs_any": 8,
+        "pct_must": 0.083,
+        "pct_any": 0.167,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "by_role": {
+          "Site Reliability Engineer (SRE)": 8
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "vietnam",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1269192,
+          "company_slug": "thoughtworks",
+          "company_name": "Thoughtworks",
+          "external_id": "8081082",
+          "title": "Senior Systems Support Engineer (.Net/Java)",
+          "url": "https://techjobs.vn/companies/thoughtworks/jobs/8081082",
+          "apply_url": "https://www.thoughtworks.com/careers/jobs/8081082?gh_jid=8081082",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-18",
+          "quote": "You have experience working with relational databases such as MS SQL, MySQL or PostgreSQL."
+        },
+        {
+          "job_id": 1133718,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "12567",
+          "title": "Senior Application Operations & Support Specialist",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/12567",
+          "apply_url": "https://tuyendung.sungroup.com.vn/job/senior-application-operations-support-specialist-12567",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-16",
+          "quote": "Có kinh nghiệm làm việc với SQL Server, Oracle, MySQL hoặc PostgreSQL ; sử dụng SQL để tra soát dữ liệu."
+        },
+        {
+          "job_id": 757483,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-0837",
+          "title": "CVCC Vận hành Ứng dụng (AppOps)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-0837",
+          "apply_url": "https://itviec.com/viec-lam-it/cvcc-van-hanh-ung-dung-appops-cong-ty-co-phan-thanh-toan-so-mobifone-0837",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-11",
+          "quote": "Có kiến thức nền tảng tốt về Linux, Network, Database (Oracle, Postgresql, TiDB) và hiểu quy trình CI/CD."
+        },
+        {
+          "job_id": 1678,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "1dd26751-887e-81ad-9296-e987be62e7f4",
+          "title": "KyberSwap is hiring a Site reliability engineering",
+          "url": "https://techjobs.vn/companies/kyber/jobs/1dd26751-887e-81ad-9296-e987be62e7f4",
+          "apply_url": "https://careers.kyberswap.com/KyberSwap_is_hiring_a_Site_reliability_engineering-1dd26751887e81ad9296e987be62e7f4",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-29",
+          "quote": "Experience managing stateful applications (e.g., PostgreSQL, Redis) in a cloud-native environment, including backup strategies, performance tuning, and high availability configurations."
+        },
+        {
+          "job_id": 2773326,
+          "company_slug": "vsf",
+          "company_name": "VSF (VinSmart Future)",
+          "external_id": "li-4465208795",
+          "title": "Principal Site Reliability Engineer — Platform & Infrastructure",
+          "url": "https://techjobs.vn/companies/vsf/jobs/li-4465208795",
+          "apply_url": "https://www.linkedin.com/jobs/view/4465208795",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-14",
+          "quote": "PostgreSQL"
+        },
+        {
+          "job_id": 1805,
+          "company_slug": "cbtw",
+          "company_name": "CBTW",
+          "external_id": "2011",
+          "title": "hipages | Senior Site Reliability Engineer",
+          "url": "https://techjobs.vn/companies/cbtw/jobs/2011",
+          "apply_url": "https://careers-collaborationbetterstheworldvi.icims.com/jobs/2011/hipages-%7c-senior-site-reliability-engineer/job",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Experience with databases such as RDS, MySQL, or PostgreSQL."
+        }
+      ]
+    }
+  }
+}

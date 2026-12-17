@@ -1,0 +1,1 @@
+A roadmap for Database Administrators (DBA) in Vietnam, built from the jobs open on techjobs.vn. DBAs usually run several engines: SQL Server, PostgreSQL, MySQL, Oracle and MongoDB too. The focus is backup and recovery, high availability, performance tuning and security. It is built from few jobs, so the numbers can move.

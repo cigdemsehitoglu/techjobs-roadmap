@@ -1,0 +1,1 @@
+Lộ trình cho Site Reliability Engineer (SRE) tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. SRE dùng chung nền tảng với DevOps (Kubernetes, cloud, Terraform) nhưng nặng hơn về giám sát, xử lý sự cố và đo độ tin cậy. Prometheus, Grafana và kỹ năng lập trình Python hoặc Go xuất hiện trong phần lớn JD.

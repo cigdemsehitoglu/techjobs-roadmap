@@ -1,0 +1,1 @@
+Lộ trình cho Quản trị cơ sở dữ liệu (DBA) tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. DBA thường phải quản lý nhiều hệ: SQL Server, PostgreSQL, MySQL, Oracle và cả MongoDB. Trọng tâm là sao lưu và phục hồi, tính sẵn sàng cao, tối ưu hiệu năng và bảo mật. Lộ trình này dựng từ ít job nên con số có thể dao động.

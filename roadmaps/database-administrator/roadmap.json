@@ -1,0 +1,149 @@
+{
+  "slug": "database-administrator",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "database-design",
+          "skills": [
+            "database-design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engines",
+      "title": {
+        "vi": "Hệ quản trị cơ sở dữ liệu",
+        "en": "Database engines"
+      },
+      "topics": [
+        {
+          "topic": "sql-server",
+          "skills": [
+            "sql-server"
+          ]
+        },
+        {
+          "topic": "postgresql",
+          "skills": [
+            "postgresql"
+          ]
+        },
+        {
+          "topic": "mysql",
+          "skills": [
+            "mysql"
+          ]
+        },
+        {
+          "topic": "oracle-db",
+          "skills": [
+            "oracle"
+          ]
+        },
+        {
+          "topic": "mongodb",
+          "skills": [
+            "mongodb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "vi": "Vận hành",
+        "en": "Operations"
+      },
+      "topics": [
+        {
+          "topic": "backup-recovery",
+          "skills": [
+            "backup-and-recovery",
+            "disaster-recovery"
+          ]
+        },
+        {
+          "topic": "replication-ha",
+          "skills": [
+            "replication",
+            "distributed-systems"
+          ]
+        },
+        {
+          "topic": "query-optimization",
+          "skills": [
+            "query-optimization",
+            "performance-optimization"
+          ]
+        },
+        {
+          "topic": "monitoring",
+          "skills": [
+            "monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": {
+        "vi": "Bảo mật",
+        "en": "Security"
+      },
+      "topics": [
+        {
+          "topic": "database-security",
+          "skills": [
+            "database-security"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "vi": "Tự động hóa và cloud",
+        "en": "Automation and cloud"
+      },
+      "topics": [
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        }
+      ]
+    }
+  ]
+}

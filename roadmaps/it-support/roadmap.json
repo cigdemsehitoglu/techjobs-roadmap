@@ -1,0 +1,151 @@
+{
+  "slug": "it-support",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "troubleshooting",
+          "skills": [
+            "troubleshooting"
+          ]
+        },
+        {
+          "topic": "windows-server",
+          "skills": [
+            "windows-server"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "networking",
+          "skills": [
+            "networking",
+            "tcp-ip",
+            "dns-dhcp"
+          ]
+        },
+        {
+          "topic": "hardware-support",
+          "skills": [
+            "hardware-support"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workplace",
+      "title": {
+        "vi": "Hệ thống văn phòng",
+        "en": "Workplace systems"
+      },
+      "topics": [
+        {
+          "topic": "active-directory",
+          "skills": [
+            "active-directory"
+          ]
+        },
+        {
+          "topic": "microsoft-365",
+          "skills": [
+            "microsoft-365"
+          ]
+        },
+        {
+          "topic": "office-suite",
+          "skills": [
+            "office-suite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": {
+        "vi": "Dịch vụ hỗ trợ",
+        "en": "Support service"
+      },
+      "topics": [
+        {
+          "topic": "ticketing",
+          "skills": [
+            "ticketing"
+          ]
+        },
+        {
+          "topic": "itil",
+          "skills": [
+            "itil"
+          ]
+        },
+        {
+          "topic": "incident-management",
+          "skills": [
+            "incident-management"
+          ]
+        },
+        {
+          "topic": "customer-service",
+          "skills": [
+            "customer-service"
+          ]
+        },
+        {
+          "topic": "communication",
+          "skills": [
+            "communication"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": {
+        "vi": "Hỗ trợ sản phẩm phần mềm",
+        "en": "Software product support"
+      },
+      "topics": [
+        {
+          "topic": "logging",
+          "skills": [
+            "elk"
+          ]
+        },
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        }
+      ]
+    }
+  ]
+}

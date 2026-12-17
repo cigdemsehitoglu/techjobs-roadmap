@@ -1,0 +1,113 @@
+{
+  "slug": "network-engineer",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "networking",
+          "skills": [
+            "networking"
+          ]
+        },
+        {
+          "topic": "tcp-ip",
+          "skills": [
+            "tcp-ip"
+          ]
+        },
+        {
+          "topic": "routing-switching",
+          "skills": [
+            "routing-switching"
+          ]
+        },
+        {
+          "topic": "dns-dhcp",
+          "skills": [
+            "dns-dhcp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": {
+        "vi": "Bảo mật mạng",
+        "en": "Network security"
+      },
+      "topics": [
+        {
+          "topic": "firewall",
+          "skills": [
+            "firewall"
+          ]
+        },
+        {
+          "topic": "network-security",
+          "skills": [
+            "network-security"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "title": {
+        "vi": "Dịch vụ và hiệu năng",
+        "en": "Services and performance"
+      },
+      "topics": [
+        {
+          "topic": "load-balancing",
+          "skills": [
+            "load-balancing"
+          ]
+        },
+        {
+          "topic": "monitoring",
+          "skills": [
+            "monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "vi": "Vận hành",
+        "en": "Operations"
+      },
+      "topics": [
+        {
+          "topic": "troubleshooting",
+          "skills": [
+            "troubleshooting"
+          ]
+        },
+        {
+          "topic": "itil",
+          "skills": [
+            "itil"
+          ]
+        },
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        }
+      ]
+    }
+  ]
+}

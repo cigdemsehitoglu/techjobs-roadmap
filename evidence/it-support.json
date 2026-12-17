@@ -1,0 +1,2086 @@
+{
+  "schema_version": 1,
+  "roadmap": "it-support",
+  "snapshot_date": "2026-09-15",
+  "open_jobs": 79,
+  "companies": 49,
+  "jobs_by_seniority": {
+    "intern_fresher": 13,
+    "junior": 4,
+    "mid": 5,
+    "senior": 4,
+    "lead_plus": 6,
+    "unknown": 47
+  },
+  "jobs_by_role": {
+    "Technical Customer Support": 40,
+    "IT Helpdesk": 14,
+    "IT Support": 25
+  },
+  "topics": {
+    "troubleshooting": {
+      "skills": [
+        "troubleshooting"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 22,
+        "jobs_nice": 0,
+        "jobs_any": 22,
+        "pct_must": 0.278,
+        "pct_any": 0.278,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 4,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 15
+        },
+        "by_role": {
+          "IT Support": 7,
+          "IT Helpdesk": 4,
+          "Technical Customer Support": 11
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763256,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23865547",
+          "title": "Analyst II Infrastructure Services",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23865547",
+          "apply_url": "https://careers.dxc.com/job/23865547/analyst-ii-infrastructure-services-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-14",
+          "quote": "Participate in basic monitoring and routine troubleshooting of infrastructure systems."
+        },
+        {
+          "job_id": 2600972,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50968",
+          "title": "IT Services & Support Officer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Strong troubleshooting skills in IT systems and end-user devices."
+        },
+        {
+          "job_id": 2469108,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "83CC150B48",
+          "title": "Application/Systems Support Engineer",
+          "url": "https://techjobs.vn/companies/epos/jobs/83CC150B48",
+          "apply_url": "https://apply.workable.com/j/83CC150B48",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "2+ years of experience in Application Support, Systems Support, Technical Support , or a similar role, with hands-on experience troubleshooting application and system-related issues"
+        },
+        {
+          "job_id": 2469532,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "it-support",
+          "title": "IT Support",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/it-support",
+          "apply_url": "https://gem-corp.tech/careers/it-support",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Ability to troubleshoot basic LAN issues (Ethernet cable crimping, network connectivity testing)."
+        },
+        {
+          "job_id": 2479552,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "title": "Customer Support Specialist | Configuration-focused (HCMC, Hanoi)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Diagnose, troubleshoot, and resolve software-related challenges in client environments, escalating complex issues as needed"
+        },
+        {
+          "job_id": 2490045,
+          "company_slug": "optisigns",
+          "company_name": "OptiSigns",
+          "external_id": "B12D035E7E",
+          "title": "IT Helpdesk (6-month contract)",
+          "url": "https://techjobs.vn/companies/optisigns/jobs/B12D035E7E",
+          "apply_url": "https://apply.workable.com/j/B12D035E7E",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Hardware & Network Enthusiast: You genuinely enjoy hands-on troubleshooting, assembling/upgrading PC/Laptop hardware, and optimizing Wi-Fi/LAN setups to ensure peak network performance."
+        }
+      ]
+    },
+    "windows-server": {
+      "skills": [
+        "windows-server"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 0,
+        "jobs_any": 14,
+        "pct_must": 0.177,
+        "pct_any": 0.177,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 8
+        },
+        "by_role": {
+          "IT Helpdesk": 3,
+          "IT Support": 5,
+          "Technical Customer Support": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2409944,
+          "company_slug": "tmtco",
+          "company_name": "TMTco",
+          "external_id": "50",
+          "title": "NHÂN VIÊN TECHNICAL SUPPORT",
+          "url": "https://techjobs.vn/companies/tmtco/jobs/50",
+          "apply_url": "https://tmtco.asia/nhan-vien-technical-support1.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": "Có khả năng remote Windows/Linux và kiểm tra tài nguyên, trạng thái dịch vụ trên máy chủ."
+        },
+        {
+          "job_id": 2410800,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6872",
+          "title": "System Support Intern, GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6872",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6872-system-support-intern-greennode-vi",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": "Có kiến thức về các hệ điều hành và cài đặt hệ điều hành (Linux, Windows)."
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Strong knowledge of Windows and Windows server."
+        },
+        {
+          "job_id": 1311579,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26163",
+          "title": "IT Support",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26163",
+          "apply_url": "https://fptjobs.com/it-support-26163",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-19",
+          "quote": "Support checking and updating Windows patches and antivirus software."
+        },
+        {
+          "job_id": 1204263,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "619",
+          "title": "[HN] IT SUPPORT/IT HELPDESK",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/619",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-it-supportit-helpdesk-619",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-17",
+          "quote": "Cài đặt, cấu hình và sửa lỗi hệ điều hành (Windows, macOS), phần mềm văn phòng và ứng dụng nội bộ."
+        },
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Skilled in administering Windows and Linux systems through command-line interfaces."
+        }
+      ]
+    },
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 2,
+        "jobs_any": 14,
+        "pct_must": 0.152,
+        "pct_any": 0.177,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 8
+        },
+        "by_role": {
+          "IT Support": 3,
+          "Technical Customer Support": 10,
+          "IT Helpdesk": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "worldwide",
+            "jobs": 3
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2409944,
+          "company_slug": "tmtco",
+          "company_name": "TMTco",
+          "external_id": "50",
+          "title": "NHÂN VIÊN TECHNICAL SUPPORT",
+          "url": "https://techjobs.vn/companies/tmtco/jobs/50",
+          "apply_url": "https://tmtco.asia/nhan-vien-technical-support1.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": "Có khả năng remote Windows/Linux và kiểm tra tài nguyên, trạng thái dịch vụ trên máy chủ."
+        },
+        {
+          "job_id": 2410800,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6872",
+          "title": "System Support Intern, GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6872",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6872-system-support-intern-greennode-vi",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": "Có kiến thức về các hệ điều hành và cài đặt hệ điều hành (Linux, Windows)."
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Basic knowledge of Linux, with an interest to expand that knowledge."
+        },
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Skilled in administering Windows and Linux systems through command-line interfaces."
+        },
+        {
+          "job_id": 920209,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "7569126",
+          "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+          "url": "https://techjobs.vn/companies/canonical/jobs/7569126",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/7569126",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-29",
+          "quote": "Understanding Ubuntu development process to be able to set customer expectations correctly on timeline for a fix."
+        },
+        {
+          "job_id": 2490045,
+          "company_slug": "optisigns",
+          "company_name": "OptiSigns",
+          "external_id": "B12D035E7E",
+          "title": "IT Helpdesk (6-month contract)",
+          "url": "https://techjobs.vn/companies/optisigns/jobs/B12D035E7E",
+          "apply_url": "https://apply.workable.com/j/B12D035E7E",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Set up, configure, and install operating systems (macOS, Windows, Linux) and productivity tools (Google Workspace, Slack, VPN, Microsoft 365 ...)."
+        }
+      ]
+    },
+    "networking": {
+      "skills": [
+        "networking",
+        "tcp-ip",
+        "dns-dhcp"
+      ],
+      "tier": "core",
+      "demand": {
+        "jobs_must": 21,
+        "jobs_nice": 0,
+        "jobs_any": 21,
+        "pct_must": 0.266,
+        "pct_any": 0.266,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 13
+        },
+        "by_role": {
+          "IT Helpdesk": 8,
+          "IT Support": 6,
+          "Technical Customer Support": 7
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 11
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590594,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6882",
+          "title": "Technical Support Collaborator (24/7), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6882",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6882-technical-support-collaborator-247-greennode",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Knowledge & Technical Skills College/University degree in Information Technology, Computer Science, Computer Networking, Information Systems, or a related field."
+        },
+        {
+          "job_id": 2603269,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26312",
+          "title": "Nhân viên IT Helpdesk (Dự án VIB)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26312",
+          "apply_url": "https://fptjobs.com/nhan-vien-it-helpdesk-du-an-vib-26312",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Hướng dẫn người dùng và quản lý kết nối mạng LAN và wifi."
+        },
+        {
+          "job_id": 2490045,
+          "company_slug": "optisigns",
+          "company_name": "OptiSigns",
+          "external_id": "B12D035E7E",
+          "title": "IT Helpdesk (6-month contract)",
+          "url": "https://techjobs.vn/companies/optisigns/jobs/B12D035E7E",
+          "apply_url": "https://apply.workable.com/j/B12D035E7E",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Maintain office network stability (Wi-Fi, LAN) and coordinate with ISPs when issues arise."
+        },
+        {
+          "job_id": 2409944,
+          "company_slug": "tmtco",
+          "company_name": "TMTco",
+          "external_id": "50",
+          "title": "NHÂN VIÊN TECHNICAL SUPPORT",
+          "url": "https://techjobs.vn/companies/tmtco/jobs/50",
+          "apply_url": "https://tmtco.asia/nhan-vien-technical-support1.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": "Hiểu cơ bản về network, port, DNS và kết nối dịch vụ; sử dụng được các lệnh kiểm tra kết nối để xác định lỗi mạng."
+        },
+        {
+          "job_id": 2412429,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "2666",
+          "title": "[HN] IT HELPDESK (Backup)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/2666",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-it-helpdesk-backup-2666",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Kiến thức: CNTT + hỗ trợ người dùng, Có kiến thức về hệ thống System, Network"
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Good foundation and willingness to expand knowledge of networking concepts."
+        }
+      ]
+    },
+    "hardware-support": {
+      "skills": [
+        "hardware-support"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 10,
+        "jobs_nice": 0,
+        "jobs_any": 10,
+        "pct_must": 0.127,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 9
+        },
+        "by_role": {
+          "IT Helpdesk": 5,
+          "IT Support": 5
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2600972,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50968",
+          "title": "IT Services & Support Officer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "…a critical part in ensuring smooth and efficient IT operations by providing hands-on support for a range of issues related to Information Technology (IT), Audio-Visual (AV) systems, End-User Technology (EUT), and IT asset management."
+        },
+        {
+          "job_id": 2603269,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26312",
+          "title": "Nhân viên IT Helpdesk (Dự án VIB)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26312",
+          "apply_url": "https://fptjobs.com/nhan-vien-it-helpdesk-du-an-vib-26312",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Hỗ trợ kiểm tra phần cứng máy tính và cài đặt các thiết bị phần cứng vào máy tính."
+        },
+        {
+          "job_id": 2469532,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "it-support",
+          "title": "IT Support",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/it-support",
+          "apply_url": "https://gem-corp.tech/careers/it-support",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience in PC assembly and hardware maintenance (CPU, motherboard, RAM, HDD/SSD, PSU, GPU)."
+        },
+        {
+          "job_id": 2412429,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "2666",
+          "title": "[HN] IT HELPDESK (Backup)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/2666",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-it-helpdesk-backup-2666",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Xử lý sự cố liên quan mạng (Internet, LAN, Printer, Camera)"
+        },
+        {
+          "job_id": 2127190,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR119986",
+          "title": "Lead, AVVC Engineer",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR119986",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/Lead--AVVC-Engineer_JR119986",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-09-03",
+          "quote": "Knowledge of Zoom, AV systems, and basic networking (TCP/IP, Ethernet)."
+        },
+        {
+          "job_id": 1587397,
+          "company_slug": "momo",
+          "company_name": "MoMo",
+          "external_id": "19103-it-helpdesk-6a705349aaecb66705e569aa7f7018",
+          "title": "IT Helpdesk",
+          "url": "https://techjobs.vn/companies/momo/jobs/19103-it-helpdesk-6a705349aaecb66705e569aa7f7018",
+          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/19103-it-helpdesk-6a705349aaecb66705e569aa7f7018",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-24",
+          "quote": "Mô tả công việcAssemble and install computer hardware, operating systems, and software;"
+        }
+      ]
+    },
+    "active-directory": {
+      "skills": [
+        "active-directory"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 1,
+        "jobs_nice": 1,
+        "jobs_any": 2,
+        "pct_must": 0.013,
+        "pct_any": 0.025,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "by_role": {
+          "IT Support": 2
+        },
+        "top_cities": [
+          {
+            "city": "dong-nai",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1016094,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143439069",
+          "title": "[Internship] IT Support Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143439069",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143439069",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-14",
+          "quote": "Experience with or knowledge of Azure AD and Microsoft Office 365"
+        },
+        {
+          "job_id": 944637,
+          "company_slug": "avepoint",
+          "company_name": "AvePoint",
+          "external_id": "6220066",
+          "title": "IT ENGINEER ",
+          "url": "https://techjobs.vn/companies/avepoint/jobs/6220066",
+          "apply_url": "https://www.avepoint.com/careers/job-detail?gh_jid=6220066",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2024-08-30",
+          "quote": null
+        }
+      ]
+    },
+    "microsoft-365": {
+      "skills": [
+        "microsoft-365"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 1,
+        "jobs_any": 6,
+        "pct_must": 0.063,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "IT Helpdesk": 3,
+          "IT Support": 3
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "dong-nai",
+            "jobs": 1
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2600972,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50968",
+          "title": "IT Services & Support Officer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Proficient in Microsoft Office 365 (Word, Excel, PowerPoint, Teams, etc.)."
+        },
+        {
+          "job_id": 2603269,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26312",
+          "title": "Nhân viên IT Helpdesk (Dự án VIB)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26312",
+          "apply_url": "https://fptjobs.com/nhan-vien-it-helpdesk-du-an-vib-26312",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Các phần mềm nội bộ của khách hàng: phần mềm nghiệp vụ ngân hàng, Itaxview, Power BI, Office 365, MS team nhân viên sẽ tiếp nhận yêu cầu và xử lý các lỗi level 1. Các lỗi level 2 sẽ escalate cho nhân viên IT nội bộ khách hàng xử lý"
+        },
+        {
+          "job_id": 1016094,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143439069",
+          "title": "[Internship] IT Support Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143439069",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143439069",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-14",
+          "quote": "Experience with or knowledge of Azure AD and Microsoft Office 365"
+        },
+        {
+          "job_id": 757481,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-1126",
+          "title": "IT Helpdesk (Enterprise IT Services)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-1126",
+          "apply_url": "https://itviec.com/viec-lam-it/it-helpdesk-enterprise-it-services-cong-ty-co-phan-thanh-toan-so-mobifone-1126",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "Có kinh nghiệm hỗ trợ Microsoft 365, ưu tiên hiểu biết về Outlook, Teams, OneDrive và các dịch vụ liên quan."
+        },
+        {
+          "job_id": 1680989,
+          "company_slug": "st-engineering",
+          "company_name": "St Engineering",
+          "external_id": "itviec-1623",
+          "title": "IT Support & Automation Analyst (Service Desk Support)",
+          "url": "https://techjobs.vn/companies/st-engineering/jobs/itviec-1623",
+          "apply_url": "https://itviec.com/viec-lam-it/it-support-automation-analyst-service-desk-support-st-engineering-1623",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": null
+        },
+        {
+          "job_id": 2490045,
+          "company_slug": "optisigns",
+          "company_name": "OptiSigns",
+          "external_id": "B12D035E7E",
+          "title": "IT Helpdesk (6-month contract)",
+          "url": "https://techjobs.vn/companies/optisigns/jobs/B12D035E7E",
+          "apply_url": "https://apply.workable.com/j/B12D035E7E",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Set up, configure, and install operating systems (macOS, Windows, Linux) and productivity tools (Google Workspace, Slack, VPN, Microsoft 365 ...)."
+        }
+      ]
+    },
+    "office-suite": {
+      "skills": [
+        "office-suite"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 15,
+        "jobs_nice": 1,
+        "jobs_any": 16,
+        "pct_must": 0.19,
+        "pct_any": 0.203,
+        "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 3,
+          "unknown": 10
+        },
+        "by_role": {
+          "Technical Customer Support": 9,
+          "IT Helpdesk": 6,
+          "IT Support": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "dong-nai",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763607,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "562",
+          "title": "Customer Care ( Japanese N2 Up )",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/562",
+          "apply_url": "https://career.fpt-software.com/jobs/customer-care-japanese-n2-up",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Proficient in using relevant software applications and tools, including Microsoft Office Suite."
+        },
+        {
+          "job_id": 2476535,
+          "company_slug": "nyb-group",
+          "company_name": "NYB Group",
+          "external_id": "biotech-community-support-intern",
+          "title": "Biotech Community Support Intern (6 month internship to fulltime executive position)",
+          "url": "https://techjobs.vn/companies/nyb-group/jobs/biotech-community-support-intern",
+          "apply_url": "https://www.nyb.group/careers/biotech-community-support-intern",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-09",
+          "quote": "Familiar with Google Workspace (Docs, Sheets, Drive) and design tools like Canva."
+        },
+        {
+          "job_id": 2412429,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "2666",
+          "title": "[HN] IT HELPDESK (Backup)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/2666",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-it-helpdesk-backup-2666",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Sử dụng tốt bộ công cụ MS Office và các phần mềm thông dụng"
+        },
+        {
+          "job_id": 757481,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "itviec-1126",
+          "title": "IT Helpdesk (Enterprise IT Services)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/itviec-1126",
+          "apply_url": "https://itviec.com/viec-lam-it/it-helpdesk-enterprise-it-services-cong-ty-co-phan-thanh-toan-so-mobifone-1126",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-11",
+          "quote": "IT Service Improvement: Đề xuất và thực hiện chuẩn hóa, tự động hóa và tối ưu các dịch vụ CNTT; xây dựng Knowledge Base/tài liệu hướng dẫn và hướng dẫn người dùng khai thác hiệu quả các công cụ số, đặc biệt Google Workspace."
+        },
+        {
+          "job_id": 1753489,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000142580254",
+          "title": "[Tan Phu,HCM] Hardline Customer Service Executive / Chuyên viên Chăm sóc Khách hàng",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000142580254",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000142580254",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Work independent, team work and Microsoft office skill / Làm việc độc lộc, làm việc nhóm và kỹ năng vi tính văn phòng"
+        },
+        {
+          "job_id": 954689,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "customer-service-collaborator-zalo-business-solutions",
+          "title": "Customer Service Collaborator, Zalo Business Solutions",
+          "url": "https://techjobs.vn/companies/zalo/jobs/customer-service-collaborator-zalo-business-solutions",
+          "apply_url": "https://zalo.careers/job/customer-service-collaborator-zalo-business-solutions-n-fsX4IwXUzciy1eSJ",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-27",
+          "quote": "Thành thạo các công cụ văn phòng (Google Workspace, Excel, v.v.);"
+        }
+      ]
+    },
+    "ticketing": {
+      "skills": [
+        "ticketing"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 14,
+        "jobs_nice": 2,
+        "jobs_any": 16,
+        "pct_must": 0.177,
+        "pct_any": 0.203,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 11
+        },
+        "by_role": {
+          "Technical Customer Support": 8,
+          "IT Support": 4,
+          "IT Helpdesk": 4
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 9
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "bengaluru",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2590594,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6882",
+          "title": "Technical Support Collaborator (24/7), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6882",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6882-technical-support-collaborator-247-greennode",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "The team operates 24/7 to ensure continuous and timely customer support, contributing to a positive product and service experience."
+        },
+        {
+          "job_id": 2600972,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50968",
+          "title": "IT Services & Support Officer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Act as first point of contact and provide Level 1 technical support via phone, email, walk-in, and ticketing system."
+        },
+        {
+          "job_id": 2603269,
+          "company_slug": "fpt-telecom",
+          "company_name": "FPT Telecom",
+          "external_id": "26312",
+          "title": "Nhân viên IT Helpdesk (Dự án VIB)",
+          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26312",
+          "apply_url": "https://fptjobs.com/nhan-vien-it-helpdesk-du-an-vib-26312",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Hỗ trợ người dùng cuối qua số hotline và hệ thống ticket"
+        },
+        {
+          "job_id": 2469108,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "83CC150B48",
+          "title": "Application/Systems Support Engineer",
+          "url": "https://techjobs.vn/companies/epos/jobs/83CC150B48",
+          "apply_url": "https://apply.workable.com/j/83CC150B48",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "2+ years of experience in Application Support, Systems Support, Technical Support , or a similar role, with hands-on experience troubleshooting application and system-related issues"
+        },
+        {
+          "job_id": 2412429,
+          "company_slug": "cmcts",
+          "company_name": "CMC TS",
+          "external_id": "2666",
+          "title": "[HN] IT HELPDESK (Backup)",
+          "url": "https://techjobs.vn/companies/cmcts/jobs/2666",
+          "apply_url": "https://careers.cmcts.com.vn/job/hn-it-helpdesk-backup-2666",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-08",
+          "quote": "Sử ɖụng hệ thống quản lý ticket."
+        },
+        {
+          "job_id": 1727555,
+          "company_slug": "mercatus",
+          "company_name": "Mercatus",
+          "external_id": "itviec-3129",
+          "title": "Application Support Level 2 (.Net, Angular)",
+          "url": "https://techjobs.vn/companies/mercatus/jobs/itviec-3129",
+          "apply_url": "https://itviec.com/viec-lam-it/application-support-level-2-net-angular-mercatus-3129",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-26",
+          "quote": "Proven experience in providing application support at Level 2 in an IT software development environment."
+        }
+      ]
+    },
+    "itil": {
+      "skills": [
+        "itil"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 3,
+        "jobs_any": 8,
+        "pct_must": 0.063,
+        "pct_any": 0.101,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "IT Support": 6,
+          "Technical Customer Support": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 3
+          },
+          {
+            "city": "singapore",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1668672,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121233",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121233",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121233",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Experience with incident and change management processes (e.g. ServiceNow or equivalent ITSM tooling)"
+        },
+        {
+          "job_id": 1191433,
+          "company_slug": "saigon-new-port",
+          "company_name": "Saigon New Port",
+          "external_id": "itviec-0059",
+          "title": "Application Operations (L1/L2, SQL)",
+          "url": "https://techjobs.vn/companies/saigon-new-port/jobs/itviec-0059",
+          "apply_url": "https://itviec.com/viec-lam-it/application-operations-l1-l2-sql-saigon-new-port-0059",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Đảm bảo ứng dụng/ phần mềm doanh nghiệp hoạt động ổn định, hỗ trợ người dùng theo SLA và phối hợp với vendor/đội dự án để xử lý sự cố và cải thiện chất lượng vận hành."
+        },
+        {
+          "job_id": 1039148,
+          "company_slug": "vindynamics",
+          "company_name": "VinDynamics",
+          "external_id": "after-sales-expert-000689",
+          "title": "After-Sales Expert",
+          "url": "https://techjobs.vn/companies/vindynamics/jobs/after-sales-expert-000689",
+          "apply_url": "https://vindynamics.net/vi/career/after-sales-expert-000689.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-14",
+          "quote": "Establish SLA, KPI, escalation, and reporting mechanisms for after-sales operations."
+        },
+        {
+          "job_id": 920209,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "7569126",
+          "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+          "url": "https://techjobs.vn/companies/canonical/jobs/7569126",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/7569126",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-05-29",
+          "quote": "Ownership of results: Ensure that each support case owned by you is handled according to our Service Level Agreement (SLA) with the highest possible customer satisfaction by setting the right expectations and fulfilling your commitments."
+        },
+        {
+          "job_id": 2469532,
+          "company_slug": "gem-corp",
+          "company_name": "GEM Corporation",
+          "external_id": "it-support",
+          "title": "IT Support",
+          "url": "https://techjobs.vn/companies/gem-corp/jobs/it-support",
+          "apply_url": "https://gem-corp.tech/careers/it-support",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": null
+        },
+        {
+          "job_id": 1727555,
+          "company_slug": "mercatus",
+          "company_name": "Mercatus",
+          "external_id": "itviec-3129",
+          "title": "Application Support Level 2 (.Net, Angular)",
+          "url": "https://techjobs.vn/companies/mercatus/jobs/itviec-3129",
+          "apply_url": "https://itviec.com/viec-lam-it/application-support-level-2-net-angular-mercatus-3129",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-08-26",
+          "quote": "Knowledge of ITIL framework and best practices in IT service management is a plus"
+        }
+      ]
+    },
+    "incident-management": {
+      "skills": [
+        "incident-management"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 5,
+        "jobs_nice": 1,
+        "jobs_any": 6,
+        "pct_must": 0.063,
+        "pct_any": 0.076,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "IT Support": 4,
+          "Technical Customer Support": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2469108,
+          "company_slug": "epos",
+          "company_name": "Epos",
+          "external_id": "83CC150B48",
+          "title": "Application/Systems Support Engineer",
+          "url": "https://techjobs.vn/companies/epos/jobs/83CC150B48",
+          "apply_url": "https://apply.workable.com/j/83CC150B48",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Experience working with incident management and ticketing processes , including issue tracking, escalation, and resolution follow-up"
+        },
+        {
+          "job_id": 2402846,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148126336",
+          "title": "[IT Delivery Center] Mid-Level L2 Support Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148126336",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148126336",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Drive continuous improvement initiatives to reduce incident volume and improve product stability."
+        },
+        {
+          "job_id": 1668672,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121233",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121233",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121233",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Experience with incident and change management processes (e.g. ServiceNow or equivalent ITSM tooling)"
+        },
+        {
+          "job_id": 1018803,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "730",
+          "title": "Chuyên viên cao cấp Vận hành ứng dụng CNTT",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/730",
+          "apply_url": "https://careers.onemount.com/jobs/730",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Tiếp nhận và xử lý incident từ người dùng, CSKH, các đơn vị nghiệp vụ hoặc hệ thống monitoring."
+        },
+        {
+          "job_id": 411802,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000127328058",
+          "title": "[BD] IT Global Support Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000127328058",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000127328058",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-05-20",
+          "quote": "To be trained in process know how (Incident, Problem, Change Management)"
+        }
+      ]
+    },
+    "customer-service": {
+      "skills": [
+        "customer-service"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 6,
+        "jobs_nice": 1,
+        "jobs_any": 7,
+        "pct_must": 0.076,
+        "pct_any": 0.089,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "by_role": {
+          "Technical Customer Support": 5,
+          "IT Support": 2
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763607,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "562",
+          "title": "Customer Care ( Japanese N2 Up )",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/562",
+          "apply_url": "https://career.fpt-software.com/jobs/customer-care-japanese-n2-up",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Proven experience in customer service, customer care, or an airline is a competitive advantage."
+        },
+        {
+          "job_id": 2600972,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR50968",
+          "title": "IT Services & Support Officer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR50968",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/IT-Services---Support-Officer_JR50968",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "At least four years of experience in a customer-facing IT support role."
+        },
+        {
+          "job_id": 304,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "702172",
+          "title": "Senior Customer Service Specialist",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/702172",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/senior-customer-service-specialist-702172",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-20",
+          "quote": "3+ years of customer service experience in a structured, multi-channel support environment — not just a call centre, but a team with SOPs, KPIs, and quality review."
+        },
+        {
+          "job_id": 344705,
+          "company_slug": "finhay",
+          "company_name": "Finhay",
+          "external_id": "nhan-vien-cham-soc-khach-hang-chung-khoan-finhay",
+          "title": "Nhân Viên Chăm Sóc Khách Hàng Chứng Khoán Finhay",
+          "url": "https://techjobs.vn/companies/finhay/jobs/nhan-vien-cham-soc-khach-hang-chung-khoan-finhay",
+          "apply_url": "https://www.finhay.com.vn/co-hoi-nghe-nghiep/nhan-vien-cham-soc-khach-hang-chung-khoan-finhay",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-07-01",
+          "quote": "Ưu tiên ứng viên đã có kinh nghiệm liên quan đến chăm sóc khách hàng, trong lĩnh vực dịch vụ tài chính, chứng khoán từ 01 năm trở lên;"
+        },
+        {
+          "job_id": 1091867,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000015192727",
+          "title": "Warranty Management",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000015192727",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000015192727",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-02-13",
+          "quote": "Excellent communication and customer service orientation."
+        },
+        {
+          "job_id": 695450,
+          "company_slug": "tgdd-it",
+          "company_name": "The Gioi Di Dong (IT)",
+          "external_id": "nhan-vien-kho-bao-hanh-topcare-429",
+          "title": "Nhân viên Kỹ thuật & Điều phối Sửa chữa TopCare",
+          "url": "https://techjobs.vn/companies/tgdd-it/jobs/nhan-vien-kho-bao-hanh-topcare-429",
+          "apply_url": "https://vieclam.thegioididong.com/tuyen-dung/nhan-vien-kho-bao-hanh-topcare-429",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": null
+        }
+      ]
+    },
+    "communication": {
+      "skills": [
+        "communication"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 13,
+        "jobs_nice": 1,
+        "jobs_any": 14,
+        "pct_must": 0.165,
+        "pct_any": 0.177,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 9
+        },
+        "by_role": {
+          "Technical Customer Support": 12,
+          "IT Support": 1,
+          "IT Helpdesk": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 10
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2763607,
+          "company_slug": "fpt-software",
+          "company_name": "FPT Software",
+          "external_id": "562",
+          "title": "Customer Care ( Japanese N2 Up )",
+          "url": "https://techjobs.vn/companies/fpt-software/jobs/562",
+          "apply_url": "https://career.fpt-software.com/jobs/customer-care-japanese-n2-up",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-13",
+          "quote": "Excellent communication skills, both written and verbal, with a strong ability to build rapport and establish positive relationships with customers and internal stakeholders."
+        },
+        {
+          "job_id": 2479552,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "title": "Customer Support Specialist | Configuration-focused (HCMC, Hanoi)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/customer-support-specialist-configuration-focused-hcmc-hanoi",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-09",
+          "quote": "Excellent verbal and written communication skills in English."
+        },
+        {
+          "job_id": 1598179,
+          "company_slug": "qualgo",
+          "company_name": "Qualgo",
+          "external_id": "1168",
+          "title": "Customer Product Success Executive",
+          "url": "https://techjobs.vn/companies/qualgo/jobs/1168",
+          "apply_url": "https://careers.qualgo.net/jobs/customer-product-success-executive-en-1168",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-24",
+          "quote": "Experience with software products (ideally security, messaging, or communication platforms)."
+        },
+        {
+          "job_id": 1510700,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-28ab-bea5-fa46-08dee3b4f644",
+          "title": "IT Service Desk",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-28ab-bea5-fa46-08dee3b4f644",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/q5JWLy",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Giao tiếp: Truyền đạt rõ ràng, hiệu quả đến người dùng, bộ phận kỹ thuật và nghiệp vụ."
+        },
+        {
+          "job_id": 1133867,
+          "company_slug": "ahamove",
+          "company_name": "Ahamove",
+          "external_id": "ctv-kinh-doanh-2",
+          "title": "CTV Kinh Doanh",
+          "url": "https://techjobs.vn/companies/ahamove/jobs/ctv-kinh-doanh-2",
+          "apply_url": "https://careers.ahamove.com/jobs/ctv-kinh-doanh-2",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-16",
+          "quote": "Giao tiếp tự tin, giọng nói rõ ràng, dễ nghe."
+        },
+        {
+          "job_id": 695450,
+          "company_slug": "tgdd-it",
+          "company_name": "The Gioi Di Dong (IT)",
+          "external_id": "nhan-vien-kho-bao-hanh-topcare-429",
+          "title": "Nhân viên Kỹ thuật & Điều phối Sửa chữa TopCare",
+          "url": "https://techjobs.vn/companies/tgdd-it/jobs/nhan-vien-kho-bao-hanh-topcare-429",
+          "apply_url": "https://vieclam.thegioididong.com/tuyen-dung/nhan-vien-kho-bao-hanh-topcare-429",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-10",
+          "quote": "Kỹ năng giao tiếp, xử lý tình huống với khách hàng tốt."
+        }
+      ]
+    },
+    "logging": {
+      "skills": [
+        "elk"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 11,
+        "jobs_nice": 2,
+        "jobs_any": 13,
+        "pct_must": 0.139,
+        "pct_any": 0.165,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 4,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 6
+        },
+        "by_role": {
+          "IT Support": 4,
+          "Technical Customer Support": 8,
+          "IT Helpdesk": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
+          {
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2402847,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148128079",
+          "title": "[IT Delivery Center] Senior L2 Support Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148128079",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148128079",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-08",
+          "quote": "Familiarity with monitoring and logging tools such as Grafana, Kibana, Splunk, or similar tools is desirable."
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on understanding of major DevOps tools: Docker, Kubernetes (GCP GKE), CI/CD tools, Terraform, Ansible, Monitoring & Logging Tools (Zipkin, Sentry, Prometheus, ELK stack)."
+        },
+        {
+          "job_id": 1668672,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121233",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121233",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121233",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Hands-on experience with log analysis, dashboarding, and alerting (e.g. ELK/OpenSearch, Splunk, CloudWatch, or equivalent)"
+        },
+        {
+          "job_id": 1018803,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "730",
+          "title": "Chuyên viên cao cấp Vận hành ứng dụng CNTT",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/730",
+          "apply_url": "https://careers.onemount.com/jobs/730",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-14",
+          "quote": "Có khả năng sử dụng các hệ thống tìm kiếm, thu thập và phân tích log như Splunk, Newrelic, ELK..."
+        },
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Perform detailed troubleshooting, log analysis, and root cause investigations for application and infrastructure incidents."
+        },
+        {
+          "job_id": 2409944,
+          "company_slug": "tmtco",
+          "company_name": "TMTco",
+          "external_id": "50",
+          "title": "NHÂN VIÊN TECHNICAL SUPPORT",
+          "url": "https://techjobs.vn/companies/tmtco/jobs/50",
+          "apply_url": "https://tmtco.asia/nhan-vien-technical-support1.html",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-09-08",
+          "quote": null
+        }
+      ]
+    },
+    "sql": {
+      "skills": [
+        "sql"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 7,
+        "jobs_nice": 0,
+        "jobs_any": 7,
+        "pct_must": 0.089,
+        "pct_any": 0.089,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "IT Support": 6,
+          "Technical Customer Support": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2402846,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000148126336",
+          "title": "[IT Delivery Center] Mid-Level L2 Support Engineer",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000148126336",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000148126336",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-08",
+          "quote": "Experience in writing SQL queries for troubleshooting, data validation, and issue analysis."
+        },
+        {
+          "job_id": 1758217,
+          "company_slug": "s4bt-solutions-for-business-travel",
+          "company_name": "S4Bt Solutions For Business Travel",
+          "external_id": "itviec-0731",
+          "title": "Technical Support Engineer (English)",
+          "url": "https://techjobs.vn/companies/s4bt-solutions-for-business-travel/jobs/itviec-0731",
+          "apply_url": "https://itviec.com/viec-lam-it/technical-support-engineer-english-s4bt-solutions-for-business-travel-0731",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-26",
+          "quote": "Basic knowledge of SQL, including writing simple queries to validate application data and troubleshoot production issues."
+        },
+        {
+          "job_id": 1403749,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "23743210",
+          "title": "SQL Application Support Engineer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/23743210",
+          "apply_url": "https://careers.dxc.com/job/23743210/sql-application-support-engineer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-21",
+          "quote": "Solid SQL skills (comfortable writing queries for analysis and troubleshooting)"
+        },
+        {
+          "job_id": 1191433,
+          "company_slug": "saigon-new-port",
+          "company_name": "Saigon New Port",
+          "external_id": "itviec-0059",
+          "title": "Application Operations (L1/L2, SQL)",
+          "url": "https://techjobs.vn/companies/saigon-new-port/jobs/itviec-0059",
+          "apply_url": "https://itviec.com/viec-lam-it/application-operations-l1-l2-sql-saigon-new-port-0059",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "SQL cơ bản (select/join) để kiểm tra dữ liệu (nếu hệ thống cho phép)."
+        },
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Experience with SQL queries and database management (primarily SQL Server)."
+        },
+        {
+          "job_id": 411802,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000127328058",
+          "title": "[BD] IT Global Support Intern",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000127328058",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000127328058",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-05-20",
+          "quote": "Have knowledge of SQL, PL/SQL"
+        }
+      ]
+    },
+    "bash": {
+      "skills": [
+        "bash"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 6,
+        "jobs_any": 9,
+        "pct_must": 0.038,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "IT Support": 3,
+          "Technical Customer Support": 6
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          },
+          {
+            "city": "bengaluru",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1668672,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121233",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121233",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121233",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Scripting experience for operational tasks (e.g. Bash, Python, or similar)"
+        },
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Knowledge of programming/scripting languages (Python, PowerShell, Bash)."
+        },
+        {
+          "job_id": 920194,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "6448444",
+          "title": "Associate Linux Support Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/6448444",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-02-10",
+          "quote": "Programming fundamentals in any language (bash, Perl, Ruby, Javascript, C or C++, Go)"
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Experience working with scripting languages such as bash script, PowerShell, and Python."
+        },
+        {
+          "job_id": 1680989,
+          "company_slug": "st-engineering",
+          "company_name": "St Engineering",
+          "external_id": "itviec-1623",
+          "title": "IT Support & Automation Analyst (Service Desk Support)",
+          "url": "https://techjobs.vn/companies/st-engineering/jobs/itviec-1623",
+          "apply_url": "https://itviec.com/viec-lam-it/it-support-automation-analyst-service-desk-support-st-engineering-1623",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Hands-on experience with automation tools (Power Automate, scripting, APIs)"
+        },
+        {
+          "job_id": 421506,
+          "company_slug": "katalon",
+          "company_name": "Katalon",
+          "external_id": "8186174",
+          "title": "Product Support Engineer Intern",
+          "url": "https://techjobs.vn/companies/katalon/jobs/8186174",
+          "apply_url": "https://careers.katalon.com/jobs/8186174-product-support-engineer-intern",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-08-07",
+          "quote": "Experience with scripting or automation"
+        }
+      ]
+    },
+    "aws": {
+      "skills": [
+        "aws"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 1,
+        "jobs_nice": 8,
+        "jobs_any": 9,
+        "pct_must": 0.013,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "by_role": {
+          "Technical Customer Support": 6,
+          "IT Support": 2,
+          "IT Helpdesk": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          },
+          {
+            "city": "bengaluru",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 1645,
+          "company_slug": "covergo",
+          "company_name": "CoverGo",
+          "external_id": "6E9F7AF38E",
+          "title": "Senior Full Stack Engineer (Support & Observability Focus)",
+          "url": "https://techjobs.vn/companies/covergo/jobs/6E9F7AF38E",
+          "apply_url": "https://apply.workable.com/j/6E9F7AF38E",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-09",
+          "quote": "Working with cutting edge technologies (Kubernetes, Terraform, GraphQL etc.) and multiple Cloud providers (AWS/Azure/GCP)."
+        },
+        {
+          "job_id": 2590594,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6882",
+          "title": "Technical Support Collaborator (24/7), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6882",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6882-technical-support-collaborator-247-greennode",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Basic knowledge of AWS, Azure, GCP, OpenStack, or similar Cloud platforms."
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Experience in Cloud Based Services (e.g. AWS, GCP)."
+        },
+        {
+          "job_id": 1668672,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR121233",
+          "title": "Analyst, Production Support - BEB",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR121233",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/29-Lieu-Giai-Street-Ngoc-Ha-Ward/Analyst--Production-Support---BEB_JR121233",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Familiarity with cloud platforms and containerised workloads (e.g. AWS, Kubernetes)"
+        },
+        {
+          "job_id": 1680989,
+          "company_slug": "st-engineering",
+          "company_name": "St Engineering",
+          "external_id": "itviec-1623",
+          "title": "IT Support & Automation Analyst (Service Desk Support)",
+          "url": "https://techjobs.vn/companies/st-engineering/jobs/itviec-1623",
+          "apply_url": "https://itviec.com/viec-lam-it/it-support-automation-analyst-service-desk-support-st-engineering-1623",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-25",
+          "quote": "Understanding of cloud platforms (Azure, AWS, etc.)"
+        },
+        {
+          "job_id": 2590938,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4567214005",
+          "title": "L1 Technical Support Engineer ",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4567214005",
+          "apply_url": "https://www.opswat.com/jobs/4567214005?gh_jid=4567214005",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Familiarity with Docker/Kubernetes containerization technologies and Cloud platforms such as AWS, Azure, or Google Cloud."
+        }
+      ]
+    },
+    "docker": {
+      "skills": [
+        "docker"
+      ],
+      "tier": "optional",
+      "demand": {
+        "jobs_must": 3,
+        "jobs_nice": 6,
+        "jobs_any": 9,
+        "pct_must": 0.038,
+        "pct_any": 0.114,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "by_role": {
+          "IT Support": 1,
+          "Technical Customer Support": 7,
+          "IT Helpdesk": 1
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
+          },
+          {
+            "city": "worldwide",
+            "jobs": 2
+          },
+          {
+            "city": "australia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 2087,
+          "company_slug": "orange-logic",
+          "company_name": "Orange Logic",
+          "external_id": "production-support-engineer-hcmc-hanoi-jakarta",
+          "title": "Production Support Engineer (HCMC, Hanoi, Jakarta)",
+          "url": "https://techjobs.vn/companies/orange-logic/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "apply_url": "https://www.ol-vietnam.vn/jobs/production-support-engineer-hcmc-hanoi-jakarta",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-30",
+          "quote": "Knowledge of containerization using Docker"
+        },
+        {
+          "job_id": 920295,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "6635681",
+          "title": "Software Maintenance Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/6635681",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/6635681",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2025-07-14",
+          "quote": "…infrastructure and applications, covering all layers of the stack, including bare metal, virtualization (KVM), containerization (Docker/LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS, OVN and Core networking), OpenStack,…"
+        },
+        {
+          "job_id": 2590594,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "6882",
+          "title": "Technical Support Collaborator (24/7), GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/6882",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6882-technical-support-collaborator-247-greennode",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-09-11",
+          "quote": "Knowledge of Docker/Kubernetes."
+        },
+        {
+          "job_id": 2590983,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4731159005",
+          "title": "Technical Support Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4731159005",
+          "apply_url": "https://www.opswat.com/jobs/4731159005?gh_jid=4731159005",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-04",
+          "quote": "Hands-on understanding of major DevOps tools: Docker, Kubernetes (GCP GKE), CI/CD tools, Terraform, Ansible, Monitoring & Logging Tools (Zipkin, Sentry, Prometheus, ELK stack)."
+        },
+        {
+          "job_id": 920204,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "2456563",
+          "title": "Cloud Support Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/2456563",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/2456563",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2020-11-19",
+          "quote": "Containers: primarily Docker, LXD/LXC, or Kubernetes."
+        },
+        {
+          "job_id": 2590938,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4567214005",
+          "title": "L1 Technical Support Engineer ",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4567214005",
+          "apply_url": "https://www.opswat.com/jobs/4567214005?gh_jid=4567214005",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2025-05-28",
+          "quote": "Familiarity with Docker/Kubernetes containerization technologies and Cloud platforms such as AWS, Azure, or Google Cloud."
+        }
+      ]
+    }
+  }
+}

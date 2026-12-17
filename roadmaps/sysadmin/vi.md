@@ -1,0 +1,1 @@
+Lộ trình cho Quản trị hệ thống tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Linux đứng đầu, nhưng Windows Server, Active Directory và ảo hóa VMware vẫn rất phổ biến ở doanh nghiệp. Vị trí này ngày càng cần thêm scripting, cloud và giám sát.

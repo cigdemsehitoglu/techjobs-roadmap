@@ -1,0 +1,1 @@
+A roadmap for Site Reliability Engineers (SRE) in Vietnam, built from the jobs open on techjobs.vn. SRE shares the DevOps base (Kubernetes, cloud, Terraform) but leans harder on monitoring, incident handling and measuring reliability. Prometheus, Grafana and programming in Python or Go appear in most JDs.

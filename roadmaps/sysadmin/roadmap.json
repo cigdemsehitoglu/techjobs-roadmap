@@ -1,0 +1,181 @@
+{
+  "slug": "sysadmin",
+  "sections": [
+    {
+      "id": "os",
+      "title": {
+        "vi": "Hệ điều hành và danh tính",
+        "en": "Operating systems and identity"
+      },
+      "topics": [
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "windows-server",
+          "skills": [
+            "windows-server"
+          ]
+        },
+        {
+          "topic": "active-directory",
+          "skills": [
+            "active-directory"
+          ]
+        },
+        {
+          "topic": "microsoft-365",
+          "skills": [
+            "microsoft-365"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "title": {
+        "vi": "Mạng",
+        "en": "Networking"
+      },
+      "topics": [
+        {
+          "topic": "networking",
+          "skills": [
+            "networking",
+            "tcp-ip"
+          ]
+        },
+        {
+          "topic": "dns-dhcp",
+          "skills": [
+            "dns-dhcp"
+          ]
+        },
+        {
+          "topic": "firewall",
+          "skills": [
+            "firewall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "virtualization",
+      "title": {
+        "vi": "Ảo hóa và container",
+        "en": "Virtualisation and containers"
+      },
+      "topics": [
+        {
+          "topic": "virtualization",
+          "skills": [
+            "virtualization"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "vi": "Tự động hóa",
+        "en": "Automation"
+      },
+      "topics": [
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "powershell",
+          "skills": [
+            "powershell"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "ansible",
+          "skills": [
+            "ansible"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Cloud",
+        "en": "Cloud"
+      },
+      "topics": [
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "vi": "Vận hành",
+        "en": "Operations"
+      },
+      "topics": [
+        {
+          "topic": "monitoring",
+          "skills": [
+            "monitoring"
+          ]
+        },
+        {
+          "topic": "backup-recovery",
+          "skills": [
+            "backup-and-recovery",
+            "disaster-recovery"
+          ]
+        },
+        {
+          "topic": "itil",
+          "skills": [
+            "itil"
+          ]
+        },
+        {
+          "topic": "information-security",
+          "skills": [
+            "information-security"
+          ]
+        }
+      ]
+    }
+  ]
+}

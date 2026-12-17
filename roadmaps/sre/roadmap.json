@@ -1,0 +1,195 @@
+{
+  "slug": "sre",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Fundamentals"
+      },
+      "topics": [
+        {
+          "topic": "linux",
+          "skills": [
+            "linux"
+          ]
+        },
+        {
+          "topic": "networking",
+          "skills": [
+            "networking",
+            "tcp-ip",
+            "dns-dhcp",
+            "routing-switching",
+            "load-balancing"
+          ]
+        },
+        {
+          "topic": "bash",
+          "skills": [
+            "bash"
+          ]
+        },
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "go",
+          "skills": [
+            "go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "title": {
+        "vi": "Nền tảng hạ tầng",
+        "en": "Platform"
+      },
+      "topics": [
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "terraform",
+          "skills": [
+            "terraform"
+          ]
+        },
+        {
+          "topic": "ansible",
+          "skills": [
+            "ansible"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "vi": "Triển khai",
+        "en": "Delivery"
+      },
+      "topics": [
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "gitops",
+          "skills": [
+            "argocd"
+          ]
+        },
+        {
+          "topic": "git",
+          "skills": [
+            "git"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observability",
+      "title": {
+        "vi": "Giám sát",
+        "en": "Observability"
+      },
+      "topics": [
+        {
+          "topic": "prometheus-grafana",
+          "skills": [
+            "prometheus",
+            "monitoring"
+          ]
+        },
+        {
+          "topic": "logging",
+          "skills": [
+            "elk"
+          ]
+        },
+        {
+          "topic": "observability",
+          "skills": [
+            "observability"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reliability",
+      "title": {
+        "vi": "Độ tin cậy",
+        "en": "Reliability"
+      },
+      "topics": [
+        {
+          "topic": "incident-management",
+          "skills": [
+            "incident-management",
+            "root-cause-analysis"
+          ]
+        },
+        {
+          "topic": "sre-practices",
+          "skills": [
+            "capacity-planning",
+            "disaster-recovery"
+          ]
+        },
+        {
+          "topic": "distributed-systems",
+          "skills": [
+            "distributed-systems"
+          ]
+        },
+        {
+          "topic": "microservices",
+          "skills": [
+            "microservices"
+          ]
+        },
+        {
+          "topic": "postgresql",
+          "skills": [
+            "postgresql"
+          ]
+        }
+      ]
+    }
+  ]
+}

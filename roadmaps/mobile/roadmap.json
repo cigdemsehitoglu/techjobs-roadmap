@@ -39,6 +39,9 @@
           "topic": "kotlin",
           "skills": [
             "kotlin"
+          ],
+          "only_with": [
+            "android"
           ]
         },
         {
@@ -51,12 +54,18 @@
           "topic": "jetpack-compose",
           "skills": [
             "jetpack-compose"
+          ],
+          "only_with": [
+            "android"
           ]
         },
         {
           "topic": "java",
           "skills": [
             "java"
+          ],
+          "only_with": [
+            "android"
           ]
         }
       ]
@@ -72,6 +81,9 @@
           "topic": "swift",
           "skills": [
             "swift"
+          ],
+          "only_with": [
+            "ios"
           ]
         },
         {
@@ -84,12 +96,18 @@
           "topic": "swiftui",
           "skills": [
             "swiftui"
+          ],
+          "only_with": [
+            "ios"
           ]
         },
         {
           "topic": "objective-c",
           "skills": [
             "objective-c"
+          ],
+          "only_with": [
+            "ios"
           ]
         }
       ]
@@ -146,6 +164,10 @@
           "topic": "coroutines",
           "skills": [
             "coroutines"
+          ],
+          "only_with": [
+            "android",
+            "ios"
           ]
         }
       ]
@@ -232,6 +254,22 @@
           ]
         }
       ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "platform",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Platform"
+      },
+      "topics": [
+        "android",
+        "ios",
+        "flutter",
+        "react-native"
+      ],
+      "primary": true
     }
   ]
 }

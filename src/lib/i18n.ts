@@ -3,22 +3,22 @@ import type { Locale, SeniorityBand, Tier } from "../../scripts/lib/types.ts";
 export const UI = {
   vi: {
     siteName: "TechJobs Roadmap",
-    tagline: "Lộ trình nghề IT tại Việt Nam, dựng từ job đang tuyển",
+    tagline: "Lộ trình nghề IT tại Việt Nam, dựng từ tin tuyển dụng thật",
     heroTitle: "Lộ trình nghề IT, dẫn chứng bằng job thật",
     heroText:
-      "Mỗi lộ trình được dựng từ các job đang tuyển tại Việt Nam trên techjobs.vn. Mỗi chủ đề cho biết bao nhiêu job yêu cầu nó và trích nguyên văn câu trong JD, kèm link tới tin tuyển dụng.",
+      "Mỗi lộ trình được dựng từ các job từng mở trong 90 ngày gần nhất tại Việt Nam trên techjobs.vn. Mỗi chủ đề cho biết bao nhiêu job yêu cầu nó và trích nguyên văn câu trong JD, kèm link tới tin tuyển dụng.",
     jobs: "job",
     companies: "công ty",
     topics: "chủ đề",
     snapshot: "Dữ liệu ngày",
-    basedOn: (jobs: number, companies: number, date: string) =>
-      `Dựng từ ${jobs} job đang tuyển tại ${companies} công ty, dữ liệu ngày ${date}.`,
-    smallSample: "Mẫu nhỏ: ít job đang tuyển, con số có thể dao động nhiều giữa các lần cập nhật.",
+    basedOn: (jobs: number, open: number, companies: number, date: string) =>
+      `Dựng từ ${jobs} JD từng mở trong 90 ngày (${open} đang mở) của ${companies} công ty, tính đến ${date}.`,
+    smallSample: "Mẫu nhỏ: ít JD hoặc ít công ty, nên chỉ ghi tỷ lệ, không xếp mức độ.",
     legend: "Mức độ được tính từ dữ liệu:",
     tier: { core: "Cốt lõi", recommended: "Nên biết", optional: "Điểm cộng" } as Record<Tier, string>,
     tierHelp: {
-      core: "Là yêu cầu bắt buộc trong ít nhất 25% job",
-      recommended: "Bắt buộc trong ít nhất 8% job, hoặc được nhắc trong ít nhất 15%",
+      core: "Là yêu cầu bắt buộc trong khoảng 25% job trở lên",
+      recommended: "Bắt buộc trong khoảng 8% job trở lên, hoặc được nhắc trong khoảng 15%",
       optional: "Ít job yêu cầu hơn",
     } as Record<Tier, string>,
     pctRequired: "job yêu cầu",
@@ -39,7 +39,7 @@ export const UI = {
       cities: "Thành phố",
       skills: "Kỹ năng được đếm",
       evidence: "Trích từ JD đang tuyển",
-      noQuote: "JD liệt kê kỹ năng này nhưng không có câu riêng để trích.",
+      noCitation: "Hiện không có job đang mở nào trên trang tuyển dụng của công ty để trích.",
       viewJob: "Xem job",
       original: "Tin gốc",
       resources: "Tài liệu",
@@ -54,28 +54,28 @@ export const UI = {
     } as Record<SeniorityBand, string>,
     switchLang: "English",
     footer:
-      "Dữ liệu lấy từ các job đang tuyển trên techjobs.vn. Trích dẫn thuộc về tin tuyển dụng gốc. Mã nguồn và nội dung: MIT.",
+      "Dữ liệu lấy từ các tin tuyển dụng trên techjobs.vn. Trích dẫn thuộc về tin tuyển dụng gốc. Mã nguồn và nội dung: MIT.",
     allRoadmaps: "Tất cả lộ trình",
     source: "Mã nguồn",
   },
   en: {
     siteName: "TechJobs Roadmap",
-    tagline: "Career roadmaps for tech jobs in Vietnam, built from open jobs",
+    tagline: "Career roadmaps for tech jobs in Vietnam, built from real job postings",
     heroTitle: "Career roadmaps, backed by real jobs",
     heroText:
-      "Each roadmap is built from the jobs open in Vietnam on techjobs.vn. Every topic shows how many jobs ask for it and quotes the job description, with a link to the posting.",
+      "Each roadmap is built from the jobs open in Vietnam during the last 90 days on techjobs.vn. Every topic shows how many jobs ask for it and quotes the job description, with a link to the posting.",
     jobs: "jobs",
     companies: "companies",
     topics: "topics",
     snapshot: "Data as of",
-    basedOn: (jobs: number, companies: number, date: string) =>
-      `Built from ${jobs} open jobs at ${companies} companies, data as of ${date}.`,
-    smallSample: "Small sample: few open jobs, so the numbers can move a lot between updates.",
+    basedOn: (jobs: number, open: number, companies: number, date: string) =>
+      `Built from ${jobs} jobs open in the last 90 days (${open} still open) at ${companies} companies, as of ${date}.`,
+    smallSample: "Small sample: few jobs or companies, so shares are shown without levels.",
     legend: "Levels are computed from the data:",
     tier: { core: "Core", recommended: "Recommended", optional: "Plus" } as Record<Tier, string>,
     tierHelp: {
-      core: "Required in at least 25% of jobs",
-      recommended: "Required in at least 8% of jobs, or mentioned in at least 15%",
+      core: "Required in about 25% of jobs or more",
+      recommended: "Required in about 8% of jobs or more, or mentioned in about 15%",
       optional: "Asked for by fewer jobs",
     } as Record<Tier, string>,
     pctRequired: "of jobs require it",
@@ -96,7 +96,7 @@ export const UI = {
       cities: "Cities",
       skills: "Skills counted",
       evidence: "Quoted from open JDs",
-      noQuote: "The JD lists this skill without a sentence to quote.",
+      noCitation: "No open job on an employer's own site to quote right now.",
       viewJob: "View job",
       original: "Original posting",
       resources: "Resources",
@@ -111,7 +111,7 @@ export const UI = {
     } as Record<SeniorityBand, string>,
     switchLang: "Tiếng Việt",
     footer:
-      "Data from the jobs open on techjobs.vn. Quotes belong to the original postings. Code and content: MIT.",
+      "Data from job postings on techjobs.vn. Quotes belong to the original postings. Code and content: MIT.",
     allRoadmaps: "All roadmaps",
     source: "Source",
   },

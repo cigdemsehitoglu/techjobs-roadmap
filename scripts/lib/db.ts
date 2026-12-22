@@ -1,7 +1,8 @@
-// Reads open jobs from a techjobs.vn SQLite snapshot. Read-only; never writes.
+// Reads jobs from a techjobs.vn SQLite snapshot. Read-only; never writes.
 
 import { DatabaseSync } from "node:sqlite";
 import { existsSync } from "node:fs";
+import { DEMAND_WINDOW_DAYS, JOB_BOARD_HOSTS, STALE_AFTER_DAYS } from "./config.ts";
 import { cityKey, parseJsonArray, seniorityBand } from "./normalize.ts";
 import type { SeniorityBand } from "./types.ts";
 
@@ -16,6 +17,9 @@ export interface JobRow {
   apply_url: string | null;
   description: string;
   seen_at: string | null;
+  /** Still open and still listed; a closed job counts as demand but is never cited. */
+  open: boolean;
+  first_seen_at: string;
   role_bucket: string;
   seniority: SeniorityBand;
   city: string | null;
@@ -32,8 +36,10 @@ export function openJobsDb(path: string): DatabaseSync {
   return new DatabaseSync(path, { readOnly: true });
 }
 
-// Open, still listed, and with a JD long enough to have been profiled.
-const OPEN_JOB_FILTER = `j.closed_at IS NULL AND j.missing_since IS NULL AND COALESCE(p.insufficient_jd, '0') = '0'`;
+// Open at some point in the window, with a JD long enough to have been profiled. A job with no closing
+// date ended when it was last seen.
+const WINDOW_FILTER = `substr(j.first_seen_at, 1, 10) <= ? AND substr(COALESCE(j.closed_at, j.last_seen_at, j.first_seen_at), 1, 10) > ?
+          AND COALESCE(p.insufficient_jd, '0') = '0'`;
 
 interface RawRow {
   id: number;
@@ -45,6 +51,9 @@ interface RawRow {
   description: string | null;
   posted_at: string | null;
   first_seen_at: string | null;
+  last_seen_at: string | null;
+  closed_at: string | null;
+  missing_since: string | null;
   role_bucket: string | null;
   seniority: string | null;
   geo_city: string | null;
@@ -52,23 +61,33 @@ interface RawRow {
   skills_nice_to_have: string | null;
 }
 
-/** Open jobs whose role_bucket is one of `roleBuckets`. */
-export function loadRoleJobs(db: DatabaseSync, roleBuckets: string[]): JobRow[] {
+function daysBefore(date: string, days: number): string {
+  return new Date(Date.parse(`${date}T00:00:00Z`) - days * 86_400_000).toISOString().slice(0, 10);
+}
+
+/** Jobs of `roleBuckets` that were open at some point in the `windowDays` before `date`, reposts merged. */
+export function loadRoleJobs(
+  db: DatabaseSync,
+  roleBuckets: string[],
+  date: string,
+  windowDays: number = DEMAND_WINDOW_DAYS,
+): JobRow[] {
   if (roleBuckets.length === 0) return [];
   const placeholders = roleBuckets.map(() => "?").join(", ");
   const rows = db
     .prepare(
       `SELECT j.id, j.company_slug, c.name AS company_name, j.external_id, j.title, j.apply_url,
-              j.description, j.posted_at, j.first_seen_at,
+              j.description, j.posted_at, j.first_seen_at, j.last_seen_at, j.closed_at, j.missing_since,
               p.role_bucket, p.seniority, p.geo_city, p.skills_must_have, p.skills_nice_to_have
          FROM jobs j
          JOIN job_profiles p ON p.job_id = j.id
          LEFT JOIN companies c ON c.slug = j.company_slug
-        WHERE ${OPEN_JOB_FILTER} AND p.role_bucket IN (${placeholders})
+        WHERE ${WINDOW_FILTER} AND p.role_bucket IN (${placeholders})
         ORDER BY j.id`,
     )
-    .all(...roleBuckets) as unknown as RawRow[];
-  return rows.map((row) => ({
+    .all(date, daysBefore(date, windowDays), ...roleBuckets) as unknown as RawRow[];
+  const seenSince = daysBefore(date, STALE_AFTER_DAYS);
+  const jobs = rows.map((row) => ({
     id: Number(row.id),
     company_slug: row.company_slug,
     company_name: row.company_name?.trim() || row.company_slug,
@@ -77,12 +96,58 @@ export function loadRoleJobs(db: DatabaseSync, roleBuckets: string[]): JobRow[] 
     apply_url: row.apply_url || null,
     description: row.description ?? "",
     seen_at: (row.posted_at || row.first_seen_at || "").slice(0, 10) || null,
+    open: !row.closed_at && !row.missing_since && (row.last_seen_at ?? "").slice(0, 10) >= seenSince,
+    first_seen_at: row.first_seen_at ?? "",
     role_bucket: row.role_bucket ?? "",
     seniority: seniorityBand(row.seniority),
     city: cityKey(row.geo_city),
     must: parseJsonArray(row.skills_must_have),
     nice: parseJsonArray(row.skills_nice_to_have),
   }));
+  return mergeReposts(jobs);
+}
+
+/** City names employers add to a title, as they read once punctuation is gone. */
+const CITIES =
+  /(?<=^| )(?:tp |thành phố )?(?:hồ chí minh|ho chi minh|hochiminh|hcm|hcmc|sài gòn|saigon|hà nội|ha noi|hanoi|hn|đà nẵng|da nang|danang|cần thơ|can tho|hải phòng|hai phong)(?: city)?(?= |$)/g;
+
+/** Lower case, without punctuation, city and requisition number, so a repost has the title of the original. */
+export function titleKey(title: string): string {
+  return title
+    .toLowerCase()
+    .normalize("NFC")
+    .replace(/\b(?:req|jr|id|job)?[-_ #]*\d{4,}\b/g, " ")
+    .replace(/[^\p{L}\p{N}+#]+/gu, " ")
+    .replace(CITIES, " ")
+    .replace(/ +/g, " ")
+    .trim();
+}
+
+/**
+ * One job per company and title. The same opening is often posted once per city or again each month,
+ * which would let one employer count many times. Different ads under one title also merge: counting
+ * one employer too little is the safer error. Keeps an open posting over a closed one, then the newest.
+ */
+export function mergeReposts(jobs: JobRow[]): JobRow[] {
+  const best = new Map<string, JobRow>();
+  for (const job of jobs) {
+    const key = `${job.company_slug}\n${titleKey(job.title)}`;
+    const kept = best.get(key);
+    const newer = kept && (job.first_seen_at > kept.first_seen_at || (job.first_seen_at === kept.first_seen_at && job.id > kept.id));
+    if (!kept || (job.open !== kept.open ? job.open : newer)) best.set(key, job);
+  }
+  return [...best.values()].sort((a, b) => a.id - b.id);
+}
+
+/** True when the posting is on the employer's own site or ATS, not on a job board. */
+export function isEmployerPosting(applyUrl: string | null): boolean {
+  if (!applyUrl) return false;
+  if (!URL.canParse(applyUrl)) return false;
+  const url = new URL(applyUrl);
+  // Some jobs apply by email: a mailbox is neither a posting to check nor ours to publish.
+  if (url.protocol !== "https:" && url.protocol !== "http:") return false;
+  const host = url.hostname.toLowerCase();
+  return !JOB_BOARD_HOSTS.some((board) => host === board || host.endsWith(`.${board}`));
 }
 
 /** Date of the snapshot: the latest time any open job was seen. */

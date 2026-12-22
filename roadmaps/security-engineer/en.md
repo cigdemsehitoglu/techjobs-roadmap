@@ -1,1 +1,1 @@
-A roadmap for Security Engineers in Vietnam, covering SOC, pentesting, AppSec and DevSecOps, built from the jobs open on techjobs.vn. Incident response, SIEM and Python stand out; cloud security (AWS, Azure) and ISO 27001 show up more and more, especially at banks and fintechs.
+A roadmap for Security Engineers in Vietnam, covering SOC, pentesting, AppSec and DevSecOps, built from the jobs on techjobs.vn. Incident response, SIEM and Python stand out; cloud security (AWS, Azure) and ISO 27001 show up more and more, especially at banks and fintechs.

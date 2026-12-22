@@ -1,1 +1,1 @@
-Lộ trình cho Product Owner tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Agile/Scrum, làm việc với các bên liên quan và quản lý backlog là cốt lõi; PO ở Việt Nam thường kiêm cả phân tích yêu cầu, wireframe và phân tích dữ liệu sản phẩm.
+Lộ trình cho Product Owner tại Việt Nam, dựng từ các job trên techjobs.vn. Agile/Scrum, làm việc với các bên liên quan và quản lý backlog là cốt lõi; PO ở Việt Nam thường kiêm cả phân tích yêu cầu, wireframe và phân tích dữ liệu sản phẩm.

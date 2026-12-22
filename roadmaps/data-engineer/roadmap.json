@@ -248,5 +248,31 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "relational-db",
+      "title": {
+        "vi": "Cơ sở dữ liệu quan hệ",
+        "en": "Relational database"
+      },
+      "topics": [
+        "postgresql",
+        "mysql",
+        "oracle-db"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
+      ]
+    }
   ]
 }

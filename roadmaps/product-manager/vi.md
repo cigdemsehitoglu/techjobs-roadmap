@@ -1,1 +1,1 @@
-Lộ trình cho Product Manager tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Quản lý sản phẩm, phân tích dữ liệu, giao tiếp và làm việc với các bên liên quan đứng đầu danh sách; nhiều vị trí ở fintech và ngân hàng số đòi hiểu nghiệp vụ như KYC, còn sản phẩm AI đòi hiểu LLM.
+Lộ trình cho Product Manager tại Việt Nam, dựng từ các job trên techjobs.vn. Quản lý sản phẩm, phân tích dữ liệu, giao tiếp và làm việc với các bên liên quan đứng đầu danh sách; nhiều vị trí ở fintech và ngân hàng số đòi hiểu nghiệp vụ như KYC, còn sản phẩm AI đòi hiểu LLM.

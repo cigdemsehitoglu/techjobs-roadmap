@@ -32,9 +32,9 @@ let side = 0;
   <header class="roadmap-head">
     <h1>{roadmap.title[locale]}</h1>
     <p class="intro">{roadmap.intro[locale]}</p>
-    <p class="meta">{t.basedOn(roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}</p>
-    {roadmap.open_jobs < 40 && <p class="note">{t.smallSample}</p>}
-    <div class="legend">
+    <p class="meta">{t.basedOn(roadmap.jobs, roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}</p>
+    {roadmap.sample === "small" && <p class="note">{t.smallSample}</p>}
+    {roadmap.sample === "ok" && <div class="legend">
       <span>{t.legend}</span>
       {tiers.map((tier) => (
         <span class={`tier-chip tier-${tier}`} title={t.tierHelp[tier]}>
@@ -42,7 +42,7 @@ let side = 0;
           {t.tier[tier]}
         </span>
       ))}
-    </div>
+    </div>}
     <div class="progress-bar">
       <span class="progress-text" data-progress-text>{t.progress(0, total)}</span>
       <span class="progress-track" aria-hidden="true"><span class="progress-fill" data-progress-fill /></span>
@@ -67,11 +67,11 @@ let side = 0;
               side++;
               return (
                 <li class={`topic-slot ${side % 2 ? "left" : "right"}`}>
-                  <button type="button" class={`topic tier-${node.tier}`} data-topic={node.id}>
+                  <button type="button" class={`topic tier-${roadmap.sample === "ok" ? node.tier : "optional"}`} data-topic={node.id}>
                     <span class="topic-title">{bundle.topics[node.id][locale].title}</span>
                     <span class="topic-meta">
-                      <span class="marker" aria-hidden="true" />
-                      <span class="tier-label">{t.tier[node.tier]}</span>
+                      {roadmap.sample === "ok" && <span class="marker" aria-hidden="true" />}
+                      {roadmap.sample === "ok" && <span class="tier-label">{t.tier[node.tier]}</span>}
                       <span class="pct">{Math.round(node.demand.pct_must * 100)}% {t.pctRequired}</span>
                     </span>
                     <span class="status-label" data-status-label />

@@ -1,1 +1,1 @@
-Lộ trình cho Frontend Developer tại Việt Nam, dựng từ các job frontend đang tuyển trên techjobs.vn. JavaScript, React và TypeScript là ba yêu cầu phổ biến nhất; Angular và Vue vẫn có chỗ đứng ở dự án doanh nghiệp và outsourcing. Nắm chắc HTML, CSS, JavaScript trước khi đi sâu vào framework.
+Lộ trình cho Frontend Developer tại Việt Nam, dựng từ các job frontend trên techjobs.vn. JavaScript, React và TypeScript là ba yêu cầu phổ biến nhất; Angular và Vue vẫn có chỗ đứng ở dự án doanh nghiệp và outsourcing. Nắm chắc HTML, CSS, JavaScript trước khi đi sâu vào framework.

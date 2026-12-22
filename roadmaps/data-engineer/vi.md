@@ -1,1 +1,1 @@
-Lộ trình cho Data Engineer tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. SQL và Python là nền tảng; tiếp đến là pipeline ETL/ELT, Spark, Airflow, Kafka và kho dữ liệu trên cloud. Data Engineer dựng hạ tầng dữ liệu để analyst và data scientist dùng được dữ liệu đúng, đủ, đúng lúc.
+Lộ trình cho Data Engineer tại Việt Nam, dựng từ các job trên techjobs.vn. SQL và Python là nền tảng; tiếp đến là pipeline ETL/ELT, Spark, Airflow, Kafka và kho dữ liệu trên cloud. Data Engineer dựng hạ tầng dữ liệu để analyst và data scientist dùng được dữ liệu đúng, đủ, đúng lúc.

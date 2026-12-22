@@ -69,6 +69,9 @@
           "topic": "next-js",
           "skills": [
             "next-js"
+          ],
+          "only_with": [
+            "react"
           ]
         },
         {
@@ -96,6 +99,9 @@
           "topic": "spring-boot",
           "skills": [
             "spring-boot"
+          ],
+          "only_with": [
+            "java"
           ]
         },
         {
@@ -115,6 +121,9 @@
           "topic": "aspnet-core",
           "skills": [
             "dotnet"
+          ],
+          "only_with": [
+            "csharp"
           ]
         },
         {
@@ -353,6 +362,69 @@
             "prompt-engineering"
           ]
         }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "frontend",
+      "title": {
+        "vi": "Framework frontend",
+        "en": "Frontend framework"
+      },
+      "topics": [
+        "react",
+        "angular",
+        "vue"
+      ],
+      "primary": true
+    },
+    {
+      "id": "backend",
+      "title": {
+        "vi": "Ngôn ngữ backend",
+        "en": "Backend language"
+      },
+      "topics": [
+        "java",
+        "nodejs",
+        "csharp",
+        "python",
+        "go"
+      ],
+      "primary": true
+    },
+    {
+      "id": "relational-db",
+      "title": {
+        "vi": "Cơ sở dữ liệu quan hệ",
+        "en": "Relational database"
+      },
+      "topics": [
+        "postgresql",
+        "mysql"
+      ]
+    },
+    {
+      "id": "message-broker",
+      "title": {
+        "vi": "Message broker",
+        "en": "Message broker"
+      },
+      "topics": [
+        "kafka",
+        "rabbitmq"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure"
       ]
     }
   ]

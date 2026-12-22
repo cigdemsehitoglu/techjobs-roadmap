@@ -1,7 +1,7 @@
 // Shapes shared by the scripts, the site and (through dist/roadmaps.json) techjobs.vn.
 // Bump SCHEMA_VERSION whenever the bundle shape changes in a way readers must know about.
 
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 export type Locale = "vi" | "en";
 export const LOCALES: readonly Locale[] = ["vi", "en"];
@@ -58,6 +58,17 @@ export interface RoadmapTopicRef {
   topic: string;
   skills: string[];
   terms?: string[];
+  /** Only useful together with one of these topics (spring-boot with java). */
+  only_with?: string[];
+}
+
+/** Topics that stand in for each other: knowing one is enough, so the others are not gaps. */
+export interface RoadmapChoice {
+  id: string;
+  title: Localized;
+  topics: string[];
+  /** Defines the kind of job (the language, the platform): a job asking for another member is no fit. */
+  primary?: boolean;
 }
 
 export interface RoadmapSection {
@@ -69,6 +80,7 @@ export interface RoadmapSection {
 export interface RoadmapFile {
   slug: string;
   sections: RoadmapSection[];
+  choices?: RoadmapChoice[];
 }
 
 export type ResourceType = "official" | "opensource" | "article" | "course" | "video" | "book";
@@ -106,8 +118,8 @@ export interface Citation {
   kind: "must" | "nice";
   seniority: SeniorityBand;
   seen_at: string | null;
-  /** The JD line that asks for the skill, when one was found. */
-  quote: string | null;
+  /** The JD line that asks for the skill. */
+  quote: string;
 }
 
 export interface TopicDemand {
@@ -132,8 +144,15 @@ export interface RoadmapEvidence {
   schema_version: number;
   roadmap: string;
   snapshot_date: string;
+  /** Demand covers jobs open at some point in this many days before snapshot_date. */
+  window_days: number;
+  /** Jobs in the window, reposts merged: the denominator of every share. */
+  jobs: number;
+  /** Those of them still open on snapshot_date. */
   open_jobs: number;
   companies: number;
+  /** "small": show shares with a note and no tier. */
+  sample: "ok" | "small";
   jobs_by_seniority: Record<SeniorityBand, number>;
   jobs_by_role: Record<string, number>;
   topics: Record<string, TopicEvidence>;
@@ -143,6 +162,7 @@ export interface RoadmapEvidence {
 
 export interface BundleTopicNode extends TopicEvidence {
   id: string;
+  only_with?: string[];
 }
 
 export interface BundleSection {
@@ -158,11 +178,15 @@ export interface BundleRoadmap {
   intro: Localized;
   role_buckets: string[];
   snapshot_date: string;
+  window_days: number;
+  jobs: number;
   open_jobs: number;
   companies: number;
+  sample: "ok" | "small";
   jobs_by_seniority: Record<SeniorityBand, number>;
   jobs_by_role: Record<string, number>;
   sections: BundleSection[];
+  choices: RoadmapChoice[];
 }
 
 export interface Bundle {

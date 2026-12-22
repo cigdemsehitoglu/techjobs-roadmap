@@ -1,6 +1,6 @@
 # AGENTS.md — techjobs-roadmap
 
-Career roadmaps for tech jobs in Vietnam. Every topic is backed by open jobs from a techjobs.vn SQLite snapshot.
+Career roadmaps for tech jobs in Vietnam. Every topic is backed by job postings from a techjobs.vn SQLite snapshot.
 
 ## Boundaries
 

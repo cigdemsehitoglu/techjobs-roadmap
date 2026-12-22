@@ -1,7 +1,8 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import type { JobRow } from "../scripts/lib/db.ts";
-import { jobKind, roadmapEvidence, tierFor } from "../scripts/lib/evidence.ts";
+import { DatabaseSync } from "node:sqlite";
+import { isEmployerPosting, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
+import { jobKind, previousTier, roadmapEvidence, sampleSize, tierFor } from "../scripts/lib/evidence.ts";
 import { Taxonomy } from "../scripts/lib/taxonomy.ts";
 import type { RoadmapFile } from "../scripts/lib/types.ts";
 
@@ -21,8 +22,10 @@ function job(partial: Partial<JobRow>): JobRow {
     company_name: `Company ${id}`,
     external_id: `ext ${id}`,
     title: "Backend Engineer",
-    apply_url: null,
+    apply_url: `https://careers.example.vn/${id}`,
     description: "",
+    open: true,
+    first_seen_at: "2026-09-01",
     seen_at: "2026-09-01",
     role_bucket: "Backend Developer",
     seniority: "senior",
@@ -47,6 +50,27 @@ describe("tierFor", () => {
     assert.equal(tierFor(0.02, 0.2), "recommended");
     assert.equal(tierFor(0.02, 0.05), "optional");
   });
+
+  it("keeps the previous tier until a share crosses a threshold by the buffer", () => {
+    assert.equal(tierFor(0.23, 0.3, "core"), "core");
+    assert.equal(tierFor(0.21, 0.3, "core"), "recommended");
+    assert.equal(tierFor(0.26, 0.3, "recommended"), "recommended");
+    assert.equal(tierFor(0.29, 0.3, "recommended"), "core");
+    assert.equal(tierFor(0.07, 0.1, "recommended"), "recommended");
+    assert.equal(tierFor(0.05, 0.1, "recommended"), "optional");
+    assert.equal(tierFor(0.09, 0.16, "optional"), "optional");
+    assert.equal(tierFor(0.03, 0.19, "optional"), "recommended");
+    assert.equal(tierFor(0.4, 0.5, "optional"), "core");
+  });
+
+  it("ignores a previous tier of another schema or of other skills", () => {
+    const ev = roadmapEvidence(roadmap, [job({ must: ["kafka"] })], taxonomy, "2026-12-22");
+    const ref = { topic: "kafka", skills: ["kafka"] };
+    assert.equal(previousTier(ev, ref), "core");
+    assert.equal(previousTier(ev, { topic: "kafka", skills: ["kafka", "go"] }), undefined);
+    assert.equal(previousTier({ ...ev, schema_version: 1 }, ref), undefined);
+    assert.equal(previousTier(null, ref), undefined);
+  });
 });
 
 describe("jobKind", () => {
@@ -60,7 +84,7 @@ describe("jobKind", () => {
 describe("roadmapEvidence", () => {
   const jobs = [
     job({ must: ["apache-kafka"], description: "<ul><li>Experience with Apache Kafka</li></ul>", seniority: "junior" }),
-    job({ must: ["kafka"], description: "<p>Kafka</p>", company_slug: "same", seen_at: "2026-09-10" }),
+    job({ must: ["kafka"], description: "<p>Kafka in production</p>", company_slug: "same", seen_at: "2026-09-10" }),
     job({ must: ["kafka"], description: "<p>Strong Kafka skills</p>", company_slug: "same", seen_at: "2026-09-09" }),
     job({ nice: ["golang"], description: "<li>Nice to have: Golang or Rust</li>", city: "da-nang" }),
     job({ must: ["java"], description: "<p>Java</p>", city: null }),
@@ -68,6 +92,7 @@ describe("roadmapEvidence", () => {
   const ev = roadmapEvidence(roadmap, jobs, taxonomy, "2026-09-15");
 
   it("counts demand over all the role's jobs", () => {
+    assert.equal(ev.jobs, 5);
     assert.equal(ev.open_jobs, 5);
     const kafka = ev.topics.kafka.demand;
     assert.equal(kafka.jobs_must, 3);
@@ -104,5 +129,87 @@ describe("roadmapEvidence", () => {
   it("records the jobs by seniority and city", () => {
     assert.equal(ev.jobs_by_seniority.senior, 4);
     assert.deepEqual(ev.topics.go.demand.top_cities, [{ city: "da-nang", jobs: 1 }]);
+  });
+});
+
+describe("citations", () => {
+  const line = "<li>Strong Kafka skills</li>";
+  const cite = (partial: Partial<JobRow>) =>
+    roadmapEvidence(roadmap, [job({ must: ["kafka"], description: line, ...partial })], taxonomy, "2026-12-22").topics.kafka;
+
+  it("counts a closed job as demand but never cites it", () => {
+    const topic = cite({ open: false });
+    assert.equal(topic.demand.jobs_must, 1);
+    assert.deepEqual(topic.citations, []);
+  });
+
+  it("leaves out job boards and jobs without a line to quote", () => {
+    assert.deepEqual(cite({ apply_url: "https://www.linkedin.com/jobs/view/1" }).citations, []);
+    assert.deepEqual(cite({ description: "<p>Backend work</p>" }).citations, []);
+    assert.equal(cite({}).citations.length, 1);
+  });
+
+  it("tells an employer's site from a job board", () => {
+    assert.equal(isEmployerPosting("https://job-boards.greenhouse.io/acme/jobs/1"), true);
+    assert.equal(isEmployerPosting("https://itviec.com/it-jobs/x"), false);
+    assert.equal(isEmployerPosting("https://notitviec.com/x"), true);
+    assert.equal(isEmployerPosting(null), false);
+    assert.equal(isEmployerPosting("not a url"), false);
+    assert.equal(isEmployerPosting("mailto:jobs@example.com?subject=CV"), false);
+  });
+});
+
+describe("mergeReposts", () => {
+  it("keeps one job per company and title, open first, then newest", () => {
+    const a = job({ company_slug: "x", title: "Backend Engineer (Hà Nội)", open: false, first_seen_at: "2026-12-10" });
+    const b = job({ company_slug: "x", title: "backend engineer - Hà Nội", open: true, first_seen_at: "2026-11-01" });
+    const c = job({ company_slug: "y", title: "Backend Engineer - Hà Nội" });
+    assert.deepEqual(mergeReposts([a, b, c]).map((j) => j.id), [b.id, c.id]);
+  });
+
+  it("drops requisition numbers but keeps levels and languages apart", () => {
+    assert.equal(titleKey("Java Developer REQ-102938"), titleKey("Java Developer"));
+    assert.equal(titleKey("Java Developer (Hà Nội)"), titleKey("Java Developer - Ho Chi Minh City"));
+    assert.equal(titleKey("[HN/HCM] Java Developer"), titleKey("Java Developer"));
+    assert.notEqual(titleKey("C++ Developer"), titleKey("C# Developer"));
+    assert.notEqual(titleKey("Developer 1"), titleKey("Developer 2"));
+  });
+});
+
+describe("sampleSize", () => {
+  const many = (jobs: number, companies: number) =>
+    Array.from({ length: jobs }, (_, i) => ({ company_slug: `c${i % companies}` }));
+  it("needs enough jobs and companies, with no dominant employer", () => {
+    assert.equal(sampleSize(many(100, 30)), "ok");
+    assert.equal(sampleSize(many(99, 30)), "small");
+    assert.equal(sampleSize(many(200, 29)), "small");
+    assert.equal(sampleSize([...many(100, 40), ...Array.from({ length: 20 }, () => ({ company_slug: "big" }))]), "small");
+    assert.equal(sampleSize([]), "small");
+  });
+});
+
+describe("loadRoleJobs", () => {
+  it("reads the jobs open at some point in the window", () => {
+    const db = new DatabaseSync(":memory:");
+    db.exec(`CREATE TABLE companies (slug TEXT, name TEXT);
+      CREATE TABLE jobs (id INTEGER, company_slug TEXT, external_id TEXT, title TEXT, apply_url TEXT, description TEXT,
+        posted_at TEXT, first_seen_at TEXT, last_seen_at TEXT, closed_at TEXT, missing_since TEXT);
+      CREATE TABLE job_profiles (job_id INTEGER, role_bucket TEXT, seniority TEXT, geo_city TEXT,
+        skills_must_have TEXT, skills_nice_to_have TEXT, insufficient_jd TEXT);`);
+    const add = (id: number, first: string, closed: string | null, missing: string | null = null, thin = "0", seen = "2026-12-22T01:00:00Z") => {
+      db.prepare("INSERT INTO jobs VALUES (?, ?, ?, ?, NULL, '', NULL, ?, ?, ?, ?)").run(id, `c${id}`, `e${id}`, "Dev", first, seen, closed, missing);
+      db.prepare("INSERT INTO job_profiles VALUES (?, 'Backend Developer', 'mid', NULL, '[]', '[]', ?)").run(id, thin);
+    };
+    add(1, "2026-10-01T00:00:00Z", null);
+    add(2, "2026-06-01T00:00:00Z", "2026-11-30T08:00:00Z"); // closed inside the window
+    add(3, "2026-06-01T00:00:00Z", "2026-09-20T08:00:00Z"); // closed before it
+    add(4, "2026-12-23T00:00:00Z", null); // not seen yet
+    add(5, "2026-12-01T00:00:00Z", null, null, "1"); // too thin to profile
+    add(6, "2026-12-01T00:00:00Z", null, "2026-12-20T00:00:00Z"); // gone from the site
+    add(7, "2026-10-01T00:00:00Z", null, null, "0", "2026-12-10T00:00:00Z"); // never marked closed, but no longer seen
+    add(8, "2026-06-01T00:00:00Z", null, null, "0", "2026-09-01T00:00:00Z"); // the same, before the window
+    const jobs = loadRoleJobs(db, ["Backend Developer"], "2026-12-22", 90);
+    assert.deepEqual(jobs.map((j) => [j.id, j.open]), [[1, true], [2, false], [6, false], [7, false]]);
+    db.close();
   });
 });

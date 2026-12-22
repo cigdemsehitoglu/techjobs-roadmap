@@ -1,1 +1,1 @@
-Lộ trình cho Presales Engineer và Solution Consultant tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Thuyết trình, giao tiếp và đàm phán dẫn đầu, theo sau là tư vấn giải pháp, viết proposal và kiến thức hạ tầng (cloud, mạng, Linux, ảo hóa, bảo mật).
+Lộ trình cho Presales Engineer và Solution Consultant tại Việt Nam, dựng từ các job trên techjobs.vn. Thuyết trình, giao tiếp và đàm phán dẫn đầu, theo sau là tư vấn giải pháp, viết proposal và kiến thức hạ tầng (cloud, mạng, Linux, ảo hóa, bảo mật).

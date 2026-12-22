@@ -10,7 +10,7 @@ interface Citation {
   kind: "must" | "nice";
   seniority: string;
   seen_at: string | null;
-  quote: string | null;
+  quote: string;
 }
 
 interface TopicData {
@@ -34,7 +34,7 @@ interface TopicData {
 interface Payload {
   data: {
     slug: string;
-    open_jobs: number;
+    jobs: number;
     jobs_by_seniority: Record<string, number>;
     jobs_by_role: Record<string, number>;
     topics: Record<string, TopicData>;
@@ -144,8 +144,8 @@ export function initRoadmap(): void {
     const demand = el("div", "demand");
     const d = topic.demand;
     demand.append(
-      bar(s.required, d.jobs_must, data.open_jobs, fill(s.ofJobs, { n: d.jobs_must, total: data.open_jobs })),
-      bar(s.plus, d.jobs_nice, data.open_jobs, fill(s.ofJobs, { n: d.jobs_nice, total: data.open_jobs })),
+      bar(s.required, d.jobs_must, data.jobs, fill(s.ofJobs, { n: d.jobs_must, total: data.jobs })),
+      bar(s.plus, d.jobs_nice, data.jobs, fill(s.ofJobs, { n: d.jobs_nice, total: data.jobs })),
     );
     demand.append(el("h4", undefined, s.bySeniority));
     for (const [band, label] of Object.entries(s.seniority as Record<string, string>)) {
@@ -171,18 +171,15 @@ export function initRoadmap(): void {
     set("demand", demand);
 
     const items: HTMLElement[] = [];
-    for (const c of topic.citations) {
+    if (!topic.citations.length) items.push(el("li", "small muted", s.noCitation));
+    for (const c of topic.citations.slice(0, 6)) {
       const item = el("li", "citation");
       const head = el("div", "citation-head");
       head.append(el("span", `kind kind-${c.kind}`, c.kind === "must" ? s.required : s.plus));
       head.append(el("strong", undefined, c.company_name));
       head.append(el("span", "muted", ` · ${c.title}`));
       item.append(head);
-      if (c.quote) {
-        item.append(el("blockquote", undefined, c.quote));
-      } else {
-        item.append(el("p", "small muted", s.noQuote));
-      }
+      item.append(el("blockquote", undefined, c.quote));
       const links = el("div", "citation-links small");
       links.append(link(c.url, s.viewJob));
       if (c.apply_url) {

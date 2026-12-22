@@ -10,6 +10,7 @@ import {
   loadTopic,
   writtenRoadmaps,
 } from "./content.ts";
+import { MIN_PUBLISH_JOBS } from "./config.ts";
 import {
   LOCALES,
   SCHEMA_VERSION,
@@ -31,6 +32,7 @@ export function buildBundle(): Bundle {
     const file = loadRoadmap(slug);
     const evidence = loadEvidence(slug);
     if (!evidence) throw new Error(`${slug}: no evidence/${slug}.json; run npm run evidence first`);
+    if (evidence.jobs < MIN_PUBLISH_JOBS) continue;
     if (evidence.snapshot_date > snapshot) snapshot = evidence.snapshot_date;
     const sections = file.sections.map((section) => ({
       id: section.id,
@@ -47,7 +49,7 @@ export function buildBundle(): Bundle {
           }
           topics[ref.topic] = content;
         }
-        return { id: ref.topic, ...ev };
+        return { id: ref.topic, ...ev, ...(ref.only_with ? { only_with: ref.only_with } : {}) };
       }),
     }));
     roadmaps.push({
@@ -57,11 +59,15 @@ export function buildBundle(): Bundle {
       intro: loadRoadmapIntro(slug),
       role_buckets: role.role_buckets,
       snapshot_date: evidence.snapshot_date,
+      window_days: evidence.window_days,
+      jobs: evidence.jobs,
       open_jobs: evidence.open_jobs,
       companies: evidence.companies,
+      sample: evidence.sample,
       jobs_by_seniority: evidence.jobs_by_seniority,
       jobs_by_role: evidence.jobs_by_role,
       sections,
+      choices: file.choices ?? [],
     });
   }
 

@@ -1,1 +1,1 @@
-Lộ trình cho Data Scientist tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Python, machine learning, SQL và thống kê là bộ yêu cầu cốt lõi, phổ biến ở ngân hàng, fintech và thương mại điện tử. Deep learning và LLM đang là điểm cộng ngày càng nhiều.
+Lộ trình cho Data Scientist tại Việt Nam, dựng từ các job trên techjobs.vn. Python, machine learning, SQL và thống kê là bộ yêu cầu cốt lõi, phổ biến ở ngân hàng, fintech và thương mại điện tử. Deep learning và LLM đang là điểm cộng ngày càng nhiều.

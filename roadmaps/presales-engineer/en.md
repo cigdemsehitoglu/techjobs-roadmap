@@ -1,1 +1,1 @@
-A roadmap for Presales Engineers and Solution Consultants in Vietnam, built from the jobs open on techjobs.vn. Presenting, communication and negotiation lead, followed by solution consulting, proposal writing and infrastructure knowledge (cloud, networking, Linux, virtualisation, security).
+A roadmap for Presales Engineers and Solution Consultants in Vietnam, built from the jobs on techjobs.vn. Presenting, communication and negotiation lead, followed by solution consulting, proposal writing and infrastructure knowledge (cloud, networking, Linux, virtualisation, security).

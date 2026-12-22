@@ -51,6 +51,9 @@
           "topic": "pandas",
           "skills": [
             "pandas"
+          ],
+          "only_with": [
+            "python"
           ]
         },
         {
@@ -158,6 +161,30 @@
             "aws"
           ]
         }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "python",
+        "r"
+      ]
+    },
+    {
+      "id": "dl-framework",
+      "title": {
+        "vi": "Framework deep learning",
+        "en": "Deep learning framework"
+      },
+      "topics": [
+        "pytorch",
+        "tensorflow"
       ]
     }
   ]

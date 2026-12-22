@@ -34,7 +34,7 @@ export function drawerData(roadmap: BundleRoadmap, locale: Locale) {
   return {
     slug: roadmap.slug,
     locale,
-    open_jobs: roadmap.open_jobs,
+    jobs: roadmap.jobs,
     jobs_by_seniority: roadmap.jobs_by_seniority,
     jobs_by_role: roadmap.jobs_by_role,
     topics,

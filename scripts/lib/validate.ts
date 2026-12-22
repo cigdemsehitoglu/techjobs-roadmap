@@ -2,6 +2,8 @@
 
 import { existsSync, readFileSync } from "node:fs";
 import { buildBundle, serializeBundle } from "./bundle.ts";
+import { MIN_PUBLISH_JOBS } from "./config.ts";
+import { isEmployerPosting } from "./db.ts";
 import {
   ContentError,
   loadEvidence,
@@ -14,7 +16,7 @@ import {
   topicIds,
   writtenRoadmaps,
 } from "./content.ts";
-import { LOCALES, RESOURCE_TYPES, SCHEMA_VERSION } from "./types.ts";
+import { LOCALES, RESOURCE_TYPES, SCHEMA_VERSION, type RoadmapFile } from "./types.ts";
 
 export interface Report {
   errors: string[];
@@ -22,6 +24,36 @@ export interface Report {
 }
 
 const MAX_RESOURCES = 8;
+
+/** Problems in a roadmap's `choices` and `only_with`: unknown topics, tiny or overlapping groups, cycles. */
+export function structureErrors(roadmap: RoadmapFile): string[] {
+  const errors: string[] = [];
+  const refs = new Map(roadmap.sections.flatMap((s) => s.topics).map((ref) => [ref.topic, ref]));
+  const choiceIds = new Set<string>();
+  const owner = new Map<string, string>();
+  for (const choice of roadmap.choices ?? []) {
+    if (choiceIds.has(choice.id)) errors.push(`duplicate choice "${choice.id}"`);
+    choiceIds.add(choice.id);
+    for (const locale of LOCALES) if (!choice.title?.[locale]) errors.push(`choice "${choice.id}" has no ${locale} title`);
+    if (new Set(choice.topics).size < 2) errors.push(`choice "${choice.id}" needs at least 2 topics`);
+    for (const topic of choice.topics) {
+      if (!refs.has(topic)) errors.push(`choice "${choice.id}" names unknown topic "${topic}"`);
+      const other = owner.get(topic);
+      if (other) errors.push(`topic "${topic}" is in choices "${other}" and "${choice.id}"`);
+      owner.set(topic, choice.id);
+    }
+  }
+  for (const [topic, ref] of refs) {
+    if (ref.only_with && ref.only_with.length === 0) errors.push(`topic "${topic}" has an empty only_with`);
+    for (const other of ref.only_with ?? []) {
+      if (!refs.has(other)) errors.push(`topic "${topic}" is only_with unknown topic "${other}"`);
+      // One level only: a chain would need an order to resolve, and could loop.
+      else if (owner.has(topic) && owner.get(topic) === owner.get(other)) errors.push(`topic "${topic}": only_with "${other}" is in the same choice`);
+      else if (other === topic || refs.get(other)?.only_with) errors.push(`topic "${topic}": only_with "${other}" must not itself have only_with`);
+    }
+  }
+  return errors;
+}
 
 export function validateRepository(options: { checkBundle?: boolean } = {}): Report {
   const errors: string[] = [];
@@ -52,6 +84,8 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
     if (roadmap.slug !== slug) errors.push(`${where}/roadmap.json: slug "${roadmap.slug}" does not match the folder`);
     const intro = loadRoadmapIntro(slug);
     for (const locale of LOCALES) if (!intro[locale]) errors.push(`${where}/${locale}.md: missing intro`);
+
+    for (const problem of structureErrors(roadmap)) errors.push(`${where}/roadmap.json: ${problem}`);
 
     const sectionIds = new Set<string>();
     const topicRefs = new Map<string, string[]>();
@@ -97,6 +131,8 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
       continue;
     }
     if (evidence.schema_version !== SCHEMA_VERSION) errors.push(`evidence/${slug}.json: schema_version ${evidence.schema_version}, expected ${SCHEMA_VERSION}`);
+    const published = evidence.jobs >= MIN_PUBLISH_JOBS;
+    if (!published) warnings.push(`${slug}: only ${evidence.jobs} jobs in the window, left out of the bundle`);
     for (const [topic, skills] of topicRefs) {
       const ev = evidence.topics[topic];
       if (!ev) {
@@ -106,13 +142,24 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
       if (JSON.stringify(ev.skills) !== JSON.stringify(skills)) {
         errors.push(`evidence/${slug}.json: "${topic}" was generated for other skills; regenerate evidence`);
       }
-      if (ev.citations.length === 0) errors.push(`${where}: topic "${topic}" has no job asking for it; change its skills or drop it`);
-      else if (!ev.citations.some((c) => c.quote)) errors.push(`${where}: topic "${topic}" has no quoted JD line; add terms`);
+      for (const c of ev.citations) {
+        if (!isEmployerPosting(c.apply_url)) errors.push(`evidence/${slug}.json: "${topic}" cites a page that is not the employer's own (job ${c.job_id})`);
+      }
+      if (!published) continue;
+      if (ev.demand.jobs_any === 0) errors.push(`${where}: topic "${topic}" has no job asking for it; change its skills or drop it`);
+      // Citations need an open posting on the employer's own site, which a small role may lack this month.
+      else if (ev.citations.length === 0) {
+        const problem = `${where}: topic "${topic}" has no quoted JD line`;
+        if (evidence.sample === "small" || ev.tier === "optional") warnings.push(problem);
+        else errors.push(`${problem}; add terms`);
+      }
     }
     for (const topic of Object.keys(evidence.topics)) {
       if (!topicRefs.has(topic)) errors.push(`evidence/${slug}.json: stale topic "${topic}"; regenerate evidence`);
     }
-    if (evidence.open_jobs < 40) warnings.push(`${slug}: built from ${evidence.open_jobs} jobs (small sample)`);
+    if (published && evidence.sample === "small") {
+      warnings.push(`${slug}: small sample (${evidence.jobs} jobs, ${evidence.companies} companies), shown without tiers`);
+    }
   }
 
   for (const topic of topicIds()) if (!usedTopics.has(topic)) warnings.push(`topics/${topic}: not used by any roadmap`);

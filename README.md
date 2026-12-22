@@ -2,13 +2,14 @@
 
 Career roadmaps for tech jobs in Vietnam, built from real job descriptions.
 
-Lộ trình nghề IT tại Việt Nam, dựng từ mô tả công việc thật: mỗi chủ đề ghi rõ bao nhiêu job đang tuyển yêu cầu nó và trích nguyên văn câu trong JD.
+Lộ trình nghề IT tại Việt Nam, dựng từ mô tả công việc thật: mỗi chủ đề ghi rõ bao nhiêu job yêu cầu nó và trích nguyên văn câu trong JD.
 
-Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike roadmap.sh, every topic carries evidence from open jobs on [techjobs.vn](https://techjobs.vn), which collects jobs from Vietnamese companies' own career pages:
+Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike roadmap.sh, every topic carries evidence from job postings on [techjobs.vn](https://techjobs.vn), which collects jobs from Vietnamese companies' own career pages:
 
-- **Demand:** how many open jobs in the role list the topic as a requirement or a plus, split by seniority.
-- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand.
-- **Citations:** up to 6 postings per topic, each with the company, the job title, the JD line that asks for the skill and a link to the posting.
+- **Demand:** how many jobs open at some point in the last 90 days list the topic as a requirement or a plus, split by seniority.
+- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier.
+- **Citations:** open postings on the employers' own career pages, each with the company, the job title, the JD line that asks for the skill and a link.
+- **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough.
 
 Signed-in users on techjobs.vn can compare their CV with a roadmap and see which topics they still lack, ranked by how many jobs ask for them.
 
@@ -34,7 +35,7 @@ Node 22.23 or later. The scripts need no `npm install`; the website does.
 npm run propose -- --db path/to/job-hub.db --role backend   # skill demand for a role, to draft a roadmap
 npm run evidence -- --db path/to/job-hub.db                 # regenerate evidence/*.json from a jobs snapshot
 npm run bundle                                              # write dist/roadmaps.json
-npm run validate                                            # every topic has content and citations
+npm run validate                                            # every topic has content and evidence
 npm run check-links                                         # every resource link answers
 npm test
 

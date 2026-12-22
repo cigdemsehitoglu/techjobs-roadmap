@@ -97,6 +97,9 @@
           "topic": "spring-boot",
           "skills": [
             "spring-boot"
+          ],
+          "only_with": [
+            "java"
           ]
         },
         {
@@ -104,6 +107,9 @@
           "skills": [
             "dotnet",
             "entity-framework"
+          ],
+          "only_with": [
+            "csharp"
           ]
         },
         {
@@ -112,6 +118,9 @@
             "fastapi",
             "django",
             "flask"
+          ],
+          "only_with": [
+            "python"
           ]
         }
       ]
@@ -344,6 +353,57 @@
             "ai-coding-tools"
           ]
         }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "java",
+        "go",
+        "python",
+        "csharp",
+        "nodejs"
+      ],
+      "primary": true
+    },
+    {
+      "id": "relational-db",
+      "title": {
+        "vi": "Cơ sở dữ liệu quan hệ",
+        "en": "Relational database"
+      },
+      "topics": [
+        "postgresql",
+        "mysql"
+      ]
+    },
+    {
+      "id": "message-broker",
+      "title": {
+        "vi": "Message broker",
+        "en": "Message broker"
+      },
+      "topics": [
+        "kafka",
+        "rabbitmq"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
       ]
     }
   ]

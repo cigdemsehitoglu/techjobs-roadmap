@@ -51,6 +51,9 @@
           "topic": "pandas",
           "skills": [
             "pandas"
+          ],
+          "only_with": [
+            "python"
           ]
         },
         {
@@ -158,6 +161,31 @@
             "communication"
           ]
         }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "bi-tool",
+      "title": {
+        "vi": "Công cụ BI",
+        "en": "BI tool"
+      },
+      "topics": [
+        "power-bi",
+        "tableau",
+        "bi-tools"
+      ]
+    },
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "python",
+        "r"
       ]
     }
   ]

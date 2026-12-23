@@ -11,9 +11,6 @@ export const PAGE_H1_CLASS = "font-heading text-2xl font-semibold tracking-tight
 export const GRID_CLASS =
   "grid overflow-hidden rounded-lg ring-1 ring-border/80 sm:grid-cols-2 [&>li]:border-b [&>li]:border-border sm:[&>li]:border-r";
 
-/** Links inside text: brand ink, underlined, so they read as links without colour alone. */
-export const TEXT_LINK_CLASS = "text-brand-ink underline underline-offset-2 hover:text-foreground";
-
 /** Rail colour per tier: ink for core, half ink for recommended, the border tone for optional. */
 export const TIER_RAIL: Record<Tier, string> = {
   core: "bg-foreground",

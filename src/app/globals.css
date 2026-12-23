@@ -29,6 +29,7 @@
   --select: oklch(0.958 0.016 190);
   --select-rail: oklch(0.5 0.09 190);
   --brand: oklch(0.62 0.14 55);
+  --brand-muted: oklch(0.95 0.04 55);
   /* Text-safe brand (≥4.5:1 on card) for links. */
   --brand-ink: oklch(0.47 0.12 50);
   --radius: 0.5rem;
@@ -57,6 +58,7 @@
   --select: oklch(0.275 0.028 190);
   --select-rail: oklch(0.74 0.09 190);
   --brand: oklch(0.72 0.14 55);
+  --brand-muted: oklch(0.32 0.06 55);
   --brand-ink: oklch(0.8 0.11 65);
 }
 
@@ -96,6 +98,7 @@
   --color-select: var(--select);
   --color-select-rail: var(--select-rail);
   --color-brand: var(--brand);
+  --color-brand-muted: var(--brand-muted);
   --color-brand-ink: var(--brand-ink);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -119,6 +122,21 @@
   button:not(:disabled) {
     cursor: pointer;
   }
+}
+
+/* Small uppercase label from job-hub: neutral, or tinted for ok and warn. */
+.status-chip {
+  border-radius: var(--radius-sm);
+  padding: 0.125rem 0.375rem;
+  font-size: var(--text-micro);
+  line-height: var(--text-micro--line-height);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.status-chip--warn {
+  background-color: color-mix(in oklch, var(--warn) 12%, transparent);
+  color: var(--warn-foreground);
 }
 
 /* Row hover from job-hub: a faint accent wash and a 1px press. */

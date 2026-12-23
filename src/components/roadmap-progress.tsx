@@ -1,26 +1,53 @@
 "use client";
 
+import { ExternalLink } from "lucide-react";
 import type { Locale } from "../../scripts/lib/types.ts";
 import { UI } from "@/lib/i18n";
-import { doneCount, useProgress } from "@/lib/progress";
+import { useProgress } from "@/lib/progress";
+import { buttonClass } from "@/lib/ui";
 
-export function RoadmapProgress({ slug, locale, total }: { slug: string; locale: Locale; total: number }) {
+/** The box above the diagram: progress kept in this browser, and the way to compare with a CV on techjobs.vn. */
+export function RoadmapProgress({
+  slug,
+  locale,
+  topicIds,
+  personalUrl,
+}: {
+  slug: string;
+  locale: Locale;
+  topicIds: string[];
+  personalUrl: string;
+}) {
   const t = UI[locale];
   const [progress, setProgress] = useProgress(slug);
-  const done = doneCount(progress);
+  // Only topics still on the roadmap count: saved progress can name ones since removed.
+  const done = topicIds.filter((id) => progress[id] === "done").length;
   return (
-    <div className="mt-2 flex flex-wrap items-center gap-3 text-sm">
-      <span className="tabular-nums">{t.progress(done, total)}</span>
-      <span className="h-2 max-w-80 flex-[1_1_10rem] overflow-hidden rounded-full bg-muted" aria-hidden="true">
-        <span className="block h-full rounded-full bg-ok transition-[width]" style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
-      </span>
-      <button
-        type="button"
-        className="text-muted-foreground underline underline-offset-2 hover:text-foreground"
-        onClick={() => setProgress({})}
-      >
-        {t.resetProgress}
-      </button>
-    </div>
+    <section aria-label={t.progressHeading} className="flex flex-col divide-y divide-border rounded-lg ring-1 ring-border/80">
+      <div className="flex flex-col gap-2 px-4 py-3">
+        <div className="flex min-h-7 flex-wrap items-center justify-between gap-2">
+          <p className="font-heading text-base font-semibold tabular-nums">{t.progress(done, topicIds.length)}</p>
+          {Object.keys(progress).length > 0 && (
+            <button type="button" className={buttonClass("ghost", "sm", "text-muted-foreground")} onClick={() => setProgress({})}>
+              {t.resetProgress}
+            </button>
+          )}
+        </div>
+        <span className="relative h-1.5 w-full overflow-hidden rounded-full bg-muted" aria-hidden>
+          <span
+            className="absolute inset-y-0 left-0 rounded-full bg-foreground/70 transition-[width]"
+            style={{ width: `${topicIds.length ? (done / topicIds.length) * 100 : 0}%` }}
+          />
+        </span>
+        <p className="text-xs text-muted-foreground">{t.progressNote}</p>
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+        <p className="max-w-prose text-sm">{t.personalizeText}</p>
+        <a href={personalUrl} rel="noopener" className={buttonClass("default")}>
+          {t.personalizeCta}
+          <ExternalLink aria-hidden />
+        </a>
+      </div>
+    </section>
   );
 }

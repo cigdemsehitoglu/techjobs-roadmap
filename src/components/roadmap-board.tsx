@@ -1,68 +1,116 @@
 "use client";
 
-// The spine of topics and the topic drawer. JD quotes are untrusted text: React
-// renders them as text, and links pass through safeUrl.
-import { useEffect, useRef } from "react";
-import type { SeniorityBand } from "../../scripts/lib/types.ts";
+import { Check } from "lucide-react";
+import type { Locale, Tier } from "../../scripts/lib/types.ts";
 import { TierLabel } from "@/components/tier-label";
-import type { BoardData, TopicDetail } from "@/lib/data";
+import { TopicPanel } from "@/components/topic-panel";
+import type { BoardData, BoardSection } from "@/lib/data";
 import { setHash, useHash } from "@/lib/hash";
-import { cityName, UI, type UIStrings } from "@/lib/i18n";
-import { STATUSES, useProgress, type Progress, type Status } from "@/lib/progress";
-import { TEXT_LINK_CLASS, TIER_RAIL } from "@/lib/ui";
+import { UI } from "@/lib/i18n";
+import { useProgress, type Progress, type Status } from "@/lib/progress";
+import { TIER_RAIL } from "@/lib/ui";
 import { cn } from "@/lib/utils";
 
-const STATUS_TEXT: Record<Status, string> = {
-  done: "text-ok-foreground",
-  learning: "text-warn-foreground",
-  skip: "text-muted-foreground",
+const TIERS: Tier[] = ["core", "recommended", "optional"];
+
+type BoardTopic = BoardSection["topics"][number];
+
+/** Node tint per status; the status is also spoken (sr-only) and in the title, never colour alone. */
+const STATUS_NODE: Record<Status, string> = {
+  done: "border-ok/50 bg-ok/10",
+  learning: "border-warn/60 bg-warn/10",
+  skip: "opacity-55",
 };
 
-function safeUrl(url: string): string | null {
-  try {
-    const u = new URL(url);
-    return u.protocol === "https:" || u.protocol === "http:" ? u.href : null;
-  } catch {
-    return null;
-  }
-}
-
-function ExternalLink({ href, children }: { href: string; children: string }) {
-  const url = safeUrl(href);
-  if (!url) return <span>{children}</span>;
+/** One topic as a small node: tier rail, title, share of jobs requiring it. */
+function TopicNode({ topic, status, locale }: { topic: BoardTopic; status?: Status; locale: Locale }) {
+  const t = UI[locale];
+  const pct = Math.round(topic.pctMust * 100);
+  const tierText = t.tier[topic.tier];
+  const statusText = status && t.status[status];
   return (
-    <a className={TEXT_LINK_CLASS} href={url} rel="noopener" target="_blank">
-      {children}
-    </a>
-  );
-}
-
-function Bar({ label, value, max, detail }: { label: string; value: number; max: number; detail: string }) {
-  return (
-    <div className="grid grid-cols-[8.5rem_1fr_6.5rem] items-center gap-2 text-xs">
-      <span className="truncate">{label}</span>
-      <span className="h-1.5 overflow-hidden rounded-full bg-muted" aria-hidden="true">
-        <span className="block h-full rounded-full bg-foreground/70" style={{ width: `${max ? Math.round((value / max) * 100) : 0}%` }} />
+    <button
+      type="button"
+      onClick={() => setHash(topic.id)}
+      title={[topic.title, tierText, t.pctMust(pct), statusText].filter(Boolean).join(" · ")}
+      className={cn(
+        "relative flex w-full items-center gap-2 rounded-md border border-border bg-card py-1.5 pr-2 pl-3.5 text-left outline-none transition-colors",
+        "hover:border-ring focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50",
+        topic.tier === "core" && "border-foreground/35",
+        topic.tier === "optional" && "border-dashed",
+        status && STATUS_NODE[status],
+      )}
+    >
+      <span className={cn("absolute inset-y-1.5 left-1 w-1 rounded-full", TIER_RAIL[topic.tier])} aria-hidden />
+      <span className={cn("min-w-0 flex-1 text-sm leading-snug font-medium", status === "skip" && "line-through")}>
+        {topic.title}
+        <span className="sr-only">
+          {" "}
+          · {tierText}
+          {statusText ? ` · ${statusText}` : ""}
+        </span>
       </span>
-      <span className="text-right tabular-nums text-muted-foreground">{detail}</span>
-    </div>
+      {status === "done" && <Check className="size-3.5 shrink-0 text-ok-foreground" aria-hidden />}
+      {status === "learning" && <span className="size-2 shrink-0 rounded-full bg-warn" aria-hidden />}
+      <span className="shrink-0 text-micro tabular-nums text-muted-foreground" aria-hidden>
+        {pct}%
+      </span>
+    </button>
   );
 }
 
+/**
+ * A stack of topic nodes on one side of the spine. On phones every node hangs off a spine on the left;
+ * from `md` each side draws a dashed bracket that meets the section node in the middle.
+ */
+function TopicCluster({
+  side,
+  topics,
+  progress,
+  locale,
+}: {
+  side: "left" | "right";
+  topics: BoardTopic[];
+  progress: Progress;
+  locale: Locale;
+}) {
+  const last = topics.length - 1;
+  return (
+    <ul className={cn("flex flex-col", side === "left" ? "md:items-end" : "md:items-start")}>
+      {topics.map((topic, index) => (
+        <li
+          key={topic.id}
+          className={cn(
+            "relative w-full py-[3px] pl-8 md:max-w-72",
+            // Tick from the spine (phones) or from the bracket (md+) to the node.
+            "after:absolute after:top-1/2 after:left-3 after:w-5 after:border-t-2 after:border-dashed after:border-brand/45",
+            // The bracket: a dashed vertical joining the ticks, from the first node's middle to the last's.
+            "before:hidden md:before:absolute md:before:block md:before:border-l-2 md:before:border-dashed md:before:border-brand/45",
+            index === 0 ? "md:before:top-1/2" : "md:before:top-0",
+            index === last ? "md:before:bottom-1/2" : "md:before:bottom-0",
+            last === 0 && "md:before:hidden",
+            side === "left"
+              ? "md:pr-5 md:pl-0 md:before:right-0 md:after:right-0 md:after:left-auto"
+              : "md:pl-5 md:before:left-0 md:after:left-0",
+          )}
+        >
+          <TopicNode topic={topic} status={progress[topic.id]} locale={locale} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/**
+ * The roadmap as a diagram: sections sit on a vertical spine, their topics hang in compact stacks
+ * left and right. A node opens the topic panel; `#topic-id` links to it.
+ */
 export function RoadmapBoard({ data }: { data: BoardData }) {
-  const t = UI[data.locale];
+  const { locale } = data;
+  const t = UI[locale];
   const [progress, setProgress] = useProgress(data.slug);
   const hash = useHash();
-  const current = data.topics[hash] ? hash : null;
-  const dialogRef = useRef<HTMLDialogElement>(null);
-
-  // The hash decides whether the drawer is open; this keeps the modal in step.
-  useEffect(() => {
-    const dialog = dialogRef.current;
-    if (!dialog) return;
-    if (current && !dialog.open) dialog.showModal();
-    else if (!current && dialog.open) dialog.close();
-  }, [current]);
+  const openId = Object.hasOwn(data.topics, hash) ? hash : null;
 
   const setStatus = (id: string, status: Status | null) => {
     const next: Progress = { ...progress };
@@ -71,211 +119,63 @@ export function RoadmapBoard({ data }: { data: BoardData }) {
     setProgress(next);
   };
 
-  let side = 0;
   return (
     <>
-      {/* The spine: sections run down the middle, topics hang left and right (one column on phones). */}
-      <ol className="relative mt-8 before:absolute before:inset-y-0 before:left-3 before:border-l-3 before:border-border md:before:left-1/2 md:before:-translate-x-1/2">
-        {data.sections.map((section) => (
-          <li className="relative mb-8" key={section.id}>
-            <h2 className="relative z-10 mb-4 w-fit max-w-[90%] rounded-lg bg-foreground px-4 py-2 text-center font-heading text-sm font-semibold text-background md:mx-auto">
-              {section.title}
-            </h2>
-            <ul className="grid grid-cols-1 gap-y-2.5 pl-8 md:grid-cols-2 md:gap-x-16 md:pl-0">
-              {section.topics.map((node) => {
-                side++;
-                const left = side % 2 === 1;
-                const status = progress[node.id];
-                return (
-                  <li
-                    key={node.id}
-                    className={cn(
-                      "relative after:absolute after:top-1/2 after:-left-5 after:w-5 after:border-t-2 after:border-dashed after:border-border md:after:w-8",
-                      left ? "md:col-start-1 md:after:left-auto md:after:-right-8" : "md:col-start-2 md:after:-left-8",
-                    )}
-                  >
-                    <button
-                      type="button"
-                      className={cn(
-                        "row-link relative flex w-full flex-col gap-1 rounded-lg border border-border bg-card py-2.5 pr-3 pl-5 text-left outline-none hover:border-ring focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50",
-                        status === "done" && "bg-ok/10",
-                        status === "skip" && "opacity-55",
-                      )}
-                      onClick={() => setHash(node.id)}
-                    >
-                      <span className={cn("absolute inset-y-1.5 left-1.5 w-1 rounded-full", TIER_RAIL[node.tier])} aria-hidden="true" />
-                      <span className={cn("text-sm font-medium", status === "done" && "line-through")}>{node.title}</span>
-                      <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                        <TierLabel tier={node.tier} locale={data.locale} />
-                        <span className="text-xs tabular-nums text-muted-foreground">
-                          {Math.round(node.pctMust * 100)}% {t.pctRequired}
-                        </span>
-                      </span>
-                      {status && <span className={cn("text-xs font-semibold", STATUS_TEXT[status])}>{t.status[status]}</span>}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </li>
-        ))}
+      <div className="flex flex-col gap-1.5">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+          {TIERS.map((tier) => (
+            <TierLabel key={tier} tier={tier} locale={locale} className="text-foreground" />
+          ))}
+        </div>
+        <p className="text-xs text-muted-foreground">{t.legend}</p>
+      </div>
+
+      <ol
+        className={cn(
+          "relative flex flex-col gap-7 pb-2",
+          // The spine: left on phones, centred from md.
+          "before:absolute before:inset-y-0 before:left-3 before:w-[3px] before:-translate-x-1/2 before:rounded-full before:bg-brand/70 md:before:left-1/2",
+        )}
+      >
+        {data.sections.map((section) => {
+          const half = Math.ceil(section.topics.length / 2);
+          const left = section.topics.slice(0, half);
+          const right = section.topics.slice(half);
+          return (
+            <li
+              key={section.id}
+              className="flex flex-col gap-2 md:grid md:grid-cols-[minmax(0,1fr)_13rem_minmax(0,1fr)] md:items-center md:gap-0"
+            >
+              <div className="relative flex md:order-2 md:items-center md:justify-center md:self-stretch">
+                {/* Dashed arms from the section node out to each side's bracket. */}
+                {left.length > 0 && (
+                  <span className="absolute top-1/2 right-1/2 left-0 hidden border-t-2 border-dashed border-brand/45 md:block" aria-hidden />
+                )}
+                {right.length > 0 && (
+                  <span className="absolute top-1/2 right-0 left-1/2 hidden border-t-2 border-dashed border-brand/45 md:block" aria-hidden />
+                )}
+                <h2 className="relative z-10 w-fit max-w-full rounded-lg border-2 border-foreground bg-brand-muted px-3.5 py-2 text-center font-heading text-sm leading-snug font-semibold text-foreground">
+                  {section.title}
+                </h2>
+              </div>
+              <div className="md:order-1">
+                <TopicCluster side="left" topics={left} progress={progress} locale={locale} />
+              </div>
+              <div className="md:order-3">
+                <TopicCluster side="right" topics={right} progress={progress} locale={locale} />
+              </div>
+            </li>
+          );
+        })}
       </ol>
 
-      <dialog
-        ref={dialogRef}
-        className="m-0 ml-auto h-dvh max-h-dvh w-full max-w-full overflow-y-auto border-0 border-l border-border bg-card p-0 text-foreground backdrop:bg-black/35 sm:max-w-lg sm:rounded-l-lg"
-        aria-labelledby="drawer-title"
+      <TopicPanel
+        data={data}
+        topicId={openId}
+        status={(openId && progress[openId]) || null}
+        onStatus={(status) => openId && setStatus(openId, status)}
         onClose={() => setHash(null)}
-        onClick={(event) => {
-          // A click on the backdrop lands on the dialog itself.
-          if (event.target === event.currentTarget) event.currentTarget.close();
-        }}
-      >
-        <div className="flex flex-col gap-5 px-5 pt-5 pb-12">
-          <header className="relative flex flex-col gap-1.5 pr-10">
-            <p className="text-xs text-muted-foreground">{current ? data.topics[current].section : ""}</p>
-            <h2 id="drawer-title" className="font-heading text-lg font-semibold">
-              {current ? data.topics[current].title : ""}
-            </h2>
-            {current && <TierLabel tier={data.topics[current].tier} locale={data.locale} />}
-            <button
-              type="button"
-              className="absolute top-0 right-0 inline-flex size-8 items-center justify-center rounded-lg text-2xl leading-none text-muted-foreground hover:bg-muted hover:text-foreground"
-              aria-label={t.drawer.close}
-              onClick={() => dialogRef.current?.close()}
-            >
-              ×
-            </button>
-          </header>
-          {current && (
-            <TopicBody
-              data={data}
-              topic={data.topics[current]}
-              t={t}
-              status={progress[current] ?? null}
-              onStatus={(status) => setStatus(current, status)}
-            />
-          )}
-        </div>
-      </dialog>
-    </>
-  );
-}
-
-interface TopicBodyProps {
-  data: BoardData;
-  topic: TopicDetail;
-  t: UIStrings;
-  status: Status | null;
-  onStatus: (status: Status | null) => void;
-}
-
-const STATUS_BUTTON =
-  "h-7 rounded-md border border-border bg-background px-2.5 text-xs font-medium transition-colors hover:bg-muted aria-pressed:border-select-rail aria-pressed:bg-select aria-pressed:font-semibold";
-const H3 = "mb-2 text-sm font-semibold";
-const H4 = "mt-3 mb-1 text-xs font-medium text-muted-foreground";
-const NOTE = "mt-2 text-xs text-muted-foreground";
-
-function TopicBody({ data, topic, t, status, onStatus }: TopicBodyProps) {
-  const d = topic.demand;
-  const ofJobs = t.drawer.ofJobs;
-  const roles = Object.entries(d.by_role).sort((a, b) => b[1] - a[1]);
-  const seniority = Object.entries(t.seniority) as [SeniorityBand, string][];
-
-  return (
-    <>
-      <div className="flex flex-wrap gap-2" role="group">
-        {STATUSES.map((s) => (
-          <button key={s} type="button" className={STATUS_BUTTON} aria-pressed={status === s} onClick={() => onStatus(s)}>
-            {t.status[s]}
-          </button>
-        ))}
-        <button type="button" className={STATUS_BUTTON} aria-pressed={status === null} onClick={() => onStatus(null)}>
-          {t.status.clear}
-        </button>
-      </div>
-      <p className="text-sm leading-relaxed">{topic.description}</p>
-
-      <section>
-        <h3 className={H3}>{t.drawer.demand}</h3>
-        <div className="flex flex-col gap-1">
-          <Bar label={t.drawer.required} value={d.jobs_must} max={data.open_jobs} detail={ofJobs(d.jobs_must, data.open_jobs)} />
-          <Bar label={t.drawer.plus} value={d.jobs_nice} max={data.open_jobs} detail={ofJobs(d.jobs_nice, data.open_jobs)} />
-          <h4 className={H4}>{t.drawer.bySeniority}</h4>
-          {seniority.map(([band, label]) => {
-            const totalBand = data.jobs_by_seniority[band] ?? 0;
-            if (!totalBand) return null;
-            const n = d.by_seniority[band] ?? 0;
-            return <Bar key={band} label={label} value={n} max={totalBand} detail={ofJobs(n, totalBand)} />;
-          })}
-          {Object.keys(data.jobs_by_role).length > 1 && roles.length > 0 && (
-            <>
-              <h4 className={H4}>{t.drawer.byRole}</h4>
-              {roles.map(([role, n]) => {
-                const totalRole = data.jobs_by_role[role] ?? 0;
-                return <Bar key={role} label={role} value={n} max={totalRole} detail={ofJobs(n, totalRole)} />;
-              })}
-            </>
-          )}
-          {d.top_cities.length > 0 && (
-            <p className={NOTE}>
-              {t.drawer.cities}: {d.top_cities.map((c) => `${cityName(c.city, data.locale)} (${c.jobs})`).join(", ")}
-            </p>
-          )}
-          <p className={cn(NOTE, "mt-0")}>
-            {t.drawer.skills}: {topic.skills.join(", ")}
-          </p>
-        </div>
-      </section>
-
-      <section>
-        <h3 className={H3}>{t.drawer.evidence}</h3>
-        <ol className="flex flex-col gap-4">
-          {topic.citations.map((c, i) => (
-            <li key={`${c.job_id}-${i}`}>
-              <div className="text-sm">
-                <span
-                  className={cn(
-                    "mr-1.5 inline-block rounded-sm border px-1.5 align-[0.1em] text-micro font-semibold uppercase tracking-wide",
-                    c.kind === "must" ? "border-foreground" : "border-border text-muted-foreground",
-                  )}
-                >
-                  {c.kind === "must" ? t.drawer.required : t.drawer.plus}
-                </span>
-                <strong className="font-semibold">{c.company_name}</strong>
-                <span className="text-muted-foreground"> · {c.title}</span>
-              </div>
-              {c.quote ? (
-                <blockquote className="my-1.5 border-l-3 border-border py-0.5 pl-3 text-sm italic">{c.quote}</blockquote>
-              ) : (
-                <p className="my-1.5 text-xs text-muted-foreground">{t.drawer.noQuote}</p>
-              )}
-              <div className="text-xs">
-                <ExternalLink href={c.url}>{t.drawer.viewJob}</ExternalLink>
-                {c.apply_url && (
-                  <>
-                    {" · "}
-                    <ExternalLink href={c.apply_url}>{t.drawer.original}</ExternalLink>
-                  </>
-                )}
-                {c.seen_at && <span className="text-muted-foreground"> · {c.seen_at}</span>}
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section>
-        <h3 className={H3}>{t.drawer.resources}</h3>
-        <ul className="flex list-disc flex-col gap-1 pl-5 text-sm">
-          {topic.resources.map((r) => (
-            <li key={r.url}>
-              <span className="text-micro uppercase tracking-wide text-muted-foreground">{r.type}</span>{" "}
-              <ExternalLink href={r.url}>{r.title}</ExternalLink>
-            </li>
-          ))}
-        </ul>
-      </section>
+      />
     </>
   );
 }

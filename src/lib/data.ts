@@ -17,12 +17,11 @@ export const bundle = bundleJson as unknown as Bundle;
 export const TECHJOBS = "https://techjobs.vn";
 export const SOURCE_REPO = "https://github.com/techjobs-vn/techjobs-roadmap";
 
+/** Roadmaps built from fewer jobs carry a small-sample note. */
+export const SMALL_SAMPLE_JOBS = 40;
+
 export function roadmapBySlug(slug: string): BundleRoadmap | undefined {
   return bundle.roadmaps.find((r) => r.slug === slug);
-}
-
-export function topicCount(roadmap: BundleRoadmap): number {
-  return roadmap.sections.reduce((n, s) => n + s.topics.length, 0);
 }
 
 /** One roadmap as a row of the index. */
@@ -50,17 +49,21 @@ export function roadmapCard(roadmap: BundleRoadmap, locale: Locale): RoadmapCard
   };
 }
 
-/** One topic as the drawer shows it, in one locale. */
+/** Newest job first; same-day jobs keep the order they were picked in, undated ones go last. */
+function newestFirst(citations: Citation[]): Citation[] {
+  return [...citations].sort((a, b) => (b.seen_at ?? "").localeCompare(a.seen_at ?? ""));
+}
+
+/** One topic as the panel shows it, in one locale. */
 export interface TopicDetail extends TopicContent {
   tier: Tier;
   /** Skill labels counted for the topic. */
   skills: string[];
   demand: TopicDemand;
   citations: Citation[];
-  section: string;
 }
 
-/** The spine as the board draws it: sections and their topic buttons. */
+/** The spine as the board draws it: sections and their topic nodes. */
 export interface BoardSection {
   id: string;
   title: string;
@@ -82,10 +85,9 @@ export function boardData(roadmap: BundleRoadmap, locale: Locale): BoardData {
   const topics: Record<string, TopicDetail> = {};
   const sections: BoardSection[] = [];
   for (const section of roadmap.sections) {
-    const title = section.title[locale];
     sections.push({
       id: section.id,
-      title,
+      title: section.title[locale],
       topics: section.topics.map((node) => ({
         id: node.id,
         title: bundle.topics[node.id][locale].title,
@@ -99,8 +101,7 @@ export function boardData(roadmap: BundleRoadmap, locale: Locale): BoardData {
         tier: node.tier,
         skills: node.skills.map((s) => bundle.taxonomy[s]?.label ?? s),
         demand: node.demand,
-        citations: node.citations,
-        section: title,
+        citations: newestFirst(node.citations),
       };
     }
   }

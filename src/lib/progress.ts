@@ -46,7 +46,3 @@ export function useStartedSlugs(slugs: readonly string[]): string[] {
   );
   return useMemo(() => (started ? started.split(" ") : []), [started]);
 }
-
-export function doneCount(progress: Progress): number {
-  return Object.values(progress).filter((v) => v === "done").length;
-}

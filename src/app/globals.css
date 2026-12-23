@@ -65,6 +65,8 @@
     "Helvetica Neue", Arial, sans-serif;
   --font-heading: var(--font-sans-face), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
+  --font-brand: var(--font-brand-face), var(--font-sans-face), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --text-title: 0.95rem;
   --text-title--line-height: 1.35;
   --text-display: 1.65rem;
@@ -107,6 +109,9 @@
   }
   html {
     @apply font-sans;
+    overflow-x: clip;
+    /* Keep focused and anchored elements clear of the sticky header. */
+    scroll-padding-top: 3.5rem;
   }
   body {
     @apply bg-background text-foreground antialiased;

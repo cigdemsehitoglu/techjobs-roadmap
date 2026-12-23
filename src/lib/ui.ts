@@ -3,7 +3,7 @@
 import type { Tier } from "../../scripts/lib/types.ts";
 import { cn } from "@/lib/utils";
 
-export const MAIN_CLASS = "mx-auto max-w-5xl px-4 pt-6 pb-16 sm:px-6 sm:pt-8";
+export const MAIN_CLASS = "mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:py-8";
 
 export const PAGE_H1_CLASS = "font-heading text-2xl font-semibold tracking-tight sm:text-display";
 

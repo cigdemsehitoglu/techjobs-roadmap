@@ -9,7 +9,7 @@ Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike r
 - **Demand:** how many jobs open at some point in the last 90 days list the topic as a requirement or a plus, split by seniority.
 - **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier.
 - **Citations:** open postings on the employers' own career pages, each with the company, the job title, the JD line that asks for the skill and a link.
-- **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough.
+- **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough; techjobs.vn counts them as one when it compares a CV.
 
 Signed-in users on techjobs.vn can compare their CV with a roadmap and see which topics they still lack, ranked by how many jobs ask for them.
 
@@ -25,7 +25,8 @@ Signed-in users on techjobs.vn can compare their CV with a roadmap and see which
 | `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
 | `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
 | `scripts/` | Generators and checks (Node, no dependencies) |
-| `src/` | The static website (Astro) |
+| `deploy/` | Daily job on the techjobs.vn cluster that rebuilds the bundle from the live jobs |
+| `src/` | The static website (Next.js App Router and Tailwind CSS, exported as plain HTML) |
 
 ## Commands
 
@@ -40,8 +41,9 @@ npm run check-links                                         # every resource lin
 npm test
 
 npm install
-npm run dev                                                 # website on http://localhost:4321
+npm run dev                                                 # website on http://localhost:3001
 npm run build                                               # static site in site-dist/
+npm run lint
 ```
 
 The jobs database is a SQLite snapshot of techjobs.vn (tables `jobs`, `job_profiles`, `companies`). It is opened read-only and is not part of this repository. Generated evidence is committed, so the site builds without it.

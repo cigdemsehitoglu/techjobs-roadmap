@@ -150,15 +150,15 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
       // Citations need an open posting on the employer's own site, which a small role may lack this month.
       else if (ev.citations.length === 0) {
         const problem = `${where}: topic "${topic}" has no quoted JD line`;
-        if (evidence.sample === "small" || ev.tier === "optional") warnings.push(problem);
+        if (evidence.sample !== "ok" || ev.tier === "optional") warnings.push(problem);
         else errors.push(`${problem}; add terms`);
       }
     }
     for (const topic of Object.keys(evidence.topics)) {
       if (!topicRefs.has(topic)) errors.push(`evidence/${slug}.json: stale topic "${topic}"; regenerate evidence`);
     }
-    if (published && evidence.sample === "small") {
-      warnings.push(`${slug}: small sample (${evidence.jobs} jobs, ${evidence.companies} companies), shown without tiers`);
+    if (published && evidence.sample !== "ok") {
+      warnings.push(`${slug}: sample "${evidence.sample}" (${evidence.jobs} jobs, ${evidence.companies} companies), shown without tiers`);
     }
   }
 

@@ -15,6 +15,7 @@ import {
   MIN_SAMPLE_JOBS,
   RECOMMENDED_ANY_SHARE,
   RECOMMENDED_MUST_SHARE,
+  SAMPLE_SLACK,
   TIER_BUFFER,
   TIER_BUFFER_RECOMMENDED_MUST,
 } from "./config.ts";
@@ -25,6 +26,7 @@ import {
   type RoadmapEvidence,
   type RoadmapFile,
   type RoadmapTopicRef,
+  type Sample,
   type SeniorityBand,
   type Tier,
   type TopicDemand,
@@ -87,13 +89,13 @@ export function topicPatterns(ref: RoadmapTopicRef, taxonomy: Taxonomy): TermPat
 }
 
 /** Too few jobs or companies, or one employer behind too many of them, to call a topic core. */
-export function sampleSize(jobs: Pick<JobRow, "company_slug">[]): "ok" | "small" {
+export function sampleSize(jobs: Pick<JobRow, "company_slug">[], previous?: Sample): Sample {
+  const slack = previous === "ok" ? SAMPLE_SLACK : 0;
   const perCompany = new Map<string, number>();
   for (const job of jobs) perCompany.set(job.company_slug, (perCompany.get(job.company_slug) ?? 0) + 1);
   const largest = Math.max(0, ...perCompany.values());
-  return jobs.length >= MIN_SAMPLE_JOBS && perCompany.size >= MIN_SAMPLE_COMPANIES && largest / jobs.length <= MAX_EMPLOYER_SHARE
-    ? "ok"
-    : "small";
+  if (jobs.length < MIN_SAMPLE_JOBS * (1 - slack) || perCompany.size < MIN_SAMPLE_COMPANIES * (1 - slack)) return "small";
+  return largest / jobs.length > MAX_EMPLOYER_SHARE * (1 + slack) ? "one_employer" : "ok";
 }
 
 interface Candidate {
@@ -230,7 +232,7 @@ export function roadmapEvidence(
     window_days: DEMAND_WINDOW_DAYS,
     jobs: jobs.length,
     open_jobs: jobs.filter((j) => j.open).length,
-    sample: sampleSize(jobs),
+    sample: sampleSize(jobs, previous?.schema_version === SCHEMA_VERSION ? previous.sample : undefined),
     companies: new Set(jobs.map((j) => j.company_slug)).size,
     jobs_by_seniority: jobsBySeniority,
     jobs_by_role: jobsByRole,

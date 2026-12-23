@@ -34,7 +34,7 @@ for (const slug of only) {
     });
   console.log(
     `${slug}: ${evidence.jobs} jobs (${evidence.open_jobs} open), ${evidence.companies} companies, ${topics.length} topics` +
-      (evidence.sample === "small" ? ", SMALL SAMPLE" : "") +
+      (evidence.sample === "ok" ? "" : `, SAMPLE ${evidence.sample.toUpperCase()}`) +
       (uncited.length ? `, no citation: ${uncited.join(", ")}` : "") +
       (moved.length ? `, tier moved: ${moved.join(", ")}` : ""),
   );

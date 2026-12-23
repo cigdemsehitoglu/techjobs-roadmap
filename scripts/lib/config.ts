@@ -31,12 +31,21 @@ export const MAX_CITATIONS_PER_COMPANY = 1;
 
 /** A role with fewer jobs in the window is left out of the bundle until it has more. */
 export const MIN_PUBLISH_JOBS = 40;
+/** A roadmap already on the site stays until it drops below this, so its page does not come and go. */
+export const KEEP_PUBLISHED_JOBS = 30;
+
+/** The daily refresh takes a role that lost more than this share of its jobs, open jobs, skill mentions or quotes since the last run for a data fault… */
+export const MAX_DAILY_DROP = 0.5;
+/** …and keeps the last good numbers for this many days, then believes the new ones. */
+export const KEEP_LAST_GOOD_DAYS = 7;
 
 /** Below any of these the sample is "small": readers show the shares with a note and no tier. */
 export const MIN_SAMPLE_JOBS = 100;
 export const MIN_SAMPLE_COMPANIES = 30;
-/** Above this share of the jobs, one employer's wording drives the numbers. */
+/** Above this share of the jobs one employer's wording drives the numbers: the sample is "one_employer". */
 export const MAX_EMPLOYER_SHARE = 0.15;
+/** A roadmap that showed tiers keeps them until it misses a limit by this share, so they do not come and go. */
+export const SAMPLE_SLACK = 0.1;
 
 /**
  * Job boards. Their jobs count as demand, but are not quoted or linked: evidence points to the

@@ -183,8 +183,13 @@ describe("sampleSize", () => {
     assert.equal(sampleSize(many(100, 30)), "ok");
     assert.equal(sampleSize(many(99, 30)), "small");
     assert.equal(sampleSize(many(200, 29)), "small");
-    assert.equal(sampleSize([...many(100, 40), ...Array.from({ length: 20 }, () => ({ company_slug: "big" }))]), "small");
+    assert.equal(sampleSize([...many(100, 40), ...Array.from({ length: 20 }, () => ({ company_slug: "big" }))]), "one_employer");
     assert.equal(sampleSize([]), "small");
+  });
+  it("keeps showing tiers until a limit is missed by a tenth", () => {
+    assert.equal(sampleSize(many(92, 30), "ok"), "ok");
+    assert.equal(sampleSize(many(89, 30), "ok"), "small");
+    assert.equal(sampleSize(many(92, 30), "small"), "small");
   });
 });
 

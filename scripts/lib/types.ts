@@ -140,6 +140,12 @@ export interface TopicEvidence {
   citations: Citation[];
 }
 
+/**
+ * Whether the jobs can rank topics. Unless "ok", readers show shares with a note and no tier:
+ * "small" has too few jobs or companies, "one_employer" has one company behind too many of them.
+ */
+export type Sample = "ok" | "small" | "one_employer";
+
 export interface RoadmapEvidence {
   schema_version: number;
   roadmap: string;
@@ -151,8 +157,7 @@ export interface RoadmapEvidence {
   /** Those of them still open on snapshot_date. */
   open_jobs: number;
   companies: number;
-  /** "small": show shares with a note and no tier. */
-  sample: "ok" | "small";
+  sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;
   jobs_by_role: Record<string, number>;
   topics: Record<string, TopicEvidence>;
@@ -182,7 +187,7 @@ export interface BundleRoadmap {
   jobs: number;
   open_jobs: number;
   companies: number;
-  sample: "ok" | "small";
+  sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;
   jobs_by_role: Record<string, number>;
   sections: BundleSection[];

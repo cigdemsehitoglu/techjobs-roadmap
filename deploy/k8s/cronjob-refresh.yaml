@@ -1,0 +1,57 @@
+# Daily roadmap refresh (05:30 ICT): reads job-hub.db on the volume techjobs.vn shares with its crawler,
+# rebuilds the bundle and writes roadmaps.json beside it. The site rereads the file when it changes.
+# deploy/deploy.sh applies it, rewriting the namespace and image tag for staging. Run now:
+#   kubectl -n job-hub create job --from=cronjob/techjobs-roadmap-refresh roadmap-refresh-manual-$(date +%s)
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: techjobs-roadmap-refresh
+  namespace: job-hub
+  labels:
+    app: job-hub
+    component: roadmap-refresh
+spec:
+  schedule: "30 5 * * *"
+  timeZone: Asia/Ho_Chi_Minh
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 2
+  failedJobsHistoryLimit: 3
+  startingDeadlineSeconds: 3600
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      activeDeadlineSeconds: 900
+      ttlSecondsAfterFinished: 172800
+      template:
+        metadata:
+          labels:
+            # Not component=web: the site's Service selects app=job-hub,component=web.
+            app: job-hub
+            component: roadmap-refresh
+        spec:
+          # No nodeSelector: the volume is local to one node, so the pod is scheduled there.
+          tolerations:
+            - key: workload
+              operator: Equal
+              value: light
+              effect: NoSchedule
+          restartPolicy: Never
+          containers:
+            - name: refresh
+              image: docker.io/library/techjobs-roadmap:prod
+              imagePullPolicy: Never  # local-only image (ctr import), no registry
+              resources:
+                requests:
+                  cpu: 50m
+                  memory: 256Mi
+                limits:
+                  cpu: 500m
+                  memory: 768Mi
+              volumeMounts:
+                # Not readOnly: the bundle is written here, and SQLite WAL readers write to job-hub.db-shm.
+                - name: job-hub-data
+                  mountPath: /data
+          volumes:
+            - name: job-hub-data
+              persistentVolumeClaim:
+                claimName: job-hub-data

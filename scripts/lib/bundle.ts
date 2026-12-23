@@ -1,5 +1,6 @@
 // Assembles dist/roadmaps.json from content, evidence and taxonomy.
 
+import { existsSync, readFileSync } from "node:fs";
 import {
   findRole,
   loadEvidence,
@@ -8,19 +9,34 @@ import {
   loadRoles,
   loadTaxonomy,
   loadTopic,
+  paths,
   writtenRoadmaps,
 } from "./content.ts";
-import { MIN_PUBLISH_JOBS } from "./config.ts";
+import { KEEP_PUBLISHED_JOBS, MIN_PUBLISH_JOBS } from "./config.ts";
 import {
   LOCALES,
   SCHEMA_VERSION,
   type Bundle,
   type BundleRoadmap,
   type Locale,
+  type RoadmapEvidence,
   type TopicContent,
 } from "./types.ts";
 
-export function buildBundle(): Bundle {
+/** Roadmaps in the committed dist/roadmaps.json, which the site publishes. */
+export function publishedInDist(): Set<string> {
+  if (!existsSync(paths.bundle)) return new Set();
+  return new Set((JSON.parse(readFileSync(paths.bundle, "utf8")) as Bundle).roadmaps.map((r) => r.slug));
+}
+
+/**
+ * `evidenceFor` supplies each roadmap's evidence: the committed evidence/<slug>.json by default.
+ * `published` names the roadmaps already on the site, by default those in dist/.
+ */
+export function buildBundle(
+  evidenceFor: (slug: string) => RoadmapEvidence | null = loadEvidence,
+  published: ReadonlySet<string> = publishedInDist(),
+): Bundle {
   const roles = loadRoles();
   const taxonomy = loadTaxonomy();
   const roadmaps: BundleRoadmap[] = [];
@@ -30,9 +46,9 @@ export function buildBundle(): Bundle {
   for (const slug of writtenRoadmaps()) {
     const role = findRole(slug);
     const file = loadRoadmap(slug);
-    const evidence = loadEvidence(slug);
+    const evidence = evidenceFor(slug);
     if (!evidence) throw new Error(`${slug}: no evidence/${slug}.json; run npm run evidence first`);
-    if (evidence.jobs < MIN_PUBLISH_JOBS) continue;
+    if (evidence.jobs < (published.has(slug) ? KEEP_PUBLISHED_JOBS : MIN_PUBLISH_JOBS)) continue;
     if (evidence.snapshot_date > snapshot) snapshot = evidence.snapshot_date;
     const sections = file.sections.map((section) => ({
       id: section.id,

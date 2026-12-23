@@ -1,0 +1,9 @@
+# The image needs the content and the scripts only (Dockerfile).
+*
+!package.json
+!roles.json
+!scripts
+!taxonomy
+!topics
+!roadmaps
+!evidence

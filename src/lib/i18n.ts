@@ -5,10 +5,17 @@ export const UI = {
     siteName: "TechJobs Roadmap",
     tagline: "Lộ trình nghề IT tại Việt Nam, dựng từ job đang tuyển",
     homeLabel: "TechJobs Roadmap, trang chủ",
-    heroTitle: "Lộ trình nghề IT, dẫn chứng bằng job thật",
+    heroTitle: "Lộ trình nghề IT",
     heroText:
-      "Mỗi lộ trình được dựng từ các job đang tuyển tại Việt Nam trên techjobs.vn. Mỗi chủ đề cho biết bao nhiêu job yêu cầu nó và trích nguyên văn câu trong JD, kèm link tới tin tuyển dụng.",
-    snapshot: "Dữ liệu ngày",
+      "Mỗi lộ trình dựng từ các job đang tuyển trên TechJobs: chủ đề nào được nhiều JD yêu cầu thì nằm ở mức cốt lõi, và bạn đọc được chính câu JD đã yêu cầu nó.",
+    snapshot: (roadmaps: number, date: string) => `${roadmaps} lộ trình, dữ liệu ngày ${date}.`,
+    openJobs: (count: number) => `${count} job đang tuyển`,
+    coreTopics: (topics: string) => `Cốt lõi: ${topics}`,
+    savedHeading: "Lộ trình đã lưu",
+    startedHeading: "Lộ trình bạn đang theo",
+    save: "Lưu lộ trình",
+    unsave: "Bỏ lưu lộ trình",
+    saveAria: (title: string) => `Lưu lộ trình ${title}`,
     back: "Tất cả lộ trình",
     basedOn: (jobs: number, companies: number, date: string) =>
       `Dựng từ ${jobs} job đang tuyển tại ${companies} công ty, dữ liệu ngày ${date}.`,
@@ -42,9 +49,6 @@ export const UI = {
       license: "Giấy phép MIT",
       note: "Trích dẫn thuộc về tin tuyển dụng gốc. Mã nguồn và nội dung: MIT.",
     },
-    jobs: "job",
-    companies: "công ty",
-    topics: "chủ đề",
     tierHelp: {
       core: "Là yêu cầu bắt buộc trong ít nhất 25% job",
       recommended: "Bắt buộc trong ít nhất 8% job, hoặc được nhắc trong ít nhất 15%",
@@ -73,10 +77,17 @@ export const UI = {
     siteName: "TechJobs Roadmap",
     tagline: "Career roadmaps for tech jobs in Vietnam, built from open jobs",
     homeLabel: "TechJobs Roadmap, home",
-    heroTitle: "Career roadmaps, backed by real jobs",
+    heroTitle: "IT career roadmaps",
     heroText:
-      "Each roadmap is built from the jobs open in Vietnam on techjobs.vn. Every topic shows how many jobs ask for it and quotes the job description, with a link to the posting.",
-    snapshot: "Data as of",
+      "Each roadmap is built from the jobs open on TechJobs: topics many JDs require are core, and you can read the JD lines that ask for them.",
+    snapshot: (roadmaps: number, date: string) => `${roadmaps} roadmaps, data as of ${date}.`,
+    openJobs: (count: number) => `${count} open jobs`,
+    coreTopics: (topics: string) => `Core: ${topics}`,
+    savedHeading: "Saved roadmaps",
+    startedHeading: "Roadmaps you follow",
+    save: "Save roadmap",
+    unsave: "Unsave roadmap",
+    saveAria: (title: string) => `Save the ${title} roadmap`,
     back: "All roadmaps",
     basedOn: (jobs: number, companies: number, date: string) =>
       `Built from ${jobs} open jobs at ${companies} companies, data as of ${date}.`,
@@ -110,9 +121,6 @@ export const UI = {
       license: "MIT License",
       note: "Quotes belong to the original postings. Code and content: MIT.",
     },
-    jobs: "jobs",
-    companies: "companies",
-    topics: "topics",
     tierHelp: {
       core: "Required in at least 25% of jobs",
       recommended: "Required in at least 8% of jobs, or mentioned in at least 15%",
@@ -156,7 +164,10 @@ export function cityName(slug: string, locale: Locale): string {
   return CITY[slug]?.[locale] ?? slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** "2026-12-17" as "17/12/2026" (vi) or "Dec 17, 2026" (en). */
 export function formatDate(iso: string, locale: Locale): string {
-  const [y, m, d] = iso.split("-");
-  return locale === "vi" ? `${d}/${m}/${y}` : `${y}-${m}-${d}`;
+  const [y, m, d] = iso.slice(0, 10).split("-");
+  return locale === "vi" ? `${d}/${m}/${y}` : `${MONTHS[Number(m) - 1]} ${Number(d)}, ${y}`;
 }

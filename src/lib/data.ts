@@ -25,6 +25,31 @@ export function topicCount(roadmap: BundleRoadmap): number {
   return roadmap.sections.reduce((n, s) => n + s.topics.length, 0);
 }
 
+/** One roadmap as a row of the index. */
+export interface RoadmapCardData {
+  slug: string;
+  href: string;
+  title: string;
+  openJobs: number;
+  /** Its most required core topics. */
+  coreTopics: string[];
+}
+
+export function roadmapCard(roadmap: BundleRoadmap, locale: Locale): RoadmapCardData {
+  return {
+    slug: roadmap.slug,
+    href: localePath(locale, roadmap.slug),
+    title: roadmap.title[locale],
+    openJobs: roadmap.open_jobs,
+    coreTopics: roadmap.sections
+      .flatMap((s) => s.topics)
+      .filter((node) => node.tier === "core")
+      .sort((a, b) => b.demand.pct_must - a.demand.pct_must)
+      .slice(0, 4)
+      .map((node) => bundle.topics[node.id][locale].title),
+  };
+}
+
 /** One topic as the drawer shows it, in one locale. */
 export interface TopicDetail extends TopicContent {
   tier: Tier;

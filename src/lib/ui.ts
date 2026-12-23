@@ -7,6 +7,10 @@ export const MAIN_CLASS = "mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 sm:
 
 export const PAGE_H1_CLASS = "font-heading text-2xl font-semibold tracking-tight sm:text-display";
 
+/** Two-column list of roadmap rows inside one ring. */
+export const GRID_CLASS =
+  "grid overflow-hidden rounded-lg ring-1 ring-border/80 sm:grid-cols-2 [&>li]:border-b [&>li]:border-border sm:[&>li]:border-r";
+
 /** Links inside text: brand ink, underlined, so they read as links without colour alone. */
 export const TEXT_LINK_CLASS = "text-brand-ink underline underline-offset-2 hover:text-foreground";
 

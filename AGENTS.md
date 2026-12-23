@@ -19,4 +19,9 @@ Resource links must be real pages you have checked; never guess a URL.
 
 ## Checks
 
-`npm test` (node:test, no dependencies) and `npm run validate`. The site: `npm install && npm run build`.
+`npm test` (node:test, no dependencies) and `npm run validate`. The site (Next.js, static export to `site-dist/`): `npm install && npm run lint && npm run build`.
+
+## Site
+
+- `src/app/(vi)` and `src/app/(en)/en` are two root layouts, so each page's `<html lang>` is right in the static HTML. Both use the helpers in `src/lib/pages.tsx`.
+- `src/lib/data.ts` imports the whole bundle: import it from server components only. Client components (`"use client"`) take what they need as props and may import only types from it.

@@ -24,7 +24,7 @@ Signed-in users on techjobs.vn can compare their CV with a roadmap and see which
 | `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
 | `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
 | `scripts/` | Generators and checks (Node, no dependencies) |
-| `src/` | The static website (Astro) |
+| `src/` | The static website (Next.js App Router, exported as plain HTML) |
 
 ## Commands
 
@@ -39,8 +39,9 @@ npm run check-links                                         # every resource lin
 npm test
 
 npm install
-npm run dev                                                 # website on http://localhost:4321
+npm run dev                                                 # website on http://localhost:3000
 npm run build                                               # static site in site-dist/
+npm run lint
 ```
 
 The jobs database is a SQLite snapshot of techjobs.vn (tables `jobs`, `job_profiles`, `companies`). It is opened read-only and is not part of this repository. Generated evidence is committed, so the site builds without it.

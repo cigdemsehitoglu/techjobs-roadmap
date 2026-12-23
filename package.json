@@ -15,11 +15,21 @@
     "validate": "node scripts/validate.ts",
     "check-links": "node scripts/check-links.ts",
     "test": "node --test \"tests/**/*.test.ts\"",
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview"
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint"
   },
   "dependencies": {
-    "astro": "^7.5.2"
+    "next": "16.4.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5.9.3"
   }
 }

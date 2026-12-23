@@ -1,6 +1,8 @@
 node_modules/
-.astro/
+.next/
 site-dist/
+next-env.d.ts
+*.tsbuildinfo
 *.db
 *.db-shm
 *.db-wal

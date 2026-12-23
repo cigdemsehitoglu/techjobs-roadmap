@@ -16,10 +16,12 @@ import {
   type Bundle,
   type BundleRoadmap,
   type Locale,
+  type RoadmapEvidence,
   type TopicContent,
 } from "./types.ts";
 
-export function buildBundle(): Bundle {
+/** `evidenceFor` supplies each roadmap's evidence: the committed evidence/<slug>.json by default. */
+export function buildBundle(evidenceFor: (slug: string) => RoadmapEvidence | null = loadEvidence): Bundle {
   const roles = loadRoles();
   const taxonomy = loadTaxonomy();
   const roadmaps: BundleRoadmap[] = [];
@@ -29,7 +31,7 @@ export function buildBundle(): Bundle {
   for (const slug of writtenRoadmaps()) {
     const role = findRole(slug);
     const file = loadRoadmap(slug);
-    const evidence = loadEvidence(slug);
+    const evidence = evidenceFor(slug);
     if (!evidence) throw new Error(`${slug}: no evidence/${slug}.json; run npm run evidence first`);
     if (evidence.snapshot_date > snapshot) snapshot = evidence.snapshot_date;
     const sections = file.sections.map((section) => ({

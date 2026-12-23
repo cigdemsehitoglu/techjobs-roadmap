@@ -24,6 +24,7 @@ Signed-in users on techjobs.vn can compare their CV with a roadmap and see which
 | `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
 | `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
 | `scripts/` | Generators and checks (Node, no dependencies) |
+| `deploy/` | Daily job on the techjobs.vn cluster that rebuilds the bundle from the live jobs |
 | `src/` | The static website (Next.js App Router and Tailwind CSS, exported as plain HTML) |
 
 ## Commands

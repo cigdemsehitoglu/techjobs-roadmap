@@ -5,7 +5,8 @@ Career roadmaps for tech jobs in Vietnam. Every topic is backed by open jobs fro
 ## Boundaries
 
 - This repository stands alone. It must not import code from the techjobs.vn app (`job-hub`). The only input from it is a SQLite file passed with `--db`, opened read-only.
-- techjobs.vn consumes `dist/roadmaps.json` from here. Keep `schema_version` in `scripts/lib/types.ts` in step when the bundle shape changes.
+- techjobs.vn reads the bundle built here. A daily CronJob on its cluster (`deploy/`, `scripts/refresh.ts`) rebuilds it from the live jobs and writes it to the shared volume; it never touches `evidence/` or `dist/`. After changing roadmaps, topics, taxonomy or scripts, run `deploy/deploy.sh`. job-hub also ships a copy of `dist/roadmaps.json` for its first start.
+- Keep `schema_version` in `scripts/lib/types.ts` in step when the bundle shape changes.
 - Never commit a database file.
 
 ## Workflow for a roadmap

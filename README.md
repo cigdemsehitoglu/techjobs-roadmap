@@ -39,7 +39,7 @@ npm run check-links                                         # every resource lin
 npm test
 
 npm install
-npm run dev                                                 # website on http://localhost:3000
+npm run dev                                                 # website on http://localhost:3001
 npm run build                                               # static site in site-dist/
 npm run lint
 ```

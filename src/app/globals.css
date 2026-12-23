@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.dark *));
+
 /* Tokens follow techjobs.vn (job-hub app/globals.css), so the roadmap site reads as
-   part of it. The site has no theme switch: dark follows the system setting. */
+   part of it. The .dark class is set before paint by the script in src/lib/theme-script.ts. */
 :root {
   color-scheme: light;
   --background: oklch(0.985 0.004 95);
@@ -32,32 +34,30 @@
   --radius: 0.5rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --background: oklch(0.17 0.015 260);
-    --foreground: oklch(0.96 0.005 95);
-    --card: oklch(0.21 0.015 260);
-    --card-foreground: oklch(0.96 0.005 95);
-    --primary: oklch(0.92 0.01 95);
-    --primary-foreground: oklch(0.2 0.02 260);
-    --muted: oklch(0.28 0.015 260);
-    --muted-foreground: oklch(0.7 0.015 260);
-    --accent: oklch(0.28 0.03 180);
-    --accent-foreground: oklch(0.88 0.04 180);
-    --border: oklch(1 0 0 / 12%);
-    --ring: oklch(0.65 0.04 260);
-    --ok: oklch(0.65 0.12 160);
-    --ok-foreground: oklch(0.88 0.06 160);
-    --warn: oklch(0.72 0.12 75);
-    --warn-foreground: oklch(0.9 0.06 75);
-    --cta: oklch(0.75 0.14 60);
-    --cta-foreground: oklch(0.2 0.02 260);
-    --select: oklch(0.275 0.028 190);
-    --select-rail: oklch(0.74 0.09 190);
-    --brand: oklch(0.72 0.14 55);
-    --brand-ink: oklch(0.8 0.11 65);
-  }
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.17 0.015 260);
+  --foreground: oklch(0.96 0.005 95);
+  --card: oklch(0.21 0.015 260);
+  --card-foreground: oklch(0.96 0.005 95);
+  --primary: oklch(0.92 0.01 95);
+  --primary-foreground: oklch(0.2 0.02 260);
+  --muted: oklch(0.28 0.015 260);
+  --muted-foreground: oklch(0.7 0.015 260);
+  --accent: oklch(0.28 0.03 180);
+  --accent-foreground: oklch(0.88 0.04 180);
+  --border: oklch(1 0 0 / 12%);
+  --ring: oklch(0.65 0.04 260);
+  --ok: oklch(0.65 0.12 160);
+  --ok-foreground: oklch(0.88 0.06 160);
+  --warn: oklch(0.72 0.12 75);
+  --warn-foreground: oklch(0.9 0.06 75);
+  --cta: oklch(0.75 0.14 60);
+  --cta-foreground: oklch(0.2 0.02 260);
+  --select: oklch(0.275 0.028 190);
+  --select-rail: oklch(0.74 0.09 190);
+  --brand: oklch(0.72 0.14 55);
+  --brand-ink: oklch(0.8 0.11 65);
 }
 
 @theme inline {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Locale } from "../../scripts/lib/types.ts";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { localePath, SOURCE_REPO, TECHJOBS } from "@/lib/data";
 import { UI } from "@/lib/i18n";
 import { MAIN_CLASS } from "@/lib/ui";
@@ -25,7 +26,7 @@ export function SiteShell({ locale, path, children }: Props) {
           <img src="/favicon.svg" alt="" width={24} height={24} />
           <span>{t.siteName}</span>
         </Link>
-        <nav className="flex flex-wrap gap-4 text-sm">
+        <nav className="flex flex-wrap items-center gap-4 text-sm">
           <Link className={NAV_LINK} href={localePath(locale)}>
             {t.allRoadmaps}
           </Link>
@@ -36,6 +37,7 @@ export function SiteShell({ locale, path, children }: Props) {
           <a className={NAV_LINK} href={localePath(other, path)} hrefLang={other} lang={other}>
             {t.switchLang}
           </a>
+          <ThemeToggle locale={locale} />
         </nav>
       </header>
       <main className={MAIN_CLASS}>{children}</main>

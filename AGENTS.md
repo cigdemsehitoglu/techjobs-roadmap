@@ -25,3 +25,4 @@ Resource links must be real pages you have checked; never guess a URL.
 
 - `src/app/(vi)` and `src/app/(en)/en` are two root layouts, so each page's `<html lang>` is right in the static HTML. Both use the helpers in `src/lib/pages.tsx`.
 - `src/lib/data.ts` imports the whole bundle: import it from server components only. Client components (`"use client"`) take what they need as props and may import only types from it.
+- Styling is Tailwind v4 with the techjobs.vn tokens (`--background`, `--foreground`, `--cta`, …) copied from job-hub's `app/globals.css` into `src/app/globals.css`; dark mode follows the system. Use the tokens, not raw colours, and `cn()` from `src/lib/utils.ts` to merge classes.

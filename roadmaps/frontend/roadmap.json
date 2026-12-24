@@ -93,6 +93,9 @@
           "topic": "next-js",
           "skills": [
             "next-js"
+          ],
+          "only_with": [
+            "react"
           ]
         },
         {
@@ -219,6 +222,21 @@
           ]
         }
       ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "framework",
+      "title": {
+        "vi": "Framework",
+        "en": "Framework"
+      },
+      "topics": [
+        "react",
+        "angular",
+        "vue"
+      ],
+      "primary": true
     }
   ]
 }

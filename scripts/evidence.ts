@@ -3,9 +3,9 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dbPath, parseArgs } from "./lib/args.ts";
-import { evidencePath, findRole, loadRoadmap, loadTaxonomy, paths, writtenRoadmaps } from "./lib/content.ts";
+import { evidencePath, findRole, loadEvidence, loadRoadmap, loadTaxonomy, paths, writtenRoadmaps } from "./lib/content.ts";
 import { loadRoleJobs, openJobsDb, snapshotDate } from "./lib/db.ts";
-import { roadmapEvidence } from "./lib/evidence.ts";
+import { previousTier, roadmapEvidence } from "./lib/evidence.ts";
 
 const args = parseArgs(process.argv.slice(2));
 const only = typeof args.role === "string" ? [args.role] : writtenRoadmaps();
@@ -17,15 +17,26 @@ mkdirSync(paths.evidence, { recursive: true });
 for (const slug of only) {
   const role = findRole(slug);
   const roadmap = loadRoadmap(slug);
-  const jobs = loadRoleJobs(db, role.role_buckets);
-  const evidence = roadmapEvidence(roadmap, jobs, taxonomy, date);
+  const jobs = loadRoleJobs(db, role.role_buckets, date);
+  // The tiers in the file now, read before they are overwritten: they keep topics near a threshold still.
+  // Trying another snapshot? Restore evidence/ from git first, or the trial's tiers count as the last ones.
+  const previous = loadEvidence(slug);
+  const evidence = roadmapEvidence(roadmap, jobs, taxonomy, date, previous);
   writeFileSync(evidencePath(slug), JSON.stringify(evidence, null, 2) + "\n");
   const topics = Object.values(evidence.topics);
   const uncited = Object.entries(evidence.topics).filter(([, t]) => t.citations.length === 0).map(([id]) => id);
-  const quoted = topics.filter((t) => t.citations.some((c) => c.quote)).length;
+  const moved = roadmap.sections
+    .flatMap((s) => s.topics)
+    .flatMap((ref) => {
+      const was = previousTier(previous, ref);
+      const now = evidence.topics[ref.topic].tier;
+      return was && was !== now ? [`${ref.topic} ${was}→${now}`] : [];
+    });
   console.log(
-    `${slug}: ${evidence.open_jobs} jobs, ${evidence.companies} companies, ${topics.length} topics, ` +
-      `${quoted} with a quote` + (uncited.length ? `, UNCITED: ${uncited.join(", ")}` : ""),
+    `${slug}: ${evidence.jobs} jobs (${evidence.open_jobs} open), ${evidence.companies} companies, ${topics.length} topics` +
+      (evidence.sample === "ok" ? "" : `, SAMPLE ${evidence.sample.toUpperCase()}`) +
+      (uncited.length ? `, no citation: ${uncited.join(", ")}` : "") +
+      (moved.length ? `, tier moved: ${moved.join(", ")}` : ""),
   );
 }
 db.close();

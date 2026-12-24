@@ -1,19 +1,22 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "roadmap": "pqa",
-  "snapshot_date": "2026-09-15",
-  "open_jobs": 81,
-  "companies": 33,
+  "snapshot_date": "2026-12-22",
+  "window_days": 90,
+  "jobs": 78,
+  "open_jobs": 27,
+  "sample": "small",
+  "companies": 49,
   "jobs_by_seniority": {
-    "intern_fresher": 4,
-    "junior": 4,
-    "mid": 1,
+    "intern_fresher": 6,
+    "junior": 16,
+    "mid": 15,
     "senior": 16,
-    "lead_plus": 15,
-    "unknown": 41
+    "lead_plus": 17,
+    "unknown": 8
   },
   "jobs_by_role": {
-    "Process Quality Assurance (PQA)": 81
+    "Process Quality Assurance (PQA)": 78
   },
   "topics": {
     "iso-9001": {
@@ -23,114 +26,166 @@
       "tier": "core",
       "demand": {
         "jobs_must": 25,
-        "jobs_nice": 4,
-        "jobs_any": 29,
-        "pct_must": 0.309,
-        "pct_any": 0.358,
+        "jobs_nice": 6,
+        "jobs_any": 31,
+        "pct_must": 0.321,
+        "pct_any": 0.397,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 2,
-          "mid": 1,
-          "senior": 4,
-          "lead_plus": 4,
-          "unknown": 17
+          "intern_fresher": 0,
+          "junior": 9,
+          "mid": 7,
+          "senior": 5,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 29
+          "Process Quality Assurance (PQA)": 31
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 23
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 5
           },
           {
-            "city": "hai-phong",
-            "jobs": 4
+            "city": "da-nang",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2533085,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "556",
-          "title": "Quality Assurance (ASPICE)",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/556",
-          "apply_url": "https://career.fpt-software.com/jobs/quality-assurance-aspice",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-09",
-          "quote": "Knowledge of automotive-specific standards such as ISO 26262, ISO 9001,"
-        },
-        {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
+          "job_id": 4097583,
+          "company_slug": "sapo",
+          "company_name": "Sapo Technology",
+          "external_id": "3971",
+          "title": "Process Quality Assurance (PQA) – Junior",
+          "url": "https://techjobs.vn/companies/sapo/jobs/3971",
+          "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/process-quality-assurance-pqa-junior-a3971.html",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Basic understanding of quality management systems and principles preferred."
+          "seen_at": "2026-12-10",
+          "quote": "Có kiến thức nền hoặc chứng chỉ liên quan đến ISO 9001 hoặc các hệ thống quản lý chất lượng khác."
         },
         {
-          "job_id": 1724215,
-          "company_slug": "fpt-telecom",
-          "company_name": "FPT Telecom",
-          "external_id": "26210",
-          "title": "Nhân viên Kiểm soát chất lượng (Quality Assurance Specialist)",
-          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26210",
-          "apply_url": "https://fptjobs.com/nhan-vien-kiem-soat-chat-luong-quality-assurance-specialist-26210",
+          "job_id": 3955704,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11227",
+          "title": "Engineer (QA/QC and Standardization)",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11227",
+          "apply_url": "https://vinuni.talent.vn/job/engineer-qaqc-and-standardization-11227",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-26",
-          "quote": "Có kinh nghiệm trong lĩnh vực Quality Assurance, Quality Management, Process Management hoặc các vị trí tương đương."
+          "seniority": "junior",
+          "seen_at": "2026-10-13",
+          "quote": "The Engineer translates the requirements of institutional standards, TCVN, the ISO 13485 quality management system and relevant ISO/ASTM standards into checklists, forms, QC records, technical files and auditable evidence."
         },
         {
-          "job_id": 1626724,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18129025",
-          "title": "Senior Quality Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18129025",
-          "apply_url": "https://careers.hitachi.com/jobs/18129025",
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Strong knowledge of Lean Six Sigma methodologies, quality management systems, and ISO 9001:2015 standards."
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có kinh nghiệm xây dựng hoặc triển khai hệ thống quản lý chất lượng theo ISO 9001, CMMI, ITIL, Agile/Scrum, DevOps, ISO/IEC 27001 hoặc các mô hình/quy định quản trị tương tự."
         },
         {
-          "job_id": 1317277,
+          "job_id": 1186162,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "qa-lead",
+          "title": "QA Lead",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/qa-lead",
+          "apply_url": "https://vinrobotics.net/career/qa-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-08-17",
+          "quote": "Strong understanding of QA methodologies, testing frameworks, and quality management systems (QMS)."
+        },
+        {
+          "job_id": 411738,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000144227209",
-          "title": "Product & Production Process Quality Specialist",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000144227209",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144227209",
+          "external_id": "744000137627740",
+          "title": "[SO] IT Quality Assistant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000137627740",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000137627740",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-19",
-          "quote": "Quality management systems (end-to-end)"
+          "seniority": "junior",
+          "seen_at": "2026-07-14",
+          "quote": "1-2 years of experience in quality management systems, particularly in software process quality"
         },
         {
-          "job_id": 1323990,
-          "company_slug": "axon",
-          "company_name": "Axon",
-          "external_id": "7893983003",
-          "title": "Sr Supplier Quality Engineer I",
-          "url": "https://techjobs.vn/companies/axon/jobs/7893983003",
-          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7893983003",
+          "job_id": 2994962,
+          "company_slug": "ekotek",
+          "company_name": "Ekotek",
+          "external_id": "10899",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/ekotek/jobs/10899",
+          "apply_url": "https://careers.ekotek.vn/jobs/ekoios-technology-process-quality-assurance",
           "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2022-01-27",
+          "quote": "Knowledge of CMMI, ISO 27000, ISO 9000 and ability to apply to work"
+        },
+        {
+          "job_id": 4089914,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "4442",
+          "title": "Process quality assurance (LLM)",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/4442",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/process-quality-assurance-llm/",
+          "kind": "nice",
           "seniority": "senior",
-          "seen_at": "2026-08-19",
-          "quote": "Good knowledge of quality management system (QMS) requirements, (ISO9001, ESD20.20, IATF16949, IPC-1602, IPC-A-610 or a comparable certificate and quality criteria), minimum five (5) years' experience in audits utilizing ISO9001,…"
+          "seen_at": "2026-12-07",
+          "quote": "ISO 9001, ISO 27001, ITIL hoặc CMMI"
+        },
+        {
+          "job_id": 4018950,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "155",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/techvify/jobs/155",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-11-09",
+          "quote": "Knowledge of quality management standards and frameworks, such as CMMI and ISO/IEC 27001, is preferred."
+        },
+        {
+          "job_id": 3943545,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "526",
+          "title": "Process Quality Assurance (PQA)",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/526",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/process-quality-assurance-pqa-ha-noi",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-10-10",
+          "quote": "Ưu tiên có kiến thức và các quy trình quản lý chất lượng CMMI;"
+        },
+        {
+          "job_id": 3757597,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5125",
+          "title": "Nhân viên kiểm soát chất lượng (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5125",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/nhan-vien-kiem-soat-chat-luong-qa-jid5125.html",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-10-27",
+          "quote": "Có kinh nghiệm xây dựng quy trình chất lượng (CMMi, ISO, Agile QA…)."
         }
       ]
     },
@@ -138,48 +193,48 @@
       "skills": [
         "sdlc"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "demand": {
-        "jobs_must": 4,
+        "jobs_must": 14,
         "jobs_nice": 0,
-        "jobs_any": 4,
-        "pct_must": 0.049,
-        "pct_any": 0.049,
+        "jobs_any": 14,
+        "pct_must": 0.179,
+        "pct_any": 0.179,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 0,
-          "lead_plus": 1,
-          "unknown": 2
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 4,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 4
+          "Process Quality Assurance (PQA)": 14
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 3
+            "city": "hanoi",
+            "jobs": 10
           },
           {
-            "city": "hanoi",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
-          "job_id": 1511813,
-          "company_slug": "gem-corp",
-          "company_name": "GEM Corporation",
-          "external_id": "isms-executive-pqa-associated",
-          "title": "ISMS Auditor cum Process Quality Assurance",
-          "url": "https://techjobs.vn/companies/gem-corp/jobs/isms-executive-pqa-associated",
-          "apply_url": "https://gem-corp.tech/careers/isms-executive-pqa-associated",
+          "job_id": 3757597,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5125",
+          "title": "Nhân viên kiểm soát chất lượng (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5125",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/nhan-vien-kiem-soat-chat-luong-qa-jid5125.html",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-23",
-          "quote": "Knowledge of software development methodologies and processes, including SDLC, Agile/Scrum, and Waterfall."
+          "seniority": "junior",
+          "seen_at": "2026-10-27",
+          "quote": "Xây dựng, triển khai và giám sát quy trình đảm bảo chất lượng trong toàn bộ vòng đời phát triển phần mềm."
         },
         {
           "job_id": 411738,
@@ -195,30 +250,17 @@
           "quote": "Knowledge of the software development lifecycle management"
         },
         {
-          "job_id": 2476287,
-          "company_slug": "larion",
-          "company_name": "LARION",
-          "external_id": "23310",
-          "title": "Senior/Lead Quality Control Engineer",
-          "url": "https://techjobs.vn/companies/larion/jobs/23310",
-          "apply_url": "https://larion.com/jobs/senior-lead-quality-control-engineer/",
+          "job_id": 2994962,
+          "company_slug": "ekotek",
+          "company_name": "Ekotek",
+          "external_id": "10899",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/ekotek/jobs/10899",
+          "apply_url": "https://careers.ekotek.vn/jobs/ekoios-technology-process-quality-assurance",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-05-28",
-          "quote": "Strong understanding of manual testing methodologies, SDLC/STLC, defect management, and testing processes."
-        },
-        {
-          "job_id": 1091908,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000025171007",
-          "title": "ADAS Issue Management Engineer",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000025171007",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000025171007",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-03-12",
-          "quote": "Solid understanding of the Software Development Lifecycle (SDLC), software integration, validation, and defect management processes."
+          "seniority": "junior",
+          "seen_at": "2022-01-27",
+          "quote": "Understanding of software development life cycle and project management"
         }
       ]
     },
@@ -231,15 +273,15 @@
         "jobs_must": 4,
         "jobs_nice": 0,
         "jobs_any": 4,
-        "pct_must": 0.049,
-        "pct_any": 0.049,
+        "pct_must": 0.051,
+        "pct_any": 0.051,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 2,
           "mid": 0,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 1
         },
         "by_role": {
           "Process Quality Assurance (PQA)": 4
@@ -250,67 +292,28 @@
             "jobs": 2
           },
           {
-            "city": "dong-nai",
+            "city": "hai-phong",
             "jobs": 1
           },
           {
-            "city": "hai-phong",
+            "city": "ho-chi-minh-city",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 1511813,
-          "company_slug": "gem-corp",
-          "company_name": "GEM Corporation",
-          "external_id": "isms-executive-pqa-associated",
-          "title": "ISMS Auditor cum Process Quality Assurance",
-          "url": "https://techjobs.vn/companies/gem-corp/jobs/isms-executive-pqa-associated",
-          "apply_url": "https://gem-corp.tech/careers/isms-executive-pqa-associated",
+          "job_id": 4011054,
+          "company_slug": "viettel",
+          "company_name": "Viettel Group",
+          "external_id": "41578",
+          "title": "Quản lý chất lượng CNTT - Kỹ sư Quản lý chất lượng CNTT",
+          "url": "https://techjobs.vn/companies/viettel/jobs/41578",
+          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41578",
           "kind": "must",
           "seniority": "unknown",
-          "seen_at": "2026-08-23",
-          "quote": "Experience completing at least one full ISO 27001 internal audit cycle, including planning, execution, findings management, CAPA tracking, and audit closure."
-        },
-        {
-          "job_id": 1092064,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000034000324",
-          "title": "Senior QMS-ISO Specialist",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000034000324",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000034000324",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-15",
-          "quote": "Handling the build the Procedure/Process of SAC/VQC and Non-conformiity of Material/Products Leading to share the lesion learn or best practices between each plant Conduct the Audit to ensure the compliance of SAC/VQC at each plant."
-        },
-        {
-          "job_id": 411780,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000131584939",
-          "title": "Quality Specialist - Quality Methodology Management",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000131584939",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000131584939",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-06-11",
-          "quote": "Establish and manage the internal audit program in alignment with QMS requirements and company objectives"
-        },
-        {
-          "job_id": 944890,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200666255-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200666255-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200666255-1340/product-quality-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-06-02",
-          "quote": "Establish audit procedures appropriate to program and supplier to ensure adherence to Apple quality standards"
+          "seen_at": "2026-11-06",
+          "quote": "Xây dựng kế hoạch kiểm tra theo yêu cầu, đánh giá (audit) mức độ tuân thủ quy trình, quy định đã ban hành định kỳ."
         }
       ]
     },
@@ -320,77 +323,38 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 19,
-        "jobs_nice": 2,
-        "jobs_any": 21,
-        "pct_must": 0.235,
-        "pct_any": 0.259,
+        "jobs_must": 9,
+        "jobs_nice": 0,
+        "jobs_any": 9,
+        "pct_must": 0.115,
+        "pct_any": 0.115,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 1,
-          "senior": 5,
-          "lead_plus": 1,
-          "unknown": 13
+          "junior": 2,
+          "mid": 3,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 21
+          "Process Quality Assurance (PQA)": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 6
           },
           {
             "city": "hai-phong",
-            "jobs": 4
+            "jobs": 1
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 1
           }
         ]
       },
       "citations": [
-        {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Assist in the development and implementation of quality control procedures and standards."
-        },
-        {
-          "job_id": 2173495,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680351-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680351-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680351-1340/product-quality-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Apply solid understanding of quality control and manufacturing concepts to be responsible for the development of specific Product Quality Plans (PQP) appropriate to program"
-        },
-        {
-          "job_id": 1323990,
-          "company_slug": "axon",
-          "company_name": "Axon",
-          "external_id": "7893983003",
-          "title": "Sr Supplier Quality Engineer I",
-          "url": "https://techjobs.vn/companies/axon/jobs/7893983003",
-          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7893983003",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-19",
-          "quote": "Through Quality Control Planning, ensure Critical to Quality (CTQ) product characteristics and key process parameters within the supplier’s manufacturing processes are monitored for process capability and capable of repeatedly producing…"
-        },
         {
           "job_id": 877208,
           "company_slug": "bosch",
@@ -403,32 +367,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-12",
           "quote": "Ownership of FMEA development and implementation as well as control plans to mitigate risks in production."
-        },
-        {
-          "job_id": 281111,
-          "company_slug": "vindynamics",
-          "company_name": "VinDynamics",
-          "external_id": "head-of-quality-control-000473",
-          "title": "Head of Quality Control",
-          "url": "https://techjobs.vn/companies/vindynamics/jobs/head-of-quality-control-000473",
-          "apply_url": "https://vindynamics.net/career/head-of-quality-control-000473.html",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-05",
-          "quote": "VinDynamics is seeking a Head of Quality Control to lead the Quality Control function for humanoid robot development and deployment. This role carries full responsibility across two core areas :"
-        },
-        {
-          "job_id": 237374,
-          "company_slug": "vinmotion",
-          "company_name": "VinMotion",
-          "external_id": "sr-production-technology-engineer-reliability-and-validation",
-          "title": "Sr. Production Technology Engineer – Reliability & Validation",
-          "url": "https://techjobs.vn/companies/vinmotion/jobs/sr-production-technology-engineer-reliability-and-validation",
-          "apply_url": "https://vinmotion.net/career/sr-production-technology-engineer-reliability-and-validation",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Familiarity with the V-Model or product development lifecycle frameworks, PFMEA, Control Plans, and quality tools."
         }
       ]
     },
@@ -438,38 +376,51 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 30,
-        "jobs_nice": 0,
-        "jobs_any": 30,
-        "pct_must": 0.37,
-        "pct_any": 0.37,
+        "jobs_must": 24,
+        "jobs_nice": 1,
+        "jobs_any": 25,
+        "pct_must": 0.308,
+        "pct_any": 0.321,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 1,
-          "senior": 8,
-          "lead_plus": 8,
-          "unknown": 12
+          "junior": 6,
+          "mid": 4,
+          "senior": 9,
+          "lead_plus": 6,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 30
+          "Process Quality Assurance (PQA)": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 18
-          },
-          {
-            "city": "hai-phong",
-            "jobs": 4
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 6
+          },
+          {
+            "city": "hai-phong",
+            "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4018950,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "155",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/techvify/jobs/155",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-09",
+          "quote": "Technical skills: design of test processes, definition and tracking of QA metrics/KPIs, conducting process audits, and performing root-cause analysis."
+        },
         {
           "job_id": 2471679,
           "company_slug": "pixelz",
@@ -484,69 +435,56 @@
           "quote": "Ensure root cause fixes and preventive measures are implemented and tracked"
         },
         {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Support root cause analysis of quality issues and contribute to corrective and preventive action (CAPA) initiatives."
-        },
-        {
-          "job_id": 2173495,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680351-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680351-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680351-1340/product-quality-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Typically requires proven experience in consumer product process and quality area, strong ability on driving corrective actions and failure analysis efforts is required."
-        },
-        {
-          "job_id": 1626724,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18129025",
-          "title": "Senior Quality Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18129025",
-          "apply_url": "https://careers.hitachi.com/jobs/18129025",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Proficiency in problem-solving techniques such as 8D, DMAIC, and Fishbone Analysis, combined with strong data analysis capabilities using MS Office and Power BI."
-        },
-        {
-          "job_id": 1317277,
+          "job_id": 877208,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000144227209",
-          "title": "Product & Production Process Quality Specialist",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000144227209",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144227209",
+          "external_id": "744000143135496",
+          "title": "Senior Process Engineer (Tool shop & Fine Blanking)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143135496",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143135496",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-19",
-          "quote": "Act as expert in problem solving : Lead and coach NC, PSS, 8D, Shainin activities to ensure systematic root cause elimination and full compliance with non-conformity handling standards."
+          "seniority": "senior",
+          "seen_at": "2026-08-12",
+          "quote": "Responsible for solving daily process problems by systematic methods (e.g. 8D)."
         },
         {
-          "job_id": 1092144,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000003909382",
-          "title": "Chassis Engineering Inspection  Lead Engineer",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000003909382",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000003909382",
+          "job_id": 945828,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2016730",
+          "title": "Senior Component Engineer - Interconnect & Connector Components",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2016730",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Component-Engineer---Interconnect---Connector-Components_2016730",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": "Experience with problem-solving and process improvement methodologies (8D, Lean Six Sigma) and FMEA facilitation techniques."
+        },
+        {
+          "job_id": 944894,
+          "company_slug": "apple",
+          "company_name": "Apple",
+          "external_id": "200663803-1340",
+          "title": "Brittles Manufacturing Quality Engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
           "kind": "must",
           "seniority": "lead_plus",
-          "seen_at": "2026-08-15",
-          "quote": "Suspension/Steering/Brake/Wheel & Tire Experienced in Problem Solving (Development & Field Issues), Helping finding root cause and application of Containment and Permanent Product Design, Testing, GD&T, Specs & Requirements, Tooling, etc."
+          "seen_at": "2026-05-26",
+          "quote": "Advanced Materials Characterization: Hands-on experience with Failure Analysis (FA) and characterization tools including FTIR, SEM, and TEM. Ability to interpret data to diagnose material failures."
+        },
+        {
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có kinh nghiệm tổ chức RCA, retrospective, lessons learned, workshop cải tiến quy trình hoặc triển khai chương trình cải tiến chất lượng cấp đơn vị/trung tâm."
         }
       ]
     },
@@ -556,115 +494,76 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 4,
-        "jobs_any": 21,
-        "pct_must": 0.21,
-        "pct_any": 0.259,
+        "jobs_must": 8,
+        "jobs_nice": 1,
+        "jobs_any": 9,
+        "pct_must": 0.103,
+        "pct_any": 0.115,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 1,
-          "senior": 6,
-          "lead_plus": 5,
-          "unknown": 8
+          "junior": 2,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 21
+          "Process Quality Assurance (PQA)": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 6
           },
           {
             "city": "hai-phong",
-            "jobs": 5
+            "jobs": 1
           },
           {
-            "city": "dong-nai",
-            "jobs": 2
+            "city": "ho-chi-minh-city",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Learn and apply various quality tools and methodologies (e.g., FMEA, SPC, 8D)."
-        },
-        {
-          "job_id": 1994069,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680839-1340",
-          "title": "Supplier Quality Engineer, Core Tech Modules",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680839-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680839-1340/supplier-quality-engineer-core-tech-modules",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-31",
-          "quote": "Work with the vendor to drive the FMEA to process/quality improvement."
-        },
-        {
-          "job_id": 1317277,
+          "job_id": 877208,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000144227209",
-          "title": "Product & Production Process Quality Specialist",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000144227209",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144227209",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-19",
-          "quote": "Quality methods: PFMEA system design, advanced SPC"
-        },
-        {
-          "job_id": 1323990,
-          "company_slug": "axon",
-          "company_name": "Axon",
-          "external_id": "7893983003",
-          "title": "Sr Supplier Quality Engineer I",
-          "url": "https://techjobs.vn/companies/axon/jobs/7893983003",
-          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7893983003",
+          "external_id": "744000143135496",
+          "title": "Senior Process Engineer (Tool shop & Fine Blanking)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143135496",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143135496",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-19",
-          "quote": "…analysis, problem resolution and decision-making skills required with thorough working knowledge of QC tools, methods and practices (PPAP, SPC, DOE, PFMEA, Control Plans, GR&R, Lean Manufacturing concepts, DMAIC, 8D Methodology, etc.)"
+          "seen_at": "2026-08-12",
+          "quote": "Ownership of FMEA development and implementation as well as control plans to mitigate risks in production."
         },
         {
-          "job_id": 1092144,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000003909382",
-          "title": "Chassis Engineering Inspection  Lead Engineer",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000003909382",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000003909382",
+          "job_id": 945828,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2016730",
+          "title": "Senior Component Engineer - Interconnect & Connector Components",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2016730",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Component-Engineer---Interconnect---Connector-Components_2016730",
           "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-27",
+          "quote": "Experience with problem-solving and process improvement methodologies (8D, Lean Six Sigma) and FMEA facilitation techniques."
+        },
+        {
+          "job_id": 944894,
+          "company_slug": "apple",
+          "company_name": "Apple",
+          "external_id": "200663803-1340",
+          "title": "Brittles Manufacturing Quality Engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
+          "kind": "nice",
           "seniority": "lead_plus",
-          "seen_at": "2026-08-15",
-          "quote": "Basic knowledge of the SOR, FMEA, Spec Book, Design Validation, Engineering Change processes."
-        },
-        {
-          "job_id": 237374,
-          "company_slug": "vinmotion",
-          "company_name": "VinMotion",
-          "external_id": "sr-production-technology-engineer-reliability-and-validation",
-          "title": "Sr. Production Technology Engineer – Reliability & Validation",
-          "url": "https://techjobs.vn/companies/vinmotion/jobs/sr-production-technology-engineer-reliability-and-validation",
-          "apply_url": "https://vinmotion.net/career/sr-production-technology-engineer-reliability-and-validation",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Familiarity with the V-Model or product development lifecycle frameworks, PFMEA, Control Plans, and quality tools."
+          "seen_at": "2026-05-26",
+          "quote": "Project management experience with a solid understanding of problem-solving tools (e.g., Design of Experiments, Root Cause Analysis, FMEA, Statistical Process Control)."
         }
       ]
     },
@@ -674,115 +573,89 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 8,
-        "jobs_any": 28,
-        "pct_must": 0.247,
-        "pct_any": 0.346,
+        "jobs_must": 8,
+        "jobs_nice": 2,
+        "jobs_any": 10,
+        "pct_must": 0.103,
+        "pct_any": 0.128,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 1,
-          "senior": 7,
-          "lead_plus": 4,
-          "unknown": 15
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 28
+          "Process Quality Assurance (PQA)": 10
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 5
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 2
           },
           {
-            "city": "hai-phong",
-            "jobs": 4
+            "city": "dong-nai",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
+          "job_id": 3955704,
+          "company_slug": "vinuni",
+          "company_name": "VinUniversity",
+          "external_id": "11227",
+          "title": "Engineer (QA/QC and Standardization)",
+          "url": "https://techjobs.vn/companies/vinuni/jobs/11227",
+          "apply_url": "https://vinuni.talent.vn/job/engineer-qaqc-and-standardization-11227",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Learn and apply various quality tools and methodologies (e.g., FMEA, SPC, 8D)."
+          "seen_at": "2026-10-13",
+          "quote": "Measurement and metrology (calipers, CMM, 3D scanning); basic statistical process control."
         },
         {
-          "job_id": 2173495,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680351-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680351-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680351-1340/product-quality-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Project management experience and a solid understanding of problem solving tools including design of experiments, root cause analysis and statistical process control principles preferred."
-        },
-        {
-          "job_id": 1317277,
+          "job_id": 877208,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000144227209",
-          "title": "Product & Production Process Quality Specialist",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000144227209",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000144227209",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-19",
-          "quote": "Quality methods: PFMEA system design, advanced SPC"
-        },
-        {
-          "job_id": 1323990,
-          "company_slug": "axon",
-          "company_name": "Axon",
-          "external_id": "7893983003",
-          "title": "Sr Supplier Quality Engineer I",
-          "url": "https://techjobs.vn/companies/axon/jobs/7893983003",
-          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7893983003",
+          "external_id": "744000143135496",
+          "title": "Senior Process Engineer (Tool shop & Fine Blanking)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143135496",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143135496",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-19",
-          "quote": "Assess supplier inspection capabilities onsite as needed (IQC/OQC/IPQC); Assist in generating appropriate inspection plans and evaluate any inspection and process capability studies provided by suppliers (Cpk, Ppk, Gage R&R)."
+          "seen_at": "2026-08-12",
+          "quote": "Statistical Process Control"
         },
         {
-          "job_id": 237376,
-          "company_slug": "vinmotion",
-          "company_name": "VinMotion",
-          "external_id": "sr-production-technology-engineer-quality-lead",
-          "title": "Sr. Production Technology Engineer – Quality Lead",
-          "url": "https://techjobs.vn/companies/vinmotion/jobs/sr-production-technology-engineer-quality-lead",
-          "apply_url": "https://vinmotion.net/career/sr-production-technology-engineer-quality-lead",
-          "kind": "must",
+          "job_id": 945828,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2016730",
+          "title": "Senior Component Engineer - Interconnect & Connector Components",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2016730",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Component-Engineer---Interconnect---Connector-Components_2016730",
+          "kind": "nice",
           "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Strong knowledge of PFMEA, Control Plan, SPC, CAPA, and audit methodologies."
+          "seen_at": "2026-07-27",
+          "quote": "Exposure to SPC, Cause-and-Effect Analysis, Design of Experiments (DOE), and risk assessment for high-volume programs."
         },
         {
-          "job_id": 1092064,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000034000324",
-          "title": "Senior QMS-ISO Specialist",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000034000324",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000034000324",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-15",
-          "quote": "…automotive Knowledge of QMS for ISO9001/IATF16949 ( VDA is plus) Understanding the 6 Core Tool ( FMEA, CP, MSA, SPC, APQP, PPAP) Knowledge of Problem solving( 5 Why, 8D …), QC 7 Tool Have experience to build/create process/Procedure…"
+          "job_id": 944894,
+          "company_slug": "apple",
+          "company_name": "Apple",
+          "external_id": "200663803-1340",
+          "title": "Brittles Manufacturing Quality Engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-05-26",
+          "quote": "Project management experience with a solid understanding of problem-solving tools (e.g., Design of Experiments, Root Cause Analysis, FMEA, Statistical Process Control)."
         }
       ]
     },
@@ -790,32 +663,28 @@
       "skills": [
         "design-of-experiments"
       ],
-      "tier": "recommended",
+      "tier": "optional",
       "demand": {
-        "jobs_must": 5,
-        "jobs_nice": 9,
-        "jobs_any": 14,
-        "pct_must": 0.062,
-        "pct_any": 0.173,
+        "jobs_must": 1,
+        "jobs_nice": 3,
+        "jobs_any": 4,
+        "pct_must": 0.013,
+        "pct_any": 0.051,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 3,
-          "lead_plus": 4,
-          "unknown": 7
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 14
+          "Process Quality Assurance (PQA)": 4
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 3
           },
           {
             "city": "long-thanh",
@@ -824,32 +693,6 @@
         ]
       },
       "citations": [
-        {
-          "job_id": 2173495,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680351-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680351-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680351-1340/product-quality-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Project management experience and a solid understanding of problem solving tools including design of experiments, root cause analysis and statistical process control principles preferred."
-        },
-        {
-          "job_id": 1323990,
-          "company_slug": "axon",
-          "company_name": "Axon",
-          "external_id": "7893983003",
-          "title": "Sr Supplier Quality Engineer I",
-          "url": "https://techjobs.vn/companies/axon/jobs/7893983003",
-          "apply_url": "https://job-boards.greenhouse.io/axon/jobs/7893983003",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-19",
-          "quote": "…analysis, problem resolution and decision-making skills required with thorough working knowledge of QC tools, methods and practices (PPAP, SPC, DOE, PFMEA, Control Plans, GR&R, Lean Manufacturing concepts, DMAIC, 8D Methodology, etc.)"
-        },
         {
           "job_id": 877208,
           "company_slug": "bosch",
@@ -864,32 +707,6 @@
           "quote": "Experience in design of experiments and data analysis by using statistic application"
         },
         {
-          "job_id": 945767,
-          "company_slug": "google",
-          "company_name": "Google",
-          "external_id": "87713643138818758",
-          "title": "Kỹ sư phụ trách về chất lượng sản phẩm, mảng Đồng hồ và Tai nghe",
-          "url": "https://techjobs.vn/companies/google/jobs/87713643138818758",
-          "apply_url": "https://www.google.com/about/careers/applications/jobs/results/87713643138818758?location=Vietnam",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-05-28",
-          "quote": "Sử dụng phương pháp Thiết kế thử nghiệm (DOE) và Kiểm soát quy trình thống kê (SPC) để đảm bảo rằng các quy trình sản xuất luôn ổn định và có khả năng vượt trội (CpK >1,33)."
-        },
-        {
-          "job_id": 2142025,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2456314",
-          "title": "Supplier quality Engineer III",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2456314",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/Supplier-quality-Engineer-III_J2456314",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-09-03",
-          "quote": "Leads SCAR – Supplier Corrective/Preventive Action process for problem resolution and continuous improvement, including critical analysis of supplier DOE, CPK, Gauge R&R studies"
-        },
-        {
           "job_id": 945828,
           "company_slug": "cisco",
           "company_name": "Cisco",
@@ -901,6 +718,19 @@
           "seniority": "senior",
           "seen_at": "2026-07-27",
           "quote": "Exposure to SPC, Cause-and-Effect Analysis, Design of Experiments (DOE), and risk assessment for high-volume programs."
+        },
+        {
+          "job_id": 944894,
+          "company_slug": "apple",
+          "company_name": "Apple",
+          "external_id": "200663803-1340",
+          "title": "Brittles Manufacturing Quality Engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-05-26",
+          "quote": "Project management experience with a solid understanding of problem-solving tools (e.g., Design of Experiments, Root Cause Analysis, FMEA, Statistical Process Control)."
         }
       ]
     },
@@ -911,62 +741,101 @@
       "tier": "recommended",
       "demand": {
         "jobs_must": 18,
-        "jobs_nice": 5,
-        "jobs_any": 23,
-        "pct_must": 0.222,
-        "pct_any": 0.284,
+        "jobs_nice": 4,
+        "jobs_any": 22,
+        "pct_must": 0.231,
+        "pct_any": 0.282,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 1,
-          "senior": 7,
+          "junior": 5,
+          "mid": 7,
+          "senior": 5,
           "lead_plus": 3,
-          "unknown": 12
+          "unknown": 2
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 23
+          "Process Quality Assurance (PQA)": 22
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
             "jobs": 4
           },
           {
-            "city": "bac-ninh",
-            "jobs": 2
+            "city": "can-tho",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2605311,
-          "company_slug": "tpbank",
-          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
-          "external_id": "01000000-9f4b-3a44-fd56-08df0ff40095",
-          "title": "Kỹ sư kiểm soát chất lượng - Khối Công nghệ thông tin",
-          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-fd56-08df0ff40095",
-          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RnVBMR",
+          "job_id": 4089914,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "4442",
+          "title": "Process quality assurance (LLM)",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/4442",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/process-quality-assurance-llm/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "…đến xử lý sự cố, tư duy SLA, phân tích và xử lý sự cố, phối hợp liên nhóm, tài liệu hóa/runbook, mentoring, quản lý stakeholder/vendor và chủ động đề xuất cải tiến liên tục để tối ưu chi phí, hiệu năng và nâng cao ổn định của nền tảng."
+          "seniority": "senior",
+          "seen_at": "2026-12-07",
+          "quote": "4. Cải tiến"
         },
         {
-          "job_id": 2546222,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4464509237",
-          "title": "Quality Assurance Specialist (Customer Service)",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464509237",
-          "apply_url": "https://www.linkedin.com/jobs/view/4464509237",
+          "job_id": 422906,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "58637944",
+          "title": "Director, IT Quality Engineering (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/58637944",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Director%2C-IT-Quality-Engineering/58637944/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Prepare performance reports and contribute to process improvement and customer experience initiatives."
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-17",
+          "quote": "Having understanding, knowledge in working with quality standards such as TCVN, ISO, Lean Six Sigma,..."
+        },
+        {
+          "job_id": 4018950,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "155",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/techvify/jobs/155",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-09",
+          "quote": "Participate in the development, standardization, and continuous improvement of the Company’s processes and policies."
+        },
+        {
+          "job_id": 3943545,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "526",
+          "title": "Process Quality Assurance (PQA)",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/526",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/process-quality-assurance-pqa-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-10-10",
+          "quote": "Tham gia vào quá trình xây dựng và cải tiến quy trình của Công ty;"
+        },
+        {
+          "job_id": 2471264,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-173c-c29f-6de2-08deec807b2c",
+          "title": "Chuyên viên đảm bảo chất lượng dự án (PQA)",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-173c-c29f-6de2-08deec807b2c",
+          "apply_url": "https://careers.fptis.com/vi/jobs/RZaYJP",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-09-09",
+          "quote": "Có khả năng phân tích dữ liệu, xây dựng báo cáo và đề xuất các biện pháp cải tiến chất lượng."
         },
         {
           "job_id": 2471679,
@@ -982,43 +851,43 @@
           "quote": "Strong Plus: Certification in Six Sigma, Lean, or similar methodologies, with hands-on experience applying structured problem-solving and process improvement frameworks in complex operational environments"
         },
         {
-          "job_id": 2126074,
-          "company_slug": "eurofins",
-          "company_name": "Eurofins",
-          "external_id": "744000147147209",
-          "title": "[Cần Thơ] Trưởng nhóm Tư vấn kết quả thử nghiệm",
-          "url": "https://techjobs.vn/companies/eurofins/jobs/744000147147209",
-          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000147147209",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-09-03",
-          "quote": "Tham gia duy trì, cải tiến hệ thống quản lý chất lượng."
-        },
-        {
-          "job_id": 1612390,
-          "company_slug": "lpbank",
-          "company_name": "LPBank",
-          "external_id": "li-4456864918",
-          "title": "[HaNoi] CVCC QL DVKH & Kho quỹ (Chất lượng Dịch vụ & trải nghiệm Khách hàng)",
-          "url": "https://techjobs.vn/companies/lpbank/jobs/li-4456864918",
-          "apply_url": "https://www.linkedin.com/jobs/view/4456864918",
+          "job_id": 877208,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000143135496",
+          "title": "Senior Process Engineer (Tool shop & Fine Blanking)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000143135496",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000143135496",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Trực tiếp hoặc phối hợp với các Khối nghiệp vụ tham gia dự án chỉnh sửa/nâng cấp/bổ sung các tính năng hệ thống nhằm cải tiến quy trình tác nghiệp tại quầy"
+          "seen_at": "2026-08-12",
+          "quote": "Experience in leading continuous improvement project as BPS concept"
         },
         {
-          "job_id": 1626724,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18129025",
-          "title": "Senior Quality Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18129025",
-          "apply_url": "https://careers.hitachi.com/jobs/18129025",
+          "job_id": 945828,
+          "company_slug": "cisco",
+          "company_name": "Cisco",
+          "external_id": "2016730",
+          "title": "Senior Component Engineer - Interconnect & Connector Components",
+          "url": "https://techjobs.vn/companies/cisco/jobs/2016730",
+          "apply_url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Hanoi-Vietnam/Component-Engineer---Interconnect---Connector-Components_2016730",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "This position is responsible for driving quality excellence, leading investigations and continuous improvement initiatives, and building a strong quality culture that supports operational performance and customer satisfaction."
+          "seen_at": "2026-07-27",
+          "quote": "Experience with problem-solving and process improvement methodologies (8D, Lean Six Sigma) and FMEA facilitation techniques."
+        },
+        {
+          "job_id": 4097583,
+          "company_slug": "sapo",
+          "company_name": "Sapo Technology",
+          "external_id": "3971",
+          "title": "Process Quality Assurance (PQA) – Junior",
+          "url": "https://techjobs.vn/companies/sapo/jobs/3971",
+          "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/process-quality-assurance-pqa-junior-a3971.html",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-12-10",
+          "quote": "Bạn sẽ được đồng hành và hướng dẫn bởi cấp quản lý để xây dựng nền tảng chuyên môn về quản lý chất lượng và cải tiến quy trình."
         }
       ]
     },
@@ -1028,18 +897,18 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 11,
-        "jobs_nice": 2,
+        "jobs_must": 12,
+        "jobs_nice": 1,
         "jobs_any": 13,
-        "pct_must": 0.136,
-        "pct_any": 0.16,
+        "pct_must": 0.154,
+        "pct_any": 0.167,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 1,
-          "senior": 3,
-          "lead_plus": 2,
-          "unknown": 7
+          "junior": 2,
+          "mid": 5,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
           "Process Quality Assurance (PQA)": 13
@@ -1054,24 +923,24 @@
             "jobs": 2
           },
           {
-            "city": "bac-ninh",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2546222,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4464509237",
-          "title": "Quality Assurance Specialist (Customer Service)",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464509237",
-          "apply_url": "https://www.linkedin.com/jobs/view/4464509237",
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Experience with SOPs, KPI/QA monitoring, data analysis, and process improvement."
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có khả năng sử dụng AI/Generative AI ở mức cơ bản để hỗ trợ soạn thảo, rà soát tài liệu, tóm tắt nội dung, tạo checklist, phân loại vấn đề và hỗ trợ phân tích dữ liệu chất lượng; tuân thủ nguyên tắc bảo mật thông tin khi sử dụng AI."
         },
         {
           "job_id": 2471264,
@@ -1082,22 +951,9 @@
           "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-173c-c29f-6de2-08deec807b2c",
           "apply_url": "https://careers.fptis.com/vi/jobs/RZaYJP",
           "kind": "must",
-          "seniority": "unknown",
+          "seniority": "mid",
           "seen_at": "2026-09-09",
-          "quote": "Có kinh nghiệm sử dụng các công cụ AI trong công việc để phân tích dữ liệu, rà soát tài liệu, đánh giá tuân thủ, nhận diện rủi ro, xây dựng báo cáo hoặc nâng cao năng suất."
-        },
-        {
-          "job_id": 1612390,
-          "company_slug": "lpbank",
-          "company_name": "LPBank",
-          "external_id": "li-4456864918",
-          "title": "[HaNoi] CVCC QL DVKH & Kho quỹ (Chất lượng Dịch vụ & trải nghiệm Khách hàng)",
-          "url": "https://techjobs.vn/companies/lpbank/jobs/li-4456864918",
-          "apply_url": "https://www.linkedin.com/jobs/view/4456864918",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Tổng hợp, phân tích dữ liệu, lập báo cáo định kỳ, đột xuất từ các kênh đo lường Chất lượng dịch vụ (CLDV) và Trải nghiệm Khách hàng (TNKH) của LPBank"
+          "quote": "Có khả năng phân tích dữ liệu, xây dựng báo cáo và đề xuất các biện pháp cải tiến chất lượng."
         },
         {
           "job_id": 877208,
@@ -1111,32 +967,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-12",
           "quote": "Experience in design of experiments and data analysis by using statistic application"
-        },
-        {
-          "job_id": 203208,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18020980",
-          "title": "Senior Continuous Improvement Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18020980",
-          "apply_url": "https://careers.hitachi.com/jobs/18020980",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Data Analysis & Digital Tools: Strong data analysis and KPI monitoring skills with proficiency in Microsoft Office, particularly Excel. Experience with Power BI, Power Apps, SAP/ERP systems, or Visual Basic is an advantage."
-        },
-        {
-          "job_id": 145633,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "process-quality-assurance",
-          "title": "Process Quality Assurance (PQA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/process-quality-assurance",
-          "apply_url": "https://about.kiotviet.vn/jobs/process-quality-assurance/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-03",
-          "quote": "Có tư duy logic, hiểu biết về phân tích dữ liệu và tư duy chất lượng (Quality mindset);"
         }
       ]
     },
@@ -1146,115 +976,76 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 13,
+        "jobs_must": 15,
         "jobs_nice": 0,
-        "jobs_any": 13,
-        "pct_must": 0.16,
-        "pct_any": 0.16,
+        "jobs_any": 15,
+        "pct_must": 0.192,
+        "pct_any": 0.192,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 1,
-          "mid": 0,
-          "senior": 3,
+          "junior": 5,
+          "mid": 4,
+          "senior": 2,
           "lead_plus": 1,
-          "unknown": 6
+          "unknown": 1
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 13
+          "Process Quality Assurance (PQA)": 15
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 6
-          },
-          {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 8
           },
           {
-            "city": "an-phuoc-commune",
+            "city": "ho-chi-minh-city",
+            "jobs": 4
+          },
+          {
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
+          "job_id": 4097583,
+          "company_slug": "sapo",
+          "company_name": "Sapo Technology",
+          "external_id": "3971",
+          "title": "Process Quality Assurance (PQA) – Junior",
+          "url": "https://techjobs.vn/companies/sapo/jobs/3971",
+          "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/process-quality-assurance-pqa-junior-a3971.html",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Proficiency in Microsoft Office Suite (Excel, Word, PowerPoint)."
+          "seen_at": "2026-12-10",
+          "quote": "Sử dụng tốt Excel (công thức cơ bản, pivot table cơ bản)."
         },
         {
-          "job_id": 2182823,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "554",
-          "title": "Project Quality Assurance",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/554",
-          "apply_url": "https://career.fpt-software.com/jobs/project-quality-assurance-1788513991534",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-03",
-          "quote": "Have Excel skills"
-        },
-        {
-          "job_id": 1202918,
-          "company_slug": "vikki",
-          "company_name": "Vikki Digital Bank",
-          "external_id": "37600",
-          "title": "Chuyên Viên Giám Sát Chất Lượng & Kiểm Soát Thuê Ngoài",
-          "url": "https://techjobs.vn/companies/vikki/jobs/37600",
-          "apply_url": "https://vikkibank.vn/chuyen-vien-giam-sat-chat-luong-kiem-soat-thue-ngoai/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-17",
-          "quote": "Tin học: Thành thạo Tin học văn phòng (Word, Excel, PowerPoint)."
-        },
-        {
-          "job_id": 746941,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000142778239",
-          "title": "[Bosch HcP - Internship] Manufacturing Admin Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000142778239",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000142778239",
+          "job_id": 4089299,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "162",
+          "title": "Intern PQA Automation",
+          "url": "https://techjobs.vn/companies/techvify/jobs/162",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
           "kind": "must",
           "seniority": "intern_fresher",
-          "seen_at": "2026-08-11",
-          "quote": "Proficient in MS Office (Word, Excel, PowerPoint and Power BI)."
+          "seen_at": "2026-12-07",
+          "quote": "Automate repetitive PQA tasks, such as milestone reminders to PMs, checklist-based compliance checks, and data consolidation from project tools (e.g., Jira, Excel, SharePoint)."
         },
         {
-          "job_id": 659914,
-          "company_slug": "momo",
-          "company_name": "MoMo",
-          "external_id": "18898-team-leader-quality-control-be562595ba3193d72811a3afbd5770",
-          "title": "Team Leader - Quality Control",
-          "url": "https://techjobs.vn/companies/momo/jobs/18898-team-leader-quality-control-be562595ba3193d72811a3afbd5770",
-          "apply_url": "https://www.cake.me/companies/momo-mservice/jobs/18898-team-leader-quality-control-be562595ba3193d72811a3afbd5770",
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-10",
-          "quote": "Proficient in AI tools, Google Docs, Google Sheets, CRM systems or similar tools."
-        },
-        {
-          "job_id": 203208,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18020980",
-          "title": "Senior Continuous Improvement Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18020980",
-          "apply_url": "https://careers.hitachi.com/jobs/18020980",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Data Analysis & Digital Tools: Strong data analysis and KPI monitoring skills with proficiency in Microsoft Office, particularly Excel. Experience with Power BI, Power Apps, SAP/ERP systems, or Visual Basic is an advantage."
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
         }
       ]
     },
@@ -1264,51 +1055,38 @@
       ],
       "tier": "optional",
       "demand": {
-        "jobs_must": 4,
+        "jobs_must": 2,
         "jobs_nice": 3,
-        "jobs_any": 7,
-        "pct_must": 0.049,
-        "pct_any": 0.086,
+        "jobs_any": 5,
+        "pct_must": 0.026,
+        "pct_any": 0.064,
         "by_seniority": {
-          "intern_fresher": 2,
-          "junior": 0,
+          "intern_fresher": 1,
+          "junior": 1,
           "mid": 1,
-          "senior": 4,
+          "senior": 2,
           "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 7
+          "Process Quality Assurance (PQA)": 5
         },
         "top_cities": [
           {
-            "city": "bac-ninh",
+            "city": "hanoi",
             "jobs": 2
+          },
+          {
+            "city": "dong-nai",
+            "jobs": 1
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
-          },
-          {
-            "city": "an-phuoc-commune",
             "jobs": 1
           }
         ]
       },
       "citations": [
-        {
-          "job_id": 1626724,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18129025",
-          "title": "Senior Quality Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18129025",
-          "apply_url": "https://careers.hitachi.com/jobs/18129025",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Proficiency in problem-solving techniques such as 8D, DMAIC, and Fishbone Analysis, combined with strong data analysis capabilities using MS Office and Power BI."
-        },
         {
           "job_id": 877208,
           "company_slug": "bosch",
@@ -1323,56 +1101,17 @@
           "quote": "Microsoft Power Bi"
         },
         {
-          "job_id": 1678057,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2461254",
-          "title": "Quality Engineer III",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2461254",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/Quality-Engineer-III_J2461254",
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
           "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-08-25",
-          "quote": "Develop appropriate systems for KPI review pertaining to QMS requirements, Power BI, data analysis is a plus"
-        },
-        {
-          "job_id": 746941,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000142778239",
-          "title": "[Bosch HcP - Internship] Manufacturing Admin Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000142778239",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000142778239",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-08-11",
-          "quote": "Proficient in MS Office (Word, Excel, PowerPoint and Power BI)."
-        },
-        {
-          "job_id": 411733,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000137814369",
-          "title": "[Bosch HcP - Internship] Customer Quality Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000137814369",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000137814369",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-07-15",
-          "quote": "Proficiency in MS Office (Power BI, PowerPoint, Excel)."
-        },
-        {
-          "job_id": 203208,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18020980",
-          "title": "Senior Continuous Improvement Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18020980",
-          "apply_url": "https://careers.hitachi.com/jobs/18020980",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Data Analysis & Digital Tools: Strong data analysis and KPI monitoring skills with proficiency in Microsoft Office, particularly Excel. Experience with Power BI, Power Apps, SAP/ERP systems, or Visual Basic is an advantage."
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có khả năng sử dụng công cụ phân tích dữ liệu và trực quan hóa như Excel nâng cao, Power BI, SQL, Jira Dashboard hoặc công cụ BI tương đương."
         }
       ]
     },
@@ -1382,50 +1121,50 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 13,
         "jobs_nice": 0,
-        "jobs_any": 20,
-        "pct_must": 0.247,
-        "pct_any": 0.247,
+        "jobs_any": 13,
+        "pct_must": 0.167,
+        "pct_any": 0.167,
         "by_seniority": {
-          "intern_fresher": 2,
-          "junior": 2,
-          "mid": 0,
-          "senior": 7,
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 3,
+          "senior": 5,
           "lead_plus": 1,
-          "unknown": 8
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 20
+          "Process Quality Assurance (PQA)": 13
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 7
+            "city": "hanoi",
+            "jobs": 5
           },
           {
-            "city": "bac-ninh",
+            "city": "ho-chi-minh-city",
             "jobs": 3
           },
           {
             "city": "hai-phong",
-            "jobs": 3
+            "jobs": 2
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Proficiency in Microsoft Office Suite (Excel, Word, PowerPoint)."
+          "seen_at": "2026-09-28",
+          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
         },
         {
           "job_id": 2141252,
@@ -1441,19 +1180,6 @@
           "quote": "Tin học: Thành thạo MS Office."
         },
         {
-          "job_id": 1626724,
-          "company_slug": "hitachi-vantara-vn",
-          "company_name": "Hitachi Vantara Vietnam",
-          "external_id": "18129025",
-          "title": "Senior Quality Specialist",
-          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/18129025",
-          "apply_url": "https://careers.hitachi.com/jobs/18129025",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Proficiency in problem-solving techniques such as 8D, DMAIC, and Fishbone Analysis, combined with strong data analysis capabilities using MS Office and Power BI."
-        },
-        {
           "job_id": 1370324,
           "company_slug": "bosch",
           "company_name": "Bosch",
@@ -1465,32 +1191,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-20",
           "quote": "Microsoft Office"
-        },
-        {
-          "job_id": 1202918,
-          "company_slug": "vikki",
-          "company_name": "Vikki Digital Bank",
-          "external_id": "37600",
-          "title": "Chuyên Viên Giám Sát Chất Lượng & Kiểm Soát Thuê Ngoài",
-          "url": "https://techjobs.vn/companies/vikki/jobs/37600",
-          "apply_url": "https://vikkibank.vn/chuyen-vien-giam-sat-chat-luong-kiem-soat-thue-ngoai/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-17",
-          "quote": "Tin học: Thành thạo Tin học văn phòng (Word, Excel, PowerPoint)."
-        },
-        {
-          "job_id": 954674,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "content-quality-control-collaborator-zalo-video",
-          "title": "Content Quality Control Collaborator, Zalo Video",
-          "url": "https://techjobs.vn/companies/zalo/jobs/content-quality-control-collaborator-zalo-video",
-          "apply_url": "https://zalo.careers/job/content-quality-control-collaborator-zalo-video-n-CvZ8Gj3hSmNGGuDn",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-04",
-          "quote": "Proficiency in Excel (Pivot Table, VLOOKUP, Power Query, etc.) or PowerPoint;"
         }
       ]
     },
@@ -1498,20 +1198,20 @@
       "skills": [
         "project-management"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "demand": {
-        "jobs_must": 1,
-        "jobs_nice": 9,
+        "jobs_must": 7,
+        "jobs_nice": 3,
         "jobs_any": 10,
-        "pct_must": 0.012,
-        "pct_any": 0.123,
+        "pct_must": 0.09,
+        "pct_any": 0.128,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 1,
-          "lead_plus": 4,
-          "unknown": 5
+          "junior": 4,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
           "Process Quality Assurance (PQA)": 10
@@ -1519,11 +1219,28 @@
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3943594,
+          "company_slug": "vti",
+          "company_name": "VTI Group",
+          "external_id": "2373",
+          "title": "Middle PQA (Process Quality Assurance)",
+          "url": "https://techjobs.vn/companies/vti/jobs/2373",
+          "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2373",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-10",
+          "quote": "Review các tài liệu dự án : project plan, CM Plan, Milestone report, Post- mortem report…."
+        },
         {
           "job_id": 945828,
           "company_slug": "cisco",
@@ -1538,42 +1255,42 @@
           "quote": "Experience managing multiple projects using established project management skills and tools."
         },
         {
-          "job_id": 2173495,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200680351-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200680351-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200680351-1340/product-quality-engineer",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Project management experience and a solid understanding of problem solving tools including design of experiments, root cause analysis and statistical process control principles preferred."
+          "job_id": 2994962,
+          "company_slug": "ekotek",
+          "company_name": "Ekotek",
+          "external_id": "10899",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/ekotek/jobs/10899",
+          "apply_url": "https://careers.ekotek.vn/jobs/ekoios-technology-process-quality-assurance",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2022-01-27",
+          "quote": "Understanding of software development life cycle and project management"
         },
         {
-          "job_id": 944877,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200670113-1340",
-          "title": "Manufacturing Quality Engineer, Mac",
-          "url": "https://techjobs.vn/companies/apple/jobs/200670113-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200670113-1340/manufacturing-quality-engineer-mac",
+          "job_id": 4097583,
+          "company_slug": "sapo",
+          "company_name": "Sapo Technology",
+          "external_id": "3971",
+          "title": "Process Quality Assurance (PQA) – Junior",
+          "url": "https://techjobs.vn/companies/sapo/jobs/3971",
+          "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/process-quality-assurance-pqa-junior-a3971.html",
           "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-07-07",
-          "quote": "Project management."
+          "seniority": "junior",
+          "seen_at": "2026-12-10",
+          "quote": "01 – 02 năm kinh nghiệm; ưu tiên đã từng làm các vị trí liên quan đến QA/QC, kiểm soát nội bộ, quy trình, vận hành hoặc quản lý dự án."
         },
         {
-          "job_id": 944891,
+          "job_id": 944894,
           "company_slug": "apple",
           "company_name": "Apple",
-          "external_id": "200663802-1340",
+          "external_id": "200663803-1340",
           "title": "Brittles Manufacturing Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200663802-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200663802-1340/brittles-manufacturing-quality-engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
           "kind": "nice",
           "seniority": "lead_plus",
-          "seen_at": "2026-05-29",
+          "seen_at": "2026-05-26",
           "quote": "Project management experience with a solid understanding of problem-solving tools (e.g., Design of Experiments, Root Cause Analysis, FMEA, Statistical Process Control)."
         }
       ]
@@ -1585,66 +1302,40 @@
       "tier": "optional",
       "demand": {
         "jobs_must": 1,
-        "jobs_nice": 6,
-        "jobs_any": 7,
-        "pct_must": 0.012,
-        "pct_any": 0.086,
+        "jobs_nice": 1,
+        "jobs_any": 2,
+        "pct_must": 0.013,
+        "pct_any": 0.026,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
+          "mid": 1,
           "senior": 0,
-          "lead_plus": 4,
-          "unknown": 3
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 7
+          "Process Quality Assurance (PQA)": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 2
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2605311,
-          "company_slug": "tpbank",
-          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
-          "external_id": "01000000-9f4b-3a44-fd56-08df0ff40095",
-          "title": "Kỹ sư kiểm soát chất lượng - Khối Công nghệ thông tin",
-          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-9f4b-3a44-fd56-08df0ff40095",
-          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/RnVBMR",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "…đến xử lý sự cố, tư duy SLA, phân tích và xử lý sự cố, phối hợp liên nhóm, tài liệu hóa/runbook, mentoring, quản lý stakeholder/vendor và chủ động đề xuất cải tiến liên tục để tối ưu chi phí, hiệu năng và nâng cao ổn định của nền tảng."
-        },
-        {
-          "job_id": 944881,
+          "job_id": 944894,
           "company_slug": "apple",
           "company_name": "Apple",
-          "external_id": "200668805-1340",
-          "title": "Product Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200668805-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200668805-1340/product-quality-engineer",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-06-24",
-          "quote": "Knowledge of quality and reliability concepts, supplier management, and general manufacturing operations. An area of expertise such as a specific process, material or industry is key to show depth of knowledge base."
-        },
-        {
-          "job_id": 944891,
-          "company_slug": "apple",
-          "company_name": "Apple",
-          "external_id": "200663802-1340",
+          "external_id": "200663803-1340",
           "title": "Brittles Manufacturing Quality Engineer",
-          "url": "https://techjobs.vn/companies/apple/jobs/200663802-1340",
-          "apply_url": "https://jobs.apple.com/en-us/details/200663802-1340/brittles-manufacturing-quality-engineer",
+          "url": "https://techjobs.vn/companies/apple/jobs/200663803-1340",
+          "apply_url": "https://jobs.apple.com/en-us/details/200663803-1340/brittles-manufacturing-quality-engineer",
           "kind": "nice",
           "seniority": "lead_plus",
-          "seen_at": "2026-05-29",
+          "seen_at": "2026-05-26",
           "quote": "Knowledge of quality/reliability concepts, supplier management, and manufacturing operations."
         }
       ]
@@ -1653,32 +1344,28 @@
       "skills": [
         "jira"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "demand": {
-        "jobs_must": 4,
+        "jobs_must": 8,
         "jobs_nice": 3,
-        "jobs_any": 7,
-        "pct_must": 0.049,
-        "pct_any": 0.086,
+        "jobs_any": 11,
+        "pct_must": 0.103,
+        "pct_any": 0.141,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 4,
           "senior": 2,
           "lead_plus": 1,
-          "unknown": 4
+          "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 7
+          "Process Quality Assurance (PQA)": 11
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
-          },
-          {
-            "city": "hai-phong",
-            "jobs": 1
+            "jobs": 10
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -1687,6 +1374,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4089299,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "162",
+          "title": "Intern PQA Automation",
+          "url": "https://techjobs.vn/companies/techvify/jobs/162",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-07",
+          "quote": "Automate repetitive PQA tasks, such as milestone reminders to PMs, checklist-based compliance checks, and data consolidation from project tools (e.g., Jira, Excel, SharePoint)."
+        },
+        {
+          "job_id": 3757578,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5058",
+          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
+        },
         {
           "job_id": 1186162,
           "company_slug": "vinrobotics",
@@ -1699,58 +1412,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-08-17",
           "quote": "Experience with test case management and bug-tracking tools (JIRA, TestRail, or similar)."
-        },
-        {
-          "job_id": 145633,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "process-quality-assurance",
-          "title": "Process Quality Assurance (PQA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/process-quality-assurance",
-          "apply_url": "https://about.kiotviet.vn/jobs/process-quality-assurance/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-03",
-          "quote": "Chịu trách nhiệm vận hành và kiểm soát chất lượng quy trình phát triển phần mềm, đảm bảo các team tuân thủ quy trình, sử dụng công cụ hiệu quả (đặc biệt là Jira) và liên tục cải tiến chất lượng sản phẩm dựa trên dữ liệu."
-        },
-        {
-          "job_id": 1092038,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000031275650",
-          "title": "Prototype Build & Quality Engineering Engineer (NonEE)",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000031275650",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000031275650",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-07-04",
-          "quote": "Establish and track: Defect logs, punch lists, and build issues (JIRA or equivalent)"
-        },
-        {
-          "job_id": 237374,
-          "company_slug": "vinmotion",
-          "company_name": "VinMotion",
-          "external_id": "sr-production-technology-engineer-reliability-and-validation",
-          "title": "Sr. Production Technology Engineer – Reliability & Validation",
-          "url": "https://techjobs.vn/companies/vinmotion/jobs/sr-production-technology-engineer-reliability-and-validation",
-          "apply_url": "https://vinmotion.net/career/sr-production-technology-engineer-reliability-and-validation",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-08-04",
-          "quote": "Knowledge of ISO standards and experience with JIRA is a plus."
-        },
-        {
-          "job_id": 1091908,
-          "company_slug": "vinfast",
-          "company_name": "VinFast",
-          "external_id": "789504000025171007",
-          "title": "ADAS Issue Management Engineer",
-          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000025171007",
-          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000025171007",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-03-12",
-          "quote": "Hands-on experience with defect tracking and project management tools such as Jira, Bugzilla, Polarion, Azure DevOps, or equivalent platforms."
         }
       ]
     },
@@ -1760,102 +1421,76 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 9,
+        "jobs_must": 16,
         "jobs_nice": 0,
-        "jobs_any": 9,
-        "pct_must": 0.111,
-        "pct_any": 0.111,
+        "jobs_any": 16,
+        "pct_must": 0.205,
+        "pct_any": 0.205,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 5,
           "mid": 1,
-          "senior": 3,
-          "lead_plus": 1,
-          "unknown": 2
+          "senior": 2,
+          "lead_plus": 4,
+          "unknown": 3
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 9
+          "Process Quality Assurance (PQA)": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 8
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 6
           },
           {
-            "city": "long-thanh",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2546222,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4464509237",
-          "title": "Quality Assurance Specialist (Customer Service)",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4464509237",
-          "apply_url": "https://www.linkedin.com/jobs/view/4464509237",
+          "job_id": 4126168,
+          "company_slug": "sacombank",
+          "company_name": "Sacombank",
+          "external_id": "62535444",
+          "title": "CV QUẢN LÝ CHẤT LƯỢNG DỊCH VỤ - PHÒNG VẬN HÀNH ỨNG DỤNG - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
+          "url": "https://techjobs.vn/companies/sacombank/jobs/62535444",
+          "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CV-QU%E1%BA%A2N-L%C3%9D-CH%E1%BA%A4T-L%C6%AF%E1%BB%A2NG-D%E1%BB%8ACH-V%E1%BB%A4-PH%C3%92NG-V%E1%BA%ACN-H%C3%80NH-%E1%BB%A8NG-D%E1%BB%A4NG-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/62535444/",
           "kind": "must",
           "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Strong analytical, communication, coordination, and problem-solving skills."
+          "seen_at": "2026-12-21",
+          "quote": "Có kỹ năng giao tiếp, trình bày, thuyết phục; phân tích và tổng hợp số liệu; xử lý tình huống."
         },
         {
-          "job_id": 2533085,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "556",
-          "title": "Quality Assurance (ASPICE)",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/556",
-          "apply_url": "https://career.fpt-software.com/jobs/quality-assurance-aspice",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-09",
-          "quote": "English skill in communicate and writing"
-        },
-        {
-          "job_id": 2413493,
-          "company_slug": "jabil",
-          "company_name": "Jabil",
-          "external_id": "J2464065",
-          "title": "EIT - Quality Engineer",
-          "url": "https://techjobs.vn/companies/jabil/jobs/J2464065",
-          "apply_url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ho-Chi-Minh-City/EIT---Quality-Engineer_J2464065",
+          "job_id": 4067826,
+          "company_slug": "hdwebsoft",
+          "company_name": "HDWEBSOFT",
+          "external_id": "qa-process-auditor",
+          "title": "QA Process Auditor",
+          "url": "https://techjobs.vn/companies/hdwebsoft/jobs/qa-process-auditor",
+          "apply_url": "https://www.hdwebsoft.com/careers/qa-process-auditor",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-09-08",
-          "quote": "Excellent communication skills, both written and verbal, in English."
+          "seen_at": "2026-11-28",
+          "quote": "Good communication and presentation skills;"
         },
         {
-          "job_id": 1682854,
-          "company_slug": "intel",
-          "company_name": "Intel",
-          "external_id": "JR0286594",
-          "title": "Vietnam Manufacturing Quality and Reliability Engineer",
-          "url": "https://techjobs.vn/companies/intel/jobs/JR0286594",
-          "apply_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Vietnam-Ho_Chi_Minh_City/Vietnam-Manufacturing-Quality-and-Reliability-Engineer_JR0286594",
+          "job_id": 3757597,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5125",
+          "title": "Nhân viên kiểm soát chất lượng (QA)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5125",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/nhan-vien-kiem-soat-chat-luong-qa-jid5125.html",
           "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-08-25",
-          "quote": "Good at stakeholder management skill, communication and problem-solving."
-        },
-        {
-          "job_id": 1612390,
-          "company_slug": "lpbank",
-          "company_name": "LPBank",
-          "external_id": "li-4456864918",
-          "title": "[HaNoi] CVCC QL DVKH & Kho quỹ (Chất lượng Dịch vụ & trải nghiệm Khách hàng)",
-          "url": "https://techjobs.vn/companies/lpbank/jobs/li-4456864918",
-          "apply_url": "https://www.linkedin.com/jobs/view/4456864918",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-24",
-          "quote": "Kỹ năng Giao tiếp và truyền thông; Giải quyết vấn đề và ra quyết định; Tư duy Dịch vụ"
+          "seniority": "junior",
+          "seen_at": "2026-10-27",
+          "quote": "Khả năng giao tiếp và phối hợp nhóm tốt."
         },
         {
           "job_id": 1370324,
@@ -1869,6 +1504,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-20",
           "quote": "Communication Skills"
+        },
+        {
+          "job_id": 2994962,
+          "company_slug": "ekotek",
+          "company_name": "Ekotek",
+          "external_id": "10899",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/ekotek/jobs/10899",
+          "apply_url": "https://careers.ekotek.vn/jobs/ekoios-technology-process-quality-assurance",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2022-01-27",
+          "quote": "Good communication skill and teamwork"
         }
       ]
     }

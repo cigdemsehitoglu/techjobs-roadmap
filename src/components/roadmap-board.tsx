@@ -2,6 +2,7 @@
 
 import { Check } from "lucide-react";
 import type { Locale, Tier } from "../../scripts/lib/types.ts";
+import { RoadmapLines } from "@/components/roadmap-lines";
 import { TierLabel } from "@/components/tier-label";
 import { TopicPanel } from "@/components/topic-panel";
 import type { BoardData, BoardSection } from "@/lib/data";
@@ -19,14 +20,15 @@ type BoardTopic = BoardSection["topics"][number];
 const STATUS_NODE: Record<Status, string> = {
   done: "border-ok/50 bg-ok/10",
   learning: "border-warn/60 bg-warn/10",
-  skip: "opacity-55",
+  skip: "bg-muted/50 text-muted-foreground",
 };
 
 /** One topic as a small node: tier rail, title, share of jobs requiring it. */
-function TopicNode({ topic, status, locale }: { topic: BoardTopic; status?: Status; locale: Locale }) {
+function TopicNode({ topic, status, showTier, locale }: { topic: BoardTopic; status?: Status; showTier: boolean; locale: Locale }) {
   const t = UI[locale];
   const pct = Math.round(topic.pctMust * 100);
-  const tierText = t.tier[topic.tier];
+  const tier = showTier ? topic.tier : null;
+  const tierText = tier && t.tier[tier];
   const statusText = status && t.status[status];
   return (
     <button
@@ -36,17 +38,16 @@ function TopicNode({ topic, status, locale }: { topic: BoardTopic; status?: Stat
       className={cn(
         "relative flex w-full items-center gap-2 rounded-md border border-border bg-card py-1.5 pr-2 pl-3.5 text-left outline-none transition-colors",
         "hover:border-ring focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50",
-        topic.tier === "core" && "border-foreground/35",
-        topic.tier === "optional" && "border-dashed",
+        tier === "core" && "border-foreground/35",
+        tier === "optional" && "border-dashed",
         status && STATUS_NODE[status],
       )}
     >
-      <span className={cn("absolute inset-y-1.5 left-1 w-1 rounded-full", TIER_RAIL[topic.tier])} aria-hidden />
+      {tier && <span className={cn("absolute inset-y-1.5 left-1 w-1 rounded-full", TIER_RAIL[tier])} aria-hidden />}
       <span className={cn("min-w-0 flex-1 text-sm leading-snug font-medium", status === "skip" && "line-through")}>
         {topic.title}
         <span className="sr-only">
-          {" "}
-          · {tierText}
+          {tierText ? ` · ${tierText}` : ""}
           {statusText ? ` · ${statusText}` : ""}
         </span>
       </span>
@@ -59,42 +60,29 @@ function TopicNode({ topic, status, locale }: { topic: BoardTopic; status?: Stat
   );
 }
 
-/**
- * A stack of topic nodes on one side of the spine. On phones every node hangs off a spine on the left;
- * from `md` each side draws a dashed bracket that meets the section node in the middle.
- */
+/** A stack of topic nodes on one side of the spine; one column under the section on phones. */
 function TopicCluster({
   side,
   topics,
   progress,
+  showTier,
   locale,
 }: {
   side: "left" | "right";
   topics: BoardTopic[];
   progress: Progress;
+  showTier: boolean;
   locale: Locale;
 }) {
-  const last = topics.length - 1;
   return (
-    <ul className={cn("flex flex-col", side === "left" ? "md:items-end" : "md:items-start")}>
-      {topics.map((topic, index) => (
+    <ul className={cn("flex flex-col gap-1.5 pl-8 md:pl-0", side === "left" ? "md:items-end" : "md:items-start")}>
+      {topics.map((topic) => (
         <li
           key={topic.id}
-          className={cn(
-            "relative w-full py-[3px] pl-8 md:max-w-72",
-            // Tick from the spine (phones) or from the bracket (md+) to the node.
-            "after:absolute after:top-1/2 after:left-3 after:w-5 after:border-t-2 after:border-dashed after:border-brand/45",
-            // The bracket: a dashed vertical joining the ticks, from the first node's middle to the last's.
-            "before:hidden md:before:absolute md:before:block md:before:border-l-2 md:before:border-dashed md:before:border-brand/45",
-            index === 0 ? "md:before:top-1/2" : "md:before:top-0",
-            index === last ? "md:before:bottom-1/2" : "md:before:bottom-0",
-            last === 0 && "md:before:hidden",
-            side === "left"
-              ? "md:pr-5 md:pl-0 md:before:right-0 md:after:right-0 md:after:left-auto"
-              : "md:pl-5 md:before:left-0 md:after:left-0",
-          )}
+          data-topic-node
+          className="w-full md:max-w-72"
         >
-          <TopicNode topic={topic} status={progress[topic.id]} locale={locale} />
+          <TopicNode topic={topic} status={progress[topic.id]} showTier={showTier} locale={locale} />
         </li>
       ))}
     </ul>
@@ -109,6 +97,7 @@ export function RoadmapBoard({ data }: { data: BoardData }) {
   const { locale } = data;
   const t = UI[locale];
   const [progress, setProgress] = useProgress(data.slug);
+  const showTier = data.sample === "ok";
   const hash = useHash();
   const openId = Object.hasOwn(data.topics, hash) ? hash : null;
 
@@ -121,53 +110,51 @@ export function RoadmapBoard({ data }: { data: BoardData }) {
 
   return (
     <>
-      <div className="flex flex-col gap-1.5">
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-          {TIERS.map((tier) => (
-            <TierLabel key={tier} tier={tier} locale={locale} className="text-foreground" />
-          ))}
+      <section className="rounded-lg bg-muted/40 ring-1 ring-border/80" aria-label={data.title}>
+        <div className="flex flex-col gap-1.5 border-b border-border/80 px-4 py-3 md:px-6">
+          {showTier && (
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+              {TIERS.map((tier) => (
+                <TierLabel key={tier} tier={tier} locale={locale} className="text-foreground" />
+              ))}
+            </div>
+          )}
+          <p className="text-xs text-muted-foreground">{showTier ? t.legend : data.sample === "one_employer" ? t.oneEmployerSample : t.smallSample}</p>
         </div>
-        <p className="text-xs text-muted-foreground">{t.legend}</p>
-      </div>
 
-      <ol
-        className={cn(
-          "relative flex flex-col gap-7 pb-2",
-          // The spine: left on phones, centred from md.
-          "before:absolute before:inset-y-0 before:left-3 before:w-[3px] before:-translate-x-1/2 before:rounded-full before:bg-brand/70 md:before:left-1/2",
-        )}
-      >
-        {data.sections.map((section) => {
-          const half = Math.ceil(section.topics.length / 2);
-          const left = section.topics.slice(0, half);
-          const right = section.topics.slice(half);
-          return (
-            <li
-              key={section.id}
-              className="flex flex-col gap-2 md:grid md:grid-cols-[minmax(0,1fr)_13rem_minmax(0,1fr)] md:items-center md:gap-0"
-            >
-              <div className="relative flex md:order-2 md:items-center md:justify-center md:self-stretch">
-                {/* Dashed arms from the section node out to each side's bracket. */}
-                {left.length > 0 && (
-                  <span className="absolute top-1/2 right-1/2 left-0 hidden border-t-2 border-dashed border-brand/45 md:block" aria-hidden />
-                )}
-                {right.length > 0 && (
-                  <span className="absolute top-1/2 right-0 left-1/2 hidden border-t-2 border-dashed border-brand/45 md:block" aria-hidden />
-                )}
-                <h2 className="relative z-10 w-fit max-w-full rounded-lg border-2 border-foreground bg-brand-muted px-3.5 py-2 text-center font-heading text-sm leading-snug font-semibold text-foreground">
-                  {section.title}
-                </h2>
-              </div>
-              <div className="md:order-1">
-                <TopicCluster side="left" topics={left} progress={progress} locale={locale} />
-              </div>
-              <div className="md:order-3">
-                <TopicCluster side="right" topics={right} progress={progress} locale={locale} />
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+        <div className="relative">
+          <RoadmapLines />
+          <ol className="flex flex-col gap-8 px-4 py-5 md:gap-10 md:px-6 md:py-8">
+            {data.sections.map((section, index) => {
+              const half = Math.ceil(section.topics.length / 2);
+              const left = section.topics.slice(0, half);
+              const right = section.topics.slice(half);
+              return (
+                <li
+                  key={section.id}
+                  data-section
+                  className="relative flex flex-col gap-2 md:grid md:grid-cols-[minmax(0,1fr)_15rem_minmax(0,1fr)] md:items-center md:gap-0 lg:grid-cols-[minmax(0,1fr)_21rem_minmax(0,1fr)]"
+                >
+                  <div className={cn("relative flex md:order-2 md:justify-center", index % 2 ? "md:left-5 lg:left-8" : "md:-left-5 lg:-left-8")}>
+                    <h2
+                      data-section-node
+                      className="w-fit max-w-full rounded-lg border-2 border-foreground bg-brand-muted px-3.5 py-2 text-center font-heading text-sm leading-snug font-semibold text-balance text-foreground md:max-w-44"
+                    >
+                      {section.title}
+                    </h2>
+                  </div>
+                  <div className="md:order-1">
+                    <TopicCluster side="left" topics={left} progress={progress} showTier={showTier} locale={locale} />
+                  </div>
+                  <div className="md:order-3">
+                    <TopicCluster side="right" topics={right} progress={progress} showTier={showTier} locale={locale} />
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      </section>
 
       <TopicPanel
         data={data}

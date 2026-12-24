@@ -163,6 +163,9 @@
           "topic": "aws-core-services",
           "skills": [
             "aws-core-services"
+          ],
+          "only_with": [
+            "aws"
           ]
         },
         {
@@ -235,6 +238,32 @@
             "microservices"
           ]
         }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "ci-tool",
+      "title": {
+        "vi": "Công cụ CI/CD",
+        "en": "CI/CD tool"
+      },
+      "topics": [
+        "jenkins",
+        "gitlab-ci",
+        "github-actions"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
       ]
     }
   ]

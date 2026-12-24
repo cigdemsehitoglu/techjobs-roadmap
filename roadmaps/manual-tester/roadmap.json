@@ -179,5 +179,18 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "ui-tool",
+      "title": {
+        "vi": "Công cụ kiểm thử UI",
+        "en": "UI test tool"
+      },
+      "topics": [
+        "playwright",
+        "selenium"
+      ]
+    }
   ]
 }

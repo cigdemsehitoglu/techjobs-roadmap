@@ -38,19 +38,27 @@
         {
           "topic": "sap",
           "skills": [
-            "sap"
+            "sap",
+            "sap-modules",
+            "sap-technical"
           ]
         },
         {
           "topic": "sap-modules",
           "skills": [
             "sap-modules"
+          ],
+          "only_with": [
+            "sap"
           ]
         },
         {
           "topic": "sap-technical",
           "skills": [
             "sap-technical"
+          ],
+          "only_with": [
+            "sap"
           ]
         }
       ]
@@ -150,6 +158,21 @@
           ]
         }
       ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "platform",
+      "title": {
+        "vi": "Nền tảng",
+        "en": "Platform"
+      },
+      "topics": [
+        "sap",
+        "salesforce",
+        "servicenow"
+      ],
+      "primary": true
     }
   ]
 }

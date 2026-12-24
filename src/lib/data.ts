@@ -17,8 +17,8 @@ export const bundle = bundleJson as unknown as Bundle;
 export const TECHJOBS = "https://techjobs.vn";
 export const SOURCE_REPO = "https://github.com/techjobs-vn/techjobs-roadmap";
 
-/** Roadmaps built from fewer jobs carry a small-sample note. */
-export const SMALL_SAMPLE_JOBS = 40;
+/** Shown per topic; the bundle stores a few spares for when jobs close. */
+const CITATIONS_SHOWN = 6;
 
 export function roadmapBySlug(slug: string): BundleRoadmap | undefined {
   return bundle.roadmaps.find((r) => r.slug === slug);
@@ -42,7 +42,7 @@ export function roadmapCard(roadmap: BundleRoadmap, locale: Locale): RoadmapCard
     openJobs: roadmap.open_jobs,
     coreTopics: roadmap.sections
       .flatMap((s) => s.topics)
-      .filter((node) => node.tier === "core")
+      .filter((node) => node.tier === "core" && roadmap.sample === "ok")
       .sort((a, b) => b.demand.pct_must - a.demand.pct_must)
       .slice(0, 4)
       .map((node) => bundle.topics[node.id][locale].title),
@@ -73,8 +73,10 @@ export interface BoardSection {
 /** Everything the interactive board needs for one roadmap, in one locale. */
 export interface BoardData {
   slug: string;
+  title: string;
   locale: Locale;
-  open_jobs: number;
+  /** Unless "ok" the jobs cannot rank topics, so no tier is shown. */
+  sample: BundleRoadmap["sample"];
   jobs_by_seniority: Record<SeniorityBand, number>;
   jobs_by_role: Record<string, number>;
   sections: BoardSection[];
@@ -101,14 +103,15 @@ export function boardData(roadmap: BundleRoadmap, locale: Locale): BoardData {
         tier: node.tier,
         skills: node.skills.map((s) => bundle.taxonomy[s]?.label ?? s),
         demand: node.demand,
-        citations: newestFirst(node.citations),
+        citations: newestFirst(node.citations.slice(0, CITATIONS_SHOWN)),
       };
     }
   }
   return {
     slug: roadmap.slug,
+    title: roadmap.title[locale],
     locale,
-    open_jobs: roadmap.open_jobs,
+    sample: roadmap.sample,
     jobs_by_seniority: roadmap.jobs_by_seniority,
     jobs_by_role: roadmap.jobs_by_role,
     sections,

@@ -4,7 +4,7 @@ import type { BundleRoadmap, Locale } from "../../scripts/lib/types.ts";
 import { RoadmapBoard } from "@/components/roadmap-board";
 import { RoadmapProgress } from "@/components/roadmap-progress";
 import { SaveRoadmapButton } from "@/components/save-roadmap-button";
-import { boardData, bundle, localePath, SMALL_SAMPLE_JOBS, TECHJOBS } from "@/lib/data";
+import { boardData, bundle, localePath, TECHJOBS } from "@/lib/data";
 import { formatDate, UI } from "@/lib/i18n";
 import { PAGE_H1_CLASS } from "@/lib/ui";
 
@@ -26,8 +26,7 @@ export function RoadmapView({ roadmap, locale }: { roadmap: BundleRoadmap; local
         </div>
         <p className="text-sm leading-relaxed">{roadmap.intro[locale]}</p>
         <p className="text-xs text-muted-foreground">
-          {t.basedOn(roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}
-          {roadmap.open_jobs < SMALL_SAMPLE_JOBS && <span className="status-chip status-chip--warn ml-1">{t.smallSample}</span>}
+          {t.basedOn(roadmap.jobs, roadmap.window_days, roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}
         </p>
       </header>
       <div className="mt-6 flex flex-col gap-6">

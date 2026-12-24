@@ -1,12 +1,12 @@
 # AGENTS.md — techjobs-roadmap
 
-Career roadmaps for tech jobs in Vietnam. Every topic is backed by open jobs from a techjobs.vn SQLite snapshot.
+Career roadmaps for tech jobs in Vietnam. Every topic is backed by job postings from a techjobs.vn SQLite snapshot.
 
 ## Boundaries
 
 - This repository stands alone. It must not import code from the techjobs.vn app (`job-hub`). The only input from it is a SQLite file passed with `--db`, opened read-only.
-- techjobs.vn reads the bundle built here. A daily CronJob on its cluster (`deploy/`, `scripts/refresh.ts`) rebuilds it from the live jobs and writes it to the shared volume; it never touches `evidence/` or `dist/`. After changing roadmaps, topics, taxonomy or scripts, run `deploy/deploy.sh`. job-hub also ships a copy of `dist/roadmaps.json` for its first start.
-- Keep `schema_version` in `scripts/lib/types.ts` in step when the bundle shape changes.
+- techjobs.vn reads the bundle built here. A daily CronJob on its cluster (`deploy/`, `scripts/refresh.ts`) rebuilds it from the live jobs and writes it to the shared volume; it never touches `evidence/` or `dist/`. Its last tiers come from the bundle already on the volume, so levels stay steady from day to day. It fails, and the site keeps the last bundle, when over half the roles suddenly lost most of their jobs, open jobs, skill mentions or quotes. If you checked the drop is real (say, a rule that counts fewer jobs), run it once with `kubectl -n job-hub create job --from=cronjob/techjobs-roadmap-refresh roadmap-refresh-accept --dry-run=client -o yaml | kubectl set env --local -f - REFRESH_ACCEPT_DROP=1 -o yaml | kubectl create -f -`. After changing roadmaps, topics, taxonomy or scripts, run `deploy/deploy.sh`. job-hub also ships a copy of `dist/roadmaps.json` for its first start.
+- Keep `schema_version` in `scripts/lib/types.ts` in step when the bundle shape changes. After a change, deploy job-hub first, then this job: it refuses to install a version the site does not read.
 - Never commit a database file.
 
 ## Workflow for a roadmap

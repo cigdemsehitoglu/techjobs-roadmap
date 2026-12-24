@@ -4,11 +4,11 @@ import type { Locale, SeniorityBand, Tier } from "../../scripts/lib/types.ts";
 export const UI = {
   vi: {
     siteName: "TechJobs Roadmap",
-    tagline: "Lộ trình nghề IT tại Việt Nam, dựng từ job đang tuyển",
+    tagline: "Lộ trình nghề IT tại Việt Nam, dựng từ tin tuyển dụng thật",
     homeLabel: "TechJobs Roadmap, trang chủ",
     heroTitle: "Lộ trình nghề IT",
     heroText:
-      "Mỗi lộ trình dựng từ các job đang tuyển trên TechJobs: chủ đề nào được nhiều JD yêu cầu thì nằm ở mức cốt lõi, và bạn đọc được chính câu JD đã yêu cầu nó.",
+      "Mỗi lộ trình dựng từ các job từng mở trong 90 ngày gần nhất trên TechJobs: chủ đề nào được nhiều JD yêu cầu thì nằm ở mức cốt lõi, và bạn đọc được chính câu JD đã yêu cầu nó.",
     snapshot: (roadmaps: number, date: string) => `${roadmaps} lộ trình, dữ liệu ngày ${date}.`,
     openJobs: (count: number) => `${count} job đang tuyển`,
     coreTopics: (topics: string) => `Cốt lõi: ${topics}`,
@@ -18,11 +18,12 @@ export const UI = {
     unsave: "Bỏ lưu lộ trình",
     saveAria: (title: string) => `Lưu lộ trình ${title}`,
     back: "Tất cả lộ trình",
-    basedOn: (jobs: number, companies: number, date: string) =>
-      `Dựng từ ${jobs} job tại ${companies} công ty, ảnh chụp ngày ${date}.`,
-    smallSample: "Mẫu nhỏ (dưới 40 job): con số chỉ để tham khảo.",
+    basedOn: (jobs: number, days: number, open: number, companies: number, date: string) =>
+      `Dựng từ ${jobs} JD từng mở trong ${days} ngày (${open} đang mở) của ${companies} công ty, tính đến ${date}.`,
+    smallSample: "Mẫu nhỏ: ít JD hoặc ít công ty, nên chỉ ghi tỷ lệ, không xếp mức độ.",
+    oneEmployerSample: "Một công ty đăng quá nhiều JD trong nhóm này, nên chỉ ghi tỷ lệ, không xếp mức độ.",
     legend:
-      "Mức độ theo tỷ lệ job yêu cầu: cốt lõi khi ít nhất 25% job ghi là bắt buộc; nên học khi ít nhất 8% bắt buộc hoặc 15% có nhắc tới.",
+      "Mức độ theo tỷ lệ job yêu cầu: cốt lõi khi khoảng 25% job trở lên ghi là bắt buộc; nên học khi khoảng 8% bắt buộc hoặc 15% có nhắc tới.",
     tier: { core: "Cốt lõi", recommended: "Nên học", optional: "Tùy chọn" } as Record<Tier, string>,
     pctMust: (pct: number) => `${pct}% job bắt buộc`,
     mustNice: (must: number, nice: number) => `${must} job ghi là bắt buộc, ${nice} job ghi là điểm cộng.`,
@@ -43,7 +44,7 @@ export const UI = {
       skills: "Kỹ năng được đếm",
       evidence: "JD đang yêu cầu",
       evidenceHint: "Trích nguyên văn từ tin tuyển dụng; bấm để xem job.",
-      noQuote: "JD có yêu cầu kỹ năng này nhưng không có câu nào trích được.",
+      noCitation: "Hiện không có job nào đang mở trên trang tuyển dụng của công ty để trích.",
       original: "Tin gốc",
       resources: "Tài liệu",
     },
@@ -81,11 +82,11 @@ export const UI = {
   },
   en: {
     siteName: "TechJobs Roadmap",
-    tagline: "Career roadmaps for tech jobs in Vietnam, built from open jobs",
+    tagline: "Career roadmaps for tech jobs in Vietnam, built from real job postings",
     homeLabel: "TechJobs Roadmap, home",
     heroTitle: "IT career roadmaps",
     heroText:
-      "Each roadmap is built from the jobs open on TechJobs: topics many JDs require are core, and you can read the JD lines that ask for them.",
+      "Each roadmap is built from the jobs open on TechJobs in the last 90 days: topics many JDs require are core, and you can read the JD lines that ask for them.",
     snapshot: (roadmaps: number, date: string) => `${roadmaps} roadmaps, data as of ${date}.`,
     openJobs: (count: number) => `${count} open jobs`,
     coreTopics: (topics: string) => `Core: ${topics}`,
@@ -95,11 +96,12 @@ export const UI = {
     unsave: "Unsave roadmap",
     saveAria: (title: string) => `Save the ${title} roadmap`,
     back: "All roadmaps",
-    basedOn: (jobs: number, companies: number, date: string) =>
-      `Built from ${jobs} jobs at ${companies} companies, snapshot of ${date}.`,
-    smallSample: "Small sample (under 40 jobs): treat the numbers as a rough guide.",
+    basedOn: (jobs: number, days: number, open: number, companies: number, date: string) =>
+      `Built from ${jobs} JDs open in the last ${days} days (${open} still open) at ${companies} companies, as of ${date}.`,
+    smallSample: "Small sample: few JDs or companies, so shares are shown without levels.",
+    oneEmployerSample: "One company posted too many of these JDs, so shares are shown without levels.",
     legend:
-      "Levels follow the share of jobs asking: core when at least 25% of jobs require it; recommended when at least 8% require it or 15% mention it.",
+      "Levels follow the share of jobs asking: core when about 25% of jobs or more require it; recommended when about 8% require it or 15% mention it.",
     tier: { core: "Core", recommended: "Recommended", optional: "Optional" } as Record<Tier, string>,
     pctMust: (pct: number) => `required by ${pct}% of jobs`,
     mustNice: (must: number, nice: number) => `${must} jobs require it, ${nice} list it as a plus.`,
@@ -120,7 +122,7 @@ export const UI = {
       skills: "Skills counted",
       evidence: "What open JDs ask",
       evidenceHint: "Quoted from the job posts; select one to open the job.",
-      noQuote: "The JD asks for this skill but has no line to quote.",
+      noCitation: "No open job on an employer's own site to quote right now.",
       original: "Original posting",
       resources: "Resources",
     },

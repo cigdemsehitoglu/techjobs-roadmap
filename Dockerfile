@@ -8,7 +8,7 @@ COPY scripts ./scripts
 COPY taxonomy ./taxonomy
 COPY topics ./topics
 COPY roadmaps ./roadmaps
-# Used for a roadmap whose topics today's jobs cannot all back.
+# The first run's last tiers: later runs read them from the bundle the site has.
 COPY evidence ./evidence
 
 # A broken roadmap stops the build here, not the job at night.

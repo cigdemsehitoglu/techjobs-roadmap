@@ -1,19 +1,22 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "roadmap": "database-administrator",
-  "snapshot_date": "2026-09-15",
-  "open_jobs": 19,
-  "companies": 16,
+  "snapshot_date": "2026-12-22",
+  "window_days": 90,
+  "jobs": 49,
+  "open_jobs": 15,
+  "sample": "small",
+  "companies": 35,
   "jobs_by_seniority": {
     "intern_fresher": 1,
-    "junior": 1,
-    "mid": 0,
-    "senior": 7,
-    "lead_plus": 0,
-    "unknown": 10
+    "junior": 4,
+    "mid": 17,
+    "senior": 18,
+    "lead_plus": 2,
+    "unknown": 7
   },
   "jobs_by_role": {
-    "Database Administrator": 19
+    "Database Administrator": 49
   },
   "topics": {
     "sql": {
@@ -22,115 +25,115 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 8,
-        "jobs_nice": 0,
-        "jobs_any": 8,
-        "pct_must": 0.421,
-        "pct_any": 0.421,
+        "jobs_must": 20,
+        "jobs_nice": 1,
+        "jobs_any": 21,
+        "pct_must": 0.408,
+        "pct_any": 0.429,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 5
+          "mid": 11,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
-          "Database Administrator": 8
+          "Database Administrator": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 10
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 10
           },
           {
-            "city": "vietnam",
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
+          "title": "Database Administrator",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Proficient in advanced SQL: query tuning, stored procedures, functions, triggers;"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Thành thạo SQL, PL/SQL; có kinh nghiệm tuning hiệu năng database."
         },
         {
-          "job_id": 2594600,
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "Proficiency in SQL, PL/SQL and scripting with Bash, PowerShell or Python for database automation."
+        },
+        {
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Analyze query performance and optimize SQL statements."
+        },
+        {
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Strong knowledge of PL/SQL, SQL performance optimization, and Oracle database security best practices."
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
+          "seen_at": "2026-11-20",
+          "quote": "Strong knowledge of PostgreSQL, SQL performance optimization, and database security best practices."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Knowledge of scripting languages like SQL, Bash, or Python"
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "5-8 years’ experience with SQL or Oracle or PostgreSQL Database administration"
         },
         {
-          "job_id": 1424195,
-          "company_slug": "cong-ty-tnhh-salary-viet-nam",
-          "company_name": "Cong Ty Tnhh Salary Viet Nam",
-          "external_id": "itviec-5907",
-          "title": "Database Administrator (MySQL)",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-5907",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-mysql-cong-ty-tnhh-salary-viet-nam-5907",
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-21",
-          "quote": "2. 3- 5 years of experience with MS SQL database development"
-        },
-        {
-          "job_id": 102945,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "fresher-dba",
-          "title": "Fresher DBA",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/fresher-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/fresher-dba/",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-08-02",
-          "quote": "Bạn yêu thích làm việc với dữ liệu, thích tối ưu SQL và mong muốn phát triển trở thành Database Administrator (DBA)?"
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
         }
       ]
     },
@@ -140,59 +143,50 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 2,
+        "jobs_must": 7,
         "jobs_nice": 0,
-        "jobs_any": 2,
-        "pct_must": 0.105,
-        "pct_any": 0.105,
+        "jobs_any": 7,
+        "pct_must": 0.143,
+        "pct_any": 0.143,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 1,
+          "mid": 3,
+          "senior": 2,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Database Administrator": 2
+          "Database Administrator": 7
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 3
           },
           {
-            "city": "vietnam",
+            "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 330997,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32423",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32423",
-          "apply_url": "https://careers.smartosc.com/job/database-administrator/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2025-11-26",
-          "quote": "Strong knowledge of database architecture, replication, clustering, and sharding."
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
+          "job_id": 4046102,
+          "company_slug": "elca",
+          "company_name": "Elca",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": null
+          "seen_at": "2026-11-20",
+          "quote": "Experience in data modeling for large-scale applications and/or software development"
         }
       ]
     },
@@ -202,102 +196,89 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 3,
-        "jobs_any": 12,
-        "pct_must": 0.474,
-        "pct_any": 0.632,
+        "jobs_must": 26,
+        "jobs_nice": 1,
+        "jobs_any": 27,
+        "pct_must": 0.531,
+        "pct_any": 0.551,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 0,
-          "unknown": 5
+          "junior": 2,
+          "mid": 11,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
-          "Database Administrator": 12
+          "Database Administrator": 27
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 11
           },
           {
-            "city": "vietnam",
+            "city": "lao-cai",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Hands-on experience with at least 2 RDBMS: SQL Server, Oracle, MySQL, or PostgreSQL;"
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Install, configure, and upgrade MSSQL and PostgreSQL database servers."
         },
         {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
-        },
-        {
-          "job_id": 1424195,
-          "company_slug": "cong-ty-tnhh-salary-viet-nam",
-          "company_name": "Cong Ty Tnhh Salary Viet Nam",
-          "external_id": "itviec-5907",
-          "title": "Database Administrator (MySQL)",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-5907",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-mysql-cong-ty-tnhh-salary-viet-nam-5907",
+          "job_id": 4078424,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6477",
+          "title": "KỸ SƯ QUẢN TRỊ CƠ SỞ DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6477",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-jid6477.html",
           "kind": "must",
           "seniority": "unknown",
-          "seen_at": "2026-08-21",
-          "quote": "2. 3- 5 years of experience with MS SQL database development"
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức, kinh nghiệm quản trị một trong các hệ quản trị CSDL: Oracle, SQL Server, MySQL, PostgreSQL…"
         },
         {
-          "job_id": 102945,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "fresher-dba",
-          "title": "Fresher DBA",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/fresher-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/fresher-dba/",
+          "job_id": 4049276,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "12020",
+          "title": "Database Administrator Developer (DBA)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12020",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/database-administrator-developer-dba-12020",
           "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-08-02",
-          "quote": "Có kinh nghiệm sử dụng Microsoft SQL Server trong quá trình học tập, thực tập hoặc làm việc."
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm làm việc với hệ quản trị CSDL (SQL Server, Oracle, PostgreSQL) hoặc các hệ thống CoreBanking (T24, FLEXCUBE…)."
         },
         {
-          "job_id": 23310,
+          "job_id": 3960569,
           "company_slug": "vpbank",
           "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "4+ years of database experience (MySQL, NoSQL Redis/MongoDB, PostgreSQL and/or Oracle/MSSQL ), in addition to educational requirements"
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
         },
         {
           "job_id": 923944,
@@ -320,102 +301,115 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 7,
+        "jobs_must": 30,
         "jobs_nice": 2,
-        "jobs_any": 9,
-        "pct_must": 0.368,
-        "pct_any": 0.474,
+        "jobs_any": 32,
+        "pct_must": 0.612,
+        "pct_any": 0.653,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 0,
+          "junior": 2,
+          "mid": 11,
+          "senior": 13,
+          "lead_plus": 2,
           "unknown": 4
         },
         "by_role": {
-          "Database Administrator": 9
+          "Database Administrator": 32
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 17
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 12
           },
           {
-            "city": "vietnam",
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Hands-on experience with at least 2 RDBMS: SQL Server, Oracle, MySQL, or PostgreSQL;"
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Install, configure, and upgrade MSSQL and PostgreSQL database servers."
         },
         {
-          "job_id": 2594600,
+          "job_id": 4078424,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6477",
+          "title": "KỸ SƯ QUẢN TRỊ CƠ SỞ DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6477",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-jid6477.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức, kinh nghiệm quản trị một trong các hệ quản trị CSDL: Oracle, SQL Server, MySQL, PostgreSQL…"
+        },
+        {
+          "job_id": 4049276,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "12020",
+          "title": "Database Administrator Developer (DBA)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12020",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/database-administrator-developer-dba-12020",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm làm việc với hệ quản trị CSDL (SQL Server, Oracle, PostgreSQL) hoặc các hệ thống CoreBanking (T24, FLEXCUBE…)."
+        },
+        {
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Strong experience on MongoDB, Oracle, MySQL, Postgres, DB cloud platform (OCI, AWS)."
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
+          "seen_at": "2026-11-20",
+          "quote": "Manage DB health and services (PostgreSQL first, also Oracle and MongoDB) to ensure the highest standards of availability, resilience, integrity, security, tuning, and performance, backups and recovery plans."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "The PostgreSQL Database Administrator will manage and maintain the database systems, ensuring high performance, security, and availability."
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "5-8 years’ experience with SQL or Oracle or PostgreSQL Database administration"
         },
         {
-          "job_id": 23310,
+          "job_id": 3960569,
           "company_slug": "vpbank",
           "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "4+ years of database experience (MySQL, NoSQL Redis/MongoDB, PostgreSQL and/or Oracle/MSSQL ), in addition to educational requirements"
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
         },
         {
           "job_id": 923944,
@@ -429,6 +423,32 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
+        },
+        {
+          "job_id": 4046292,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504346T00401",
+          "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-18",
+          "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
+        },
+        {
+          "job_id": 4046318,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202412267T00310",
+          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2024-10-12",
+          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
         }
       ]
     },
@@ -438,115 +458,115 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 8,
-        "jobs_nice": 1,
-        "jobs_any": 9,
-        "pct_must": 0.421,
-        "pct_any": 0.474,
+        "jobs_must": 20,
+        "jobs_nice": 2,
+        "jobs_any": 22,
+        "pct_must": 0.408,
+        "pct_any": 0.449,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 6,
+          "junior": 2,
+          "mid": 7,
+          "senior": 10,
           "lead_plus": 0,
           "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 9
+          "Database Administrator": 22
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 13
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 8
           },
           {
-            "city": "vietnam",
+            "city": "lao-cai",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Hands-on experience with at least 2 RDBMS: SQL Server, Oracle, MySQL, or PostgreSQL;"
-        },
-        {
-          "job_id": 2594600,
-          "company_slug": "elca",
-          "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
+          "job_id": 4078424,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6477",
+          "title": "KỸ SƯ QUẢN TRỊ CƠ SỞ DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6477",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-jid6477.html",
           "kind": "must",
           "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Strong experience on MongoDB, Oracle, MySQL, Postgres, DB cloud platform (OCI, AWS)."
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức, kinh nghiệm quản trị một trong các hệ quản trị CSDL: Oracle, SQL Server, MySQL, PostgreSQL…"
         },
         {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
-        },
-        {
-          "job_id": 1680754,
-          "company_slug": "ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex",
-          "company_name": "Ctcp San Giao Dich Tai San Ma Hoa Viet Nam Thinh Vuong Caex",
-          "external_id": "itviec-3713",
-          "title": "Senior Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex/jobs/itviec-3713",
-          "apply_url": "https://itviec.com/viec-lam-it/senior-database-administrator-dba-ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex-3713",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-25",
-          "quote": "Xây dựng và duy trì chiến lược backup/restore, point-in-time recovery cho MySQL và MongoDB, đảm bảo các chỉ số RPO/RTO theo yêu cầu của sàn giao dịch."
-        },
-        {
-          "job_id": 102960,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "database-administrator-dba",
-          "title": "Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/database-administrator-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/database-administrator-dba/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-02",
-          "quote": "Ensure performance, availability, and security of production database systems (SQL Server, MongoDB, MariaDB);"
-        },
-        {
-          "job_id": 23310,
+          "job_id": 3960569,
           "company_slug": "vpbank",
           "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "4+ years of database experience (MySQL, NoSQL Redis/MongoDB, PostgreSQL and/or Oracle/MSSQL ), in addition to educational requirements"
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
+        },
+        {
+          "job_id": 923944,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000130352607",
+          "title": "Senior Database Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-05",
+          "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
+        },
+        {
+          "job_id": 4046292,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504346T00401",
+          "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-18",
+          "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
+        },
+        {
+          "job_id": 4046102,
+          "company_slug": "elca",
+          "company_name": "Elca",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-11-20",
+          "quote": "Strong experience on PostgreSQL (priority), Oracle, MongoDB, MySQL, DB cloud platform (OCI, AWS)."
+        },
+        {
+          "job_id": 4046318,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202412267T00310",
+          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2024-10-12",
+          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
         }
       ]
     },
@@ -556,115 +576,167 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 10,
-        "jobs_nice": 1,
-        "jobs_any": 11,
-        "pct_must": 0.526,
-        "pct_any": 0.579,
+        "jobs_must": 32,
+        "jobs_nice": 0,
+        "jobs_any": 32,
+        "pct_must": 0.653,
+        "pct_any": 0.653,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 6,
-          "lead_plus": 0,
-          "unknown": 5
+          "junior": 2,
+          "mid": 10,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 11
+          "Database Administrator": 32
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 7
-          },
-          {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 16
           },
           {
-            "city": "vietnam",
+            "city": "ho-chi-minh-city",
+            "jobs": 13
+          },
+          {
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
+          "title": "Database Administrator",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Hands-on experience with at least 2 RDBMS: SQL Server, Oracle, MySQL, or PostgreSQL;"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Tối thiểu 3 năm kinh nghiệm ở vị trí Oracle DBA hoặc tương đương."
         },
         {
-          "job_id": 2594600,
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "At least 3 years of hands-on Oracle Database Administration experience, including Oracle Database 12c and later."
+        },
+        {
+          "job_id": 4078424,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6477",
+          "title": "KỸ SƯ QUẢN TRỊ CƠ SỞ DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6477",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-jid6477.html",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức, kinh nghiệm quản trị một trong các hệ quản trị CSDL: Oracle, SQL Server, MySQL, PostgreSQL…"
+        },
+        {
+          "job_id": 4049276,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "12020",
+          "title": "Database Administrator Developer (DBA)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12020",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/database-administrator-developer-dba-12020",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm làm việc với hệ quản trị CSDL (SQL Server, Oracle, PostgreSQL) hoặc các hệ thống CoreBanking (T24, FLEXCUBE…)."
+        },
+        {
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "At least 10 years experience in DB Administration (Oracle, MongoDB), performance tuning, and backup/recovery strategies."
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
+          "seen_at": "2026-11-20",
+          "quote": "Manage DB health and services (PostgreSQL first, also Oracle and MongoDB) to ensure the highest standards of availability, resilience, integrity, security, tuning, and performance, backups and recovery plans."
         },
         {
-          "job_id": 2398186,
-          "company_slug": "fpt-telecom",
-          "company_name": "FPT Telecom",
-          "external_id": "26286",
-          "title": "Database Administrator  (Oracle)",
-          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26286",
-          "apply_url": "https://fptjobs.com/database-administrator-oracle-26286",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-08",
-          "quote": "Tham gia tư vấn/ thiết kế giải pháp CSDL Oracle cho các dự án phần mềm."
-        },
-        {
-          "job_id": 2243087,
-          "company_slug": "embedit",
-          "company_name": "EmbedIT",
-          "external_id": "senior-oracle-database-administrator",
-          "title": "Senior Oracle Database Administrator",
-          "url": "https://techjobs.vn/companies/embedit/jobs/senior-oracle-database-administrator",
-          "apply_url": "https://www.embedit.com/position/senior-oracle-database-administrator",
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-05",
-          "quote": "We are looking for an experienced and proactive Senior Oracle Database Administrator to maintain operation, troubleshooting, automation, and continuous improvement of enterprise Oracle database platforms."
+          "seen_at": "2026-11-03",
+          "quote": "5-8 years’ experience with SQL or Oracle or PostgreSQL Database administration"
         },
         {
-          "job_id": 2195561,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "44903",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/amaris/jobs/44903",
-          "apply_url": "https://careers.amaris.com/jobs/44903",
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Expertise in Oracle Database 19c and 21c"
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
+        },
+        {
+          "job_id": 923944,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000130352607",
+          "title": "Senior Database Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-05",
+          "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
+        },
+        {
+          "job_id": 4046292,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504346T00401",
+          "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-18",
+          "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
+        },
+        {
+          "job_id": 4046318,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202412267T00310",
+          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2024-10-12",
+          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
         }
       ]
     },
@@ -674,115 +746,89 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 5,
-        "jobs_nice": 2,
-        "jobs_any": 7,
-        "pct_must": 0.263,
-        "pct_any": 0.368,
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.265,
+        "pct_any": 0.327,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 3,
+          "junior": 1,
+          "mid": 7,
+          "senior": 8,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 0
         },
         "by_role": {
-          "Database Administrator": 7
+          "Database Administrator": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 11
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
           },
           {
-            "city": "vietnam",
+            "city": "thu-duc",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2594600,
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "At least 10 years experience in DB Administration (Oracle, MongoDB), performance tuning, and backup/recovery strategies."
-        },
-        {
-          "job_id": 1680754,
-          "company_slug": "ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex",
-          "company_name": "Ctcp San Giao Dich Tai San Ma Hoa Viet Nam Thinh Vuong Caex",
-          "external_id": "itviec-3713",
-          "title": "Senior Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex/jobs/itviec-3713",
-          "apply_url": "https://itviec.com/viec-lam-it/senior-database-administrator-dba-ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex-3713",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-25",
-          "quote": "Xây dựng và duy trì chiến lược backup/restore, point-in-time recovery cho MySQL và MongoDB, đảm bảo các chỉ số RPO/RTO theo yêu cầu của sàn giao dịch."
+          "seen_at": "2026-11-20",
+          "quote": "Manage DB health and services (PostgreSQL first, also Oracle and MongoDB) to ensure the highest standards of availability, resilience, integrity, security, tuning, and performance, backups and recovery plans."
         },
         {
-          "job_id": 102960,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "database-administrator-dba",
-          "title": "Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/database-administrator-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/database-administrator-dba/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-02",
-          "quote": "Ensure performance, availability, and security of production database systems (SQL Server, MongoDB, MariaDB);"
-        },
-        {
-          "job_id": 23310,
+          "job_id": 3960569,
           "company_slug": "vpbank",
           "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "4+ years of database experience (MySQL, NoSQL Redis/MongoDB, PostgreSQL and/or Oracle/MSSQL ), in addition to educational requirements"
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
         },
         {
-          "job_id": 330997,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32423",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32423",
-          "apply_url": "https://careers.smartosc.com/job/database-administrator/",
+          "job_id": 4046292,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504346T00401",
+          "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2025-11-26",
-          "quote": "Familiarity with cloud database services (e.g., AWS RDS, MongoDB Atlas) is an advantage."
+          "seniority": "junior",
+          "seen_at": "2025-04-18",
+          "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
         },
         {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "CCó kinh nghiệm làm việc với một hoặc nhiều hệ quản trị cơ sở dữ liệu như Oracle, SQL Server, PostgreSQL, MySQL ; kinh nghiệm với MongoDB hoặc Redis là lợi thế."
+          "job_id": 4046318,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202412267T00310",
+          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2024-10-12",
+          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
         }
       ]
     },
@@ -793,111 +839,154 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 12,
+        "jobs_must": 29,
         "jobs_nice": 0,
-        "jobs_any": 12,
-        "pct_must": 0.632,
-        "pct_any": 0.632,
+        "jobs_any": 29,
+        "pct_must": 0.592,
+        "pct_any": 0.592,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 4,
-          "lead_plus": 0,
-          "unknown": 7
+          "junior": 3,
+          "mid": 9,
+          "senior": 14,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
-          "Database Administrator": 12
+          "Database Administrator": 29
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 10
+          },
+          {
+            "city": "district-10",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
+          "title": "Database Administrator",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Strong knowledge of HA/DR: Always On AG, RAC, Replication, Failover Clustering;"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Thành thạo backup/restore bằng RMAN; hiểu biết về Data Guard, RAC."
         },
         {
-          "job_id": 2594600,
-          "company_slug": "elca",
-          "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Execute disaster recovery plans and procedures to ensure database availability during system outages or dysfunction."
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "Experience with RMAN backup and recovery, restore validation and disaster recovery procedures."
         },
         {
-          "job_id": 2357832,
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Implement and maintain high-availability and disaster-recovery solutions, including replication, clustering, and failover technologies to ensure data integrity and availability"
+        },
+        {
+          "job_id": 4049276,
           "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
           "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
-          "external_id": "itviec-3627",
+          "external_id": "12020",
           "title": "Database Administrator Developer (DBA)",
-          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-3627",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-developer-dba-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-3627",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12020",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/database-administrator-developer-dba-12020",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-05",
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
           "quote": "Thiết lập và vận hành cơ chế sao lưu (backup), khôi phục (restore) và khắc phục thảm họa (disaster recovery - DR) nhằm đảm bảo an toàn dữ liệu và khả năng khôi phục kịp thời."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4046102,
+          "company_slug": "elca",
+          "company_name": "Elca",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Experience in backup and recovery strategies, high availability, and disaster recovery solutions"
+          "seniority": "senior",
+          "seen_at": "2026-11-20",
+          "quote": "Execute disaster recovery plans and procedures to ensure database availability during system outages or dysfunction."
         },
         {
-          "job_id": 1616621,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "546",
-          "title": "Database Administrator (Remote)",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/546",
-          "apply_url": "https://career.fpt-software.com/jobs/database-administrator-remote",
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-23",
-          "quote": "Operate and optimize Oracle databases (priority), including availability, performance tuning, monitoring, patching, backup/restore, recovery, and DR/failover activities."
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "…DB Magement (install, config, maintain…), performance optimization (monitor, tuning, index/stats management…), Data integrity, Backup & Recovery, DB troubleshooting & Incident handling, Patching & Security, Storage planning, DR exercise"
         },
         {
-          "job_id": 1424195,
-          "company_slug": "cong-ty-tnhh-salary-viet-nam",
-          "company_name": "Cong Ty Tnhh Salary Viet Nam",
-          "external_id": "itviec-5907",
-          "title": "Database Administrator (MySQL)",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-5907",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-mysql-cong-ty-tnhh-salary-viet-nam-5907",
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-21",
-          "quote": "Database maintenance (Database backup/restore/migration)"
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm monitoring database, phân tích log, theo dõi backup/restore, replication, job, session, storage/capacity và xử lý alert theo checklist/runbook/SOP."
+        },
+        {
+          "job_id": 923944,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000130352607",
+          "title": "Senior Database Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-05",
+          "quote": "Support high availability and disaster recovery solutions including replication, failover clustering, Always On Availability Groups, and backup/recovery processes"
+        },
+        {
+          "job_id": 4046318,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202412267T00310",
+          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2024-10-12",
+          "quote": "Thực hiện backup/restore, quản lý vòng đời dữ liệu, tối ưu về lưu trữ dữ liệu và đảm bảo khai thác được dữ liệu hiệu quả nhất"
         }
       ]
     },
@@ -908,115 +997,115 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 0,
-        "jobs_any": 12,
-        "pct_must": 0.632,
-        "pct_any": 0.632,
+        "jobs_must": 24,
+        "jobs_nice": 1,
+        "jobs_any": 25,
+        "pct_must": 0.49,
+        "pct_any": 0.51,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 0,
-          "unknown": 6
+          "mid": 6,
+          "senior": 14,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
-          "Database Administrator": 12
+          "Database Administrator": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 8
           },
           {
-            "city": "vietnam",
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Strong knowledge of HA/DR: Always On AG, RAC, Replication, Failover Clustering;"
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Implement and maintain high-availability and disaster-recovery solutions, including replication, clustering, and failover technologies to ensure data integrity and availability"
         },
         {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Hiểu biết về mô hình dữ liệu, cấu trúc cơ sở dữ liệu, transaction, locking, indexing và partitioning."
-        },
-        {
-          "job_id": 2357832,
+          "job_id": 4049276,
           "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
           "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
-          "external_id": "itviec-3627",
+          "external_id": "12020",
           "title": "Database Administrator Developer (DBA)",
-          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/itviec-3627",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-developer-dba-ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank-3627",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/12020",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/database-administrator-developer-dba-12020",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-05",
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
           "quote": "Vận hành và duy trì cơ chế tính sẵn sàng cao (high-availability) và nhân bản dữ liệu (replication), bao gồm Clustering, AlwaysOn, Data Guard, Log Shipping và các cơ chế khác."
         },
         {
-          "job_id": 2195561,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "44903",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/amaris/jobs/44903",
-          "apply_url": "https://careers.amaris.com/jobs/44903",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Proficiency in RMAN, Data Pump, Data Guard, and GoldenGate for data migration and high availability"
-        },
-        {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Experience in backup and recovery strategies, high availability, and disaster recovery solutions"
-        },
-        {
-          "job_id": 1214868,
-          "company_slug": "vndirect",
-          "company_name": "VNDIRECT",
-          "external_id": "35abf923",
-          "title": "Chuyên Viên Cao Cấp Quản Trị Cơ Sở Dữ Liệu (DBA)",
-          "url": "https://techjobs.vn/companies/vndirect/jobs/35abf923",
-          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cao-cap-quan-tri-co-so-du-lieu-dba.35abf923.html",
+          "job_id": 4046102,
+          "company_slug": "elca",
+          "company_name": "Elca",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-08-17",
-          "quote": "Có kinh nghiệm triển khai và quản trị các giải pháp Oracle RAC, Oracle Data Guard, Oracle Golden Gate là một lợi thế."
+          "seen_at": "2026-11-20",
+          "quote": "DB experience and hands on on PostgreSQL and Oracle Database: HA/replication, DR, DB perf optimization, backup, DB admin,…"
+        },
+        {
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "Experience with Oracle HA solutions: RAC, Data Guard,…"
+        },
+        {
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm monitoring database, phân tích log, theo dõi backup/restore, replication, job, session, storage/capacity và xử lý alert theo checklist/runbook/SOP."
+        },
+        {
+          "job_id": 923944,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000130352607",
+          "title": "Senior Database Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-05",
+          "quote": "This role will serve as a technical lead for database operations, performance optimization, high availability, security, and modernization initiatives supporting critical business applications and data platforms."
         }
       ]
     },
@@ -1027,115 +1116,128 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 0,
-        "jobs_any": 13,
-        "pct_must": 0.684,
-        "pct_any": 0.684,
+        "jobs_must": 36,
+        "jobs_nice": 1,
+        "jobs_any": 37,
+        "pct_must": 0.735,
+        "pct_any": 0.755,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 0,
-          "unknown": 7
+          "mid": 13,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 6
         },
         "by_role": {
-          "Database Administrator": 13
+          "Database Administrator": 37
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 17
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 17
           },
           {
-            "city": "vietnam",
+            "city": "district-10",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
+          "title": "Database Administrator",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Proficient in advanced SQL: query tuning, stored procedures, functions, triggers;"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Tối ưu hiệu năng database (tuning SQL, index, partitioning, AWR/ASH) và giảm ảnh hưởng của CDC/ETL lên hệ thống nguồn."
         },
         {
-          "job_id": 2594600,
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "Strong skills in Oracle installation, administration, patching, upgrades, performance tuning, security and complex troubleshooting."
+        },
+        {
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Manage indexing strategies and partitioning."
+        },
+        {
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "At least 10 years experience in DB Administration (Oracle, MongoDB), performance tuning, and backup/recovery strategies."
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Hiểu biết về mô hình dữ liệu, cấu trúc cơ sở dữ liệu, transaction, locking, indexing và partitioning."
+          "seen_at": "2026-11-20",
+          "quote": "At least 10 years experience in DB Administration (PostgreSQL, Oracle, MongoDB), performance tuning, and backup/recovery strategies."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4003074,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR114280",
+          "title": "Senior/Middle Database Administrator",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR114280",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Senior-Database-Administrator_JR114280",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Expertise in database performance tuning, query optimization, and indexing techniques"
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "Strong experience with Enterprise and BAU operations including DB Magement (install, config, maintain…), performance optimization (monitor, tuning, index/stats management…), Data integrity, Backup & Recovery, DB troubleshooting & Incident…"
         },
         {
-          "job_id": 1616621,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "546",
-          "title": "Database Administrator (Remote)",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/546",
-          "apply_url": "https://career.fpt-software.com/jobs/database-administrator-remote",
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-23",
-          "quote": "Operate and optimize Oracle databases (priority), including availability, performance tuning, monitoring, patching, backup/restore, recovery, and DR/failover activities."
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kiến thức về SQL, SQL tuning, đánh giá hiệu năng, execution plan, index, partition, statistics, locking/blocking và các lỗi database phổ biến."
         },
         {
-          "job_id": 1424195,
-          "company_slug": "cong-ty-tnhh-salary-viet-nam",
-          "company_name": "Cong Ty Tnhh Salary Viet Nam",
-          "external_id": "itviec-5907",
-          "title": "Database Administrator (MySQL)",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-salary-viet-nam/jobs/itviec-5907",
-          "apply_url": "https://itviec.com/viec-lam-it/database-administrator-mysql-cong-ty-tnhh-salary-viet-nam-5907",
+          "job_id": 923944,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000130352607",
+          "title": "Senior Database Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000130352607",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000130352607",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-21",
-          "quote": "-Performance Tuning with an understanding of Execution Plans."
+          "seniority": "senior",
+          "seen_at": "2026-06-05",
+          "quote": "This role will serve as a technical lead for database operations, performance optimization, high availability, security, and modernization initiatives supporting critical business applications and data platforms."
         }
       ]
     },
@@ -1143,61 +1245,61 @@
       "skills": [
         "monitoring"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "demand": {
-        "jobs_must": 1,
-        "jobs_nice": 1,
-        "jobs_any": 2,
-        "pct_must": 0.053,
-        "pct_any": 0.105,
+        "jobs_must": 8,
+        "jobs_nice": 0,
+        "jobs_any": 8,
+        "pct_must": 0.163,
+        "pct_any": 0.163,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 1,
-          "lead_plus": 0,
-          "unknown": 1
+          "mid": 4,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Database Administrator": 2
+          "Database Administrator": 8
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 4
           },
           {
-            "city": "vietnam",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
-          "job_id": 102960,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "database-administrator-dba",
-          "title": "Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/database-administrator-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/database-administrator-dba/",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-02",
-          "quote": "Familiarity with infrastructure monitoring tools and capacity planning fundamentals;"
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Monitoring: Grafana"
         },
         {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "nice",
+          "job_id": 4046102,
+          "company_slug": "elca",
+          "company_name": "Elca",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
+          "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Có kinh nghiệm sao lưu, phục hồi, giám sát và tối ưu hiệu năng cơ sở dữ liệu."
+          "seen_at": "2026-11-20",
+          "quote": "Join operations sessions with customers for live monitoring, troubleshooting, fine-tuning production database."
         }
       ]
     },
@@ -1207,85 +1309,50 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 6,
+        "jobs_must": 18,
         "jobs_nice": 0,
-        "jobs_any": 6,
-        "pct_must": 0.316,
-        "pct_any": 0.316,
+        "jobs_any": 18,
+        "pct_must": 0.367,
+        "pct_any": 0.367,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 4
+          "junior": 1,
+          "mid": 7,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 6
+          "Database Administrator": 18
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 3
+            "city": "ho-chi-minh-city",
+            "jobs": 9
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 3
+            "city": "hanoi",
+            "jobs": 7
+          },
+          {
+            "city": "district-10",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Understanding of database security, encryption, and TDE;"
-        },
-        {
-          "job_id": 2594600,
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Strong knowledge of PL/SQL, SQL performance optimization, and Oracle database security best practices."
-        },
-        {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Understanding of database security best practices and user role management"
-        },
-        {
-          "job_id": 102960,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "database-administrator-dba",
-          "title": "Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/database-administrator-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/database-administrator-dba/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-02",
-          "quote": "Solid knowledge of backup / restore, HA / DR architectures, and database security best practices;"
+          "seniority": "senior",
+          "seen_at": "2026-11-20",
+          "quote": "Strong knowledge of PostgreSQL, SQL performance optimization, and database security best practices."
         },
         {
           "job_id": 923944,
@@ -1299,19 +1366,6 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Implement and maintain database security controls, user access management, encryption, auditing, and vulnerability remediation"
-        },
-        {
-          "job_id": 330997,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32423",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32423",
-          "apply_url": "https://careers.smartosc.com/job/database-administrator/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2025-11-26",
-          "quote": "Ensure database security, access control, and data integrity."
         }
       ]
     },
@@ -1321,98 +1375,72 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 5,
+        "jobs_must": 14,
         "jobs_nice": 0,
-        "jobs_any": 5,
-        "pct_must": 0.263,
-        "pct_any": 0.263,
+        "jobs_any": 14,
+        "pct_must": 0.286,
+        "pct_any": 0.286,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 3
+          "junior": 2,
+          "mid": 7,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Database Administrator": 5
+          "Database Administrator": 14
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 8
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 6
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2195561,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "44903",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
           "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/amaris/jobs/44903",
-          "apply_url": "https://careers.amaris.com/jobs/44903",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Advanced administration skills on RHEL/CentOS and Oracle Linux"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Sử dụng tốt Linux và viết script (Shell, Python) để tự động hoá công việc vận hành."
         },
         {
-          "job_id": 1616621,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "546",
-          "title": "Database Administrator (Remote)",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/546",
-          "apply_url": "https://career.fpt-software.com/jobs/database-administrator-remote",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-23",
-          "quote": "Experience with OS knowledge: Linux, AIX, Windows."
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Platforms: Windows, Linux"
         },
         {
-          "job_id": 1214868,
-          "company_slug": "vndirect",
-          "company_name": "VNDIRECT",
-          "external_id": "35abf923",
-          "title": "Chuyên Viên Cao Cấp Quản Trị Cơ Sở Dữ Liệu (DBA)",
-          "url": "https://techjobs.vn/companies/vndirect/jobs/35abf923",
-          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-vien-cao-cap-quan-tri-co-so-du-lieu-dba.35abf923.html",
+          "job_id": 3757584,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5038",
+          "title": "Kỹ sư quản trị cơ sở dữ liệu - DBA",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5038",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-dba-jid5038.html",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-17",
-          "quote": "Có kinh nghiệm làm việc trên Hệ điều hành Linux."
-        },
-        {
-          "job_id": 23310,
-          "company_slug": "vpbank",
-          "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "Knowledge of OS as Windows Server, Linux, AIX"
-        },
-        {
-          "job_id": 330997,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32423",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32423",
-          "apply_url": "https://careers.smartosc.com/job/database-administrator/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2025-11-26",
-          "quote": "Solid understanding of Linux/Unix operating systems."
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có khả năng làm việc được trên tất cả các hệ điều hành thông dụng hiện nay bao gồm Windows và Unix (AIX, Solaris, Redhat …)"
         }
       ]
     },
@@ -1420,104 +1448,78 @@
       "skills": [
         "bash"
       ],
-      "tier": "recommended",
+      "tier": "core",
       "demand": {
-        "jobs_must": 4,
-        "jobs_nice": 3,
-        "jobs_any": 7,
-        "pct_must": 0.211,
-        "pct_any": 0.368,
+        "jobs_must": 14,
+        "jobs_nice": 4,
+        "jobs_any": 18,
+        "pct_must": 0.286,
+        "pct_any": 0.367,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 3,
-          "lead_plus": 0,
-          "unknown": 4
+          "mid": 7,
+          "senior": 9,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
-          "Database Administrator": 7
+          "Database Administrator": 18
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 5
           },
           {
-            "city": "vietnam",
+            "city": "thu-duc",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2195561,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "44903",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
           "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/amaris/jobs/44903",
-          "apply_url": "https://careers.amaris.com/jobs/44903",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Proficiency in Shell Scripting (Bash), PL/SQL, and Python for database task automation"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Sử dụng tốt Linux và viết script (Shell, Python) để tự động hoá công việc vận hành."
         },
         {
-          "job_id": 1680754,
-          "company_slug": "ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex",
-          "company_name": "Ctcp San Giao Dich Tai San Ma Hoa Viet Nam Thinh Vuong Caex",
-          "external_id": "itviec-3713",
-          "title": "Senior Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex/jobs/itviec-3713",
-          "apply_url": "https://itviec.com/viec-lam-it/senior-database-administrator-dba-ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex-3713",
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-25",
-          "quote": "Kinh nghiệm với automation tools cho database operations: Ansible, Terraform, scripting (Bash, Python)"
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "Proficiency in SQL, PL/SQL and scripting with Bash, PowerShell or Python for database automation."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Knowledge of scripting languages like SQL, Bash, or Python"
-        },
-        {
-          "job_id": 102960,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "database-administrator-dba",
-          "title": "Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/database-administrator-dba",
-          "apply_url": "https://about.kiotviet.vn/jobs/database-administrator-dba/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-02",
-          "quote": "Solid scripting and automation skills (e.g. PowerShell, T-SQL, mongo shell, Bash); basic understanding of networking is a plus;"
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Có khả năng sử dụng Bash, Python hoặc PowerShell để tự động hóa các tác vụ quản trị là một lợi thế."
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Develop and maintain automation scripts using PowerShell, Bash, Python, or similar technologies to reduce operational effort and improve reliability."
         },
         {
           "job_id": 923944,
@@ -1540,89 +1542,76 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 3,
-        "jobs_nice": 3,
-        "jobs_any": 6,
-        "pct_must": 0.158,
-        "pct_any": 0.316,
+        "jobs_must": 12,
+        "jobs_nice": 5,
+        "jobs_any": 17,
+        "pct_must": 0.245,
+        "pct_any": 0.347,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 3,
+          "mid": 8,
+          "senior": 8,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 1
         },
         "by_role": {
-          "Database Administrator": 6
+          "Database Administrator": 17
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 10
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 6
           },
           {
-            "city": "vietnam",
+            "city": "thu-duc",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2195561,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "44903",
+          "job_id": 4118494,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "190",
           "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/amaris/jobs/44903",
-          "apply_url": "https://careers.amaris.com/jobs/44903",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/190",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/database-administrator-190",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-04",
-          "quote": "Proficiency in Shell Scripting (Bash), PL/SQL, and Python for database task automation"
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Sử dụng tốt Linux và viết script (Shell, Python) để tự động hoá công việc vận hành."
         },
         {
-          "job_id": 1680754,
-          "company_slug": "ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex",
-          "company_name": "Ctcp San Giao Dich Tai San Ma Hoa Viet Nam Thinh Vuong Caex",
-          "external_id": "itviec-3713",
-          "title": "Senior Database Administrator (DBA)",
-          "url": "https://techjobs.vn/companies/ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex/jobs/itviec-3713",
-          "apply_url": "https://itviec.com/viec-lam-it/senior-database-administrator-dba-ctcp-san-giao-dich-tai-san-ma-hoa-viet-nam-thinh-vuong-caex-3713",
+          "job_id": 4094849,
+          "company_slug": "hansen-technologies",
+          "company_name": "Hansen Technologies",
+          "external_id": "5487",
+          "title": "Database Administrator (Oracle)",
+          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5487",
+          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5487",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-25",
-          "quote": "Kinh nghiệm với automation tools cho database operations: Ansible, Terraform, scripting (Bash, Python)"
+          "seniority": "mid",
+          "seen_at": "2026-12-09",
+          "quote": "Proficiency in SQL, PL/SQL and scripting with Bash, PowerShell or Python for database automation."
         },
         {
-          "job_id": 1685442,
-          "company_slug": "vsf",
-          "company_name": "VSF (VinSmart Future)",
-          "external_id": "li-4457451963",
-          "title": "PostgreSQL Database Administrator",
-          "url": "https://techjobs.vn/companies/vsf/jobs/li-4457451963",
-          "apply_url": "https://www.linkedin.com/jobs/view/4457451963",
+          "job_id": 4092115,
+          "company_slug": "eurofins",
+          "company_name": "Eurofins",
+          "external_id": "744000165910779",
+          "title": "[IT Delivery Center] Database Administrator (new position)",
+          "url": "https://techjobs.vn/companies/eurofins/jobs/744000165910779",
+          "apply_url": "https://jobs.smartrecruiters.com/Eurofins/744000165910779",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Knowledge of scripting languages like SQL, Bash, or Python"
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Có khả năng sử dụng Bash, Python hoặc PowerShell để tự động hóa các tác vụ quản trị là một lợi thế."
+          "seniority": "mid",
+          "seen_at": "2026-12-08",
+          "quote": "Develop and maintain automation scripts using PowerShell, Bash, Python, or similar technologies to reduce operational effort and improve reliability."
         },
         {
           "job_id": 923944,
@@ -1636,19 +1625,6 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Exposure to scripting or automation tools such as PowerShell, Python, or shell scripting"
-        },
-        {
-          "job_id": 330997,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32423",
-          "title": "Database Administrator",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32423",
-          "apply_url": "https://careers.smartosc.com/job/database-administrator/",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2025-11-26",
-          "quote": "Experience with automation/scripting (Bash, Python, Ansible) is a plus."
         }
       ]
     },
@@ -1658,76 +1634,59 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 4,
-        "jobs_nice": 1,
-        "jobs_any": 5,
-        "pct_must": 0.211,
-        "pct_any": 0.263,
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.143,
+        "pct_any": 0.184,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 0,
-          "senior": 4,
+          "mid": 3,
+          "senior": 6,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 0
         },
         "by_role": {
-          "Database Administrator": 5
+          "Database Administrator": 9
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 3
-          },
-          {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 5
           },
           {
-            "city": "vietnam",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2592632,
-          "company_slug": "galaxy-finx",
-          "company_name": "Galaxy FinX",
-          "external_id": "li-4466036558",
-          "title": "Senior Database Administrator",
-          "url": "https://techjobs.vn/companies/galaxy-finx/jobs/li-4466036558",
-          "apply_url": "https://www.linkedin.com/jobs/view/4466036558",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-11",
-          "quote": "Familiarity with Cloud databases (AWS RDS, Azure SQL, GCP) is a plus;"
-        },
-        {
-          "job_id": 2594600,
+          "job_id": 4046102,
           "company_slug": "elca",
           "company_name": "Elca",
-          "external_id": "itviec-1708",
-          "title": "Database Expert (Oracle, MongoDB, SQL)",
-          "url": "https://techjobs.vn/companies/elca/jobs/itviec-1708",
-          "apply_url": "https://itviec.com/viec-lam-it/database-expert-oracle-mongodb-sql-elca-1708",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-11",
-          "quote": "Strong experience on MongoDB, Oracle, MySQL, Postgres, DB cloud platform (OCI, AWS)."
-        },
-        {
-          "job_id": 23310,
-          "company_slug": "vpbank",
-          "company_name": "VPBank",
-          "external_id": "1358739366",
-          "title": "Senior Database Administrator (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1358739366",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Senior-Database-Administrator/1358739366/",
+          "external_id": "2894",
+          "title": "Database Expert",
+          "url": "https://techjobs.vn/companies/elca/jobs/2894",
+          "apply_url": "https://iaaras.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/2894",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "Extensive experience in Public clouds, such as AWS, Azure, or Google Cloud Platform"
+          "seen_at": "2026-11-20",
+          "quote": "Strong experience on PostgreSQL (priority), Oracle, MongoDB, MySQL, DB cloud platform (OCI, AWS)."
+        },
+        {
+          "job_id": 3960569,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1368911666",
+          "title": "Database Administrator (DBA)-CVCC Vận hành hệ thống CNTT_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1368911666",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Database-Administrator-%28DBA%29-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_TA165/1368911666/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-16",
+          "quote": "Có kinh nghiệm với public cloud hoặc cloud database như AWS, Azure, Google Cloud Platform, Oracle Cloud; hiểu các mô hình database trên cloud, backup, HA/DR và bảo mật trên cloud."
         },
         {
           "job_id": 923944,
@@ -1741,19 +1700,6 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Experience supporting cloud platforms and cloud-based database services within AWS, Azure, or GCP environments"
-        },
-        {
-          "job_id": 2471252,
-          "company_slug": "mcredit",
-          "company_name": "Mcredit",
-          "external_id": "01000000-99f5-8e6b-8b73-08def828fa3b",
-          "title": "Chuyên viên cao cấp Cơ sở dữ liệu (DBA) - Senior Database Officer (SQL, Oracle, PostgreSql, ETL)",
-          "url": "https://techjobs.vn/companies/mcredit/jobs/01000000-99f5-8e6b-8b73-08def828fa3b",
-          "apply_url": "https://tuyendungmcredit.iviec.vn/vi/jobs/qr2Xdq",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-09-09",
-          "quote": "Có hiểu biết về các dịch vụ cơ sở dữ liệu trên AWS, Azure hoặc GCP là lợi thế."
         }
       ]
     }

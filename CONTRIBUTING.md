@@ -40,8 +40,10 @@ One short paragraph: what it is and why jobs in Vietnam ask for it. No more than
 
 - `skills` are slugs from `taxonomy/skills.json`. They decide which jobs count as asking for the topic.
 - `terms` are extra spellings searched in job descriptions when picking the quoted line.
+- `only_with` lists topics this one belongs to, e.g. `spring-boot` with `["java"]`: it is suggested only to people on that path. One level deep.
+- `choices` (next to `sections`) groups topics that stand in for each other: `{ "id": "language", "title": {…}, "topics": ["java", "go"], "primary": true }`. Knowing one member is enough. `primary` marks the choice that decides which jobs fit (language, platform).
 - Start from data: `npm run propose -- --db <db> --role <slug>` lists what jobs in the role ask for.
 
 ## Evidence
 
-`evidence/*.json` and `dist/roadmaps.json` are generated. Regenerate them with `npm run evidence` and `npm run bundle`; do not edit them by hand. `npm run validate` fails when a topic has no citation, so every topic in a roadmap is backed by at least one open job.
+`evidence/*.json` and `dist/roadmaps.json` are generated. Regenerate them with `npm run evidence` and `npm run bundle`; do not edit them by hand. Commit the regenerated evidence: the next run reads its tiers so topics near a threshold stay put. `npm run validate` fails when no job asks for a topic, or when a topic has no quoted posting (a warning only for small-sample roles and optional topics). A role with fewer than 40 jobs in the window stays out of the bundle.

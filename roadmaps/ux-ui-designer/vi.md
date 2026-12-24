@@ -1,1 +1,1 @@
-Lộ trình cho UX/UI và Product Designer tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Prototype, Figma, design system, wireframe và kiểm thử khả dụng là các yêu cầu phổ biến nhất; nghiên cứu người dùng và kiến trúc thông tin phân biệt designer làm UX với người chỉ vẽ giao diện.
+Lộ trình cho UX/UI và Product Designer tại Việt Nam, dựng từ các job trên techjobs.vn. Prototype, Figma, design system, wireframe và kiểm thử khả dụng là các yêu cầu phổ biến nhất; nghiên cứu người dùng và kiến trúc thông tin phân biệt designer làm UX với người chỉ vẽ giao diện.

@@ -1,1 +1,1 @@
-A roadmap for IT Support and technical customer support in Vietnam, built from the jobs open on techjobs.vn. Troubleshooting comes first, with Windows, Linux, basic networking and talking to users. Software product support roles also need log reading, SQL and some cloud.
+A roadmap for IT Support and technical customer support in Vietnam, built from the jobs on techjobs.vn. Troubleshooting comes first, with Windows, Linux, basic networking and talking to users. Software product support roles also need log reading, SQL and some cloud.

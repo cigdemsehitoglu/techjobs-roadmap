@@ -266,5 +266,43 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "python",
+        "java",
+        "javascript",
+        "typescript"
+      ]
+    },
+    {
+      "id": "ui-tool",
+      "title": {
+        "vi": "Công cụ kiểm thử UI",
+        "en": "UI test tool"
+      },
+      "topics": [
+        "playwright",
+        "selenium",
+        "cypress"
+      ]
+    },
+    {
+      "id": "ci-tool",
+      "title": {
+        "vi": "Công cụ CI/CD",
+        "en": "CI/CD tool"
+      },
+      "topics": [
+        "jenkins",
+        "github-actions"
+      ]
+    }
   ]
 }

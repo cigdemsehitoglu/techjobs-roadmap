@@ -1,110 +1,74 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "roadmap": "network-engineer",
-  "snapshot_date": "2026-09-15",
-  "open_jobs": 22,
-  "companies": 13,
+  "snapshot_date": "2026-12-22",
+  "window_days": 90,
+  "jobs": 75,
+  "open_jobs": 27,
+  "sample": "small",
+  "companies": 38,
   "jobs_by_seniority": {
-    "intern_fresher": 0,
-    "junior": 2,
-    "mid": 0,
-    "senior": 5,
-    "lead_plus": 1,
-    "unknown": 14
+    "intern_fresher": 4,
+    "junior": 14,
+    "mid": 18,
+    "senior": 22,
+    "lead_plus": 4,
+    "unknown": 13
   },
   "jobs_by_role": {
-    "Network Engineer": 22
+    "Network Engineer": 75
   },
   "topics": {
     "networking": {
       "skills": [
         "networking"
       ],
-      "tier": "core",
+      "tier": "recommended",
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 0,
-        "jobs_any": 9,
-        "pct_must": 0.409,
-        "pct_any": 0.409,
+        "jobs_must": 18,
+        "jobs_nice": 1,
+        "jobs_any": 19,
+        "pct_must": 0.24,
+        "pct_any": 0.253,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 3,
+          "junior": 7,
+          "mid": 3,
+          "senior": 6,
           "lead_plus": 0,
-          "unknown": 5
+          "unknown": 3
         },
         "by_role": {
-          "Network Engineer": 9
+          "Network Engineer": 19
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
-          },
-          {
-            "city": "da-nang",
-            "jobs": 2
+            "jobs": 9
           },
           {
             "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
             "jobs": 2
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Use monitoring tools to check network availability, performance, alerts, logs, and escalate abnormal issues to senior engineers or related teams."
-        },
-        {
-          "job_id": 1682511,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "it-network",
-          "title": "IT NETWORK",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-network",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-network",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Kinh nghiệm IT Network từ 1 năm trở lên."
-        },
-        {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
+          "job_id": 2933804,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02189041",
+          "title": "Associate Network Operations Engineer - IT, Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02189041",
+          "apply_url": "https://careers.shopee.vn/job-detail/136619",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "At least 1 year of hands-on experience in network operations or IT infrastructure support"
-        },
-        {
-          "job_id": 436604,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "2999",
-          "title": "[HCM] Network Operations Center (24/7)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/2999",
-          "apply_url": "https://careers.cmcts.com.vn/job/hcm-network-operations-center-247-2999",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-07",
-          "quote": "Phân tích, chuẩn đoán và khắc phục lỗi về network."
+          "seen_at": "2026-09-17",
+          "quote": "Strong network and firewall knowledge with hands-on experience"
         },
         {
           "job_id": 339833,
@@ -120,17 +84,56 @@
           "quote": "Thực hiện các công việc vận hành thông thường: Giám sát và báo cáo tình trạng hoạt động hằng ngày của hệ thống Core network (healthy daily checklist):"
         },
         {
-          "job_id": 2014,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120055",
-          "title": "Senior SRE - Digital",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120055",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-SRE---Digital_JR120055",
+          "job_id": 286670,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "644",
+          "title": "Chuyên Viên Quản Trị Hệ Thống Mạng (Network Engineer)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/644",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-05",
+          "quote": "Có kinh nghiệm vận hành hệ thống SDN như Cisco ACI, SD-WAN, SD-Access hoặc tương đương."
+        },
+        {
+          "job_id": 920327,
+          "company_slug": "uniqlo",
+          "company_name": "Uniqlo",
+          "external_id": "R00000004168670",
+          "title": "IT Supervisor (Infrastructure)",
+          "url": "https://techjobs.vn/companies/uniqlo/jobs/R00000004168670",
+          "apply_url": "https://fastretailing.wd3.myworkdayjobs.com/en-US/headquarter_roles_vn_Uniqlo/job/UQ-Head-office-Vietnam/IT-Supervisor--Infrastructure-_R00000004168670",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-07-14",
+          "quote": "Ensure high availability and security of network infrastructure."
+        },
+        {
+          "job_id": 4046293,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504345T00400",
+          "title": "CV/CVC Quản trị mạng viễn thông",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504345T00400",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504345T00400",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-17",
+          "quote": "Thiết kế, triển khai thiết bị Network: Router, Switch."
+        },
+        {
+          "job_id": 4046305,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202502315T00360",
+          "title": "CVCC Quản trị mạng (Network Administrator)",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202502315T00360",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202502315T00360",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-23",
-          "quote": "Experience and specialist skills in the configuration and maintenance of networking/communications infrastructure, including the ability to support a variety of technologies."
+          "seen_at": "2025-02-22",
+          "quote": "Triển khai các dự án Networking cho Ngân hàng cả tại Onpremise và OnCloud"
         }
       ]
     },
@@ -140,30 +143,30 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 6,
+        "jobs_must": 23,
         "jobs_nice": 0,
-        "jobs_any": 6,
-        "pct_must": 0.273,
-        "pct_any": 0.273,
+        "jobs_any": 23,
+        "pct_must": 0.307,
+        "pct_any": 0.307,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 1,
-          "lead_plus": 0,
-          "unknown": 4
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 7,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
-          "Network Engineer": 6
+          "Network Engineer": 23
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 3
+            "city": "ho-chi-minh-city",
+            "jobs": 13
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 2
+            "city": "hanoi",
+            "jobs": 9
           },
           {
             "city": "da-nang",
@@ -173,82 +176,82 @@
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic knowledge of networking concepts such as TCP/IP, LAN/WAN, VLAN, routing, switching, DNS, DHCP, NAT, VPN, and firewall."
-        },
-        {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "Solid understanding of networking fundamentals: TCP/IP, IPv4/IPv6 addressing, subsnetting, VLAN, DNS, DHCP, NAT"
-        },
-        {
-          "job_id": 68125,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "57511944",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP) (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/57511944",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-T%E1%BB%91i-%C6%B0u-D%E1%BB%8Bch-v%E1%BB%A5-Internet-%28OP%29/57511944/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-01",
-          "quote": "Có kiến thức nền tảng tốt về mạng máy tính, giao thức TCP/IP, Routing, DNS, CDN, QoS/QoE và các mô hình dịch vụ Internet."
-        },
-        {
-          "job_id": 11615,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120048",
-          "title": "Network Engineer - Tech Lounge & AV",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120048",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/AV---VC--Engineer_JR120048",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-07-31",
-          "quote": "Good understanding of TCP/IP, Ethernet, and common networking protocols."
-        },
-        {
-          "job_id": 2014,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120055",
-          "title": "Senior SRE - Digital",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120055",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-SRE---Digital_JR120055",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-23",
-          "quote": "Skills in Router Hardware/Software, Switch Hardware/Software, SNA/MVS, Frame Relay, ATM, Protocols (TCP/IP / IPX / IBM), Routing Protocols, Firewalls."
+          "seen_at": "2026-12-04",
+          "quote": "Strong Cisco Layer 2/Layer 3 switching, advanced TCP/IP and VPNs, and hands-on BGP, OSPF, and static routing."
         },
         {
-          "job_id": 341013,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "48195544",
-          "title": "Nhân viên Hạ tầng-1001 (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/48195544",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-Nh%C3%A2n-vi%C3%AAn-H%E1%BA%A1-t%E1%BA%A7ng-1001/48195544/",
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-06",
-          "quote": null
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Mạng TCP/IP, DNS, HTTP/TLS; đã cấu hình firewall/WAF của ít nhất một hãng."
+        },
+        {
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-11-16",
+          "quote": "Có kiến thức nền tảng về TCP/IP, LAN/WAN, VLAN, Routing, Switching, VPN và các giao thức mạng phổ biến."
+        },
+        {
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Có kinh nghiệm với các giao thức mạng cơ bản, bao gồm DNS, DHCP, VPN, WAN/LAN và TCP/IP."
+        },
+        {
+          "job_id": 4046257,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202601492T00562",
+          "title": "CV/CVC/CVCC Quản trị mạng",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202601492T00562",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202601492T00562",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-01-30",
+          "quote": "Mạng: TCP/IP, VLAN, Routing, Switching, Firewall"
+        },
+        {
+          "job_id": 4046293,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504345T00400",
+          "title": "CV/CVC Quản trị mạng viễn thông",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504345T00400",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504345T00400",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-17",
+          "quote": "Có kiến thức về TCP/IP,"
         }
       ]
     },
@@ -258,30 +261,30 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 7,
-        "jobs_nice": 0,
-        "jobs_any": 7,
-        "pct_must": 0.318,
-        "pct_any": 0.318,
+        "jobs_must": 44,
+        "jobs_nice": 1,
+        "jobs_any": 45,
+        "pct_must": 0.587,
+        "pct_any": 0.6,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 4
+          "intern_fresher": 1,
+          "junior": 8,
+          "mid": 11,
+          "senior": 17,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
-          "Network Engineer": 7
+          "Network Engineer": 45
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 22
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 21
           },
           {
             "city": "da-nang",
@@ -291,82 +294,134 @@
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic knowledge of networking concepts such as TCP/IP, LAN/WAN, VLAN, routing, switching, DNS, DHCP, NAT, VPN, and firewall."
-        },
-        {
-          "job_id": 2410801,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6871",
-          "title": "Senior Network Engineer, GreenNode",
-          "url": "https://techjobs.vn/companies/vng/jobs/6871",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6871-senior-network-engineer-greennode",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-08",
-          "quote": "Technical Expertise (Knowledge) In-depth knowledge of routing and switching protocols: OSPF, OSPFv3, BGP, VLAN, EVPN, VXLAN, MLAG, Routing policies and related Data Center Networking technologies."
+          "seen_at": "2026-12-04",
+          "quote": "3+ years administering and troubleshooting Palo Alto Networks next-generation firewalls, including security policies, NAT, IPsec VPNs, and high availability."
         },
         {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
+          "job_id": 4049264,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "15301",
+          "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-21",
+          "quote": "Ưu tiên ứng viên sở hữu các chứng chỉ CCNP/CCIE, Cisco ACI, Fortinet, Palo Alto hoặc các chứng chỉ chuyên sâu về Network & Security tương đương."
+        },
+        {
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "Solid understanding of networking fundamentals: TCP/IP, IPv4/IPv6 addressing, subsnetting, VLAN, DNS, DHCP, NAT"
+          "seen_at": "2026-11-16",
+          "quote": "Có kiến thức nền tảng về TCP/IP, LAN/WAN, VLAN, Routing, Switching, VPN và các giao thức mạng phổ biến."
         },
         {
-          "job_id": 286670,
-          "company_slug": "vnpay",
-          "company_name": "VNPAY",
-          "external_id": "644",
-          "title": "Chuyên Viên Quản Trị Hệ Thống Mạng (Network Engineer)",
-          "url": "https://techjobs.vn/companies/vnpay/jobs/644",
-          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
+          "job_id": 3974571,
+          "company_slug": "elcom",
+          "company_name": "ELCOM Corporation",
+          "external_id": "senior-network-engineer-service-provideripmpls-46508",
+          "title": "Senior Network Engineer (Service Provider,IP,MPLS)",
+          "url": "https://techjobs.vn/companies/elcom/jobs/senior-network-engineer-service-provideripmpls-46508",
+          "apply_url": "https://www.elcom.com.vn/tuyen-dung/senior-network-engineer-service-provideripmpls-46508",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-05",
-          "quote": "Có kinh nghiệm vận hành hệ thống SDN như Cisco ACI, SD-WAN, SD-Access hoặc tương đương."
+          "seniority": "senior",
+          "seen_at": "2026-10-23",
+          "quote": "Có từ 03 năm kinh nghiệm triển khai Routing trên mạng Service Provider/ISP/Backbone/Metro."
         },
         {
-          "job_id": 68125,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "57511944",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP) (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/57511944",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-T%E1%BB%91i-%C6%B0u-D%E1%BB%8Bch-v%E1%BB%A5-Internet-%28OP%29/57511944/",
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-01",
-          "quote": "Có kiến thức nền tảng tốt về mạng máy tính, giao thức TCP/IP, Routing, DNS, CDN, QoS/QoE và các mô hình dịch vụ Internet."
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Có kiến thức về Routing/Switching (Định tuyến/Chuyển mạch), WAF, Proxy, Reverse Proxy, SSL và Load Balancer (Cân bằng tải)."
         },
         {
-          "job_id": 11615,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120048",
-          "title": "Network Engineer - Tech Lounge & AV",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120048",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/AV---VC--Engineer_JR120048",
+          "job_id": 3969876,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51638",
+          "title": "Network Engineer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51638",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Network-Engineer_JR51638",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-07-31",
-          "quote": "Install, replace, and cable network hardware such as switches, routers, firewalls, and wireless access points."
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Certified Cisco CCNP, Aruba ACMP preferred."
+        },
+        {
+          "job_id": 3816323,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115243",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/timo/jobs/115243",
+          "apply_url": "https://timo.vn/career/senior-network-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-29",
+          "quote": "Following our infrastructure restructuring, this role focuses deeply on DC-to-DC connectivity, high-availability switching/routing, FortiGate firewall management, and supporting regular regulatory network drills (SBV & PCI DSS)."
+        },
+        {
+          "job_id": 3757583,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5040",
+          "title": "Kỹ sư Quản trị mạng và ATTT",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5040",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-mang-va-attt-jid5040.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có kiến thức chuyên môn và thực tiễn trong công tác vận hành các thiết bị mạng và bảo mật: Cisco, Juniper, F5, Palo altoCheckpoint, Citrix..."
+        },
+        {
+          "job_id": 3530196,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000151714949",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000151714949",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000151714949",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-24",
+          "quote": "Advanced experience administering Cisco ASA and Cisco Firepower/FMC, including policy management, NAT, IPS/IDS, and SSL inspection."
+        },
+        {
+          "job_id": 2933804,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02189041",
+          "title": "Associate Network Operations Engineer - IT, Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02189041",
+          "apply_url": "https://careers.shopee.vn/job-detail/136619",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-17",
+          "quote": "Has CCNA certification or equivalent. CCNP / CCIE or any equivalent is a plus"
         }
       ]
     },
@@ -376,26 +431,30 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 3,
-        "jobs_nice": 0,
-        "jobs_any": 3,
-        "pct_must": 0.136,
-        "pct_any": 0.136,
+        "jobs_must": 11,
+        "jobs_nice": 1,
+        "jobs_any": 12,
+        "pct_must": 0.147,
+        "pct_any": 0.16,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 0,
-          "lead_plus": 0,
-          "unknown": 2
+          "junior": 3,
+          "mid": 4,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
-          "Network Engineer": 3
+          "Network Engineer": 12
         },
         "top_cities": [
           {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 5
           },
           {
             "city": "da-nang",
@@ -405,43 +464,43 @@
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic knowledge of networking concepts such as TCP/IP, LAN/WAN, VLAN, routing, switching, DNS, DHCP, NAT, VPN, and firewall."
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Mạng TCP/IP, DNS, HTTP/TLS; đã cấu hình firewall/WAF của ít nhất một hãng."
         },
         {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "Solid understanding of networking fundamentals: TCP/IP, IPv4/IPv6 addressing, subsnetting, VLAN, DNS, DHCP, NAT"
+          "seen_at": "2026-11-16",
+          "quote": "Có kiến thức cơ bản về hệ điều hành Windows Server/Linux và các dịch vụ hạ tầng như Active Directory, DNS, DHCP."
         },
         {
-          "job_id": 68125,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "57511944",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP) (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/57511944",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-T%E1%BB%91i-%C6%B0u-D%E1%BB%8Bch-v%E1%BB%A5-Internet-%28OP%29/57511944/",
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-01",
-          "quote": "Thu thập, phân tích và đánh giá các chỉ số chất lượng dịch vụ Internet trên mạng lưới (QoS/QoE, latency, throughput, packet loss, jitter, DNS, CDN, video quality, customer experience...)."
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Có kinh nghiệm với các giao thức mạng cơ bản, bao gồm DNS, DHCP, VPN, WAN/LAN và TCP/IP."
         }
       ]
     },
@@ -451,30 +510,30 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 28,
         "jobs_nice": 1,
-        "jobs_any": 9,
-        "pct_must": 0.364,
-        "pct_any": 0.409,
+        "jobs_any": 29,
+        "pct_must": 0.373,
+        "pct_any": 0.387,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 3,
-          "lead_plus": 0,
-          "unknown": 5
+          "intern_fresher": 1,
+          "junior": 8,
+          "mid": 6,
+          "senior": 10,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
-          "Network Engineer": 9
+          "Network Engineer": 29
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 12
           },
           {
             "city": "da-nang",
@@ -484,43 +543,95 @@
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic knowledge of networking concepts such as TCP/IP, LAN/WAN, VLAN, routing, switching, DNS, DHCP, NAT, VPN, and firewall."
+          "seniority": "senior",
+          "seen_at": "2026-12-04",
+          "quote": "3+ years administering and troubleshooting Palo Alto Networks next-generation firewalls, including security policies, NAT, IPsec VPNs, and high availability."
         },
         {
-          "job_id": 2355355,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-network-engineer",
-          "title": "IT Network Engineer",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-network-engineer",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.00c01b17d99c290047ed04cc3b2b1e2d1d8d5c87bd174a75fb32bfcf6a1d09daa65ae692c3902236",
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-06",
-          "quote": "Network Operations and Maintenance (Load balancer, router, switch, firewall…)"
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Cấu hình FortiGate (policy, NAT, VPN IPsec site-to-site) và FortiWeb (policy, chặn IP theo ticket SOC). Rà soát cấu hình định kỳ."
         },
         {
-          "job_id": 1682511,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "it-network",
-          "title": "IT NETWORK",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-network",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-network",
+          "job_id": 4049264,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "15301",
+          "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Có kinh nghiệm về cài đặt và quản trị VPN."
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-21",
+          "quote": "Ưu tiên ứng viên sở hữu các chứng chỉ CCNP/CCIE, Cisco ACI, Fortinet, Palo Alto hoặc các chứng chỉ chuyên sâu về Network & Security tương đương."
+        },
+        {
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-11-16",
+          "quote": "Có kiến thức nền tảng về TCP/IP, LAN/WAN, VLAN, Routing, Switching, VPN và các giao thức mạng phổ biến."
+        },
+        {
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Có kiến thức về Routing/Switching (Định tuyến/Chuyển mạch), WAF, Proxy, Reverse Proxy, SSL và Load Balancer (Cân bằng tải)."
+        },
+        {
+          "job_id": 3530196,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000151714949",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000151714949",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000151714949",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-24",
+          "quote": "Advanced experience administering Cisco ASA and Cisco Firepower/FMC, including policy management, NAT, IPS/IDS, and SSL inspection."
+        },
+        {
+          "job_id": 2933804,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02189041",
+          "title": "Associate Network Operations Engineer - IT, Shopee",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02189041",
+          "apply_url": "https://careers.shopee.vn/job-detail/136619",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-17",
+          "quote": "Strong network and firewall knowledge with hands-on experience"
         },
         {
           "job_id": 339833,
@@ -544,22 +655,22 @@
           "url": "https://techjobs.vn/companies/vnpay/jobs/644",
           "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
           "kind": "must",
-          "seniority": "unknown",
+          "seniority": "mid",
           "seen_at": "2026-08-05",
           "quote": "Có kinh nghiệm với các thiết bị Firewall, Load Balancing như Checkpoint, Palo Alto, Citrix, F5…"
         },
         {
-          "job_id": 11615,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120048",
-          "title": "Network Engineer - Tech Lounge & AV",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120048",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Vietnam---Ho-Chi-Minh-City/AV---VC--Engineer_JR120048",
+          "job_id": 4046257,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202601492T00562",
+          "title": "CV/CVC/CVCC Quản trị mạng",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202601492T00562",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202601492T00562",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-07-31",
-          "quote": "Install, replace, and cable network hardware such as switches, routers, firewalls, and wireless access points."
+          "seniority": "intern_fresher",
+          "seen_at": "2026-01-30",
+          "quote": "Quản trị hệ thống Server Load Balancing, WAF cho toàn bộ ứng dụng nội bộ của Vietinbank."
         }
       ]
     },
@@ -567,74 +678,87 @@
       "skills": [
         "network-security"
       ],
-      "tier": "recommended",
+      "tier": "core",
       "demand": {
-        "jobs_must": 2,
+        "jobs_must": 20,
         "jobs_nice": 1,
-        "jobs_any": 3,
-        "pct_must": 0.091,
-        "pct_any": 0.136,
+        "jobs_any": 21,
+        "pct_must": 0.267,
+        "pct_any": 0.28,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 1,
-          "lead_plus": 0,
-          "unknown": 2
+          "junior": 3,
+          "mid": 5,
+          "senior": 9,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
-          "Network Engineer": 3
+          "Network Engineer": 21
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 2
+            "city": "hanoi",
+            "jobs": 13
           },
           {
-            "city": "hanoi",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 8
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2410801,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6871",
-          "title": "Senior Network Engineer, GreenNode",
-          "url": "https://techjobs.vn/companies/vng/jobs/6871",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6871-senior-network-engineer-greennode",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-08",
-          "quote": "Security: Solid understanding of network security, network operation procedures and standards."
+          "seen_at": "2026-12-04",
+          "quote": "Solid understanding of network security principles, secure architecture, access control, and hardening."
         },
         {
-          "job_id": 2355355,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-network-engineer",
-          "title": "IT Network Engineer",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-network-engineer",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.00c01b17d99c290047ed04cc3b2b1e2d1d8d5c87bd174a75fb32bfcf6a1d09daa65ae692c3902236",
+          "job_id": 4049264,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "15301",
+          "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-06",
-          "quote": null
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-21",
+          "quote": "Am hiểu kiến trúc mạng doanh nghiệp, Network Security và các tiêu chuẩn, mô hình quản trị, vận hành hạ tầng mạng."
         },
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Vận hành, triển khai các giải pháp liên quan đến công nghệ Mạng (LAN, WAN, Internet, Extranet, Wireless, Network Security, DC/DR"
+        },
+        {
+          "job_id": 3969876,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51638",
           "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic knowledge of network security, firewall policy, VPN, proxy, and access control is preferred."
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51638",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Network-Engineer_JR51638",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-20",
+          "quote": "Determining company needs and coordinating the development and maintenance of network infrastructures, including but not limited to technologies: Wired, Wireless, Network Security, Voice, Traffic Management, UPS, AAA"
         }
       ]
     },
@@ -644,46 +768,72 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 5,
-        "jobs_nice": 0,
-        "jobs_any": 5,
-        "pct_must": 0.227,
+        "jobs_must": 16,
+        "jobs_nice": 1,
+        "jobs_any": 17,
+        "pct_must": 0.213,
         "pct_any": 0.227,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 3,
-          "lead_plus": 0,
-          "unknown": 2
+          "junior": 1,
+          "mid": 4,
+          "senior": 9,
+          "lead_plus": 2,
+          "unknown": 1
         },
         "by_role": {
-          "Network Engineer": 5
+          "Network Engineer": 17
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 5
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2410801,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6871",
-          "title": "Senior Network Engineer, GreenNode",
-          "url": "https://techjobs.vn/companies/vng/jobs/6871",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6871-senior-network-engineer-greennode",
+          "job_id": 4049264,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "15301",
+          "title": "Chuyên gia NETWORK & SECURITY - Tech Leader",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15301",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/chuyen-gia-network-security-tech-leader-15301",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-21",
+          "quote": "Có kinh nghiệm thực tế với các công nghệ Routing/Switching, BGP, Cisco ACI, SD-WAN, VPN, Firewall, Load Balancer, WAF, Wireless và Network Access Control (NAC)."
+        },
+        {
+          "job_id": 3969368,
+          "company_slug": "vpbank",
+          "company_name": "VPBank",
+          "external_id": "1369114566",
+          "title": "CVCC Vận hành hệ thống CNTT_Network Operator_TA165 (Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/vpbank/jobs/1369114566",
+          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT_Network-Operator_TA165/1369114566/",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-09-08",
-          "quote": "Strong grasp of essential AI Network technologies: RDMA over Converged Ethernet (RoCEv2), InfiniBand, QoS, and load-balancing techniques."
+          "seen_at": "2026-10-20",
+          "quote": "Có kiến thức về Routing/Switching (Định tuyến/Chuyển mạch), WAF, Proxy, Reverse Proxy, SSL và Load Balancer (Cân bằng tải)."
+        },
+        {
+          "job_id": 3757583,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "5040",
+          "title": "Kỹ sư Quản trị mạng và ATTT",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5040",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-mang-va-attt-jid5040.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-28",
+          "quote": "Có kiến thức chuyên môn và thực tiễn trong công tác vận hành các thiết bị mạng và bảo mật: Cisco, Juniper, F5, Palo altoCheckpoint, Citrix..."
         },
         {
           "job_id": 2355355,
@@ -707,35 +857,9 @@
           "url": "https://techjobs.vn/companies/vnpay/jobs/644",
           "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
           "kind": "must",
-          "seniority": "unknown",
+          "seniority": "mid",
           "seen_at": "2026-08-05",
           "quote": "Có kinh nghiệm với các thiết bị Firewall, Load Balancing như Checkpoint, Palo Alto, Citrix, F5…"
-        },
-        {
-          "job_id": 339833,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "3725044",
-          "title": "z_Chuyên viên cao cấp vận hành hệ thống mạng (TP. Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/3725044",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-z_Chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-m%E1%BA%A1ng/3725044/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-06",
-          "quote": null
-        },
-        {
-          "job_id": 3804,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "3724944",
-          "title": "Chuyên viên cao cấp vận hành hệ thống mạng (TP. Ha Noi, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/3724944",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-m%E1%BA%A1ng/3724944/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": null
         }
       ]
     },
@@ -745,63 +869,115 @@
       ],
       "tier": "core",
       "demand": {
-        "jobs_must": 6,
-        "jobs_nice": 1,
-        "jobs_any": 7,
-        "pct_must": 0.273,
-        "pct_any": 0.318,
+        "jobs_must": 20,
+        "jobs_nice": 2,
+        "jobs_any": 22,
+        "pct_must": 0.267,
+        "pct_any": 0.293,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 0,
-          "senior": 3,
-          "lead_plus": 0,
-          "unknown": 3
+          "intern_fresher": 2,
+          "junior": 6,
+          "mid": 5,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
-          "Network Engineer": 7
+          "Network Engineer": 22
         },
         "top_cities": [
           {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 8
           },
           {
             "city": "da-nang",
-            "jobs": 1
-          },
-          {
-            "city": "ho-chi-minh-city",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Use monitoring tools to check network availability, performance, alerts, logs, and escalate abnormal issues to senior engineers or related teams."
+          "seniority": "senior",
+          "seen_at": "2026-12-04",
+          "quote": "Monitor network health, capacity, and performance, improve proactive alerting, test failover and disaster recovery readiness, and lead root-cause analysis of complex incidents using packet captures, firewall logs, and routing tables,…"
         },
         {
-          "job_id": 436604,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "2999",
-          "title": "[HCM] Network Operations Center (24/7)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/2999",
-          "apply_url": "https://careers.cmcts.com.vn/job/hcm-network-operations-center-247-2999",
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-07",
-          "quote": "Giám sát hệ thống khách hàng và đưa ra cảnh báo theo quy trình bao gồm:"
+          "seniority": "junior",
+          "seen_at": "2026-11-16",
+          "quote": "Có khả năng theo dõi, giám sát hệ thống và xử lý các sự cố kỹ thuật; tư duy logic và chủ động trong công việc."
+        },
+        {
+          "job_id": 339815,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "5010844",
+          "title": "Chuyên viên Cao cấp Dịch vụ Viễn thông (0410) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/5010844",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-Cao-c%E1%BA%A5p-D%E1%BB%8Bch-v%E1%BB%A5-Vi%E1%BB%85n-th%C3%B4ng-%280410%29/5010844/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "Người đảm nhận vị trí vận hành hệ thống: Trực tiếp thực hiện các hoạt động giám sát, xử lý các sự cố, đảm bảo các hệ thống hạ tầng mạng hoạt động ổn định, an toàn và sẵn sàng cao."
+        },
+        {
+          "job_id": 286670,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "644",
+          "title": "Chuyên Viên Quản Trị Hệ Thống Mạng (Network Engineer)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/644",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-05",
+          "quote": "Có kinh nghiệm sử dụng các công cụ giám sát hiệu năng mạng như PRTG Network Monitor, Cacti."
+        },
+        {
+          "job_id": 4046293,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504345T00400",
+          "title": "CV/CVC Quản trị mạng viễn thông",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504345T00400",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504345T00400",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-04-17",
+          "quote": "Monitor giám sát hệ thống mạng."
+        },
+        {
+          "job_id": 3530196,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000151714949",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000151714949",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000151714949",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-24",
+          "quote": "Enterprise monitoring and observability platforms such as SolarWinds, PRTG, or Kentik."
         },
         {
           "job_id": 339833,
@@ -815,32 +991,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-06",
           "quote": "1. Vận hành hệ thống: Trực tiếp thực hiện các hoạt động giám sát, xử lý các sự cố, đảm bảo các hệ thống hạ tầng mạng (bao gồm cả hệ thống bảo mật mạng và các thiết bị cân bằng tải) hoạt động ổn định, an toàn và sẵn sàng cao."
-        },
-        {
-          "job_id": 286670,
-          "company_slug": "vnpay",
-          "company_name": "VNPAY",
-          "external_id": "644",
-          "title": "Chuyên Viên Quản Trị Hệ Thống Mạng (Network Engineer)",
-          "url": "https://techjobs.vn/companies/vnpay/jobs/644",
-          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/chuyen-vien-quan-tri-he-thong-mang-network-engineer.html",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-05",
-          "quote": "Có kinh nghiệm sử dụng các công cụ giám sát hiệu năng mạng như PRTG Network Monitor, Cacti."
-        },
-        {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "Exposure to network monitoring tools (Zabbix, PRTG, SolarWinds) and basic Linux"
         },
         {
           "job_id": 3788,
@@ -863,50 +1013,50 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 3,
+        "jobs_must": 16,
         "jobs_nice": 0,
-        "jobs_any": 3,
-        "pct_must": 0.136,
-        "pct_any": 0.136,
+        "jobs_any": 16,
+        "pct_must": 0.213,
+        "pct_any": 0.213,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 1
+          "junior": 4,
+          "mid": 5,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
-          "Network Engineer": 3
+          "Network Engineer": 16
         },
         "top_cities": [
           {
-            "city": "da-nang",
-            "jobs": 1
-          },
-          {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 8
           },
           {
             "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 1682511,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "it-network",
-          "title": "IT NETWORK",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-network",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-network",
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
           "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Có kinh nghiệm về xử lý sự cố máy tính, internet."
+          "seniority": "junior",
+          "seen_at": "2026-11-16",
+          "quote": "Vị trí phù hợp với ứng viên có từ 1–2 năm kinh nghiệm trong lĩnh vực Network, nắm vững kiến thức nền tảng về hệ thống mạng, có khả năng xử lý sự cố và mong muốn phát triển chuyên môn trong lĩnh vực hạ tầng công nghệ."
         },
         {
           "job_id": 3788,
@@ -920,19 +1070,6 @@
           "seniority": "senior",
           "seen_at": "2026-07-30",
           "quote": "Perform special operational tasks: Troubleshooting, problems, performing backup testing."
-        },
-        {
-          "job_id": 2014,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120055",
-          "title": "Senior SRE - Digital",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120055",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/15-Tran-Bach-Dang-An-Khanh-Ward/Senior-SRE---Digital_JR120055",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-23",
-          "quote": "Excellent troubleshooting/problem solving skills."
         }
       ]
     },
@@ -942,214 +1079,30 @@
       ],
       "tier": "recommended",
       "demand": {
-        "jobs_must": 3,
-        "jobs_nice": 0,
-        "jobs_any": 3,
-        "pct_must": 0.136,
-        "pct_any": 0.136,
-        "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 2,
-          "lead_plus": 0,
-          "unknown": 1
-        },
-        "by_role": {
-          "Network Engineer": 3
-        },
-        "top_cities": [
-          {
-            "city": "hanoi",
-            "jobs": 2
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 1
-          }
-        ]
-      },
-      "citations": [
-        {
-          "job_id": 436604,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "2999",
-          "title": "[HCM] Network Operations Center (24/7)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/2999",
-          "apply_url": "https://careers.cmcts.com.vn/job/hcm-network-operations-center-247-2999",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-07",
-          "quote": "Có kiến thức và hiểu về Quy trình thực hiện ITIL, Manage Engine."
-        },
-        {
-          "job_id": 339833,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "3725044",
-          "title": "z_Chuyên viên cao cấp vận hành hệ thống mạng (TP. Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/3725044",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-z_Chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-m%E1%BA%A1ng/3725044/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-06",
-          "quote": "Hiểu biết cơ bản về các tiêu chuẩn, khung quản lý, quản trị công nghệ tiên tiến như: ITIL, ISMS"
-        }
-      ]
-    },
-    "linux": {
-      "skills": [
-        "linux"
-      ],
-      "tier": "recommended",
-      "demand": {
-        "jobs_must": 5,
+        "jobs_must": 6,
         "jobs_nice": 1,
-        "jobs_any": 6,
-        "pct_must": 0.227,
-        "pct_any": 0.273,
+        "jobs_any": 7,
+        "pct_must": 0.08,
+        "pct_any": 0.093,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 0,
-          "senior": 0,
-          "lead_plus": 0,
-          "unknown": 5
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
-          "Network Engineer": 6
+          "Network Engineer": 7
         },
         "top_cities": [
           {
-            "city": "da-nang",
-            "jobs": 2
+            "city": "ho-chi-minh-city",
+            "jobs": 4
           },
           {
             "city": "hanoi",
-            "jobs": 2
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 1
-          }
-        ]
-      },
-      "citations": [
-        {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic understanding of Windows/Linux network commands and troubleshooting tools such as ping, traceroute, nslookup, telnet, SSH, and remote access tools."
-        },
-        {
-          "job_id": 1682511,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "it-network",
-          "title": "IT NETWORK",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/it-network",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/it-network",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-25",
-          "quote": "Thành thạo các phần mềm mã mở trên unix dùng cho quản trị mạng nội bộ."
-        },
-        {
-          "job_id": 436604,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "2999",
-          "title": "[HCM] Network Operations Center (24/7)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/2999",
-          "apply_url": "https://careers.cmcts.com.vn/job/hcm-network-operations-center-247-2999",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-07",
-          "quote": "Có kiến thức về công nghệ thông tin, Quản trị Mạng: MCSE, Office 365 Email và Teams, Linux LPI-01, Azure Administrator, AWS Associate ."
-        },
-        {
-          "job_id": 68125,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "57511944",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP) (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/57511944",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-T%E1%BB%91i-%C6%B0u-D%E1%BB%8Bch-v%E1%BB%A5-Internet-%28OP%29/57511944/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-01",
-          "quote": "Có hiểu biết về hệ điều hành Linux, cơ sở dữ liệu và các mô hình xử lý dữ liệu."
-        },
-        {
-          "job_id": 920261,
-          "company_slug": "canonical",
-          "company_name": "Canonical",
-          "external_id": "5660661",
-          "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU ",
-          "url": "https://techjobs.vn/companies/canonical/jobs/5660661",
-          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/5660661",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2024-03-20",
-          "quote": "Understanding of Linux networking, from kernel to user space"
-        },
-        {
-          "job_id": 1257236,
-          "company_slug": "saigon-technology",
-          "company_name": "Saigon Technology",
-          "external_id": "itviec-1733",
-          "title": "Network Engineer (Junior)",
-          "url": "https://techjobs.vn/companies/saigon-technology/jobs/itviec-1733",
-          "apply_url": "https://itviec.com/viec-lam-it/network-engineer-junior-saigon-technology-1733",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-08-18",
-          "quote": "Exposure to network monitoring tools (Zabbix, PRTG, SolarWinds) and basic Linux"
-        }
-      ]
-    },
-    "python": {
-      "skills": [
-        "python"
-      ],
-      "tier": "recommended",
-      "demand": {
-        "jobs_must": 4,
-        "jobs_nice": 2,
-        "jobs_any": 6,
-        "pct_must": 0.182,
-        "pct_any": 0.273,
-        "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 0,
-          "senior": 1,
-          "lead_plus": 0,
-          "unknown": 5
-        },
-        "by_role": {
-          "Network Engineer": 6
-        },
-        "top_cities": [
-          {
-            "city": "ho-chi-minh-city",
             "jobs": 3
-          },
-          {
-            "city": "hanoi",
-            "jobs": 2
-          },
-          {
-            "city": "remote-global",
-            "jobs": 1
           }
         ]
       },
@@ -1165,33 +1118,178 @@
           "kind": "must",
           "seniority": "unknown",
           "seen_at": "2026-09-06",
+          "quote": "Keep track the Incident & Change Management of related field to provide professional resolution and SLA according to IT Policy"
+        },
+        {
+          "job_id": 339833,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "3725044",
+          "title": "z_Chuyên viên cao cấp vận hành hệ thống mạng (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/3725044",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-z_Chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-m%E1%BA%A1ng/3725044/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-06",
+          "quote": "Hiểu biết cơ bản về các tiêu chuẩn, khung quản lý, quản trị công nghệ tiên tiến như: ITIL, ISMS"
+        },
+        {
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Kinh nghiệm quy trình quản lý sự cố (ITIL), postmortem."
+        }
+      ]
+    },
+    "linux": {
+      "skills": [
+        "linux"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 12,
+        "jobs_nice": 3,
+        "jobs_any": 15,
+        "pct_must": 0.16,
+        "pct_any": 0.2,
+        "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 7,
+          "mid": 5,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "by_role": {
+          "Network Engineer": 15
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "da-nang",
+            "jobs": 2
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Từ 3 năm vận hành hệ thống production (Linux, ứng dụng web, CSDL)."
+        },
+        {
+          "job_id": 4035804,
+          "company_slug": "hd-securities",
+          "company_name": "HD Securities (HDS)",
+          "external_id": "35ac1dbd",
+          "title": "Chuyên viên Infra & Network",
+          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac1dbd",
+          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-infra-network.35ac1dbd.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-11-16",
+          "quote": "Có kiến thức cơ bản về hệ điều hành Windows Server/Linux và các dịch vụ hạ tầng như Active Directory, DNS, DHCP."
+        },
+        {
+          "job_id": 4046257,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202601492T00562",
+          "title": "CV/CVC/CVCC Quản trị mạng",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202601492T00562",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202601492T00562",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-01-30",
+          "quote": "Hệ điều hành: Linux/Unix, Windows Server"
+        }
+      ]
+    },
+    "python": {
+      "skills": [
+        "python"
+      ],
+      "tier": "recommended",
+      "demand": {
+        "jobs_must": 9,
+        "jobs_nice": 11,
+        "jobs_any": 20,
+        "pct_must": 0.12,
+        "pct_any": 0.267,
+        "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 6,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "by_role": {
+          "Network Engineer": 20
+        },
+        "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 12
+          },
+          {
+            "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "philadelphia",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
+        {
+          "job_id": 4062111,
+          "company_slug": "fpt-is",
+          "company_name": "FPT IS",
+          "external_id": "01000000-5da8-128b-bb75-08df4b625e7b",
+          "title": "Network Security Operations Engineer",
+          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-bb75-08df4b625e7b",
+          "apply_url": "https://careers.fptis.com/vi/jobs/PW3VzP",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-26",
+          "quote": "Script Bash hoặc Python để tự động hoá."
+        },
+        {
+          "job_id": 2355355,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "it-network-engineer",
+          "title": "IT Network Engineer",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/it-network-engineer",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.00c01b17d99c290047ed04cc3b2b1e2d1d8d5c87bd174a75fb32bfcf6a1d09daa65ae692c3902236",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-06",
           "quote": "Build and utilize automation (Gitlab, Ansible, python…) to improve productivity, workflow, and technology deployment"
-        },
-        {
-          "job_id": 1203997,
-          "company_slug": "fpt-telecom",
-          "company_name": "FPT Telecom",
-          "external_id": "26122",
-          "title": "Kỹ sư Nghiên cứu và Phát triển hệ thống WiFi",
-          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26122",
-          "apply_url": "https://fptjobs.com/ky-su-nghien-cuu-va-phat-trien-he-thong-wifi-26122",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-17",
-          "quote": "Tự động hóa & Vận hành: Phát triển các công cụ/script (Python) để tự động hóa quy trình cấu hình và giám sát hiệu suất mạng."
-        },
-        {
-          "job_id": 68125,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "57511944",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP) (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/57511944",
-          "apply_url": "https://jobs.viettel.vn/job/H%C3%A0-N%E1%BB%99i-K%E1%BB%B9-s%C6%B0-T%E1%BB%91i-%C6%B0u-D%E1%BB%8Bch-v%E1%BB%A5-Internet-%28OP%29/57511944/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-01",
-          "quote": "Có khả năng khai thác, xử lý và phân tích dữ liệu bằng Python, SQL hoặc các công cụ phân tích dữ liệu."
         },
         {
           "job_id": 920261,
@@ -1202,35 +1300,61 @@
           "url": "https://techjobs.vn/companies/canonical/jobs/5660661",
           "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/5660661",
           "kind": "must",
-          "seniority": "unknown",
+          "seniority": "mid",
           "seen_at": "2024-03-20",
           "quote": "Fluency in C/C++ and at least one of Rust, Python or Golang"
         },
         {
-          "job_id": 2603202,
-          "company_slug": "fpt-software",
-          "company_name": "FPT Software",
-          "external_id": "559",
-          "title": "Network Engineer",
-          "url": "https://techjobs.vn/companies/fpt-software/jobs/559",
-          "apply_url": "https://career.fpt-software.com/jobs/network-engineer-1789119559098",
-          "kind": "nice",
-          "seniority": "unknown",
-          "seen_at": "2026-09-10",
-          "quote": "Basic scripting or automation knowledge using PowerShell, Bash, or Python is an advantage."
-        },
-        {
-          "job_id": 2410801,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6871",
-          "title": "Senior Network Engineer, GreenNode",
-          "url": "https://techjobs.vn/companies/vng/jobs/6871",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6871-senior-network-engineer-greennode",
+          "job_id": 4083470,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4760753005",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4760753005",
+          "apply_url": "https://www.opswat.com/jobs/4760753005?gh_jid=4760753005",
           "kind": "nice",
           "seniority": "senior",
-          "seen_at": "2026-09-08",
-          "quote": "Working knowledge of Python scripts, YAML, XML, Infrastructure as a Code (Ansible, Terraform) are highly preferred."
+          "seen_at": "2026-12-04",
+          "quote": "AWS hybrid cloud networking and automation with Python, Ansible, or REST APIs."
+        },
+        {
+          "job_id": 3816323,
+          "company_slug": "timo",
+          "company_name": "Timo Digital Bank",
+          "external_id": "115243",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/timo/jobs/115243",
+          "apply_url": "https://timo.vn/career/senior-network-engineer/",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-29",
+          "quote": "Basic Infrastructure as Code (Terraform) or scripting skills (Python/Bash) for cloud network automation."
+        },
+        {
+          "job_id": 3530196,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000151714949",
+          "title": "Senior Network Engineer",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000151714949",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000151714949",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-09-24",
+          "quote": "Network automation and infrastructure-as-code tools such as Python, Ansible, or Terraform."
+        },
+        {
+          "job_id": 4046293,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202504345T00400",
+          "title": "CV/CVC Quản trị mạng viễn thông",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504345T00400",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504345T00400",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2025-04-17",
+          "quote": "Có khả năng lập trình Python, Shell script là 1 lợi thế."
         }
       ]
     }

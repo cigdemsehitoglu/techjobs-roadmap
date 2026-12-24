@@ -1,15 +1,23 @@
-// Demand, tier and citations for each topic of a roadmap, from a set of open jobs.
+// Demand, tier and citations for each topic of a roadmap. Demand counts every job of the window;
+// citations come only from jobs still open on the employer's own site.
 
-import { jobUrl, type JobRow } from "./db.ts";
+import { isEmployerPosting, jobUrl, type JobRow } from "./db.ts";
 import { htmlToLines } from "./html.ts";
 import { findQuote, termPattern, type TermPattern } from "./quote.ts";
 import type { Taxonomy } from "./taxonomy.ts";
 import {
   CORE_MUST_SHARE,
+  DEMAND_WINDOW_DAYS,
   MAX_CITATIONS,
   MAX_CITATIONS_PER_COMPANY,
+  MAX_EMPLOYER_SHARE,
+  MIN_SAMPLE_COMPANIES,
+  MIN_SAMPLE_JOBS,
   RECOMMENDED_ANY_SHARE,
   RECOMMENDED_MUST_SHARE,
+  SAMPLE_SLACK,
+  TIER_BUFFER,
+  TIER_BUFFER_RECOMMENDED_MUST,
 } from "./config.ts";
 import {
   SCHEMA_VERSION,
@@ -18,6 +26,7 @@ import {
   type RoadmapEvidence,
   type RoadmapFile,
   type RoadmapTopicRef,
+  type Sample,
   type SeniorityBand,
   type Tier,
   type TopicDemand,
@@ -32,7 +41,20 @@ function round(value: number): number {
   return Math.round(value * 1000) / 1000;
 }
 
-export function tierFor(pctMust: number, pctAny: number): Tier {
+/**
+ * The tier for a topic's shares. With the previous tier, the topic moves only once a share is past
+ * the threshold by the buffer, so it does not flip back and forth around it.
+ */
+export function tierFor(pctMust: number, pctAny: number, previous?: Tier): Tier {
+  if (previous) {
+    const core = previous === "core" ? CORE_MUST_SHARE - TIER_BUFFER : CORE_MUST_SHARE + TIER_BUFFER;
+    if (pctMust >= core) return "core";
+    const sign = previous === "optional" ? 1 : -1;
+    return pctMust >= RECOMMENDED_MUST_SHARE + sign * TIER_BUFFER_RECOMMENDED_MUST ||
+      pctAny >= RECOMMENDED_ANY_SHARE + sign * TIER_BUFFER
+      ? "recommended"
+      : "optional";
+  }
   if (pctMust >= CORE_MUST_SHARE) return "core";
   if (pctMust >= RECOMMENDED_MUST_SHARE || pctAny >= RECOMMENDED_ANY_SHARE) return "recommended";
   return "optional";
@@ -66,16 +88,25 @@ export function topicPatterns(ref: RoadmapTopicRef, taxonomy: Taxonomy): TermPat
   return patterns.sort((a, b) => b.term.length - a.term.length);
 }
 
+/** Too few jobs or companies, or one employer behind too many of them, to call a topic core. */
+export function sampleSize(jobs: Pick<JobRow, "company_slug">[], previous?: Sample): Sample {
+  const slack = previous === "ok" ? SAMPLE_SLACK : 0;
+  const perCompany = new Map<string, number>();
+  for (const job of jobs) perCompany.set(job.company_slug, (perCompany.get(job.company_slug) ?? 0) + 1);
+  const largest = Math.max(0, ...perCompany.values());
+  if (jobs.length < MIN_SAMPLE_JOBS * (1 - slack) || perCompany.size < MIN_SAMPLE_COMPANIES * (1 - slack)) return "small";
+  return largest / jobs.length > MAX_EMPLOYER_SHARE * (1 + slack) ? "one_employer" : "ok";
+}
+
 interface Candidate {
   job: JobRow;
   kind: "must" | "nice";
-  quote: string | null;
+  quote: string;
 }
 
 function pickCitations(candidates: Candidate[]): Candidate[] {
   const ordered = [...candidates].sort((a, b) => {
     if (a.kind !== b.kind) return a.kind === "must" ? -1 : 1;
-    if (Boolean(a.quote) !== Boolean(b.quote)) return a.quote ? -1 : 1;
     const seen = (b.job.seen_at ?? "").localeCompare(a.job.seen_at ?? "");
     return seen !== 0 ? seen : a.job.id - b.job.id;
   });
@@ -88,12 +119,12 @@ function pickCitations(candidates: Candidate[]): Candidate[] {
       if (picked.length >= MAX_CITATIONS) break;
       if (picked.includes(c)) continue;
       // Reposted jobs share their text; the same line twice adds no evidence.
-      if (c.quote && quotes.has(c.quote)) continue;
+      if (quotes.has(c.quote)) continue;
       const n = perCompany.get(c.job.company_slug) ?? 0;
       if (n >= limit) continue;
       picked.push(c);
       perCompany.set(c.job.company_slug, n + 1);
-      if (c.quote) quotes.add(c.quote);
+      quotes.add(c.quote);
     }
   }
   return picked;
@@ -104,13 +135,14 @@ export function topicEvidence(
   jobs: JobRow[],
   taxonomy: Taxonomy,
   texts: JobTextCache,
+  previous?: Tier,
 ): TopicEvidence {
   const profileSlugs = new Set(ref.skills.flatMap((s) => taxonomy.profileSlugs(s)));
   const patterns = topicPatterns(ref, taxonomy);
   const bySeniority = emptyBands();
   const byRole: Record<string, number> = {};
   const byCity = new Map<string, number>();
-  const candidates: Candidate[] = [];
+  const matches: { job: JobRow; kind: "must" | "nice" }[] = [];
   let must = 0;
   let nice = 0;
   for (const job of jobs) {
@@ -121,13 +153,15 @@ export function topicEvidence(
     bySeniority[job.seniority]++;
     byRole[job.role_bucket] = (byRole[job.role_bucket] ?? 0) + 1;
     if (job.city) byCity.set(job.city, (byCity.get(job.city) ?? 0) + 1);
-    candidates.push({ job, kind, quote: null });
+    matches.push({ job, kind });
   }
-  // Quotes only for the jobs that can still be cited: cheaper than quoting every match.
-  const sorted = [...candidates].sort((a, b) =>
-    a.kind !== b.kind ? (a.kind === "must" ? -1 : 1) : (b.job.seen_at ?? "").localeCompare(a.job.seen_at ?? ""),
-  );
-  for (const c of sorted.slice(0, 60)) c.quote = findQuote(texts.lines(c.job), patterns);
+  // A citation is a link a reader can open and a line they can read there, so both are required.
+  const candidates: Candidate[] = [];
+  for (const { job, kind } of matches) {
+    if (!job.open || !isEmployerPosting(job.apply_url)) continue;
+    const quote = findQuote(texts.lines(job), patterns);
+    if (quote) candidates.push({ job, kind, quote });
+  }
 
   const total = jobs.length || 1;
   const demand: TopicDemand = {
@@ -143,7 +177,7 @@ export function topicEvidence(
       .slice(0, 3)
       .map(([city, n]) => ({ city, jobs: n })),
   };
-  const citations: Citation[] = pickCitations(sorted.slice(0, 60)).map(({ job, kind, quote }) => ({
+  const citations: Citation[] = pickCitations(candidates).map(({ job, kind, quote }) => ({
     job_id: job.id,
     company_slug: job.company_slug,
     company_name: job.company_name,
@@ -158,10 +192,17 @@ export function topicEvidence(
   }));
   return {
     skills: [...ref.skills],
-    tier: tierFor(demand.pct_must, demand.pct_any),
+    tier: tierFor(demand.pct_must, demand.pct_any, previous),
     demand,
     citations,
   };
+}
+
+/** The topic's last tier, unless it was computed another way (older schema) or for other skills. */
+export function previousTier(previous: RoadmapEvidence | null, ref: RoadmapTopicRef): Tier | undefined {
+  if (previous?.schema_version !== SCHEMA_VERSION) return undefined;
+  const topic = previous.topics[ref.topic];
+  return topic && JSON.stringify(topic.skills) === JSON.stringify(ref.skills) ? topic.tier : undefined;
 }
 
 export function roadmapEvidence(
@@ -169,6 +210,7 @@ export function roadmapEvidence(
   jobs: JobRow[],
   taxonomy: Taxonomy,
   snapshotDate: string,
+  previous: RoadmapEvidence | null = null,
 ): RoadmapEvidence {
   const texts = new JobTextCache();
   const jobsBySeniority = emptyBands();
@@ -179,13 +221,18 @@ export function roadmapEvidence(
   }
   const topics: Record<string, TopicEvidence> = {};
   for (const section of roadmap.sections) {
-    for (const ref of section.topics) topics[ref.topic] = topicEvidence(ref, jobs, taxonomy, texts);
+    for (const ref of section.topics) {
+      topics[ref.topic] = topicEvidence(ref, jobs, taxonomy, texts, previousTier(previous, ref));
+    }
   }
   return {
     schema_version: SCHEMA_VERSION,
     roadmap: roadmap.slug,
     snapshot_date: snapshotDate,
-    open_jobs: jobs.length,
+    window_days: DEMAND_WINDOW_DAYS,
+    jobs: jobs.length,
+    open_jobs: jobs.filter((j) => j.open).length,
+    sample: sampleSize(jobs, previous?.schema_version === SCHEMA_VERSION ? previous.sample : undefined),
     companies: new Set(jobs.map((j) => j.company_slug)).size,
     jobs_by_seniority: jobsBySeniority,
     jobs_by_role: jobsByRole,

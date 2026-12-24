@@ -145,5 +145,21 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "engine",
+      "title": {
+        "vi": "Hệ quản trị cơ sở dữ liệu",
+        "en": "Database engine"
+      },
+      "topics": [
+        "sql-server",
+        "postgresql",
+        "mysql",
+        "oracle-db"
+      ],
+      "primary": true
+    }
   ]
 }

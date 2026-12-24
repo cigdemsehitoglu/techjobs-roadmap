@@ -1,1 +1,1 @@
-A roadmap for Data Analysts and BI in Vietnam, built from the jobs open on techjobs.vn. SQL and Excel are the two most common requirements, followed by Python, Power BI and Tableau. An analyst's value is turning data into answers and recommendations for decision makers.
+A roadmap for Data Analysts and BI in Vietnam, built from the jobs on techjobs.vn. SQL and Excel are the two most common requirements, followed by Python, Power BI and Tableau. An analyst's value is turning data into answers and recommendations for decision makers.

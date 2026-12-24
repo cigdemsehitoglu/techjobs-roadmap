@@ -1,5 +1,6 @@
 // Assembles dist/roadmaps.json from content, evidence and taxonomy.
 
+import { existsSync, readFileSync } from "node:fs";
 import {
   findRole,
   loadEvidence,
@@ -8,8 +9,10 @@ import {
   loadRoles,
   loadTaxonomy,
   loadTopic,
+  paths,
   writtenRoadmaps,
 } from "./content.ts";
+import { KEEP_PUBLISHED_JOBS, MIN_PUBLISH_JOBS } from "./config.ts";
 import {
   LOCALES,
   SCHEMA_VERSION,
@@ -20,8 +23,20 @@ import {
   type TopicContent,
 } from "./types.ts";
 
-/** `evidenceFor` supplies each roadmap's evidence: the committed evidence/<slug>.json by default. */
-export function buildBundle(evidenceFor: (slug: string) => RoadmapEvidence | null = loadEvidence): Bundle {
+/** Roadmaps in the committed dist/roadmaps.json, which the site publishes. */
+export function publishedInDist(): Set<string> {
+  if (!existsSync(paths.bundle)) return new Set();
+  return new Set((JSON.parse(readFileSync(paths.bundle, "utf8")) as Bundle).roadmaps.map((r) => r.slug));
+}
+
+/**
+ * `evidenceFor` supplies each roadmap's evidence: the committed evidence/<slug>.json by default.
+ * `published` names the roadmaps already on the site, by default those in dist/.
+ */
+export function buildBundle(
+  evidenceFor: (slug: string) => RoadmapEvidence | null = loadEvidence,
+  published: ReadonlySet<string> = publishedInDist(),
+): Bundle {
   const roles = loadRoles();
   const taxonomy = loadTaxonomy();
   const roadmaps: BundleRoadmap[] = [];
@@ -33,6 +48,7 @@ export function buildBundle(evidenceFor: (slug: string) => RoadmapEvidence | nul
     const file = loadRoadmap(slug);
     const evidence = evidenceFor(slug);
     if (!evidence) throw new Error(`${slug}: no evidence/${slug}.json; run npm run evidence first`);
+    if (evidence.jobs < (published.has(slug) ? KEEP_PUBLISHED_JOBS : MIN_PUBLISH_JOBS)) continue;
     if (evidence.snapshot_date > snapshot) snapshot = evidence.snapshot_date;
     const sections = file.sections.map((section) => ({
       id: section.id,
@@ -49,7 +65,7 @@ export function buildBundle(evidenceFor: (slug: string) => RoadmapEvidence | nul
           }
           topics[ref.topic] = content;
         }
-        return { id: ref.topic, ...ev };
+        return { id: ref.topic, ...ev, ...(ref.only_with ? { only_with: ref.only_with } : {}) };
       }),
     }));
     roadmaps.push({
@@ -59,11 +75,15 @@ export function buildBundle(evidenceFor: (slug: string) => RoadmapEvidence | nul
       intro: loadRoadmapIntro(slug),
       role_buckets: role.role_buckets,
       snapshot_date: evidence.snapshot_date,
+      window_days: evidence.window_days,
+      jobs: evidence.jobs,
       open_jobs: evidence.open_jobs,
       companies: evidence.companies,
+      sample: evidence.sample,
       jobs_by_seniority: evidence.jobs_by_seniority,
       jobs_by_role: evidence.jobs_by_role,
       sections,
+      choices: file.choices ?? [],
     });
   }
 

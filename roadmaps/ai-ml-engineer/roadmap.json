@@ -228,5 +228,30 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "dl-framework",
+      "title": {
+        "vi": "Framework deep learning",
+        "en": "Deep learning framework"
+      },
+      "topics": [
+        "pytorch",
+        "tensorflow"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
+      ]
+    }
   ]
 }

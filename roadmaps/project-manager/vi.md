@@ -1,1 +1,1 @@
-Lộ trình cho Project Manager, PMO và Scrum Master tại Việt Nam, dựng từ các job đang tuyển trên techjobs.vn. Quản lý dự án, Agile, quản lý rủi ro và làm việc với các bên liên quan là bốn yêu cầu lớn nhất; dự án outsource còn đòi kiểm soát phạm vi, chi phí và nhà cung cấp chặt chẽ.
+Lộ trình cho Project Manager, PMO và Scrum Master tại Việt Nam, dựng từ các job trên techjobs.vn. Quản lý dự án, Agile, quản lý rủi ro và làm việc với các bên liên quan là bốn yêu cầu lớn nhất; dự án outsource còn đòi kiểm soát phạm vi, chi phí và nhà cung cấp chặt chẽ.

@@ -1,1 +1,1 @@
-Lộ trình cho Mobile Developer tại Việt Nam, dựng từ các job mobile đang tuyển trên techjobs.vn. Native vẫn chiếm đa số: Kotlin cho Android và Swift cho iOS, kèm kiến trúc MVVM và Clean Architecture. Flutter và React Native là lựa chọn cross-platform phổ biến ở startup và công ty outsourcing.
+Lộ trình cho Mobile Developer tại Việt Nam, dựng từ các job mobile trên techjobs.vn. Native vẫn chiếm đa số: Kotlin cho Android và Swift cho iOS, kèm kiến trúc MVVM và Clean Architecture. Flutter và React Native là lựa chọn cross-platform phổ biến ở startup và công ty outsourcing.

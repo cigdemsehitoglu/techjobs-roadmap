@@ -1,1 +1,1 @@
-A roadmap for Fullstack Developers in Vietnam, built from the fullstack jobs open on techjobs.vn. The most common pairing is React on the frontend with Java/Spring Boot or Node.js on the backend, plus TypeScript, SQL, Docker and CI/CD. Get solid on one side first, then grow into the other.
+A roadmap for Fullstack Developers in Vietnam, built from the fullstack jobs on techjobs.vn. The most common pairing is React on the frontend with Java/Spring Boot or Node.js on the backend, plus TypeScript, SQL, Docker and CI/CD. Get solid on one side first, then grow into the other.

@@ -136,7 +136,7 @@ function TopicBody({
   return (
     <>
       <header className="flex flex-col gap-2 pr-8">
-        <TierLabel tier={topic.tier} locale={locale} />
+        {data.sample === "ok" && <TierLabel tier={topic.tier} locale={locale} />}
         <h2 id="topic-title" className="font-heading text-title font-semibold">
           {topic.title}
         </h2>
@@ -186,9 +186,10 @@ function TopicBody({
       <section className="flex flex-col gap-2">
         <div>
           <h3 className={LEGEND}>{t.panel.evidence}</h3>
-          <p className="text-micro text-muted-foreground">{t.panel.evidenceHint}</p>
+          {topic.citations.length > 0 && <p className="text-micro text-muted-foreground">{t.panel.evidenceHint}</p>}
         </div>
-        <ul className="flex flex-col divide-y divide-border rounded-lg ring-1 ring-border/80">
+        {topic.citations.length === 0 && <p className="text-xs text-muted-foreground">{t.panel.noCitation}</p>}
+        <ul className="flex flex-col divide-y divide-border rounded-lg ring-1 ring-border/80 empty:hidden">
           {topic.citations.map((c) => (
             <li key={c.job_id} className="flex flex-col gap-1 px-3 py-2.5">
               <div className="flex items-center gap-2 text-xs">
@@ -201,11 +202,7 @@ function TopicBody({
               <OutLink url={c.url} className="font-medium">
                 {c.title}
               </OutLink>
-              {c.quote ? (
-                <blockquote className="border-l-2 border-border pl-2 text-xs text-muted-foreground">“{c.quote}”</blockquote>
-              ) : (
-                <p className="text-xs italic text-muted-foreground">{t.panel.noQuote}</p>
-              )}
+              <blockquote className="border-l-2 border-border pl-2 text-xs text-muted-foreground">“{c.quote}”</blockquote>
               {c.apply_url && (
                 <OutLink url={c.apply_url} className="inline-flex w-fit items-center gap-1 text-xs text-muted-foreground">
                   {t.panel.original}

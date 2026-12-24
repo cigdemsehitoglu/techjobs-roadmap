@@ -122,5 +122,18 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "java",
+        "aspnet-core"
+      ]
+    }
   ]
 }

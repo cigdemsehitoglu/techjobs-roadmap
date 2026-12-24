@@ -1,1 +1,1 @@
-A roadmap for System Administrators in Vietnam, built from the jobs open on techjobs.vn. Linux leads, but Windows Server, Active Directory and VMware virtualisation remain very common in enterprises. The role increasingly needs scripting, cloud and monitoring too.
+A roadmap for System Administrators in Vietnam, built from the jobs on techjobs.vn. Linux leads, but Windows Server, Active Directory and VMware virtualisation remain very common in enterprises. The role increasingly needs scripting, cloud and monitoring too.

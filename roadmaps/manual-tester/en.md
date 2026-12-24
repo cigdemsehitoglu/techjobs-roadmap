@@ -1,1 +1,1 @@
-A roadmap for Manual Testers and QC in Vietnam, built from the jobs open on techjobs.vn. Test case design, API testing with Postman, SQL and Jira are the most common requirements. Many JDs list automation as a plus, so it is the natural next step.
+A roadmap for Manual Testers and QC in Vietnam, built from the jobs on techjobs.vn. Test case design, API testing with Postman, SQL and Jira are the most common requirements. Many JDs list automation as a plus, so it is the natural next step.

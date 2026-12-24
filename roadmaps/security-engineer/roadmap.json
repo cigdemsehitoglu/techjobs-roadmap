@@ -244,5 +244,19 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
+      ]
+    }
   ]
 }

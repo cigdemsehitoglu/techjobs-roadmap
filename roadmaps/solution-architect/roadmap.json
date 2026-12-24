@@ -275,5 +275,42 @@
         }
       ]
     }
+  ],
+  "choices": [
+    {
+      "id": "language",
+      "title": {
+        "vi": "Ngôn ngữ lập trình",
+        "en": "Programming language"
+      },
+      "topics": [
+        "java",
+        "python",
+        "nodejs"
+      ]
+    },
+    {
+      "id": "relational-db",
+      "title": {
+        "vi": "Cơ sở dữ liệu quan hệ",
+        "en": "Relational database"
+      },
+      "topics": [
+        "postgresql",
+        "mysql"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
+      ]
+    }
   ]
 }

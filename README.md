@@ -9,6 +9,7 @@ Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike r
 - **Demand:** how many jobs open at some point in the last 90 days list the topic as a requirement or a plus, split by seniority.
 - **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier. A level with at least 30 jobs at 15 companies, none above 20%, also has tiers of its own (`tier_by_level`).
 - **Citations:** open postings on the employers' own career pages, each with the company, the job title, the JD line that asks for the skill and a link.
+- **Jobs abroad:** a role still rare in Vietnam (Forward Deployed Engineer) also counts jobs from companies abroad, read once from their public job boards. The roadmap says how many, and they leave the 90-day window like any other job.
 - **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough; techjobs.vn counts them as one when it compares a CV.
 
 Signed-in users on techjobs.vn can compare their CV with a roadmap and see which topics they still lack, ranked by how many jobs ask for them.
@@ -22,6 +23,7 @@ Signed-in users on techjobs.vn can compare their CV with a roadmap and see which
 | `topics/<topic>/{vi,en}.md` | Topic text, shared by every roadmap that uses the topic |
 | `roadmaps/<slug>/roadmap.json` | Sections and topics of one roadmap, with the skill slugs each topic stands for |
 | `roadmaps/<slug>/{vi,en}.md` | Roadmap intro |
+| `abroad/<slug>.json` | Jobs outside Vietnam a roadmap also counts: skills per job, the JD line for each, and the link |
 | `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
 | `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
 | `scripts/` | Generators and checks (Node, no dependencies) |

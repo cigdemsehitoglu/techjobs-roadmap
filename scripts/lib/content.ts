@@ -7,6 +7,7 @@ import { Taxonomy } from "./taxonomy.ts";
 import {
   LOCALES,
   RESOURCE_TYPES,
+  type AbroadFile,
   type Locale,
   type Localized,
   type Resource,
@@ -27,6 +28,7 @@ export const paths = {
   roadmaps: join(ROOT, "roadmaps"),
   topics: join(ROOT, "topics"),
   evidence: join(ROOT, "evidence"),
+  abroad: join(ROOT, "abroad"),
   bundle: join(ROOT, "dist", "roadmaps.json"),
 };
 
@@ -81,6 +83,12 @@ export function evidencePath(slug: string): string {
 export function loadEvidence(slug: string): RoadmapEvidence | null {
   const path = evidencePath(slug);
   return existsSync(path) ? readJson<RoadmapEvidence>(path) : null;
+}
+
+/** Jobs outside Vietnam a roadmap counts besides the local ones, or null when it has none. */
+export function loadAbroad(slug: string): AbroadFile | null {
+  const path = join(paths.abroad, `${slug}.json`);
+  return existsSync(path) ? readJson<AbroadFile>(path) : null;
 }
 
 export function topicPath(topic: string, locale: Locale): string {

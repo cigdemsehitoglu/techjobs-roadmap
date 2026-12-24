@@ -10,6 +10,7 @@ COPY topics ./topics
 COPY roadmaps ./roadmaps
 # The first run's last tiers: later runs read them from the bundle the site has.
 COPY evidence ./evidence
+COPY abroad ./abroad
 
 # A broken roadmap stops the build here, not the job at night.
 RUN node scripts/bundle.ts && node scripts/validate.ts && rm -r dist

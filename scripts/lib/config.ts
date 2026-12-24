@@ -36,8 +36,13 @@ export const KEEP_PUBLISHED_JOBS = 30;
 
 /** The daily refresh takes a role that lost more than this share of its jobs, open jobs, skill mentions or quotes since the last run for a data fault… */
 export const MAX_DAILY_DROP = 0.5;
+/** Open jobs are only checked for a drop from this many: a small role goes from 7 to 3 on its own. */
+export const MIN_OPEN_FOR_DROP = 20;
 /** …and keeps the last good numbers for this many days, then believes the new ones. */
 export const KEEP_LAST_GOOD_DAYS = 7;
+
+/** The scripts start warning this many days before jobs collected abroad leave the window. */
+export const ABROAD_WARN_DAYS = 28;
 
 /** Below any of these the sample is "small": readers show the shares with a note and no tier. */
 export const MIN_SAMPLE_JOBS = 100;

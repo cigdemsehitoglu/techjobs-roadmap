@@ -3297,6 +3297,17 @@
         "proof of concept"
       ]
     },
+    "product-feedback": {
+      "label": "Product feedback",
+      "category": "business",
+      "same_as": [
+        "customer-feedback-loop"
+      ],
+      "aliases": [
+        "product feedback",
+        "customer feedback"
+      ]
+    },
     "product-management": {
       "label": "Product management",
       "category": "business",
@@ -3343,6 +3354,19 @@
       ],
       "parents": [
         "product-management"
+      ]
+    },
+    "production-deployment": {
+      "label": "Production deployment",
+      "category": "practice",
+      "same_as": [
+        "production-ai-deployments",
+        "deployment-to-production"
+      ],
+      "aliases": [
+        "production deployment",
+        "deploy to production",
+        "production rollout"
       ]
     },
     "program-management": {
@@ -3503,6 +3527,18 @@
       ],
       "parents": [
         "llm"
+      ]
+    },
+    "rapid-prototyping": {
+      "label": "Rapid prototyping",
+      "category": "practice",
+      "same_as": [
+        "ai-poc-delivery"
+      ],
+      "aliases": [
+        "rapid prototyping",
+        "prototype quickly",
+        "working prototypes"
       ]
     },
     "react": {

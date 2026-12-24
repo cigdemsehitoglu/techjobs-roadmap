@@ -4,9 +4,9 @@ import { existsSync, readFileSync, renameSync, rmSync, writeFileSync } from "nod
 import { hostname } from "node:os";
 import type { DatabaseSync } from "node:sqlite";
 import { buildBundle, serializeBundle } from "./bundle.ts";
-import { findRole, loadEvidence, loadRoadmap, loadTaxonomy, writtenRoadmaps } from "./content.ts";
-import { loadRoleJobs, snapshotDate } from "./db.ts";
-import { KEEP_LAST_GOOD_DAYS, MAX_DAILY_DROP } from "./config.ts";
+import { findRole, loadAbroad, loadEvidence, loadRoadmap, loadTaxonomy, writtenRoadmaps } from "./content.ts";
+import { loadRoadmapJobs, snapshotDate } from "./db.ts";
+import { KEEP_LAST_GOOD_DAYS, MAX_DAILY_DROP, MIN_OPEN_FOR_DROP } from "./config.ts";
 import { previousTiers, roadmapEvidence } from "./evidence.ts";
 import { SCHEMA_VERSION, type Bundle, type RoadmapEvidence, type RoadmapFile } from "./types.ts";
 
@@ -31,6 +31,7 @@ export function evidenceFromBundle(bundle: Bundle, slug: string): RoadmapEvidenc
     window_days: roadmap.window_days,
     jobs: roadmap.jobs,
     open_jobs: roadmap.open_jobs,
+    ...(roadmap.abroad ? { abroad: roadmap.abroad } : {}),
     companies: roadmap.companies,
     sample: roadmap.sample,
     jobs_by_seniority: roadmap.jobs_by_seniority,
@@ -62,7 +63,7 @@ function quotes(evidence: RoadmapEvidence): number {
 function suddenDrop(before: RoadmapEvidence, now: RoadmapEvidence): string | null {
   const counts: [string, number, number][] = [
     ["jobs", before.jobs, now.jobs],
-    ["open jobs", before.open_jobs, now.open_jobs],
+    ...(before.open_jobs >= MIN_OPEN_FOR_DROP ? [["open jobs", before.open_jobs, now.open_jobs] as [string, number, number]] : []),
     ["skill mentions", mentions(before), mentions(now)],
     ["quotes", quotes(before), quotes(now)],
   ];
@@ -129,11 +130,12 @@ export function refreshBundle(
   const fresh = new Map<string, RoadmapEvidence>();
   const last = new Map<string, RoadmapEvidence>();
   for (const slug of writtenRoadmaps()) {
-    const buckets = findRole(slug).role_buckets;
-    const previous = lastEvidence(installed, slug, buckets);
+    const role = findRole(slug);
+    const abroad = loadAbroad(slug);
+    const previous = lastEvidence(installed, slug, role.role_buckets);
     if (previous?.schema_version === SCHEMA_VERSION) last.set(slug, previous);
-    const jobs = loadRoleJobs(db, buckets, date);
-    fresh.set(slug, roadmapEvidence(loadRoadmap(slug), jobs, taxonomy, date, previous));
+    const jobs = loadRoadmapJobs(db, role, abroad, date);
+    fresh.set(slug, roadmapEvidence(loadRoadmap(slug), jobs, taxonomy, date, previous, abroad?.collected_at));
   }
   const { evidence, kept } = pickEvidence(fresh, last, { acceptDrop });
   const published = installed ? new Set(installed.roadmaps.map((r) => r.slug)) : undefined;

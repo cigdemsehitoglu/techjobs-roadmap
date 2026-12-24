@@ -1,0 +1,338 @@
+{
+  "slug": "forward-deployed-engineer",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": {
+        "vi": "Nền tảng lập trình",
+        "en": "Programming foundations"
+      },
+      "topics": [
+        {
+          "topic": "python",
+          "skills": [
+            "python"
+          ]
+        },
+        {
+          "topic": "typescript",
+          "skills": [
+            "typescript"
+          ]
+        },
+        {
+          "topic": "javascript",
+          "skills": [
+            "javascript"
+          ]
+        },
+        {
+          "topic": "react",
+          "skills": [
+            "react"
+          ]
+        },
+        {
+          "topic": "nodejs",
+          "skills": [
+            "node-js"
+          ]
+        },
+        {
+          "topic": "java",
+          "skills": [
+            "java"
+          ]
+        },
+        {
+          "topic": "go",
+          "skills": [
+            "go"
+          ]
+        },
+        {
+          "topic": "sql",
+          "skills": [
+            "sql"
+          ]
+        },
+        {
+          "topic": "ai-coding-tools",
+          "skills": [
+            "ai-coding-tools"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": {
+        "vi": "Hệ thống và tích hợp",
+        "en": "Systems and integration"
+      },
+      "topics": [
+        {
+          "topic": "rest-api",
+          "skills": [
+            "rest-api",
+            "api-design"
+          ]
+        },
+        {
+          "topic": "system-integration",
+          "skills": [
+            "system-integration"
+          ]
+        },
+        {
+          "topic": "system-design",
+          "skills": [
+            "system-design"
+          ]
+        },
+        {
+          "topic": "solution-architecture",
+          "skills": [
+            "solution-architecture"
+          ]
+        },
+        {
+          "topic": "database-design",
+          "skills": [
+            "database-design",
+            "databases"
+          ]
+        },
+        {
+          "topic": "etl",
+          "skills": [
+            "etl"
+          ]
+        },
+        {
+          "topic": "distributed-systems",
+          "skills": [
+            "distributed-systems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": {
+        "vi": "Ứng dụng LLM",
+        "en": "LLM applications"
+      },
+      "topics": [
+        {
+          "topic": "llm",
+          "skills": [
+            "llm"
+          ]
+        },
+        {
+          "topic": "prompt-engineering",
+          "skills": [
+            "prompt-engineering"
+          ]
+        },
+        {
+          "topic": "rag",
+          "skills": [
+            "rag"
+          ]
+        },
+        {
+          "topic": "ai-agents",
+          "skills": [
+            "ai-agents"
+          ]
+        },
+        {
+          "topic": "llm-evaluation",
+          "skills": [
+            "llm-evaluation"
+          ]
+        },
+        {
+          "topic": "langchain",
+          "skills": [
+            "langchain"
+          ]
+        },
+        {
+          "topic": "machine-learning",
+          "skills": [
+            "machine-learning"
+          ]
+        },
+        {
+          "topic": "fine-tuning",
+          "skills": [
+            "fine-tuning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "title": {
+        "vi": "Đưa lên production tại khách hàng",
+        "en": "Production at the customer"
+      },
+      "topics": [
+        {
+          "topic": "production-deployment",
+          "skills": [
+            "production-deployment"
+          ]
+        },
+        {
+          "topic": "aws",
+          "skills": [
+            "aws"
+          ]
+        },
+        {
+          "topic": "azure",
+          "skills": [
+            "azure"
+          ]
+        },
+        {
+          "topic": "gcp",
+          "skills": [
+            "gcp"
+          ]
+        },
+        {
+          "topic": "docker",
+          "skills": [
+            "docker"
+          ]
+        },
+        {
+          "topic": "kubernetes",
+          "skills": [
+            "kubernetes"
+          ]
+        },
+        {
+          "topic": "ci-cd",
+          "skills": [
+            "ci-cd"
+          ]
+        },
+        {
+          "topic": "mlops",
+          "skills": [
+            "mlops"
+          ]
+        },
+        {
+          "topic": "observability",
+          "skills": [
+            "observability",
+            "monitoring"
+          ]
+        },
+        {
+          "topic": "troubleshooting",
+          "skills": [
+            "troubleshooting",
+            "debugging"
+          ]
+        },
+        {
+          "topic": "networking",
+          "skills": [
+            "networking"
+          ]
+        },
+        {
+          "topic": "iam",
+          "skills": [
+            "iam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customer",
+      "title": {
+        "vi": "Làm việc với khách hàng",
+        "en": "Working with customers"
+      },
+      "topics": [
+        {
+          "topic": "solution-consulting",
+          "skills": [
+            "solution-consulting"
+          ]
+        },
+        {
+          "topic": "requirements-analysis",
+          "skills": [
+            "requirements-analysis"
+          ]
+        },
+        {
+          "topic": "rapid-prototyping",
+          "skills": [
+            "rapid-prototyping"
+          ]
+        },
+        {
+          "topic": "product-demo",
+          "skills": [
+            "product-demo"
+          ]
+        },
+        {
+          "topic": "stakeholder-management",
+          "skills": [
+            "stakeholder-management"
+          ]
+        },
+        {
+          "topic": "communication",
+          "skills": [
+            "communication"
+          ]
+        },
+        {
+          "topic": "project-management",
+          "skills": [
+            "project-management"
+          ]
+        },
+        {
+          "topic": "user-training",
+          "skills": [
+            "user-training"
+          ]
+        },
+        {
+          "topic": "product-feedback",
+          "skills": [
+            "product-feedback"
+          ]
+        }
+      ]
+    }
+  ],
+  "choices": [
+    {
+      "id": "cloud",
+      "title": {
+        "vi": "Nền tảng cloud",
+        "en": "Cloud platform"
+      },
+      "topics": [
+        "aws",
+        "azure",
+        "gcp"
+      ]
+    }
+  ]
+}

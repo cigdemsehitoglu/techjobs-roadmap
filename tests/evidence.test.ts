@@ -1,10 +1,10 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { isEmployerPosting, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
+import { abroadExpiry, abroadJobs, isEmployerPosting, loadRoadmapJobs, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
 import { jobKind, previousTiers, rankedLevels, roadmapEvidence, sampleSize, tierFor } from "../scripts/lib/evidence.ts";
 import { Taxonomy } from "../scripts/lib/taxonomy.ts";
-import type { RoadmapFile } from "../scripts/lib/types.ts";
+import type { AbroadFile, RoadmapFile } from "../scripts/lib/types.ts";
 
 const taxonomy = new Taxonomy({
   skills: {
@@ -237,14 +237,19 @@ describe("levels", () => {
   });
 });
 
-describe("loadRoleJobs", () => {
-  it("reads the jobs open at some point in the window", () => {
-    const db = new DatabaseSync(":memory:");
-    db.exec(`CREATE TABLE companies (slug TEXT, name TEXT);
+function jobsDb(): DatabaseSync {
+  const db = new DatabaseSync(":memory:");
+  db.exec(`CREATE TABLE companies (slug TEXT, name TEXT);
       CREATE TABLE jobs (id INTEGER, company_slug TEXT, external_id TEXT, title TEXT, apply_url TEXT, description TEXT,
         posted_at TEXT, first_seen_at TEXT, last_seen_at TEXT, closed_at TEXT, missing_since TEXT);
       CREATE TABLE job_profiles (job_id INTEGER, role_bucket TEXT, seniority TEXT, geo_city TEXT,
         skills_must_have TEXT, skills_nice_to_have TEXT, insufficient_jd TEXT);`);
+  return db;
+}
+
+describe("loadRoleJobs", () => {
+  it("reads the jobs open at some point in the window", () => {
+    const db = jobsDb();
     const add = (id: number, first: string, closed: string | null, missing: string | null = null, thin = "0", seen = "2026-12-22T01:00:00Z") => {
       db.prepare("INSERT INTO jobs VALUES (?, ?, ?, ?, NULL, '', NULL, ?, ?, ?, ?)").run(id, `c${id}`, `e${id}`, "Dev", first, seen, closed, missing);
       db.prepare("INSERT INTO job_profiles VALUES (?, 'Backend Developer', 'mid', NULL, '[]', '[]', ?)").run(id, thin);
@@ -260,5 +265,53 @@ describe("loadRoleJobs", () => {
     const jobs = loadRoleJobs(db, ["Backend Developer"], "2026-12-22", 90);
     assert.deepEqual(jobs.map((j) => [j.id, j.open]), [[1, true], [2, false], [6, false], [7, false]]);
     db.close();
+  });
+});
+
+describe("jobs abroad", () => {
+  const file: AbroadFile = {
+    collected_at: "2026-12-24",
+    jobs: [
+      {
+        company_slug: "acme", company_name: "Acme", title: "Forward Deployed Engineer", url: "https://jobs.example.com/1", location: "Paris",
+        seniority: "mid", seen_at: "2026-12-01", must: ["kafka"], nice: ["go"], quotes: { kafka: "You run Kafka in production.", go: "Go is a plus." },
+      },
+    ],
+  };
+
+  it("counts them from the day they were collected until the window has passed", () => {
+    assert.equal(abroadJobs(null, "2026-12-24").length, 0);
+    // The jobs database can be a few days older than the file.
+    assert.equal(abroadJobs(file, "2026-12-22", 90).length, 1);
+    assert.equal(abroadJobs(file, "2027-03-23", 90).length, 1);
+    assert.equal(abroadJobs(file, "2027-03-24", 90).length, 0);
+  });
+
+  it("picks local jobs by title words, whatever their role", () => {
+    const db = jobsDb();
+    ["Forward-Deployed Engineer", "AI Engineer (FDE)", "FDEX Clerk", "Backend Engineer"].forEach((title, id) => {
+      db.prepare("INSERT INTO jobs VALUES (?, ?, ?, ?, NULL, '', NULL, '2026-12-01', '2026-12-22', NULL, NULL)").run(id + 1, `c${id}`, `e${id}`, title);
+      db.prepare("INSERT INTO job_profiles VALUES (?, 'Backend Developer', 'mid', NULL, '[]', '[]', '0')").run(id + 1);
+    });
+    const jobs = loadRoadmapJobs(db, { role_buckets: [], title_terms: ["forward deployed", "FDE"] }, file, "2026-12-22");
+    assert.deepEqual(jobs.map((j) => j.id), [1, 2, -1]);
+    db.close();
+  });
+
+  it("quotes the stored line and links the employer's page, after jobs in Vietnam", () => {
+    const local = job({ seen_at: "2026-11-01", must: ["kafka"], description: "<p>Experience with Kafka is required.</p>" });
+    const ev = roadmapEvidence(roadmap, [...abroadJobs(file, "2026-12-24"), local], taxonomy, "2026-12-24", null, file.collected_at);
+    const [first, second] = ev.topics.kafka.citations;
+    assert.equal(first.job_id, local.id);
+    assert.deepEqual([second.url, second.quote, second.abroad], ["https://jobs.example.com/1", "You run Kafka in production.", true]);
+    assert.equal(ev.topics.go.citations[0].kind, "nice");
+    assert.deepEqual([ev.jobs, ev.open_jobs, ev.abroad], [2, 1, { jobs: 1, companies: 1, collected_at: "2026-12-24" }]);
+  });
+
+  it("warns before they leave the window", () => {
+    assert.equal(abroadExpiry("fde", null, "2027-06-01"), null);
+    assert.equal(abroadExpiry("fde", file, "2027-02-23"), null);
+    assert.match(abroadExpiry("fde", file, "2027-02-24")!, /1 jobs abroad stop counting in 28 days/);
+    assert.match(abroadExpiry("fde", file, "2027-03-24")!, /too old/);
   });
 });

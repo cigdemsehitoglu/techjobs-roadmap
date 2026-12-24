@@ -4,7 +4,8 @@
 // Leaves evidence/ and dist/ alone. On any error the installed bundle stays as it is.
 
 import { dbPath, parseArgs, requireString } from "./lib/args.ts";
-import { openJobsDb } from "./lib/db.ts";
+import { loadAbroad, writtenRoadmaps } from "./lib/content.ts";
+import { abroadExpiry, openJobsDb } from "./lib/db.ts";
 import { installBundle, installedBundle, refreshBundle } from "./lib/refresh.ts";
 
 const args = parseArgs(process.argv.slice(2));
@@ -15,5 +16,9 @@ const { bundle, kept } = refreshBundle(db, installedBundle(out), {
 });
 db.close();
 for (const [slug, drop] of kept) console.warn(`${slug}: kept the last numbers, sudden drop of ${drop}`);
+for (const slug of writtenRoadmaps()) {
+  const expiry = abroadExpiry(slug, loadAbroad(slug), bundle.snapshot_date);
+  if (expiry) console.warn(expiry);
+}
 const result = installBundle(bundle, out);
 console.log(`${out}: ${result}, ${bundle.roadmaps.length} roadmaps (${kept.size} on their last numbers), snapshot ${bundle.snapshot_date}`);

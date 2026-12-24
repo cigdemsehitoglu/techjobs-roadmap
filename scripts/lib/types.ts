@@ -30,6 +30,8 @@ export interface RoleDef {
   family: string;
   title: Localized;
   role_buckets: string[];
+  /** Picks jobs by these words in the title instead: for a role techjobs.vn has no bucket for yet. */
+  title_terms?: string[];
 }
 
 export interface RolesFile {
@@ -105,13 +107,42 @@ export interface TopicContent {
   resources: Resource[];
 }
 
+/** A job outside Vietnam, read once from the employer's public job board (abroad/<slug>.json). */
+export interface AbroadJob {
+  company_slug: string;
+  company_name: string;
+  title: string;
+  url: string;
+  location: string;
+  seniority: SeniorityBand;
+  seen_at: string | null;
+  must: string[];
+  nice: string[];
+  /** The ad's own line for each skill. The rest of the ad is not kept. */
+  quotes: Record<string, string>;
+}
+
+export interface AbroadFile {
+  /** The day every job in the file was open. They leave the demand window like any other job. */
+  collected_at: string;
+  jobs: AbroadJob[];
+}
+
+/** The part of a roadmap's jobs that is outside Vietnam. */
+export interface AbroadShare {
+  jobs: number;
+  companies: number;
+  collected_at: string;
+}
+
 export interface Citation {
+  /** Negative for a job outside Vietnam, which has no page on techjobs.vn. */
   job_id: number;
   company_slug: string;
   company_name: string;
   external_id: string;
   title: string;
-  /** The job's page on techjobs.vn. */
+  /** The job's page on techjobs.vn, or the employer's own for a job outside Vietnam. */
   url: string;
   /** The employer's own posting. */
   apply_url: string | null;
@@ -120,6 +151,7 @@ export interface Citation {
   seen_at: string | null;
   /** The JD line that asks for the skill. */
   quote: string;
+  abroad?: true;
 }
 
 export interface TopicDemand {
@@ -159,8 +191,10 @@ export interface RoadmapEvidence {
   window_days: number;
   /** Jobs in the window, reposts merged: the denominator of every share. */
   jobs: number;
-  /** Those of them still open on snapshot_date. */
+  /** Those of them on techjobs.vn still open on snapshot_date. */
   open_jobs: number;
+  /** Only on roadmaps that count jobs outside Vietnam; `jobs` and `companies` include them. */
+  abroad?: AbroadShare;
   companies: number;
   sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;
@@ -189,10 +223,12 @@ export interface BundleRoadmap {
   title: Localized;
   intro: Localized;
   role_buckets: string[];
+  title_terms?: string[];
   snapshot_date: string;
   window_days: number;
   jobs: number;
   open_jobs: number;
+  abroad?: AbroadShare;
   companies: number;
   sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;

@@ -2,9 +2,10 @@
 
 import { DatabaseSync } from "node:sqlite";
 import { existsSync } from "node:fs";
-import { DEMAND_WINDOW_DAYS, JOB_BOARD_HOSTS, STALE_AFTER_DAYS } from "./config.ts";
+import { ABROAD_WARN_DAYS, DEMAND_WINDOW_DAYS, JOB_BOARD_HOSTS, STALE_AFTER_DAYS } from "./config.ts";
 import { cityKey, parseJsonArray, seniorityBand } from "./normalize.ts";
-import type { SeniorityBand } from "./types.ts";
+import { termPattern } from "./quote.ts";
+import type { AbroadFile, RoleDef, SeniorityBand } from "./types.ts";
 
 export const SITE_URL = "https://techjobs.vn";
 
@@ -25,6 +26,8 @@ export interface JobRow {
   city: string | null;
   must: string[];
   nice: string[];
+  /** Set on jobs outside Vietnam: the ad's line per skill, in place of a description. */
+  quotes?: Record<string, string>;
 }
 
 export function jobUrl(companySlug: string, externalId: string): string {
@@ -73,7 +76,61 @@ export function loadRoleJobs(
   windowDays: number = DEMAND_WINDOW_DAYS,
 ): JobRow[] {
   if (roleBuckets.length === 0) return [];
-  const placeholders = roleBuckets.map(() => "?").join(", ");
+  return loadJobs(db, `p.role_bucket IN (${roleBuckets.map(() => "?").join(", ")})`, roleBuckets, date, windowDays);
+}
+
+/** Jobs whose title has one of `terms` as whole words, whatever role they were profiled as. */
+export function loadTitleJobs(db: DatabaseSync, terms: string[], date: string, windowDays: number = DEMAND_WINDOW_DAYS): JobRow[] {
+  if (terms.length === 0) return [];
+  const patterns = terms.map((term) => termPattern(term).regex);
+  return loadJobs(db, "1", [], date, windowDays, (title) => patterns.some((p) => p.test(title)));
+}
+
+/** Jobs outside Vietnam while the day they were collected is in the window. Never `open`: nothing checks them daily. */
+export function abroadJobs(file: AbroadFile | null, date: string, windowDays: number = DEMAND_WINDOW_DAYS): JobRow[] {
+  if (!file || file.collected_at <= daysBefore(date, windowDays)) return [];
+  return file.jobs.map((job, i) => ({
+    ...job,
+    id: -(i + 1),
+    external_id: job.url,
+    apply_url: job.url,
+    description: "",
+    open: false,
+    first_seen_at: job.seen_at ?? "",
+    role_bucket: "Abroad",
+    city: null,
+  }));
+}
+
+/** Says when a roadmap is about to lose its jobs abroad, or has; null while there is time. */
+export function abroadExpiry(slug: string, file: AbroadFile | null, date: string): string | null {
+  if (!file) return null;
+  const left = DEMAND_WINDOW_DAYS - (Date.parse(date) - Date.parse(file.collected_at)) / 86_400_000;
+  if (left > ABROAD_WARN_DAYS) return null;
+  return left > 0
+    ? `${slug}: its ${file.jobs.length} jobs abroad stop counting in ${left} days; collect abroad/${slug}.json again`
+    : `${slug}: its jobs abroad are too old to count; collect abroad/${slug}.json again`;
+}
+
+/** Every job a roadmap counts: the role's jobs on techjobs.vn, then those collected abroad. */
+export function loadRoadmapJobs(
+  db: DatabaseSync,
+  role: Pick<RoleDef, "role_buckets" | "title_terms">,
+  abroad: AbroadFile | null,
+  date: string,
+): JobRow[] {
+  const local = role.title_terms ? loadTitleJobs(db, role.title_terms, date) : loadRoleJobs(db, role.role_buckets, date);
+  return [...local, ...abroadJobs(abroad, date)];
+}
+
+function loadJobs(
+  db: DatabaseSync,
+  where: string,
+  params: string[],
+  date: string,
+  windowDays: number,
+  titleMatches: (title: string) => boolean = () => true,
+): JobRow[] {
   const rows = db
     .prepare(
       `SELECT j.id, j.company_slug, c.name AS company_name, j.external_id, j.title, j.apply_url,
@@ -82,12 +139,12 @@ export function loadRoleJobs(
          FROM jobs j
          JOIN job_profiles p ON p.job_id = j.id
          LEFT JOIN companies c ON c.slug = j.company_slug
-        WHERE ${WINDOW_FILTER} AND p.role_bucket IN (${placeholders})
+        WHERE ${WINDOW_FILTER} AND ${where}
         ORDER BY j.id`,
     )
-    .all(date, daysBefore(date, windowDays), ...roleBuckets) as unknown as RawRow[];
+    .all(date, daysBefore(date, windowDays), ...params) as unknown as RawRow[];
   const seenSince = daysBefore(date, STALE_AFTER_DAYS);
-  const jobs = rows.map((row) => ({
+  const jobs = rows.filter((row) => titleMatches(row.title)).map((row) => ({
     id: Number(row.id),
     company_slug: row.company_slug,
     company_name: row.company_name?.trim() || row.company_slug,

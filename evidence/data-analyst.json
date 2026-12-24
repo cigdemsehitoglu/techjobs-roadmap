@@ -15,6 +15,12 @@
     "lead_plus": 23,
     "unknown": 36
   },
+  "ranked_levels": [
+    "intern_fresher",
+    "junior",
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "Data Analyst": 245,
     "BI Analyst / BI Developer": 49,
@@ -26,6 +32,12 @@
         "excel"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 101,
         "jobs_nice": 4,
@@ -38,6 +50,14 @@
           "mid": 29,
           "senior": 26,
           "lead_plus": 7,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 15,
+          "junior": 18,
+          "mid": 29,
+          "senior": 25,
+          "lead_plus": 6,
           "unknown": 8
         },
         "by_role": {
@@ -198,6 +218,12 @@
         "sql"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 205,
         "jobs_nice": 23,
@@ -211,6 +237,14 @@
           "senior": 73,
           "lead_plus": 17,
           "unknown": 18
+        },
+        "must_by_seniority": {
+          "intern_fresher": 12,
+          "junior": 29,
+          "mid": 67,
+          "senior": 68,
+          "lead_plus": 14,
+          "unknown": 15
         },
         "by_role": {
           "Data Analyst": 173,
@@ -370,6 +404,12 @@
         "data-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 106,
         "jobs_nice": 1,
@@ -381,6 +421,14 @@
           "junior": 21,
           "mid": 28,
           "senior": 26,
+          "lead_plus": 5,
+          "unknown": 18
+        },
+        "must_by_seniority": {
+          "intern_fresher": 9,
+          "junior": 21,
+          "mid": 28,
+          "senior": 25,
           "lead_plus": 5,
           "unknown": 18
         },
@@ -542,6 +590,12 @@
         "statistics"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 9,
@@ -555,6 +609,14 @@
           "senior": 14,
           "lead_plus": 3,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 11,
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
           "Data Analyst": 37,
@@ -714,6 +776,12 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 105,
         "jobs_nice": 74,
@@ -727,6 +795,14 @@
           "senior": 59,
           "lead_plus": 13,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 10,
+          "mid": 30,
+          "senior": 38,
+          "lead_plus": 7,
+          "unknown": 9
         },
         "by_role": {
           "Data Analyst": 143,
@@ -886,6 +962,12 @@
         "pandas"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 7,
@@ -897,6 +979,14 @@
           "junior": 3,
           "mid": 11,
           "senior": 3,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 1,
+          "mid": 10,
+          "senior": 2,
           "lead_plus": 2,
           "unknown": 2
         },
@@ -1057,6 +1147,12 @@
         "r"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 32,
@@ -1070,6 +1166,14 @@
           "senior": 26,
           "lead_plus": 7,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 7,
+          "senior": 13,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "by_role": {
           "Data Analyst": 49,
@@ -1225,6 +1329,12 @@
         "power-bi"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 123,
         "jobs_nice": 37,
@@ -1238,6 +1348,14 @@
           "senior": 51,
           "lead_plus": 10,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 14,
+          "mid": 45,
+          "senior": 40,
+          "lead_plus": 8,
+          "unknown": 10
         },
         "by_role": {
           "BI Analyst / BI Developer": 36,
@@ -1397,6 +1515,12 @@
         "tableau"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 66,
         "jobs_nice": 24,
@@ -1410,6 +1534,14 @@
           "senior": 31,
           "lead_plus": 6,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 9,
+          "mid": 22,
+          "senior": 24,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "by_role": {
           "Data Analyst": 68,
@@ -1569,6 +1701,12 @@
         "bi-tools"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 52,
         "jobs_nice": 13,
@@ -1582,6 +1720,14 @@
           "senior": 21,
           "lead_plus": 7,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 14,
+          "senior": 18,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "by_role": {
           "Data Analyst": 46,
@@ -1741,6 +1887,12 @@
         "data-visualization"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 97,
         "jobs_nice": 5,
@@ -1752,6 +1904,14 @@
           "junior": 13,
           "mid": 32,
           "senior": 33,
+          "lead_plus": 6,
+          "unknown": 11
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 11,
+          "mid": 32,
+          "senior": 30,
           "lead_plus": 6,
           "unknown": 11
         },
@@ -1913,6 +2073,12 @@
         "database-design"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 54,
         "jobs_nice": 7,
@@ -1924,6 +2090,14 @@
           "junior": 7,
           "mid": 24,
           "senior": 21,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 22,
+          "senior": 19,
           "lead_plus": 3,
           "unknown": 4
         },
@@ -2084,6 +2258,12 @@
         "data-warehousing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 38,
         "jobs_nice": 6,
@@ -2095,6 +2275,14 @@
           "junior": 6,
           "mid": 17,
           "senior": 15,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 15,
+          "senior": 12,
           "lead_plus": 4,
           "unknown": 2
         },
@@ -2255,6 +2443,12 @@
         "cloud-data-warehouses"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 10,
@@ -2267,6 +2461,14 @@
           "mid": 6,
           "senior": 9,
           "lead_plus": 3,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 4,
+          "lead_plus": 2,
           "unknown": 3
         },
         "by_role": {
@@ -2362,6 +2564,12 @@
         "etl"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 9,
@@ -2375,6 +2583,14 @@
           "senior": 13,
           "lead_plus": 2,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 13,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
           "BI Analyst / BI Developer": 14,
@@ -2533,6 +2749,12 @@
         "ab-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 33,
         "jobs_nice": 7,
@@ -2545,6 +2767,14 @@
           "mid": 11,
           "senior": 12,
           "lead_plus": 3,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 9,
+          "mid": 9,
+          "senior": 10,
+          "lead_plus": 2,
           "unknown": 3
         },
         "by_role": {
@@ -2691,6 +2921,12 @@
         "product-analytics"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 12,
@@ -2703,6 +2939,14 @@
           "mid": 6,
           "senior": 18,
           "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 4,
+          "senior": 12,
+          "lead_plus": 2,
           "unknown": 2
         },
         "by_role": {
@@ -2863,6 +3107,12 @@
         "presentation"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 2,
@@ -2872,6 +3122,14 @@
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
+          "mid": 2,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
           "mid": 2,
           "senior": 5,
           "lead_plus": 2,
@@ -2970,6 +3228,12 @@
         "communication"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 0,
@@ -2977,6 +3241,14 @@
         "pct_must": 0.082,
         "pct_any": 0.082,
         "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 6,
+          "mid": 7,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 6,
           "mid": 7,

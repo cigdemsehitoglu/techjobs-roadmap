@@ -81,6 +81,7 @@ export function buildBundle(
       companies: evidence.companies,
       sample: evidence.sample,
       jobs_by_seniority: evidence.jobs_by_seniority,
+      ranked_levels: evidence.ranked_levels,
       jobs_by_role: evidence.jobs_by_role,
       sections,
       choices: file.choices ?? [],

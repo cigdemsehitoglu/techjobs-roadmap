@@ -15,6 +15,10 @@
     "lead_plus": 7,
     "unknown": 10
   },
+  "ranked_levels": [
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "Frontend Developer": 144,
     "Frontend": 1
@@ -25,6 +29,10 @@
         "html"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 91,
         "jobs_nice": 0,
@@ -32,6 +40,14 @@
         "pct_must": 0.628,
         "pct_any": 0.628,
         "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 13,
+          "mid": 36,
+          "senior": 26,
+          "lead_plus": 5,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 13,
           "mid": 36,
@@ -196,6 +212,10 @@
         "css"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 92,
         "jobs_nice": 0,
@@ -203,6 +223,14 @@
         "pct_must": 0.634,
         "pct_any": 0.634,
         "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 13,
+          "mid": 36,
+          "senior": 27,
+          "lead_plus": 5,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 13,
           "mid": 36,
@@ -367,6 +395,10 @@
         "javascript"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 96,
         "jobs_nice": 0,
@@ -374,6 +406,14 @@
         "pct_must": 0.662,
         "pct_any": 0.662,
         "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 13,
+          "mid": 38,
+          "senior": 31,
+          "lead_plus": 3,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 13,
           "mid": 38,
@@ -538,6 +578,10 @@
         "git"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 61,
         "jobs_nice": 2,
@@ -549,6 +593,14 @@
           "junior": 10,
           "mid": 25,
           "senior": 14,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 10,
+          "mid": 24,
+          "senior": 13,
           "lead_plus": 4,
           "unknown": 4
         },
@@ -708,6 +760,10 @@
         "typescript"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 87,
         "jobs_nice": 5,
@@ -721,6 +777,14 @@
           "senior": 33,
           "lead_plus": 6,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 34,
+          "senior": 32,
+          "lead_plus": 6,
+          "unknown": 3
         },
         "by_role": {
           "Frontend Developer": 91,
@@ -879,6 +943,10 @@
         "react"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 98,
         "jobs_nice": 5,
@@ -891,6 +959,14 @@
           "mid": 40,
           "senior": 34,
           "lead_plus": 6,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 14,
+          "mid": 37,
+          "senior": 34,
+          "lead_plus": 5,
           "unknown": 5
         },
         "by_role": {
@@ -1049,6 +1125,10 @@
         "angular"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 51,
         "jobs_nice": 8,
@@ -1062,6 +1142,14 @@
           "senior": 22,
           "lead_plus": 3,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 19,
+          "senior": 20,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
           "Frontend Developer": 59
@@ -1219,6 +1307,10 @@
         "vue"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 9,
@@ -1232,6 +1324,14 @@
           "senior": 12,
           "lead_plus": 4,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 6,
+          "mid": 8,
+          "senior": 10,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
           "Frontend Developer": 39,
@@ -1390,6 +1490,10 @@
         "jquery"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 0,
@@ -1397,6 +1501,14 @@
         "pct_must": 0.083,
         "pct_any": 0.083,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 4,
+          "senior": 5,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 4,
@@ -1482,6 +1594,10 @@
         "next-js"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 11,
@@ -1495,6 +1611,14 @@
           "senior": 9,
           "lead_plus": 0,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 8,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 2
         },
         "by_role": {
           "Frontend Developer": 32
@@ -1600,6 +1724,10 @@
         "redux"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 41,
         "jobs_nice": 8,
@@ -1613,6 +1741,14 @@
           "senior": 19,
           "lead_plus": 3,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 15,
+          "senior": 17,
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
           "Frontend Developer": 49
@@ -1770,6 +1906,10 @@
         "webpack"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 5,
@@ -1783,6 +1923,14 @@
           "senior": 19,
           "lead_plus": 0,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 5,
+          "senior": 16,
+          "lead_plus": 0,
+          "unknown": 1
         },
         "by_role": {
           "Frontend Developer": 27,
@@ -1890,6 +2038,10 @@
         "api-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 77,
         "jobs_nice": 5,
@@ -1901,6 +2053,14 @@
           "junior": 10,
           "mid": 33,
           "senior": 30,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 10,
+          "mid": 31,
+          "senior": 27,
           "lead_plus": 1,
           "unknown": 4
         },
@@ -2061,6 +2221,10 @@
         "graphql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 6,
@@ -2072,6 +2236,14 @@
           "junior": 1,
           "mid": 8,
           "senior": 10,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 6,
+          "senior": 6,
           "lead_plus": 0,
           "unknown": 1
         },
@@ -2128,6 +2300,10 @@
         "responsive-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 47,
         "jobs_nice": 2,
@@ -2141,6 +2317,14 @@
           "senior": 15,
           "lead_plus": 2,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 7,
+          "mid": 18,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
           "Frontend Developer": 49
@@ -2298,6 +2482,10 @@
         "accessibility"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 5,
@@ -2309,6 +2497,14 @@
           "junior": 3,
           "mid": 9,
           "senior": 14,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 6,
+          "senior": 12,
           "lead_plus": 3,
           "unknown": 1
         },
@@ -2443,6 +2639,10 @@
         "figma"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 14,
@@ -2456,6 +2656,14 @@
           "senior": 14,
           "lead_plus": 4,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 12,
+          "senior": 8,
+          "lead_plus": 4,
+          "unknown": 2
         },
         "by_role": {
           "Frontend Developer": 43
@@ -2588,6 +2796,10 @@
         "performance-optimization"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 6,
@@ -2600,6 +2812,14 @@
           "mid": 11,
           "senior": 15,
           "lead_plus": 5,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 8,
+          "senior": 14,
+          "lead_plus": 3,
           "unknown": 4
         },
         "by_role": {
@@ -2758,6 +2978,10 @@
         "seo"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 10,
         "jobs_nice": 0,
@@ -2765,6 +2989,14 @@
         "pct_must": 0.069,
         "pct_any": 0.069,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 2,
@@ -2825,6 +3057,10 @@
         "unit-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 7,
@@ -2837,6 +3073,14 @@
           "mid": 18,
           "senior": 19,
           "lead_plus": 4,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 16,
+          "senior": 15,
+          "lead_plus": 3,
           "unknown": 4
         },
         "by_role": {
@@ -2957,6 +3201,10 @@
         "cypress"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 8,
@@ -2970,6 +3218,14 @@
           "senior": 11,
           "lead_plus": 3,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 10,
+          "lead_plus": 3,
+          "unknown": 0
         },
         "by_role": {
           "Frontend Developer": 24
@@ -3049,6 +3305,10 @@
         "web-security"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 4,
@@ -3060,6 +3320,14 @@
           "junior": 4,
           "mid": 5,
           "senior": 7,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 3,
+          "senior": 5,
           "lead_plus": 3,
           "unknown": 0
         },
@@ -3098,6 +3366,10 @@
         "ci-cd"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 18,
@@ -3111,6 +3383,14 @@
           "senior": 18,
           "lead_plus": 5,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 6,
+          "senior": 14,
+          "lead_plus": 4,
+          "unknown": 2
         },
         "by_role": {
           "Frontend Developer": 46
@@ -3217,6 +3497,10 @@
         "scrum"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 9,
@@ -3228,6 +3512,14 @@
           "junior": 6,
           "mid": 15,
           "senior": 10,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 11,
+          "senior": 7,
           "lead_plus": 0,
           "unknown": 1
         },
@@ -3374,6 +3666,10 @@
         "ai-coding-tools"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 7,
@@ -3385,6 +3681,14 @@
           "junior": 1,
           "mid": 7,
           "senior": 8,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 6,
           "lead_plus": 0,
           "unknown": 0
         },

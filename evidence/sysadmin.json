@@ -15,6 +15,11 @@
     "lead_plus": 5,
     "unknown": 36
   },
+  "ranked_levels": [
+    "junior",
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "Systems Engineer / Administrator": 193,
     "IT Administrator": 43
@@ -25,6 +30,11 @@
         "linux"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 86,
         "jobs_nice": 7,
@@ -38,6 +48,14 @@
           "senior": 20,
           "lead_plus": 0,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 18,
+          "mid": 39,
+          "senior": 19,
+          "lead_plus": 0,
+          "unknown": 7
         },
         "by_role": {
           "Systems Engineer / Administrator": 90,
@@ -196,6 +214,11 @@
         "windows-server"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 68,
         "jobs_nice": 3,
@@ -209,6 +232,14 @@
           "senior": 17,
           "lead_plus": 1,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 11,
+          "mid": 29,
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "by_role": {
           "Systems Engineer / Administrator": 58,
@@ -367,6 +398,11 @@
         "active-directory"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 4,
@@ -380,6 +416,14 @@
           "senior": 15,
           "lead_plus": 0,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 14,
+          "senior": 14,
+          "lead_plus": 0,
+          "unknown": 2
         },
         "by_role": {
           "Systems Engineer / Administrator": 36,
@@ -538,6 +582,11 @@
         "microsoft-365"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 5,
@@ -551,6 +600,14 @@
           "senior": 11,
           "lead_plus": 1,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 5,
+          "mid": 5,
+          "senior": 10,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
           "Systems Engineer / Administrator": 18,
@@ -697,6 +754,11 @@
         "tcp-ip"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 56,
         "jobs_nice": 4,
@@ -710,6 +772,14 @@
           "senior": 12,
           "lead_plus": 3,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 15,
+          "mid": 16,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
           "Systems Engineer / Administrator": 53,
@@ -868,6 +938,11 @@
         "dns-dhcp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 3,
@@ -881,6 +956,14 @@
           "senior": 9,
           "lead_plus": 2,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 9,
+          "mid": 12,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
           "Systems Engineer / Administrator": 33,
@@ -1039,6 +1122,11 @@
         "firewall"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 2,
@@ -1050,6 +1138,14 @@
           "junior": 11,
           "mid": 13,
           "senior": 10,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 11,
+          "mid": 13,
+          "senior": 8,
           "lead_plus": 3,
           "unknown": 4
         },
@@ -1210,6 +1306,11 @@
         "virtualization"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 62,
         "jobs_nice": 7,
@@ -1223,6 +1324,14 @@
           "senior": 16,
           "lead_plus": 2,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 13,
+          "mid": 26,
+          "senior": 15,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "by_role": {
           "Systems Engineer / Administrator": 66,
@@ -1381,6 +1490,11 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 25,
         "jobs_nice": 16,
@@ -1394,6 +1508,14 @@
           "senior": 10,
           "lead_plus": 1,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 10,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
           "Systems Engineer / Administrator": 40,
@@ -1552,6 +1674,11 @@
         "kubernetes"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 12,
@@ -1565,6 +1692,14 @@
           "senior": 12,
           "lead_plus": 1,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 14,
+          "senior": 9,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
           "Systems Engineer / Administrator": 42,
@@ -1723,6 +1858,11 @@
         "bash"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 19,
@@ -1736,6 +1876,14 @@
           "senior": 14,
           "lead_plus": 2,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 7,
+          "mid": 13,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
           "Systems Engineer / Administrator": 52,
@@ -1894,6 +2042,11 @@
         "powershell"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 14,
@@ -1907,6 +2060,14 @@
           "senior": 17,
           "lead_plus": 1,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 9,
+          "senior": 14,
+          "lead_plus": 0,
+          "unknown": 1
         },
         "by_role": {
           "Systems Engineer / Administrator": 34,
@@ -2065,6 +2226,11 @@
         "python"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 44,
         "jobs_nice": 23,
@@ -2078,6 +2244,14 @@
           "senior": 18,
           "lead_plus": 1,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 6,
+          "mid": 14,
+          "senior": 16,
+          "lead_plus": 0,
+          "unknown": 5
         },
         "by_role": {
           "Systems Engineer / Administrator": 58,
@@ -2236,6 +2410,11 @@
         "ansible"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 22,
         "jobs_nice": 10,
@@ -2249,6 +2428,14 @@
           "senior": 7,
           "lead_plus": 0,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 11,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 3
         },
         "by_role": {
           "Systems Engineer / Administrator": 31,
@@ -2407,6 +2594,11 @@
         "aws"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 17,
@@ -2420,6 +2612,14 @@
           "senior": 16,
           "lead_plus": 0,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 8,
+          "senior": 7,
+          "lead_plus": 0,
+          "unknown": 0
         },
         "by_role": {
           "Systems Engineer / Administrator": 32
@@ -2577,6 +2777,11 @@
         "azure"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 13,
@@ -2590,6 +2795,14 @@
           "senior": 16,
           "lead_plus": 0,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 8,
+          "senior": 10,
+          "lead_plus": 0,
+          "unknown": 0
         },
         "by_role": {
           "Systems Engineer / Administrator": 31,
@@ -2748,6 +2961,11 @@
         "monitoring"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 48,
         "jobs_nice": 5,
@@ -2758,6 +2976,14 @@
           "intern_fresher": 1,
           "junior": 11,
           "mid": 18,
+          "senior": 17,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 8,
+          "mid": 17,
           "senior": 17,
           "lead_plus": 2,
           "unknown": 4
@@ -2920,6 +3146,11 @@
         "disaster-recovery"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 33,
         "jobs_nice": 2,
@@ -2933,6 +3164,14 @@
           "senior": 8,
           "lead_plus": 1,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 7,
+          "mid": 12,
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 4
         },
         "by_role": {
           "Systems Engineer / Administrator": 33,
@@ -3091,6 +3330,11 @@
         "itil"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 4,
@@ -3102,6 +3346,14 @@
           "junior": 0,
           "mid": 8,
           "senior": 14,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 6,
+          "senior": 12,
           "lead_plus": 0,
           "unknown": 2
         },
@@ -3236,6 +3488,11 @@
         "information-security"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 4,
@@ -3249,6 +3506,14 @@
           "senior": 2,
           "lead_plus": 0,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 7,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
         },
         "by_role": {
           "Systems Engineer / Administrator": 15,

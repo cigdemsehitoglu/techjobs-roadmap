@@ -15,6 +15,7 @@
     "lead_plus": 2,
     "unknown": 7
   },
+  "ranked_levels": [],
   "jobs_by_role": {
     "Database Administrator": 49
   },
@@ -24,6 +25,7 @@
         "sql"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 1,
@@ -34,6 +36,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 11,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 10,
           "senior": 7,
           "lead_plus": 1,
           "unknown": 1
@@ -142,6 +152,7 @@
         "database-design"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 0,
@@ -149,6 +160,14 @@
         "pct_must": 0.143,
         "pct_any": 0.143,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
@@ -195,6 +214,7 @@
         "sql-server"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 1,
@@ -206,6 +226,14 @@
           "junior": 2,
           "mid": 11,
           "senior": 7,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 11,
+          "senior": 6,
           "lead_plus": 2,
           "unknown": 4
         },
@@ -300,6 +328,7 @@
         "postgresql"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 2,
@@ -311,6 +340,14 @@
           "junior": 2,
           "mid": 11,
           "senior": 13,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 10,
+          "senior": 12,
           "lead_plus": 2,
           "unknown": 4
         },
@@ -457,6 +494,7 @@
         "mysql"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 2,
@@ -468,6 +506,14 @@
           "junior": 2,
           "mid": 7,
           "senior": 10,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 7,
+          "senior": 8,
           "lead_plus": 0,
           "unknown": 3
         },
@@ -575,6 +621,7 @@
         "oracle"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 32,
         "jobs_nice": 0,
@@ -582,6 +629,14 @@
         "pct_must": 0.653,
         "pct_any": 0.653,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 10,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 10,
@@ -745,6 +800,7 @@
         "mongodb"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 3,
@@ -756,6 +812,14 @@
           "junior": 1,
           "mid": 7,
           "senior": 8,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 5,
+          "senior": 7,
           "lead_plus": 0,
           "unknown": 0
         },
@@ -838,6 +902,7 @@
         "disaster-recovery"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 0,
@@ -845,6 +910,14 @@
         "pct_must": 0.592,
         "pct_any": 0.592,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 9,
+          "senior": 14,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 9,
@@ -996,6 +1069,7 @@
         "distributed-systems"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 1,
@@ -1008,6 +1082,14 @@
           "mid": 6,
           "senior": 14,
           "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 6,
+          "senior": 14,
+          "lead_plus": 1,
           "unknown": 2
         },
         "by_role": {
@@ -1115,6 +1197,7 @@
         "performance-optimization"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 1,
@@ -1125,6 +1208,14 @@
           "intern_fresher": 0,
           "junior": 1,
           "mid": 13,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 12,
           "senior": 15,
           "lead_plus": 2,
           "unknown": 6
@@ -1246,6 +1337,7 @@
         "monitoring"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 0,
@@ -1253,6 +1345,14 @@
         "pct_must": 0.163,
         "pct_any": 0.163,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
@@ -1308,6 +1408,7 @@
         "database-security"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 0,
@@ -1315,6 +1416,14 @@
         "pct_must": 0.367,
         "pct_any": 0.367,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 7,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 7,
@@ -1374,6 +1483,7 @@
         "linux"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 0,
@@ -1381,6 +1491,14 @@
         "pct_must": 0.286,
         "pct_any": 0.286,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 7,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 7,
@@ -1449,6 +1567,7 @@
         "bash"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 4,
@@ -1460,6 +1579,14 @@
           "junior": 0,
           "mid": 7,
           "senior": 9,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 5,
+          "senior": 7,
           "lead_plus": 1,
           "unknown": 1
         },
@@ -1541,6 +1668,7 @@
         "python"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 5,
@@ -1552,6 +1680,14 @@
           "junior": 0,
           "mid": 8,
           "senior": 8,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 5,
+          "senior": 6,
           "lead_plus": 0,
           "unknown": 1
         },
@@ -1633,6 +1769,7 @@
         "aws"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 2,
@@ -1643,6 +1780,14 @@
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
           "senior": 6,
           "lead_plus": 0,
           "unknown": 0

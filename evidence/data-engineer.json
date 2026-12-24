@@ -15,6 +15,11 @@
     "lead_plus": 34,
     "unknown": 24
   },
+  "ranked_levels": [
+    "mid",
+    "senior",
+    "lead_plus"
+  ],
   "jobs_by_role": {
     "Data Engineer": 275,
     "Big Data Engineer": 12,
@@ -27,6 +32,11 @@
         "sql"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 248,
         "jobs_nice": 5,
@@ -40,6 +50,14 @@
           "senior": 99,
           "lead_plus": 22,
           "unknown": 19
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 23,
+          "mid": 76,
+          "senior": 99,
+          "lead_plus": 22,
+          "unknown": 18
         },
         "by_role": {
           "Data Engineer": 217,
@@ -200,6 +218,11 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 219,
         "jobs_nice": 22,
@@ -213,6 +236,14 @@
           "senior": 99,
           "lead_plus": 19,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 20,
+          "mid": 69,
+          "senior": 93,
+          "lead_plus": 18,
+          "unknown": 11
         },
         "by_role": {
           "Data Engineer": 214,
@@ -373,6 +404,11 @@
         "scala"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 45,
         "jobs_nice": 15,
@@ -386,6 +422,14 @@
           "senior": 24,
           "lead_plus": 9,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 7,
+          "senior": 18,
+          "lead_plus": 8,
+          "unknown": 7
         },
         "by_role": {
           "Data Engineer": 50,
@@ -545,6 +589,11 @@
         "java"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 12,
@@ -558,6 +607,14 @@
           "senior": 25,
           "lead_plus": 4,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 12,
+          "senior": 22,
+          "lead_plus": 4,
+          "unknown": 7
         },
         "by_role": {
           "Data Engineer": 52,
@@ -718,6 +775,11 @@
         "git"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 69,
         "jobs_nice": 13,
@@ -731,6 +793,14 @@
           "senior": 29,
           "lead_plus": 3,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 5,
+          "mid": 28,
+          "senior": 28,
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
           "Data Engineer": 76,
@@ -890,6 +960,11 @@
         "linux"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 17,
         "jobs_nice": 3,
@@ -900,6 +975,14 @@
           "intern_fresher": 3,
           "junior": 5,
           "mid": 7,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 6,
           "senior": 4,
           "lead_plus": 0,
           "unknown": 1
@@ -1061,6 +1144,11 @@
         "postgresql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 5,
@@ -1072,6 +1160,14 @@
           "junior": 6,
           "mid": 19,
           "senior": 26,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 19,
+          "senior": 23,
           "lead_plus": 2,
           "unknown": 1
         },
@@ -1233,6 +1329,11 @@
         "mysql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 2,
@@ -1244,6 +1345,14 @@
           "junior": 6,
           "mid": 15,
           "senior": 13,
+          "lead_plus": 4,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 15,
+          "senior": 12,
           "lead_plus": 4,
           "unknown": 1
         },
@@ -1405,6 +1514,11 @@
         "oracle"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 2,
@@ -1416,6 +1530,14 @@
           "junior": 4,
           "mid": 12,
           "senior": 16,
+          "lead_plus": 2,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 12,
+          "senior": 15,
           "lead_plus": 2,
           "unknown": 5
         },
@@ -1578,6 +1700,11 @@
         "nosql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 40,
         "jobs_nice": 4,
@@ -1591,6 +1718,14 @@
           "senior": 17,
           "lead_plus": 1,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 10,
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 8
         },
         "by_role": {
           "Data Engineer": 32,
@@ -1750,6 +1885,11 @@
         "database-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 132,
         "jobs_nice": 5,
@@ -1762,6 +1902,14 @@
           "mid": 45,
           "senior": 57,
           "lead_plus": 16,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 12,
+          "mid": 43,
+          "senior": 56,
+          "lead_plus": 15,
           "unknown": 5
         },
         "by_role": {
@@ -1923,6 +2071,11 @@
         "data-warehousing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 123,
         "jobs_nice": 9,
@@ -1934,6 +2087,14 @@
           "junior": 15,
           "mid": 40,
           "senior": 54,
+          "lead_plus": 14,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 12,
+          "mid": 36,
+          "senior": 52,
           "lead_plus": 14,
           "unknown": 8
         },
@@ -2096,6 +2257,11 @@
         "etl"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 156,
         "jobs_nice": 11,
@@ -2108,6 +2274,14 @@
           "mid": 55,
           "senior": 61,
           "lead_plus": 16,
+          "unknown": 17
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 16,
+          "mid": 52,
+          "senior": 57,
+          "lead_plus": 13,
           "unknown": 17
         },
         "by_role": {
@@ -2269,6 +2443,11 @@
         "airflow"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 91,
         "jobs_nice": 26,
@@ -2282,6 +2461,14 @@
           "senior": 51,
           "lead_plus": 11,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 24,
+          "senior": 42,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "by_role": {
           "Data Engineer": 108,
@@ -2442,6 +2629,11 @@
         "dbt"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 64,
         "jobs_nice": 22,
@@ -2455,6 +2647,14 @@
           "senior": 33,
           "lead_plus": 11,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 17,
+          "senior": 29,
+          "lead_plus": 9,
+          "unknown": 2
         },
         "by_role": {
           "Analytics Engineer": 11,
@@ -2615,6 +2815,11 @@
         "spark"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 137,
         "jobs_nice": 33,
@@ -2628,6 +2833,14 @@
           "senior": 72,
           "lead_plus": 17,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 12,
+          "mid": 40,
+          "senior": 60,
+          "lead_plus": 11,
+          "unknown": 11
         },
         "by_role": {
           "Data Engineer": 147,
@@ -2788,6 +3001,11 @@
         "lakehouse"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 163,
         "jobs_nice": 39,
@@ -2801,6 +3019,14 @@
           "senior": 87,
           "lead_plus": 24,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 12,
+          "mid": 37,
+          "senior": 80,
+          "lead_plus": 17,
+          "unknown": 14
         },
         "by_role": {
           "Big Data Engineer": 12,
@@ -2961,6 +3187,11 @@
         "cloud-data-warehouses"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 63,
         "jobs_nice": 22,
@@ -2974,6 +3205,14 @@
           "senior": 36,
           "lead_plus": 9,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 17,
+          "senior": 32,
+          "lead_plus": 8,
+          "unknown": 1
         },
         "by_role": {
           "Analytics Engineer": 8,
@@ -3133,6 +3372,11 @@
         "kafka"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 59,
         "jobs_nice": 43,
@@ -3146,6 +3390,14 @@
           "senior": 43,
           "lead_plus": 10,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 7,
+          "mid": 14,
+          "senior": 25,
+          "lead_plus": 5,
+          "unknown": 8
         },
         "by_role": {
           "Data Engineer": 83,
@@ -3305,6 +3557,11 @@
         "flink"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 42,
         "jobs_nice": 9,
@@ -3317,6 +3574,14 @@
           "mid": 12,
           "senior": 25,
           "lead_plus": 5,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 9,
+          "senior": 21,
+          "lead_plus": 3,
           "unknown": 5
         },
         "by_role": {
@@ -3477,6 +3742,11 @@
         "aws"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 81,
         "jobs_nice": 32,
@@ -3490,6 +3760,14 @@
           "senior": 58,
           "lead_plus": 14,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 20,
+          "senior": 48,
+          "lead_plus": 10,
+          "unknown": 2
         },
         "by_role": {
           "Big Data Engineer": 1,
@@ -3650,6 +3928,11 @@
         "azure"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 56,
         "jobs_nice": 27,
@@ -3663,6 +3946,14 @@
           "senior": 42,
           "lead_plus": 9,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 16,
+          "senior": 31,
+          "lead_plus": 6,
+          "unknown": 1
         },
         "by_role": {
           "Data Engineer": 68,
@@ -3823,6 +4114,11 @@
         "gcp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 51,
         "jobs_nice": 22,
@@ -3836,6 +4132,14 @@
           "senior": 38,
           "lead_plus": 7,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 13,
+          "senior": 31,
+          "lead_plus": 5,
+          "unknown": 2
         },
         "by_role": {
           "Data Engineer": 62,
@@ -3995,6 +4299,11 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 22,
@@ -4008,6 +4317,14 @@
           "senior": 20,
           "lead_plus": 3,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 13,
+          "senior": 13,
+          "lead_plus": 2,
+          "unknown": 1
         },
         "by_role": {
           "Data Engineer": 54,
@@ -4168,6 +4485,11 @@
         "kubernetes"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 23,
@@ -4181,6 +4503,14 @@
           "senior": 23,
           "lead_plus": 6,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 9,
+          "senior": 16,
+          "lead_plus": 2,
+          "unknown": 1
         },
         "by_role": {
           "Big Data Engineer": 6,
@@ -4340,6 +4670,11 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 90,
         "jobs_nice": 17,
@@ -4353,6 +4688,14 @@
           "senior": 50,
           "lead_plus": 9,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 28,
+          "senior": 45,
+          "lead_plus": 7,
+          "unknown": 3
         },
         "by_role": {
           "Data Engineer": 98,
@@ -4513,6 +4856,11 @@
         "terraform"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 22,
@@ -4525,6 +4873,14 @@
           "mid": 16,
           "senior": 22,
           "lead_plus": 10,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 10,
+          "senior": 15,
+          "lead_plus": 2,
           "unknown": 1
         },
         "by_role": {
@@ -4686,6 +5042,11 @@
         "data-quality"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 129,
         "jobs_nice": 14,
@@ -4698,6 +5059,14 @@
           "mid": 36,
           "senior": 67,
           "lead_plus": 23,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 31,
+          "senior": 62,
+          "lead_plus": 21,
           "unknown": 3
         },
         "by_role": {
@@ -4859,6 +5228,11 @@
         "power-bi"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 23,
@@ -4872,6 +5246,14 @@
           "senior": 26,
           "lead_plus": 4,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 7,
+          "senior": 18,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
           "Analytics Engineer": 7,

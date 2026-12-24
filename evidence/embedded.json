@@ -15,6 +15,7 @@
     "lead_plus": 91,
     "unknown": 75
   },
+  "ranked_levels": [],
   "jobs_by_role": {
     "Embedded Engineer": 467,
     "Real-Time Systems Engineer": 13,
@@ -27,6 +28,7 @@
         "c"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 259,
         "jobs_nice": 6,
@@ -38,6 +40,14 @@
           "junior": 30,
           "mid": 55,
           "senior": 50,
+          "lead_plus": 20,
+          "unknown": 47
+        },
+        "must_by_seniority": {
+          "intern_fresher": 61,
+          "junior": 30,
+          "mid": 54,
+          "senior": 47,
           "lead_plus": 20,
           "unknown": 47
         },
@@ -200,6 +210,7 @@
         "cpp"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 260,
         "jobs_nice": 10,
@@ -212,6 +223,14 @@
           "mid": 54,
           "senior": 56,
           "lead_plus": 20,
+          "unknown": 50
+        },
+        "must_by_seniority": {
+          "intern_fresher": 58,
+          "junior": 28,
+          "mid": 52,
+          "senior": 53,
+          "lead_plus": 19,
           "unknown": 50
         },
         "by_role": {
@@ -373,6 +392,7 @@
         "python"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 131,
         "jobs_nice": 87,
@@ -386,6 +406,14 @@
           "senior": 49,
           "lead_plus": 31,
           "unknown": 34
+        },
+        "must_by_seniority": {
+          "intern_fresher": 20,
+          "junior": 9,
+          "mid": 21,
+          "senior": 38,
+          "lead_plus": 28,
+          "unknown": 15
         },
         "by_role": {
           "Embedded Engineer": 186,
@@ -548,6 +576,7 @@
         "bash"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 89,
         "jobs_nice": 51,
@@ -561,6 +590,14 @@
           "senior": 34,
           "lead_plus": 25,
           "unknown": 18
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 8,
+          "mid": 12,
+          "senior": 29,
+          "lead_plus": 25,
+          "unknown": 7
         },
         "by_role": {
           "Embedded Engineer": 119,
@@ -721,6 +758,7 @@
         "embedded-systems"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 106,
         "jobs_nice": 9,
@@ -734,6 +772,14 @@
           "senior": 22,
           "lead_plus": 4,
           "unknown": 22
+        },
+        "must_by_seniority": {
+          "intern_fresher": 26,
+          "junior": 8,
+          "mid": 27,
+          "senior": 20,
+          "lead_plus": 4,
+          "unknown": 21
         },
         "by_role": {
           "Real-Time Systems Engineer": 2,
@@ -894,6 +940,7 @@
         "microcontrollers"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 114,
         "jobs_nice": 5,
@@ -907,6 +954,14 @@
           "senior": 17,
           "lead_plus": 4,
           "unknown": 29
+        },
+        "must_by_seniority": {
+          "intern_fresher": 31,
+          "junior": 13,
+          "mid": 24,
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 25
         },
         "by_role": {
           "Embedded Engineer": 100,
@@ -1066,6 +1121,7 @@
         "peripheral-protocols"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 96,
         "jobs_nice": 7,
@@ -1079,6 +1135,14 @@
           "senior": 22,
           "lead_plus": 10,
           "unknown": 19
+        },
+        "must_by_seniority": {
+          "intern_fresher": 16,
+          "junior": 10,
+          "mid": 23,
+          "senior": 21,
+          "lead_plus": 8,
+          "unknown": 18
         },
         "by_role": {
           "Hardware-Software Integration Engineer": 13,
@@ -1240,6 +1304,7 @@
         "lab-instruments"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 120,
         "jobs_nice": 3,
@@ -1248,6 +1313,14 @@
         "pct_any": 0.216,
         "by_seniority": {
           "intern_fresher": 17,
+          "junior": 15,
+          "mid": 30,
+          "senior": 36,
+          "lead_plus": 8,
+          "unknown": 17
+        },
+        "must_by_seniority": {
+          "intern_fresher": 14,
           "junior": 15,
           "mid": 30,
           "senior": 36,
@@ -1413,6 +1486,7 @@
         "rtos"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 99,
         "jobs_nice": 18,
@@ -1426,6 +1500,14 @@
           "senior": 28,
           "lead_plus": 15,
           "unknown": 23
+        },
+        "must_by_seniority": {
+          "intern_fresher": 15,
+          "junior": 12,
+          "mid": 18,
+          "senior": 24,
+          "lead_plus": 12,
+          "unknown": 18
         },
         "by_role": {
           "Embedded Engineer": 102,
@@ -1585,6 +1667,7 @@
         "embedded-linux"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 65,
         "jobs_nice": 13,
@@ -1598,6 +1681,14 @@
           "senior": 22,
           "lead_plus": 8,
           "unknown": 14
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 6,
+          "mid": 18,
+          "senior": 21,
+          "lead_plus": 7,
+          "unknown": 8
         },
         "by_role": {
           "Embedded Engineer": 71,
@@ -1757,6 +1848,7 @@
         "linux-kernel"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 41,
         "jobs_nice": 1,
@@ -1769,6 +1861,14 @@
           "mid": 10,
           "senior": 8,
           "lead_plus": 6,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 5,
+          "mid": 10,
+          "senior": 8,
+          "lead_plus": 5,
           "unknown": 8
         },
         "by_role": {
@@ -1928,6 +2028,7 @@
         "linux"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 83,
         "jobs_nice": 16,
@@ -1941,6 +2042,14 @@
           "senior": 20,
           "lead_plus": 9,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 20,
+          "junior": 10,
+          "mid": 14,
+          "senior": 16,
+          "lead_plus": 9,
+          "unknown": 14
         },
         "by_role": {
           "Embedded Engineer": 84,
@@ -2100,6 +2209,7 @@
         "concurrency"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 5,
@@ -2113,6 +2223,14 @@
           "senior": 3,
           "lead_plus": 3,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 5,
+          "mid": 3,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 7
         },
         "by_role": {
           "Firmware Engineer": 6,
@@ -2220,6 +2338,7 @@
         "automotive-networks"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 139,
         "jobs_nice": 25,
@@ -2233,6 +2352,14 @@
           "senior": 43,
           "lead_plus": 19,
           "unknown": 31
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 20,
+          "mid": 33,
+          "senior": 35,
+          "lead_plus": 17,
+          "unknown": 26
         },
         "by_role": {
           "Hardware-Software Integration Engineer": 16,
@@ -2393,6 +2520,7 @@
         "autosar"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 30,
@@ -2406,6 +2534,14 @@
           "senior": 13,
           "lead_plus": 3,
           "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 13,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
           "Embedded Engineer": 53,
@@ -2565,6 +2701,7 @@
         "uds"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 5,
@@ -2578,6 +2715,14 @@
           "senior": 14,
           "lead_plus": 1,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 7,
+          "mid": 11,
+          "senior": 12,
+          "lead_plus": 1,
+          "unknown": 4
         },
         "by_role": {
           "Embedded Engineer": 38,
@@ -2737,6 +2882,7 @@
         "vector-tools"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 19,
@@ -2750,6 +2896,14 @@
           "senior": 11,
           "lead_plus": 8,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 6,
+          "senior": 4,
+          "lead_plus": 7,
+          "unknown": 3
         },
         "by_role": {
           "Embedded Engineer": 39,
@@ -2832,6 +2986,7 @@
         "functional-safety"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 38,
@@ -2845,6 +3000,14 @@
           "senior": 25,
           "lead_plus": 13,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 8,
+          "senior": 13,
+          "lead_plus": 9,
+          "unknown": 3
         },
         "by_role": {
           "Embedded Engineer": 62,
@@ -3005,6 +3168,7 @@
         "aspice"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 45,
         "jobs_nice": 42,
@@ -3018,6 +3182,14 @@
           "senior": 26,
           "lead_plus": 10,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 13,
+          "senior": 16,
+          "lead_plus": 6,
+          "unknown": 6
         },
         "by_role": {
           "Embedded Engineer": 78,
@@ -3178,6 +3350,7 @@
         "pcb-design"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 2,
@@ -3189,6 +3362,14 @@
           "junior": 1,
           "mid": 1,
           "senior": 5,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 3,
           "lead_plus": 1,
           "unknown": 5
         },
@@ -3337,6 +3518,7 @@
         "signal-integrity"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 1,
@@ -3349,6 +3531,14 @@
           "mid": 2,
           "senior": 3,
           "lead_plus": 9,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 8,
           "unknown": 0
         },
         "by_role": {
@@ -3432,6 +3622,7 @@
         "verilog"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 84,
         "jobs_nice": 4,
@@ -3444,6 +3635,14 @@
           "mid": 10,
           "senior": 31,
           "lead_plus": 28,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 7,
+          "mid": 10,
+          "senior": 30,
+          "lead_plus": 27,
           "unknown": 2
         },
         "by_role": {
@@ -3604,6 +3803,7 @@
         "power-electronics"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 5,
@@ -3617,6 +3817,14 @@
           "senior": 10,
           "lead_plus": 6,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 2,
+          "senior": 6,
+          "lead_plus": 6,
+          "unknown": 3
         },
         "by_role": {
           "Embedded Engineer": 15,
@@ -3776,6 +3984,7 @@
         "git"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 88,
         "jobs_nice": 28,
@@ -3789,6 +3998,14 @@
           "senior": 36,
           "lead_plus": 5,
           "unknown": 17
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 9,
+          "mid": 28,
+          "senior": 32,
+          "lead_plus": 5,
+          "unknown": 10
         },
         "by_role": {
           "Embedded Engineer": 101,
@@ -3949,6 +4166,7 @@
         "unit-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 55,
         "jobs_nice": 5,
@@ -3962,6 +4180,14 @@
           "senior": 14,
           "lead_plus": 1,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 8,
+          "mid": 15,
+          "senior": 12,
+          "lead_plus": 0,
+          "unknown": 15
         },
         "by_role": {
           "Hardware-Software Integration Engineer": 3,
@@ -4122,6 +4348,7 @@
         "ci-cd"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 15,
@@ -4135,6 +4362,14 @@
           "senior": 16,
           "lead_plus": 3,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 7,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
           "Embedded Engineer": 37,
@@ -4294,6 +4529,7 @@
         "simulink"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 13,
@@ -4307,6 +4543,14 @@
           "senior": 7,
           "lead_plus": 5,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 4,
+          "senior": 1,
+          "lead_plus": 5,
+          "unknown": 3
         },
         "by_role": {
           "Embedded Engineer": 19,
@@ -4376,6 +4620,7 @@
         "scrum"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 17,
         "jobs_nice": 30,
@@ -4389,6 +4634,14 @@
           "senior": 13,
           "lead_plus": 5,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 5,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
           "Embedded Engineer": 39,

@@ -15,6 +15,12 @@
     "lead_plus": 56,
     "unknown": 68
   },
+  "ranked_levels": [
+    "junior",
+    "mid",
+    "senior",
+    "lead_plus"
+  ],
   "jobs_by_role": {
     "AI Researcher": 36,
     "AI / Machine Learning Engineer": 283,
@@ -33,6 +39,12 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 371,
         "jobs_nice": 10,
@@ -46,6 +58,14 @@
           "senior": 126,
           "lead_plus": 35,
           "unknown": 44
+        },
+        "must_by_seniority": {
+          "intern_fresher": 40,
+          "junior": 38,
+          "mid": 92,
+          "senior": 125,
+          "lead_plus": 33,
+          "unknown": 43
         },
         "by_role": {
           "AI Researcher": 14,
@@ -212,6 +232,12 @@
         "mathematics"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 1,
@@ -222,6 +248,14 @@
           "intern_fresher": 3,
           "junior": 3,
           "mid": 3,
+          "senior": 3,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 3,
+          "mid": 2,
           "senior": 3,
           "lead_plus": 2,
           "unknown": 6
@@ -336,6 +370,12 @@
         "statistics"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 2,
@@ -348,6 +388,14 @@
           "mid": 5,
           "senior": 4,
           "lead_plus": 4,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 5,
+          "senior": 4,
+          "lead_plus": 3,
           "unknown": 3
         },
         "by_role": {
@@ -420,6 +468,12 @@
         "sql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 71,
         "jobs_nice": 11,
@@ -431,6 +485,14 @@
           "junior": 13,
           "mid": 27,
           "senior": 29,
+          "lead_plus": 6,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 12,
+          "mid": 22,
+          "senior": 24,
           "lead_plus": 6,
           "unknown": 3
         },
@@ -596,6 +658,12 @@
         "git"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 96,
         "jobs_nice": 3,
@@ -607,6 +675,14 @@
           "junior": 17,
           "mid": 30,
           "senior": 28,
+          "lead_plus": 6,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 12,
+          "junior": 16,
+          "mid": 30,
+          "senior": 27,
           "lead_plus": 6,
           "unknown": 5
         },
@@ -773,6 +849,12 @@
         "machine-learning"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 123,
         "jobs_nice": 4,
@@ -785,6 +867,14 @@
           "mid": 21,
           "senior": 32,
           "lead_plus": 16,
+          "unknown": 25
+        },
+        "must_by_seniority": {
+          "intern_fresher": 24,
+          "junior": 8,
+          "mid": 20,
+          "senior": 32,
+          "lead_plus": 14,
           "unknown": 25
         },
         "by_role": {
@@ -951,6 +1041,12 @@
         "scikit-learn"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 48,
         "jobs_nice": 5,
@@ -962,6 +1058,14 @@
           "junior": 4,
           "mid": 18,
           "senior": 15,
+          "lead_plus": 3,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 3,
+          "mid": 16,
+          "senior": 14,
           "lead_plus": 3,
           "unknown": 6
         },
@@ -1128,6 +1232,12 @@
         "deep-learning"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 117,
         "jobs_nice": 5,
@@ -1141,6 +1251,14 @@
           "senior": 36,
           "lead_plus": 13,
           "unknown": 25
+        },
+        "must_by_seniority": {
+          "intern_fresher": 15,
+          "junior": 11,
+          "mid": 21,
+          "senior": 35,
+          "lead_plus": 13,
+          "unknown": 22
         },
         "by_role": {
           "AI / Machine Learning Engineer": 63,
@@ -1306,6 +1424,12 @@
         "pytorch"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 180,
         "jobs_nice": 14,
@@ -1319,6 +1443,14 @@
           "senior": 58,
           "lead_plus": 19,
           "unknown": 31
+        },
+        "must_by_seniority": {
+          "intern_fresher": 19,
+          "junior": 16,
+          "mid": 42,
+          "senior": 56,
+          "lead_plus": 18,
+          "unknown": 29
         },
         "by_role": {
           "AI Researcher": 13,
@@ -1485,6 +1617,12 @@
         "tensorflow"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 131,
         "jobs_nice": 13,
@@ -1498,6 +1636,14 @@
           "senior": 41,
           "lead_plus": 12,
           "unknown": 24
+        },
+        "must_by_seniority": {
+          "intern_fresher": 14,
+          "junior": 11,
+          "mid": 34,
+          "senior": 40,
+          "lead_plus": 10,
+          "unknown": 22
         },
         "by_role": {
           "AI Researcher": 8,
@@ -1664,6 +1810,12 @@
         "computer-vision"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 98,
         "jobs_nice": 26,
@@ -1677,6 +1829,14 @@
           "senior": 44,
           "lead_plus": 11,
           "unknown": 15
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 11,
+          "mid": 23,
+          "senior": 35,
+          "lead_plus": 10,
+          "unknown": 11
         },
         "by_role": {
           "AI Researcher": 8,
@@ -1841,6 +2001,12 @@
         "nlp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 62,
         "jobs_nice": 20,
@@ -1854,6 +2020,14 @@
           "senior": 26,
           "lead_plus": 10,
           "unknown": 15
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 4,
+          "mid": 12,
+          "senior": 22,
+          "lead_plus": 8,
+          "unknown": 12
         },
         "by_role": {
           "AI Researcher": 4,
@@ -2017,6 +2191,12 @@
         "reinforcement-learning"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 6,
@@ -2030,6 +2210,14 @@
           "senior": 5,
           "lead_plus": 3,
           "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 9
         },
         "by_role": {
           "AI Researcher": 5,
@@ -2192,6 +2380,12 @@
         "llm"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 190,
         "jobs_nice": 25,
@@ -2205,6 +2399,14 @@
           "senior": 66,
           "lead_plus": 30,
           "unknown": 31
+        },
+        "must_by_seniority": {
+          "intern_fresher": 14,
+          "junior": 15,
+          "mid": 45,
+          "senior": 60,
+          "lead_plus": 27,
+          "unknown": 29
         },
         "by_role": {
           "AI Researcher": 11,
@@ -2369,6 +2571,12 @@
         "prompt-engineering"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 101,
         "jobs_nice": 11,
@@ -2380,6 +2588,14 @@
           "junior": 14,
           "mid": 40,
           "senior": 30,
+          "lead_plus": 7,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 9,
+          "junior": 13,
+          "mid": 38,
+          "senior": 27,
           "lead_plus": 7,
           "unknown": 7
         },
@@ -2544,6 +2760,12 @@
         "rag"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 156,
         "jobs_nice": 41,
@@ -2557,6 +2779,14 @@
           "senior": 66,
           "lead_plus": 20,
           "unknown": 19
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 9,
+          "mid": 50,
+          "senior": 54,
+          "lead_plus": 17,
+          "unknown": 18
         },
         "by_role": {
           "AI / Machine Learning Engineer": 127,
@@ -2722,6 +2952,12 @@
         "ai-agents"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 128,
         "jobs_nice": 31,
@@ -2735,6 +2971,14 @@
           "senior": 49,
           "lead_plus": 18,
           "unknown": 17
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 8,
+          "mid": 43,
+          "senior": 37,
+          "lead_plus": 18,
+          "unknown": 15
         },
         "by_role": {
           "AI / Machine Learning Engineer": 99,
@@ -2899,6 +3143,12 @@
         "langchain"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 71,
         "jobs_nice": 44,
@@ -2912,6 +3162,14 @@
           "senior": 34,
           "lead_plus": 10,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 5,
+          "mid": 26,
+          "senior": 19,
+          "lead_plus": 7,
+          "unknown": 10
         },
         "by_role": {
           "AI / Machine Learning Engineer": 72,
@@ -3075,6 +3333,12 @@
         "fine-tuning"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 70,
         "jobs_nice": 21,
@@ -3088,6 +3352,14 @@
           "senior": 27,
           "lead_plus": 9,
           "unknown": 14
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 5,
+          "mid": 18,
+          "senior": 22,
+          "lead_plus": 9,
+          "unknown": 11
         },
         "by_role": {
           "AI Agent Engineer": 8,
@@ -3253,6 +3525,12 @@
         "llm-evaluation"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 63,
         "jobs_nice": 4,
@@ -3264,6 +3542,14 @@
           "junior": 6,
           "mid": 18,
           "senior": 19,
+          "lead_plus": 5,
+          "unknown": 11
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 6,
+          "mid": 16,
+          "senior": 17,
           "lead_plus": 5,
           "unknown": 11
         },
@@ -3433,6 +3719,12 @@
         "django"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 55,
         "jobs_nice": 5,
@@ -3444,6 +3736,14 @@
           "junior": 6,
           "mid": 27,
           "senior": 13,
+          "lead_plus": 2,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 5,
+          "mid": 24,
+          "senior": 12,
           "lead_plus": 2,
           "unknown": 7
         },
@@ -3609,6 +3909,12 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 120,
         "jobs_nice": 36,
@@ -3622,6 +3928,14 @@
           "senior": 55,
           "lead_plus": 7,
           "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 11,
+          "mid": 47,
+          "senior": 43,
+          "lead_plus": 6,
+          "unknown": 9
         },
         "by_role": {
           "LLM / Generative AI Engineer": 10,
@@ -3787,6 +4101,12 @@
         "kubernetes"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 41,
@@ -3799,6 +4119,14 @@
           "mid": 31,
           "senior": 34,
           "lead_plus": 7,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 6,
+          "mid": 16,
+          "senior": 16,
+          "lead_plus": 4,
           "unknown": 6
         },
         "by_role": {
@@ -3963,6 +4291,12 @@
         "mlops"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 109,
         "jobs_nice": 47,
@@ -3976,6 +4310,14 @@
           "senior": 62,
           "lead_plus": 17,
           "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 6,
+          "mid": 31,
+          "senior": 43,
+          "lead_plus": 15,
+          "unknown": 9
         },
         "by_role": {
           "AI / Machine Learning Engineer": 89,
@@ -4140,6 +4482,12 @@
         "model-optimization"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 83,
         "jobs_nice": 45,
@@ -4153,6 +4501,14 @@
           "senior": 53,
           "lead_plus": 17,
           "unknown": 13
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 18,
+          "senior": 37,
+          "lead_plus": 14,
+          "unknown": 8
         },
         "by_role": {
           "AI Researcher": 8,
@@ -4319,6 +4675,12 @@
         "ci-cd"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 98,
         "jobs_nice": 20,
@@ -4331,6 +4693,14 @@
           "mid": 40,
           "senior": 47,
           "lead_plus": 11,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 6,
+          "mid": 33,
+          "senior": 41,
+          "lead_plus": 10,
           "unknown": 6
         },
         "by_role": {
@@ -4494,6 +4864,12 @@
         "aws"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 48,
         "jobs_nice": 44,
@@ -4507,6 +4883,14 @@
           "senior": 35,
           "lead_plus": 8,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 15,
+          "senior": 23,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
           "AI / Machine Learning Engineer": 59,
@@ -4670,6 +5054,12 @@
         "azure"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 36,
@@ -4682,6 +5072,14 @@
           "mid": 25,
           "senior": 25,
           "lead_plus": 7,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 14,
+          "senior": 12,
+          "lead_plus": 3,
           "unknown": 2
         },
         "by_role": {
@@ -4846,6 +5244,12 @@
         "gcp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 45,
@@ -4859,6 +5263,14 @@
           "senior": 26,
           "lead_plus": 7,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 10,
+          "senior": 11,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
           "AI / Machine Learning Engineer": 51,
@@ -5022,6 +5434,12 @@
         "cpp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 61,
         "jobs_nice": 14,
@@ -5035,6 +5453,14 @@
           "senior": 27,
           "lead_plus": 10,
           "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 5,
+          "mid": 5,
+          "senior": 23,
+          "lead_plus": 8,
+          "unknown": 10
         },
         "by_role": {
           "AI Researcher": 3,

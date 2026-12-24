@@ -15,6 +15,9 @@
     "lead_plus": 7,
     "unknown": 13
   },
+  "ranked_levels": [
+    "mid"
+  ],
   "jobs_by_role": {
     "Pre-sales Engineer": 102
   },
@@ -24,6 +27,9 @@
         "solution-consulting"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 45,
         "jobs_nice": 2,
@@ -34,6 +40,14 @@
           "intern_fresher": 0,
           "junior": 4,
           "mid": 20,
+          "senior": 14,
+          "lead_plus": 3,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 18,
           "senior": 14,
           "lead_plus": 3,
           "unknown": 6
@@ -194,6 +208,9 @@
         "product-demo"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 17,
         "jobs_nice": 1,
@@ -204,6 +221,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 10,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 9,
           "senior": 6,
           "lead_plus": 0,
           "unknown": 1
@@ -295,6 +320,9 @@
         "proposal-writing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 17,
         "jobs_nice": 1,
@@ -308,6 +336,14 @@
           "senior": 6,
           "lead_plus": 0,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 9,
+          "senior": 6,
+          "lead_plus": 0,
+          "unknown": 1
         },
         "by_role": {
           "Pre-sales Engineer": 18
@@ -426,6 +462,9 @@
         "presentation"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 1,
@@ -437,6 +476,14 @@
           "junior": 2,
           "mid": 15,
           "senior": 10,
+          "lead_plus": 0,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 15,
+          "senior": 9,
           "lead_plus": 0,
           "unknown": 4
         },
@@ -596,6 +643,9 @@
         "communication"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 1,
@@ -606,6 +656,14 @@
           "intern_fresher": 1,
           "junior": 1,
           "mid": 8,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 7,
           "senior": 2,
           "lead_plus": 2,
           "unknown": 7
@@ -753,6 +811,9 @@
         "b2b-sales"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 5,
         "jobs_nice": 0,
@@ -760,6 +821,14 @@
         "pct_must": 0.049,
         "pct_any": 0.049,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
@@ -832,6 +901,9 @@
         "business-development"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 3,
         "jobs_nice": 2,
@@ -840,6 +912,14 @@
         "pct_any": 0.049,
         "by_seniority": {
           "intern_fresher": 2,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
           "senior": 1,
@@ -871,6 +951,9 @@
         "negotiation"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 0,
@@ -878,6 +961,14 @@
         "pct_must": 0.127,
         "pct_any": 0.127,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 5,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
@@ -976,6 +1067,9 @@
         "crm"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 1,
         "jobs_nice": 5,
@@ -987,6 +1081,14 @@
           "junior": 0,
           "mid": 1,
           "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
           "lead_plus": 1,
           "unknown": 0
         },
@@ -1029,6 +1131,9 @@
         "cloud"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 4,
@@ -1041,6 +1146,14 @@
           "mid": 7,
           "senior": 5,
           "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 6,
+          "senior": 3,
+          "lead_plus": 1,
           "unknown": 2
         },
         "by_role": {
@@ -1134,6 +1247,9 @@
         "aws"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 6,
@@ -1146,6 +1262,14 @@
           "mid": 7,
           "senior": 4,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 3,
+          "senior": 3,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
@@ -1239,6 +1363,9 @@
         "azure"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 6,
         "jobs_nice": 6,
@@ -1251,6 +1378,14 @@
           "mid": 6,
           "senior": 4,
           "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
@@ -1318,6 +1453,9 @@
         "gcp"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 3,
         "jobs_nice": 1,
@@ -1328,6 +1466,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
           "senior": 1,
           "lead_plus": 1,
           "unknown": 0
@@ -1397,6 +1543,9 @@
         "linux"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 2,
         "jobs_nice": 0,
@@ -1404,6 +1553,14 @@
         "pct_must": 0.02,
         "pct_any": 0.02,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 1,
@@ -1446,6 +1603,9 @@
         "networking"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 6,
         "jobs_nice": 1,
@@ -1456,6 +1616,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 2,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
           "senior": 2,
           "lead_plus": 0,
           "unknown": 2
@@ -1525,6 +1693,9 @@
         "virtualization"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 4,
         "jobs_nice": 1,
@@ -1535,6 +1706,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 4,
+          "senior": 0,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 3,
           "senior": 0,
           "lead_plus": 0,
           "unknown": 0
@@ -1604,6 +1783,9 @@
         "information-security"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 1,
@@ -1615,6 +1797,14 @@
           "junior": 0,
           "mid": 2,
           "senior": 5,
+          "lead_plus": 0,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 4,
           "lead_plus": 0,
           "unknown": 2
         },
@@ -1709,6 +1899,9 @@
         "kubernetes"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 2,
@@ -1719,6 +1912,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 5,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 3,
           "senior": 2,
           "lead_plus": 0,
           "unknown": 1
@@ -1775,6 +1976,9 @@
         "solution-architecture"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 1,
@@ -1785,6 +1989,14 @@
           "intern_fresher": 0,
           "junior": 0,
           "mid": 9,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 8,
           "senior": 11,
           "lead_plus": 1,
           "unknown": 1
@@ -1880,6 +2092,9 @@
         "llm"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 3,
@@ -1892,6 +2107,14 @@
           "mid": 5,
           "senior": 3,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 3,
+          "senior": 3,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
@@ -1985,6 +2208,9 @@
         "account-management"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 0,
@@ -1992,6 +2218,14 @@
         "pct_must": 0.078,
         "pct_any": 0.078,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 2,
@@ -2051,6 +2285,9 @@
         "stakeholder-management"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 0,
@@ -2058,6 +2295,14 @@
         "pct_must": 0.176,
         "pct_any": 0.176,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 6,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,

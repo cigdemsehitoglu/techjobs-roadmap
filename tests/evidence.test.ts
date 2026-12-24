@@ -2,7 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { isEmployerPosting, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
-import { jobKind, previousTier, roadmapEvidence, sampleSize, tierFor } from "../scripts/lib/evidence.ts";
+import { jobKind, previousTiers, rankedLevels, roadmapEvidence, sampleSize, tierFor } from "../scripts/lib/evidence.ts";
 import { Taxonomy } from "../scripts/lib/taxonomy.ts";
 import type { RoadmapFile } from "../scripts/lib/types.ts";
 
@@ -66,10 +66,10 @@ describe("tierFor", () => {
   it("ignores a previous tier of another schema or of other skills", () => {
     const ev = roadmapEvidence(roadmap, [job({ must: ["kafka"] })], taxonomy, "2026-12-22");
     const ref = { topic: "kafka", skills: ["kafka"] };
-    assert.equal(previousTier(ev, ref), "core");
-    assert.equal(previousTier(ev, { topic: "kafka", skills: ["kafka", "go"] }), undefined);
-    assert.equal(previousTier({ ...ev, schema_version: 1 }, ref), undefined);
-    assert.equal(previousTier(null, ref), undefined);
+    assert.equal(previousTiers(ev, ref)?.tier, "core");
+    assert.equal(previousTiers(ev, { topic: "kafka", skills: ["kafka", "go"] }), undefined);
+    assert.equal(previousTiers({ ...ev, schema_version: 1 }, ref), undefined);
+    assert.equal(previousTiers(null, ref), undefined);
   });
 });
 
@@ -190,6 +190,50 @@ describe("sampleSize", () => {
     assert.equal(sampleSize(many(92, 30), "ok"), "ok");
     assert.equal(sampleSize(many(89, 30), "ok"), "small");
     assert.equal(sampleSize(many(92, 30), "small"), "small");
+  });
+});
+
+describe("levels", () => {
+  const many = (n: number, companies: number, over: Partial<JobRow> = {}) =>
+    Array.from({ length: n }, (_, i) => job({ company_slug: `c${i % companies}`, ...over }));
+
+  it("ranks a level only with enough jobs and companies of its own", () => {
+    const jobs = [
+      ...many(30, 15, { seniority: "senior" }),
+      ...many(29, 15, { seniority: "junior" }),
+      ...many(40, 14, { seniority: "mid" }),
+      ...many(60, 30, { seniority: "unknown" }),
+    ];
+    assert.deepEqual(rankedLevels(jobs), ["senior"]);
+    assert.deepEqual(rankedLevels(many(30, 15).concat(many(10, 1))), [], "one employer behind too many of them");
+    assert.deepEqual(rankedLevels(jobs, ["junior", "mid"]), ["junior", "mid", "senior"], "a ranked level stays within the slack");
+  });
+
+  it("gives a topic the tier of each ranked level's own jobs", () => {
+    const jobs = [
+      ...many(15, 15, { seniority: "senior", must: ["kafka"] }),
+      ...many(15, 15, { seniority: "senior" }),
+      ...many(3, 3, { seniority: "junior", must: ["kafka"] }),
+      ...many(57, 19, { seniority: "junior" }),
+      ...many(5, 5, { seniority: "mid", must: ["kafka"] }),
+    ];
+    const ev = roadmapEvidence(roadmap, jobs, taxonomy, "2026-12-22");
+    assert.deepEqual(ev.ranked_levels, ["junior", "senior"]);
+    assert.deepEqual(ev.topics.kafka.tier_by_level, { junior: "optional", senior: "core" });
+    assert.equal(ev.topics.kafka.demand.must_by_seniority.senior, 15);
+    assert.equal(ev.topics.kafka.demand.must_by_seniority.mid, 5);
+  });
+
+  it("holds a level's last tier near a threshold, and accepts evidence without levels", () => {
+    const jobs = (n: number) => [...many(n, 15, { seniority: "mid", must: ["kafka"] }), ...many(100 - n, 50, { seniority: "mid" })];
+    const core = roadmapEvidence(roadmap, jobs(26), taxonomy, "2026-12-21");
+    assert.equal(core.topics.kafka.tier_by_level.mid, "core");
+    assert.equal(roadmapEvidence(roadmap, jobs(23), taxonomy, "2026-12-22", core).topics.kafka.tier_by_level.mid, "core");
+    assert.equal(roadmapEvidence(roadmap, jobs(23), taxonomy, "2026-12-22").topics.kafka.tier_by_level.mid, "recommended");
+    const old = structuredClone(core) as Partial<typeof core> & Pick<typeof core, "topics">;
+    delete old.ranked_levels;
+    for (const topic of Object.values(old.topics)) delete (topic as Partial<typeof topic>).tier_by_level;
+    assert.equal(roadmapEvidence(roadmap, jobs(23), taxonomy, "2026-12-22", old as typeof core).topics.kafka.tier_by_level.mid, "recommended");
   });
 });
 

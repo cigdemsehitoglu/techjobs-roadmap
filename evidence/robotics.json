@@ -15,6 +15,7 @@
     "lead_plus": 8,
     "unknown": 12
   },
+  "ranked_levels": [],
   "jobs_by_role": {
     "Robotics Software Engineer": 65
   },
@@ -24,6 +25,7 @@
         "cpp"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 46,
         "jobs_nice": 1,
@@ -35,6 +37,14 @@
           "junior": 8,
           "mid": 6,
           "senior": 16,
+          "lead_plus": 5,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 8,
+          "mid": 6,
+          "senior": 15,
           "lead_plus": 5,
           "unknown": 9
         },
@@ -194,6 +204,7 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 46,
         "jobs_nice": 1,
@@ -205,6 +216,14 @@
           "junior": 8,
           "mid": 7,
           "senior": 15,
+          "lead_plus": 5,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 8,
+          "mid": 7,
+          "senior": 14,
           "lead_plus": 5,
           "unknown": 9
         },
@@ -364,6 +383,7 @@
         "linux"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 3,
@@ -375,6 +395,14 @@
           "junior": 6,
           "mid": 3,
           "senior": 11,
+          "lead_plus": 2,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 3,
+          "senior": 10,
           "lead_plus": 2,
           "unknown": 3
         },
@@ -534,6 +562,7 @@
         "mathematics"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 5,
@@ -545,6 +574,14 @@
           "junior": 6,
           "mid": 1,
           "senior": 3,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 0,
+          "senior": 2,
           "lead_plus": 0,
           "unknown": 1
         },
@@ -652,6 +689,7 @@
         "ros"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 5,
@@ -664,6 +702,14 @@
           "mid": 8,
           "senior": 13,
           "lead_plus": 5,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 7,
+          "mid": 7,
+          "senior": 12,
+          "lead_plus": 3,
           "unknown": 7
         },
         "by_role": {
@@ -822,6 +868,7 @@
         "sensor-fusion"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 4,
@@ -834,6 +881,14 @@
           "mid": 4,
           "senior": 7,
           "lead_plus": 5,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 6,
+          "lead_plus": 4,
           "unknown": 5
         },
         "by_role": {
@@ -992,6 +1047,7 @@
         "slam"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 1,
@@ -1002,6 +1058,14 @@
           "intern_fresher": 0,
           "junior": 3,
           "mid": 3,
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
           "senior": 2,
           "lead_plus": 3,
           "unknown": 4
@@ -1162,6 +1226,7 @@
         "computer-vision"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 11,
         "jobs_nice": 8,
@@ -1173,6 +1238,14 @@
           "junior": 5,
           "mid": 4,
           "senior": 5,
+          "lead_plus": 4,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 4,
           "lead_plus": 4,
           "unknown": 0
         },
@@ -1306,6 +1379,7 @@
         "motion-planning"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 11,
@@ -1319,6 +1393,14 @@
           "senior": 9,
           "lead_plus": 5,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 5,
+          "unknown": 7
         },
         "by_role": {
           "Robotics Software Engineer": 30
@@ -1476,6 +1558,7 @@
         "control-systems"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 5,
@@ -1489,6 +1572,14 @@
           "senior": 7,
           "lead_plus": 1,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 2,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
           "Robotics Software Engineer": 18
@@ -1642,6 +1733,7 @@
         "robot-simulation"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 17,
@@ -1655,6 +1747,14 @@
           "senior": 11,
           "lead_plus": 5,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 6
         },
         "by_role": {
           "Robotics Software Engineer": 35
@@ -1812,6 +1912,7 @@
         "reinforcement-learning"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 5,
@@ -1825,6 +1926,14 @@
           "senior": 3,
           "lead_plus": 3,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
           "Robotics Software Engineer": 14
@@ -1982,6 +2091,7 @@
         "robot-learning"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 5,
         "jobs_nice": 0,
@@ -1989,6 +2099,14 @@
         "pct_must": 0.077,
         "pct_any": 0.077,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
@@ -2058,6 +2176,7 @@
         "pytorch"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 10,
         "jobs_nice": 8,
@@ -2070,6 +2189,14 @@
           "mid": 0,
           "senior": 4,
           "lead_plus": 4,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 0,
+          "senior": 2,
+          "lead_plus": 2,
           "unknown": 3
         },
         "by_role": {
@@ -2228,6 +2355,7 @@
         "git"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 6,
@@ -2239,6 +2367,14 @@
           "junior": 8,
           "mid": 1,
           "senior": 2,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 1,
+          "senior": 1,
           "lead_plus": 1,
           "unknown": 1
         },
@@ -2333,6 +2469,7 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 7,
@@ -2346,6 +2483,14 @@
           "senior": 6,
           "lead_plus": 0,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 2
         },
         "by_role": {
           "Robotics Software Engineer": 14
@@ -2464,6 +2609,7 @@
         "ci-cd"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 2,
@@ -2477,6 +2623,14 @@
           "senior": 4,
           "lead_plus": 1,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 0,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Robotics Software Engineer": 9
@@ -2556,6 +2710,7 @@
         "concurrency"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 1,
@@ -2565,6 +2720,14 @@
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
           "mid": 0,
           "senior": 5,
           "lead_plus": 1,

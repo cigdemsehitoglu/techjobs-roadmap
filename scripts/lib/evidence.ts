@@ -11,6 +11,9 @@ import {
   MAX_CITATIONS,
   MAX_CITATIONS_PER_COMPANY,
   MAX_EMPLOYER_SHARE,
+  MAX_LEVEL_EMPLOYER_SHARE,
+  MIN_LEVEL_COMPANIES,
+  MIN_LEVEL_JOBS,
   MIN_SAMPLE_COMPANIES,
   MIN_SAMPLE_JOBS,
   RECOMMENDED_ANY_SHARE,
@@ -88,14 +91,29 @@ export function topicPatterns(ref: RoadmapTopicRef, taxonomy: Taxonomy): TermPat
   return patterns.sort((a, b) => b.term.length - a.term.length);
 }
 
+const ROLE_SAMPLE = { jobs: MIN_SAMPLE_JOBS, companies: MIN_SAMPLE_COMPANIES, employerShare: MAX_EMPLOYER_SHARE };
+const LEVEL_SAMPLE = { jobs: MIN_LEVEL_JOBS, companies: MIN_LEVEL_COMPANIES, employerShare: MAX_LEVEL_EMPLOYER_SHARE };
+
 /** Too few jobs or companies, or one employer behind too many of them, to call a topic core. */
-export function sampleSize(jobs: Pick<JobRow, "company_slug">[], previous?: Sample): Sample {
+export function sampleSize(jobs: Pick<JobRow, "company_slug">[], previous?: Sample, limits = ROLE_SAMPLE): Sample {
   const slack = previous === "ok" ? SAMPLE_SLACK : 0;
   const perCompany = new Map<string, number>();
   for (const job of jobs) perCompany.set(job.company_slug, (perCompany.get(job.company_slug) ?? 0) + 1);
   const largest = Math.max(0, ...perCompany.values());
-  if (jobs.length < MIN_SAMPLE_JOBS * (1 - slack) || perCompany.size < MIN_SAMPLE_COMPANIES * (1 - slack)) return "small";
-  return largest / jobs.length > MAX_EMPLOYER_SHARE * (1 + slack) ? "one_employer" : "ok";
+  if (jobs.length < limits.jobs * (1 - slack) || perCompany.size < limits.companies * (1 - slack)) return "small";
+  return largest / jobs.length > limits.employerShare * (1 + slack) ? "one_employer" : "ok";
+}
+
+/** Levels with enough jobs to rank topics on their own. One ranked last time stays until it misses a limit by the slack. */
+export function rankedLevels(
+  jobs: Pick<JobRow, "company_slug" | "seniority">[],
+  previous: readonly SeniorityBand[] = [],
+): SeniorityBand[] {
+  return SENIORITY_BANDS.filter(
+    (band) =>
+      band !== "unknown" &&
+      sampleSize(jobs.filter((j) => j.seniority === band), previous.includes(band) ? "ok" : undefined, LEVEL_SAMPLE) === "ok",
+  );
 }
 
 interface Candidate {
@@ -135,21 +153,27 @@ export function topicEvidence(
   jobs: JobRow[],
   taxonomy: Taxonomy,
   texts: JobTextCache,
-  previous?: Tier,
+  levels: readonly SeniorityBand[],
+  previous?: PreviousTiers,
 ): TopicEvidence {
   const profileSlugs = new Set(ref.skills.flatMap((s) => taxonomy.profileSlugs(s)));
   const patterns = topicPatterns(ref, taxonomy);
+  const jobsAtLevel = emptyBands();
   const bySeniority = emptyBands();
+  const mustBySeniority = emptyBands();
   const byRole: Record<string, number> = {};
   const byCity = new Map<string, number>();
   const matches: { job: JobRow; kind: "must" | "nice" }[] = [];
   let must = 0;
   let nice = 0;
   for (const job of jobs) {
+    jobsAtLevel[job.seniority]++;
     const kind = jobKind(job, profileSlugs);
     if (!kind) continue;
-    if (kind === "must") must++;
-    else nice++;
+    if (kind === "must") {
+      must++;
+      mustBySeniority[job.seniority]++;
+    } else nice++;
     bySeniority[job.seniority]++;
     byRole[job.role_bucket] = (byRole[job.role_bucket] ?? 0) + 1;
     if (job.city) byCity.set(job.city, (byCity.get(job.city) ?? 0) + 1);
@@ -171,6 +195,7 @@ export function topicEvidence(
     pct_must: round(must / total),
     pct_any: round((must + nice) / total),
     by_seniority: bySeniority,
+    must_by_seniority: mustBySeniority,
     by_role: byRole,
     top_cities: [...byCity.entries()]
       .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
@@ -192,17 +217,26 @@ export function topicEvidence(
   }));
   return {
     skills: [...ref.skills],
-    tier: tierFor(demand.pct_must, demand.pct_any, previous),
+    tier: tierFor(demand.pct_must, demand.pct_any, previous?.tier),
+    tier_by_level: Object.fromEntries(
+      levels.map((band) => [
+        band,
+        tierFor(mustBySeniority[band] / jobsAtLevel[band], bySeniority[band] / jobsAtLevel[band], previous?.tier_by_level?.[band]),
+      ]),
+    ),
     demand,
     citations,
   };
 }
 
-/** The topic's last tier, unless it was computed another way (older schema) or for other skills. */
-export function previousTier(previous: RoadmapEvidence | null, ref: RoadmapTopicRef): Tier | undefined {
+/** Evidence written before levels were ranked has no `tier_by_level`. */
+type PreviousTiers = Pick<TopicEvidence, "tier"> & Partial<Pick<TopicEvidence, "tier_by_level">>;
+
+/** The topic's last tiers, unless they were computed another way (older schema) or for other skills. */
+export function previousTiers(previous: RoadmapEvidence | null, ref: RoadmapTopicRef): PreviousTiers | undefined {
   if (previous?.schema_version !== SCHEMA_VERSION) return undefined;
   const topic = previous.topics[ref.topic];
-  return topic && JSON.stringify(topic.skills) === JSON.stringify(ref.skills) ? topic.tier : undefined;
+  return topic && JSON.stringify(topic.skills) === JSON.stringify(ref.skills) ? topic : undefined;
 }
 
 export function roadmapEvidence(
@@ -219,10 +253,12 @@ export function roadmapEvidence(
     jobsBySeniority[job.seniority]++;
     jobsByRole[job.role_bucket] = (jobsByRole[job.role_bucket] ?? 0) + 1;
   }
+  const last = previous?.schema_version === SCHEMA_VERSION ? previous : null;
+  const levels = rankedLevels(jobs, last?.ranked_levels);
   const topics: Record<string, TopicEvidence> = {};
   for (const section of roadmap.sections) {
     for (const ref of section.topics) {
-      topics[ref.topic] = topicEvidence(ref, jobs, taxonomy, texts, previousTier(previous, ref));
+      topics[ref.topic] = topicEvidence(ref, jobs, taxonomy, texts, levels, previousTiers(last, ref));
     }
   }
   return {
@@ -232,9 +268,10 @@ export function roadmapEvidence(
     window_days: DEMAND_WINDOW_DAYS,
     jobs: jobs.length,
     open_jobs: jobs.filter((j) => j.open).length,
-    sample: sampleSize(jobs, previous?.schema_version === SCHEMA_VERSION ? previous.sample : undefined),
+    sample: sampleSize(jobs, last?.sample),
     companies: new Set(jobs.map((j) => j.company_slug)).size,
     jobs_by_seniority: jobsBySeniority,
+    ranked_levels: levels,
     jobs_by_role: jobsByRole,
     topics,
   };

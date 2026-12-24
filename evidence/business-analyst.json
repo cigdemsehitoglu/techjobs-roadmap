@@ -15,6 +15,11 @@
     "lead_plus": 22,
     "unknown": 33
   },
+  "ranked_levels": [
+    "junior",
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "Business Analyst": 410
   },
@@ -24,6 +29,11 @@
         "business-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 191,
         "jobs_nice": 4,
@@ -37,6 +47,14 @@
           "senior": 61,
           "lead_plus": 12,
           "unknown": 14
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 21,
+          "mid": 78,
+          "senior": 61,
+          "lead_plus": 12,
+          "unknown": 13
         },
         "by_role": {
           "Business Analyst": 195
@@ -194,6 +212,11 @@
         "sdlc"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 59,
         "jobs_nice": 2,
@@ -203,6 +226,14 @@
         "by_seniority": {
           "intern_fresher": 6,
           "junior": 8,
+          "mid": 26,
+          "senior": 15,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 7,
           "mid": 26,
           "senior": 15,
           "lead_plus": 4,
@@ -365,6 +396,11 @@
         "scrum"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 113,
         "jobs_nice": 22,
@@ -376,6 +412,14 @@
           "junior": 12,
           "mid": 58,
           "senior": 50,
+          "lead_plus": 8,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 45,
+          "senior": 48,
           "lead_plus": 8,
           "unknown": 3
         },
@@ -535,6 +579,11 @@
         "waterfall"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 0,
@@ -542,6 +591,14 @@
         "pct_must": 0.063,
         "pct_any": 0.063,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 8,
+          "senior": 11,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 8,
@@ -662,6 +719,11 @@
         "requirements-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 206,
         "jobs_nice": 0,
@@ -669,6 +731,14 @@
         "pct_must": 0.502,
         "pct_any": 0.502,
         "by_seniority": {
+          "intern_fresher": 8,
+          "junior": 26,
+          "mid": 86,
+          "senior": 59,
+          "lead_plus": 10,
+          "unknown": 17
+        },
+        "must_by_seniority": {
           "intern_fresher": 8,
           "junior": 26,
           "mid": 86,
@@ -832,6 +902,11 @@
         "requirements-documentation"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 163,
         "jobs_nice": 1,
@@ -841,6 +916,14 @@
         "by_seniority": {
           "intern_fresher": 4,
           "junior": 21,
+          "mid": 70,
+          "senior": 52,
+          "lead_plus": 8,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 20,
           "mid": 70,
           "senior": 52,
           "lead_plus": 8,
@@ -1002,6 +1085,11 @@
         "user-stories"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 144,
         "jobs_nice": 1,
@@ -1011,6 +1099,14 @@
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 12,
+          "mid": 65,
+          "senior": 51,
+          "lead_plus": 8,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 11,
           "mid": 65,
           "senior": 51,
           "lead_plus": 8,
@@ -1172,6 +1268,11 @@
         "gap-analysis"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 0,
@@ -1179,6 +1280,14 @@
         "pct_must": 0.073,
         "pct_any": 0.073,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 13,
+          "senior": 12,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 13,
@@ -1273,6 +1382,11 @@
         "uat"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 98,
         "jobs_nice": 3,
@@ -1284,6 +1398,14 @@
           "junior": 10,
           "mid": 49,
           "senior": 37,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 47,
+          "senior": 36,
           "lead_plus": 1,
           "unknown": 2
         },
@@ -1443,6 +1565,11 @@
         "process-modeling"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 160,
         "jobs_nice": 10,
@@ -1456,6 +1583,14 @@
           "senior": 55,
           "lead_plus": 10,
           "unknown": 14
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 22,
+          "mid": 63,
+          "senior": 53,
+          "lead_plus": 10,
+          "unknown": 12
         },
         "by_role": {
           "Business Analyst": 170
@@ -1613,6 +1748,11 @@
         "wireframing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 56,
         "jobs_nice": 5,
@@ -1624,6 +1764,14 @@
           "junior": 8,
           "mid": 23,
           "senior": 19,
+          "lead_plus": 3,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 7,
+          "mid": 21,
+          "senior": 17,
           "lead_plus": 3,
           "unknown": 8
         },
@@ -1783,6 +1931,11 @@
         "figma"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 47,
         "jobs_nice": 10,
@@ -1796,6 +1949,14 @@
           "senior": 14,
           "lead_plus": 4,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 20,
+          "senior": 14,
+          "lead_plus": 4,
+          "unknown": 3
         },
         "by_role": {
           "Business Analyst": 57
@@ -1949,6 +2110,11 @@
         "database-design"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 3,
@@ -1960,6 +2126,14 @@
           "junior": 1,
           "mid": 15,
           "senior": 9,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 13,
+          "senior": 8,
           "lead_plus": 3,
           "unknown": 2
         },
@@ -2015,6 +2189,11 @@
         "sql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 83,
         "jobs_nice": 39,
@@ -2028,6 +2207,14 @@
           "senior": 33,
           "lead_plus": 6,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 9,
+          "mid": 36,
+          "senior": 25,
+          "lead_plus": 6,
+          "unknown": 5
         },
         "by_role": {
           "Business Analyst": 122
@@ -2185,6 +2372,11 @@
         "excel"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 67,
         "jobs_nice": 3,
@@ -2196,6 +2388,14 @@
           "junior": 8,
           "mid": 21,
           "senior": 17,
+          "lead_plus": 6,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 12,
+          "junior": 8,
+          "mid": 20,
+          "senior": 16,
           "lead_plus": 6,
           "unknown": 5
         },
@@ -2355,6 +2555,11 @@
         "data-analysis"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 71,
         "jobs_nice": 5,
@@ -2366,6 +2571,14 @@
           "junior": 9,
           "mid": 26,
           "senior": 26,
+          "lead_plus": 4,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 8,
+          "mid": 23,
+          "senior": 25,
           "lead_plus": 4,
           "unknown": 7
         },
@@ -2525,6 +2738,11 @@
         "power-bi"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 23,
@@ -2537,6 +2755,14 @@
           "mid": 21,
           "senior": 16,
           "lead_plus": 6,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 13,
+          "senior": 7,
+          "lead_plus": 5,
           "unknown": 2
         },
         "by_role": {
@@ -2695,6 +2921,11 @@
         "data-visualization"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 0,
@@ -2702,6 +2933,14 @@
         "pct_must": 0.073,
         "pct_any": 0.073,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 9,
+          "senior": 12,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 4,
           "mid": 9,
@@ -2848,6 +3087,11 @@
         "system-integration"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 9,
@@ -2861,6 +3105,14 @@
           "senior": 20,
           "lead_plus": 2,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 9,
+          "senior": 17,
+          "lead_plus": 2,
+          "unknown": 1
         },
         "by_role": {
           "Business Analyst": 39
@@ -2953,6 +3205,11 @@
         "rest-api"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 11,
@@ -2964,6 +3221,14 @@
           "junior": 6,
           "mid": 15,
           "senior": 18,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 9,
+          "senior": 17,
           "lead_plus": 3,
           "unknown": 2
         },
@@ -3123,6 +3388,11 @@
         "erp"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 19,
@@ -3136,6 +3406,14 @@
           "senior": 7,
           "lead_plus": 2,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 1
         },
         "by_role": {
           "Business Analyst": 27
@@ -3263,6 +3541,11 @@
         "crm"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 18,
@@ -3275,6 +3558,14 @@
           "mid": 16,
           "senior": 5,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 4,
+          "senior": 1,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
@@ -3429,6 +3720,11 @@
         "jira"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 75,
         "jobs_nice": 17,
@@ -3442,6 +3738,14 @@
           "senior": 29,
           "lead_plus": 7,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 29,
+          "senior": 26,
+          "lead_plus": 7,
+          "unknown": 3
         },
         "by_role": {
           "Business Analyst": 92
@@ -3599,6 +3903,11 @@
         "ai-coding-tools"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 16,
@@ -3612,6 +3921,14 @@
           "senior": 6,
           "lead_plus": 1,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 3,
+          "mid": 8,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
           "Business Analyst": 35
@@ -3756,6 +4073,11 @@
         "stakeholder-management"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 167,
         "jobs_nice": 0,
@@ -3763,6 +4085,14 @@
         "pct_must": 0.407,
         "pct_any": 0.407,
         "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 11,
+          "mid": 75,
+          "senior": 63,
+          "lead_plus": 12,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 11,
           "mid": 75,
@@ -3926,6 +4256,11 @@
         "communication"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 60,
         "jobs_nice": 2,
@@ -3936,6 +4271,14 @@
           "intern_fresher": 2,
           "junior": 7,
           "mid": 28,
+          "senior": 13,
+          "lead_plus": 5,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 6,
+          "mid": 27,
           "senior": 13,
           "lead_plus": 5,
           "unknown": 7
@@ -4096,6 +4439,11 @@
         "presentation"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 1,
@@ -4106,6 +4454,14 @@
           "intern_fresher": 0,
           "junior": 4,
           "mid": 24,
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 23,
           "senior": 17,
           "lead_plus": 4,
           "unknown": 2
@@ -4266,6 +4622,11 @@
         "negotiation"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 0,
@@ -4273,6 +4634,14 @@
         "pct_must": 0.034,
         "pct_any": 0.034,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 7,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 7,

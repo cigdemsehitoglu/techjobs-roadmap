@@ -1,6 +1,6 @@
 # Tư vấn giải pháp
 
-Presales tìm hiểu bài toán của khách hàng, thiết kế giải pháp kỹ thuật phù hợp, ước lượng chi phí và trình bày giá trị kinh doanh, làm cầu nối giữa sales và đội kỹ thuật.
+Tìm hiểu bài toán của khách hàng, chọn phần đáng làm trước, thiết kế giải pháp kỹ thuật phù hợp, ước lượng chi phí và trình bày giá trị kinh doanh. Presales làm việc này trước khi ký hợp đồng, Forward Deployed Engineer làm cả sau đó.
 
 Tài liệu tham khảo:
 

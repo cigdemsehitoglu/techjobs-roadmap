@@ -116,6 +116,12 @@ export function rankedLevels(
   );
 }
 
+/** The ad's line for the first of the topic's skills it lists under `kind`. */
+function abroadQuote(job: JobRow, kind: "must" | "nice", profileSlugs: Set<string>): string | null {
+  const skill = job[kind].find((s) => profileSlugs.has(s) && job.quotes?.[s]);
+  return skill ? job.quotes![skill] : null;
+}
+
 interface Candidate {
   job: JobRow;
   kind: "must" | "nice";
@@ -124,6 +130,8 @@ interface Candidate {
 
 function pickCitations(candidates: Candidate[]): Candidate[] {
   const ordered = [...candidates].sort((a, b) => {
+    // Jobs on techjobs.vn first: they have a page there and are checked daily.
+    if (!a.job.quotes !== !b.job.quotes) return a.job.quotes ? 1 : -1;
     if (a.kind !== b.kind) return a.kind === "must" ? -1 : 1;
     const seen = (b.job.seen_at ?? "").localeCompare(a.job.seen_at ?? "");
     return seen !== 0 ? seen : a.job.id - b.job.id;
@@ -182,8 +190,8 @@ export function topicEvidence(
   // A citation is a link a reader can open and a line they can read there, so both are required.
   const candidates: Candidate[] = [];
   for (const { job, kind } of matches) {
-    if (!job.open || !isEmployerPosting(job.apply_url)) continue;
-    const quote = findQuote(texts.lines(job), patterns);
+    if (!(job.open || job.quotes) || !isEmployerPosting(job.apply_url)) continue;
+    const quote = job.quotes ? abroadQuote(job, kind, profileSlugs) : findQuote(texts.lines(job), patterns);
     if (quote) candidates.push({ job, kind, quote });
   }
 
@@ -208,12 +216,13 @@ export function topicEvidence(
     company_name: job.company_name,
     external_id: job.external_id,
     title: job.title,
-    url: jobUrl(job.company_slug, job.external_id),
+    url: job.quotes ? job.external_id : jobUrl(job.company_slug, job.external_id),
     apply_url: job.apply_url,
     kind,
     seniority: job.seniority,
     seen_at: job.seen_at,
     quote,
+    ...(job.quotes ? { abroad: true as const } : {}),
   }));
   return {
     skills: [...ref.skills],
@@ -245,6 +254,8 @@ export function roadmapEvidence(
   taxonomy: Taxonomy,
   snapshotDate: string,
   previous: RoadmapEvidence | null = null,
+  /** The day the jobs outside Vietnam among `jobs` were collected. */
+  abroadCollectedAt?: string,
 ): RoadmapEvidence {
   const texts = new JobTextCache();
   const jobsBySeniority = emptyBands();
@@ -255,6 +266,7 @@ export function roadmapEvidence(
   }
   const last = previous?.schema_version === SCHEMA_VERSION ? previous : null;
   const levels = rankedLevels(jobs, last?.ranked_levels);
+  const abroad = jobs.filter((j) => j.quotes);
   const topics: Record<string, TopicEvidence> = {};
   for (const section of roadmap.sections) {
     for (const ref of section.topics) {
@@ -268,6 +280,9 @@ export function roadmapEvidence(
     window_days: DEMAND_WINDOW_DAYS,
     jobs: jobs.length,
     open_jobs: jobs.filter((j) => j.open).length,
+    ...(abroad.length > 0 && abroadCollectedAt
+      ? { abroad: { jobs: abroad.length, companies: new Set(abroad.map((j) => j.company_slug)).size, collected_at: abroadCollectedAt } }
+      : {}),
     sample: sampleSize(jobs, last?.sample),
     companies: new Set(jobs.map((j) => j.company_slug)).size,
     jobs_by_seniority: jobsBySeniority,

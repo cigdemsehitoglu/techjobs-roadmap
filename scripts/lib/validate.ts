@@ -3,9 +3,10 @@
 import { existsSync, readFileSync } from "node:fs";
 import { buildBundle, serializeBundle } from "./bundle.ts";
 import { MIN_PUBLISH_JOBS } from "./config.ts";
-import { isEmployerPosting } from "./db.ts";
+import { abroadExpiry, isEmployerPosting } from "./db.ts";
 import {
   ContentError,
+  loadAbroad,
   loadEvidence,
   loadRoadmap,
   loadRoadmapIntro,
@@ -72,7 +73,7 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
     if (roleSlugs.has(role.slug)) errors.push(`roles.json: duplicate roadmap "${role.slug}"`);
     roleSlugs.add(role.slug);
     if (!familyIds.has(role.family)) errors.push(`roles.json: ${role.slug} has unknown family "${role.family}"`);
-    if (!role.role_buckets.length) errors.push(`roles.json: ${role.slug} lists no role_buckets`);
+    if (!role.role_buckets.length && !role.title_terms?.length) errors.push(`roles.json: ${role.slug} lists no role_buckets or title_terms`);
   }
 
   const checkedTopics = new Set<string>();
@@ -123,6 +124,16 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
           }
         }
       }
+    }
+
+    const abroad = loadAbroad(slug);
+    const expiry = abroadExpiry(slug, abroad, new Date().toISOString().slice(0, 10));
+    if (expiry) warnings.push(expiry);
+    for (const job of abroad?.jobs ?? []) {
+      const listed = [...job.must, ...job.nice].sort().join();
+      if (listed !== Object.keys(job.quotes).sort().join()) errors.push(`abroad/${slug}.json: "${job.title}" at ${job.company_name} must have one quote per skill, no more`);
+      for (const skill of [...job.must, ...job.nice]) if (!taxonomy.has(skill)) errors.push(`abroad/${slug}.json: unknown skill "${skill}"`);
+      if (!isEmployerPosting(job.url)) errors.push(`abroad/${slug}.json: ${job.url} is not the employer's own page`);
     }
 
     const evidence = loadEvidence(slug);

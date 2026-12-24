@@ -57,6 +57,11 @@ describe("pickEvidence", () => {
     }
   });
 
+  it("lets a handful of open jobs come and go", () => {
+    const small = (date: string, open: number): [string, RoadmapEvidence][] => [["fde", evidence(date, 137, { open })]];
+    assert.equal(pick([...steady("2026-12-20"), ...small("2026-12-20", 3)], [...steady("2026-12-19"), ...small("2026-12-19", 7)]).kept.size, 0);
+  });
+
   it("takes fresh numbers when no topic had a quote before either", () => {
     const quiet = (date: string): [string, RoadmapEvidence][] => [["a", evidence(date, 100, { quotes: 0 })]];
     assert.equal(pick(quiet("2026-12-20"), quiet("2026-12-19")).kept.size, 0);
@@ -130,8 +135,9 @@ describe("refreshBundle", () => {
 
   it("keeps an installed roadmap that slips just under the minimum", () => {
     const before = refresh(jobsDb(45, 20), null);
-    assert.equal(refresh(jobsDb(35, 15), before).roadmaps.length, 1);
-    assert.equal(refresh(jobsDb(35, 15), { ...before, roadmaps: [] }).roadmaps.length, 0);
+    const listed = (b: Bundle) => b.roadmaps.some((r) => r.slug === SLUG);
+    assert.equal(listed(refresh(jobsDb(35, 15), before)), true);
+    assert.equal(listed(refresh(jobsDb(35, 15), { ...before, roadmaps: [] })), false);
   });
 
   it("starts over when the roadmap counted other roles", () => {

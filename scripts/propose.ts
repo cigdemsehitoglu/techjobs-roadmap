@@ -3,8 +3,8 @@
 
 import { existsSync } from "node:fs";
 import { dbPath, parseArgs, requireString } from "./lib/args.ts";
-import { findRole, loadTaxonomy, paths } from "./lib/content.ts";
-import { loadRoleJobs, openJobsDb, snapshotDate } from "./lib/db.ts";
+import { findRole, loadAbroad, loadTaxonomy, paths } from "./lib/content.ts";
+import { loadRoadmapJobs, openJobsDb, snapshotDate } from "./lib/db.ts";
 import { tierFor } from "./lib/evidence.ts";
 import { Taxonomy } from "./lib/taxonomy.ts";
 
@@ -14,7 +14,7 @@ const top = Number(args.top ?? 80);
 const taxonomy = existsSync(paths.taxonomy) ? loadTaxonomy() : new Taxonomy({ skills: {} });
 
 const db = openJobsDb(dbPath(args));
-const jobs = loadRoleJobs(db, role.role_buckets, snapshotDate(db));
+const jobs = loadRoadmapJobs(db, role, loadAbroad(role.slug), snapshotDate(db));
 db.close();
 
 interface Row {
@@ -50,7 +50,7 @@ const total = jobs.length || 1;
 if (args.json) {
   console.log(JSON.stringify({ role: role.slug, jobs: jobs.length, open_jobs: jobs.filter((j) => j.open).length, skills: ranked }, null, 2));
 } else {
-  console.log(`${role.slug}: ${jobs.length} jobs in the window, ${jobs.filter((j) => j.open).length} open (${role.role_buckets.join(", ")})\n`);
+  console.log(`${role.slug}: ${jobs.length} jobs in the window, ${jobs.filter((j) => j.open).length} open (${(role.title_terms ?? role.role_buckets).join(", ")})\n`);
   console.log("skill".padEnd(34) + "must  nice  must%  any%  tier         jr+  sr+  taxonomy");
   for (const r of ranked) {
     const pm = r.must / total;

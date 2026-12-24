@@ -130,7 +130,7 @@ function TopicBody({
     Object.keys(data.jobs_by_role).length > 1
       ? Object.entries(d.by_role)
           .sort((a, b) => b[1] - a[1])
-          .map(([role, n]) => ({ key: role, label: role, n, total: data.jobs_by_role[role] ?? 0 }))
+          .map(([role, n]) => ({ key: role, label: role === "Abroad" ? t.panel.abroad : role, n, total: data.jobs_by_role[role] ?? 0 }))
       : [];
 
   return (
@@ -195,6 +195,7 @@ function TopicBody({
               <div className="flex items-center gap-2 text-xs">
                 <span className={c.kind === "must" ? "status-chip status-chip--warn" : "status-chip"}>{t.kind[c.kind]}</span>
                 <span className="truncate font-medium">{c.company_name}</span>
+                {c.abroad && <span className="shrink-0 text-muted-foreground">{t.panel.abroad}</span>}
                 {c.seen_at && (
                   <span className="ml-auto shrink-0 tabular-nums text-muted-foreground">{formatDate(c.seen_at, locale)}</span>
                 )}
@@ -203,7 +204,7 @@ function TopicBody({
                 {c.title}
               </OutLink>
               <blockquote className="border-l-2 border-border pl-2 text-xs text-muted-foreground">“{c.quote}”</blockquote>
-              {c.apply_url && (
+              {c.apply_url && !c.abroad && (
                 <OutLink url={c.apply_url} className="inline-flex w-fit items-center gap-1 text-xs text-muted-foreground">
                   {t.panel.original}
                   <ExternalLink className="size-3 shrink-0" aria-hidden />

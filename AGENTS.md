@@ -16,6 +16,8 @@ Career roadmaps for tech jobs in Vietnam. Every topic is backed by job postings 
 3. `npm run evidence -- --db <db> --role <slug>`, then `npm run bundle`, then `npm run validate`.
 4. `npm run check-links`.
 
+A role techjobs.vn has no `role_bucket` for takes its jobs by title: `title_terms` in `roles.json`. When Vietnam has too few of them, `abroad/<slug>.json` adds jobs from employers' public job boards (Greenhouse, Lever, Ashby), one per company and title. Skills are taxonomy slugs and every quote is copied from the ad. Nothing refreshes the file: 90 days after `collected_at` its jobs stop counting and the roadmap may drop off the site, so collect it again before then.
+
 Resource links must be real pages you have checked; never guess a URL.
 
 ## Checks

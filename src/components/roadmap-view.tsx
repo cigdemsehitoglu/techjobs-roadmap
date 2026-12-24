@@ -27,6 +27,7 @@ export function RoadmapView({ roadmap, locale }: { roadmap: BundleRoadmap; local
         <p className="text-sm leading-relaxed">{roadmap.intro[locale]}</p>
         <p className="text-xs text-muted-foreground">
           {t.basedOn(roadmap.jobs, roadmap.window_days, roadmap.open_jobs, roadmap.companies, formatDate(roadmap.snapshot_date, locale))}
+          {roadmap.abroad && ` ${t.abroad(roadmap.abroad.jobs, roadmap.abroad.companies, formatDate(roadmap.abroad.collected_at, locale))}`}
         </p>
       </header>
       <div className="mt-6 flex flex-col gap-6">

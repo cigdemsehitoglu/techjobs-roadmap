@@ -7,7 +7,7 @@ import { buildBundle, serializeBundle } from "./bundle.ts";
 import { findRole, loadEvidence, loadRoadmap, loadTaxonomy, writtenRoadmaps } from "./content.ts";
 import { loadRoleJobs, snapshotDate } from "./db.ts";
 import { KEEP_LAST_GOOD_DAYS, MAX_DAILY_DROP } from "./config.ts";
-import { previousTier, roadmapEvidence } from "./evidence.ts";
+import { previousTiers, roadmapEvidence } from "./evidence.ts";
 import { SCHEMA_VERSION, type Bundle, type RoadmapEvidence, type RoadmapFile } from "./types.ts";
 
 /** The evidence a published roadmap was built from, read back from the bundle. */
@@ -16,7 +16,13 @@ export function evidenceFromBundle(bundle: Bundle, slug: string): RoadmapEvidenc
   if (!roadmap) return null;
   const topics: RoadmapEvidence["topics"] = {};
   for (const node of roadmap.sections.flatMap((s) => s.topics)) {
-    topics[node.id] = { skills: node.skills, tier: node.tier, demand: node.demand, citations: node.citations };
+    topics[node.id] = {
+      skills: node.skills,
+      tier: node.tier,
+      tier_by_level: node.tier_by_level,
+      demand: node.demand,
+      citations: node.citations,
+    };
   }
   return {
     schema_version: bundle.schema_version,
@@ -28,6 +34,7 @@ export function evidenceFromBundle(bundle: Bundle, slug: string): RoadmapEvidenc
     companies: roadmap.companies,
     sample: roadmap.sample,
     jobs_by_seniority: roadmap.jobs_by_seniority,
+    ranked_levels: roadmap.ranked_levels,
     jobs_by_role: roadmap.jobs_by_role,
     topics,
   };
@@ -39,7 +46,7 @@ function daysBetween(from: string, to: string): number {
 
 /** True when `last` can stand in for the roadmap as it is written now: same topics, same skills. */
 function covers(last: RoadmapEvidence, roadmap: RoadmapFile): boolean {
-  return roadmap.sections.flatMap((s) => s.topics).every((ref) => previousTier(last, ref) !== undefined);
+  return roadmap.sections.flatMap((s) => s.topics).every((ref) => previousTiers(last, ref) !== undefined);
 }
 
 /** Mentions of the roadmap's topics across its jobs: falls when the skills read from the JDs are lost. */

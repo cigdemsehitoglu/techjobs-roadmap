@@ -128,7 +128,10 @@ export interface TopicDemand {
   jobs_any: number;
   pct_must: number;
   pct_any: number;
+  /** Jobs listing the topic at all, per level. */
   by_seniority: Record<SeniorityBand, number>;
+  /** Those of them requiring it. */
+  must_by_seniority: Record<SeniorityBand, number>;
   by_role: Record<string, number>;
   top_cities: { city: string; jobs: number }[];
 }
@@ -136,6 +139,8 @@ export interface TopicDemand {
 export interface TopicEvidence {
   skills: string[];
   tier: Tier;
+  /** The tier among one level's jobs, for each of the roadmap's `ranked_levels`. */
+  tier_by_level: Partial<Record<SeniorityBand, Tier>>;
   demand: TopicDemand;
   citations: Citation[];
 }
@@ -159,6 +164,8 @@ export interface RoadmapEvidence {
   companies: number;
   sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;
+  /** Levels with enough jobs of their own to rank topics. */
+  ranked_levels: SeniorityBand[];
   jobs_by_role: Record<string, number>;
   topics: Record<string, TopicEvidence>;
 }
@@ -189,6 +196,7 @@ export interface BundleRoadmap {
   companies: number;
   sample: Sample;
   jobs_by_seniority: Record<SeniorityBand, number>;
+  ranked_levels: SeniorityBand[];
   jobs_by_role: Record<string, number>;
   sections: BundleSection[];
   choices: RoadmapChoice[];

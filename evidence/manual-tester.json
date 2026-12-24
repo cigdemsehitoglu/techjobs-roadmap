@@ -15,6 +15,13 @@
     "lead_plus": 36,
     "unknown": 29
   },
+  "ranked_levels": [
+    "intern_fresher",
+    "junior",
+    "mid",
+    "senior",
+    "lead_plus"
+  ],
   "jobs_by_role": {
     "Manual Tester": 243,
     "Test Coordinator / QAQC Coordinator": 56,
@@ -26,6 +33,13 @@
         "manual-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 228,
         "jobs_nice": 5,
@@ -37,6 +51,14 @@
           "junior": 39,
           "mid": 75,
           "senior": 43,
+          "lead_plus": 19,
+          "unknown": 19
+        },
+        "must_by_seniority": {
+          "intern_fresher": 36,
+          "junior": 39,
+          "mid": 74,
+          "senior": 41,
           "lead_plus": 19,
           "unknown": 19
         },
@@ -198,6 +220,13 @@
         "sdlc"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 46,
         "jobs_nice": 2,
@@ -207,6 +236,14 @@
         "by_seniority": {
           "intern_fresher": 6,
           "junior": 8,
+          "mid": 15,
+          "senior": 11,
+          "lead_plus": 4,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 7,
           "mid": 15,
           "senior": 11,
           "lead_plus": 4,
@@ -369,6 +406,13 @@
         "test-case-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 191,
         "jobs_nice": 1,
@@ -379,6 +423,14 @@
           "intern_fresher": 30,
           "junior": 39,
           "mid": 62,
+          "senior": 36,
+          "lead_plus": 8,
+          "unknown": 17
+        },
+        "must_by_seniority": {
+          "intern_fresher": 30,
+          "junior": 39,
+          "mid": 61,
           "senior": 36,
           "lead_plus": 8,
           "unknown": 17
@@ -541,6 +593,13 @@
         "test-planning"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 134,
         "jobs_nice": 1,
@@ -552,6 +611,14 @@
           "junior": 19,
           "mid": 43,
           "senior": 28,
+          "lead_plus": 21,
+          "unknown": 11
+        },
+        "must_by_seniority": {
+          "intern_fresher": 13,
+          "junior": 19,
+          "mid": 43,
+          "senior": 27,
           "lead_plus": 21,
           "unknown": 11
         },
@@ -713,6 +780,13 @@
         "regression-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 102,
         "jobs_nice": 1,
@@ -723,6 +797,14 @@
           "intern_fresher": 7,
           "junior": 20,
           "mid": 40,
+          "senior": 15,
+          "lead_plus": 12,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 20,
+          "mid": 39,
           "senior": 15,
           "lead_plus": 12,
           "unknown": 9
@@ -885,6 +967,13 @@
         "integration-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 66,
         "jobs_nice": 0,
@@ -892,6 +981,14 @@
         "pct_must": 0.214,
         "pct_any": 0.214,
         "by_seniority": {
+          "intern_fresher": 6,
+          "junior": 8,
+          "mid": 28,
+          "senior": 12,
+          "lead_plus": 9,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 8,
           "mid": 28,
@@ -1056,6 +1153,13 @@
         "uat"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 0,
@@ -1063,6 +1167,14 @@
         "pct_must": 0.091,
         "pct_any": 0.091,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 12,
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 12,
@@ -1175,6 +1287,13 @@
         "bug-tracking"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 156,
         "jobs_nice": 1,
@@ -1183,6 +1302,14 @@
         "pct_any": 0.508,
         "by_seniority": {
           "intern_fresher": 21,
+          "junior": 33,
+          "mid": 46,
+          "senior": 30,
+          "lead_plus": 13,
+          "unknown": 14
+        },
+        "must_by_seniority": {
+          "intern_fresher": 20,
           "junior": 33,
           "mid": 46,
           "senior": 30,
@@ -1347,6 +1474,13 @@
         "jira"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 101,
         "jobs_nice": 19,
@@ -1360,6 +1494,14 @@
           "senior": 18,
           "lead_plus": 17,
           "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 18,
+          "mid": 39,
+          "senior": 17,
+          "lead_plus": 16,
+          "unknown": 9
         },
         "by_role": {
           "Manual Tester": 98,
@@ -1519,6 +1661,13 @@
         "test-management-tools"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 10,
@@ -1532,6 +1681,14 @@
           "senior": 8,
           "lead_plus": 6,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 10,
+          "senior": 8,
+          "lead_plus": 5,
+          "unknown": 1
         },
         "by_role": {
           "Manual Tester": 35,
@@ -1691,6 +1848,13 @@
         "scrum"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 80,
         "jobs_nice": 20,
@@ -1704,6 +1868,14 @@
           "senior": 24,
           "lead_plus": 12,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 6,
+          "mid": 36,
+          "senior": 19,
+          "lead_plus": 10,
+          "unknown": 7
         },
         "by_role": {
           "Manual Tester": 83,
@@ -1863,6 +2035,13 @@
         "requirements-analysis"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 33,
         "jobs_nice": 2,
@@ -1876,6 +2055,14 @@
           "senior": 7,
           "lead_plus": 3,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 12,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
           "Manual Tester": 30,
@@ -2021,6 +2208,13 @@
         "sql"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 91,
         "jobs_nice": 26,
@@ -2034,6 +2228,14 @@
           "senior": 16,
           "lead_plus": 8,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 16,
+          "mid": 43,
+          "senior": 14,
+          "lead_plus": 8,
+          "unknown": 7
         },
         "by_role": {
           "Manual Tester": 107,
@@ -2192,6 +2394,13 @@
         "api-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 116,
         "jobs_nice": 36,
@@ -2204,6 +2413,14 @@
           "mid": 56,
           "senior": 26,
           "lead_plus": 17,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 22,
+          "mid": 49,
+          "senior": 20,
+          "lead_plus": 15,
           "unknown": 7
         },
         "by_role": {
@@ -2363,6 +2580,13 @@
         "mobile-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 51,
         "jobs_nice": 10,
@@ -2374,6 +2598,14 @@
           "junior": 12,
           "mid": 21,
           "senior": 14,
+          "lead_plus": 6,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 17,
+          "senior": 12,
           "lead_plus": 6,
           "unknown": 4
         },
@@ -2444,6 +2676,13 @@
         "test-automation"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 41,
         "jobs_nice": 67,
@@ -2457,6 +2696,14 @@
           "senior": 22,
           "lead_plus": 18,
           "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 6,
+          "mid": 5,
+          "senior": 5,
+          "lead_plus": 14,
+          "unknown": 8
         },
         "by_role": {
           "Manual Tester": 85,
@@ -2616,6 +2863,13 @@
         "selenium"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 46,
@@ -2628,6 +2882,14 @@
           "mid": 14,
           "senior": 13,
           "lead_plus": 12,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 6,
+          "lead_plus": 6,
           "unknown": 3
         },
         "by_role": {
@@ -2787,6 +3049,13 @@
         "playwright"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 37,
@@ -2800,6 +3069,14 @@
           "senior": 11,
           "lead_plus": 7,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 6,
+          "unknown": 2
         },
         "by_role": {
           "Manual Tester": 47,
@@ -2958,6 +3235,13 @@
         "python"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 16,
@@ -2970,6 +3254,14 @@
           "mid": 4,
           "senior": 9,
           "lead_plus": 9,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 0,
+          "mid": 0,
+          "senior": 6,
+          "lead_plus": 6,
           "unknown": 1
         },
         "by_role": {
@@ -3129,6 +3421,13 @@
         "performance-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 31,
@@ -3142,6 +3441,14 @@
           "senior": 15,
           "lead_plus": 10,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 11,
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 2
         },
         "by_role": {
           "Manual Tester": 51,
@@ -3300,6 +3607,13 @@
         "security-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 4,
         "jobs_nice": 20,
@@ -3313,6 +3627,14 @@
           "senior": 5,
           "lead_plus": 7,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 2,
+          "unknown": 0
         },
         "by_role": {
           "Manual Tester": 18,
@@ -3354,6 +3676,13 @@
         "communication"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 0,
@@ -3361,6 +3690,14 @@
         "pct_must": 0.058,
         "pct_any": 0.058,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 4,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
           "mid": 4,

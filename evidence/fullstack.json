@@ -15,6 +15,13 @@
     "lead_plus": 30,
     "unknown": 33
   },
+  "ranked_levels": [
+    "intern_fresher",
+    "junior",
+    "mid",
+    "senior",
+    "lead_plus"
+  ],
   "jobs_by_role": {
     "Fullstack Developer": 495
   },
@@ -24,6 +31,13 @@
         "html"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 122,
         "jobs_nice": 3,
@@ -35,6 +49,14 @@
           "junior": 16,
           "mid": 42,
           "senior": 43,
+          "lead_plus": 3,
+          "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 16,
+          "mid": 40,
+          "senior": 42,
           "lead_plus": 3,
           "unknown": 10
         },
@@ -194,6 +216,13 @@
         "css"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 132,
         "jobs_nice": 3,
@@ -205,6 +234,14 @@
           "junior": 18,
           "mid": 43,
           "senior": 51,
+          "lead_plus": 4,
+          "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 9,
+          "junior": 18,
+          "mid": 41,
+          "senior": 50,
           "lead_plus": 4,
           "unknown": 10
         },
@@ -364,6 +401,13 @@
         "javascript"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 184,
         "jobs_nice": 6,
@@ -375,6 +419,14 @@
           "junior": 13,
           "mid": 68,
           "senior": 73,
+          "lead_plus": 11,
+          "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 15,
+          "junior": 13,
+          "mid": 67,
+          "senior": 68,
           "lead_plus": 11,
           "unknown": 10
         },
@@ -534,6 +586,13 @@
         "typescript"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 209,
         "jobs_nice": 14,
@@ -545,6 +604,14 @@
           "junior": 18,
           "mid": 72,
           "senior": 96,
+          "lead_plus": 16,
+          "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 15,
+          "mid": 68,
+          "senior": 91,
           "lead_plus": 16,
           "unknown": 12
         },
@@ -704,6 +771,13 @@
         "git"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 174,
         "jobs_nice": 5,
@@ -715,6 +789,14 @@
           "junior": 18,
           "mid": 82,
           "senior": 52,
+          "lead_plus": 9,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 18,
+          "mid": 80,
+          "senior": 49,
           "lead_plus": 9,
           "unknown": 7
         },
@@ -874,6 +956,13 @@
         "react"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 303,
         "jobs_nice": 31,
@@ -887,6 +976,14 @@
           "senior": 138,
           "lead_plus": 23,
           "unknown": 19
+        },
+        "must_by_seniority": {
+          "intern_fresher": 17,
+          "junior": 22,
+          "mid": 102,
+          "senior": 122,
+          "lead_plus": 23,
+          "unknown": 17
         },
         "by_role": {
           "Fullstack Developer": 334
@@ -1044,6 +1141,13 @@
         "angular"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 102,
         "jobs_nice": 28,
@@ -1057,6 +1161,14 @@
           "senior": 47,
           "lead_plus": 7,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 12,
+          "junior": 10,
+          "mid": 36,
+          "senior": 32,
+          "lead_plus": 5,
+          "unknown": 7
         },
         "by_role": {
           "Fullstack Developer": 130
@@ -1214,6 +1326,13 @@
         "vue"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 80,
         "jobs_nice": 21,
@@ -1227,6 +1346,14 @@
           "senior": 39,
           "lead_plus": 6,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 12,
+          "junior": 5,
+          "mid": 28,
+          "senior": 25,
+          "lead_plus": 5,
+          "unknown": 5
         },
         "by_role": {
           "Fullstack Developer": 101
@@ -1384,6 +1511,13 @@
         "next-js"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 56,
         "jobs_nice": 10,
@@ -1397,6 +1531,14 @@
           "senior": 27,
           "lead_plus": 5,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 19,
+          "senior": 23,
+          "lead_plus": 5,
+          "unknown": 2
         },
         "by_role": {
           "Fullstack Developer": 66
@@ -1554,6 +1696,13 @@
         "redux"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 13,
@@ -1565,6 +1714,14 @@
           "junior": 5,
           "mid": 20,
           "senior": 20,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 16,
+          "senior": 13,
           "lead_plus": 1,
           "unknown": 4
         },
@@ -1724,6 +1881,13 @@
         "java"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 171,
         "jobs_nice": 13,
@@ -1737,6 +1901,14 @@
           "senior": 67,
           "lead_plus": 10,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 15,
+          "junior": 12,
+          "mid": 54,
+          "senior": 65,
+          "lead_plus": 10,
+          "unknown": 15
         },
         "by_role": {
           "Fullstack Developer": 184
@@ -1894,6 +2066,13 @@
         "spring-boot"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 94,
         "jobs_nice": 11,
@@ -1905,6 +2084,14 @@
           "junior": 8,
           "mid": 43,
           "senior": 38,
+          "lead_plus": 4,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 40,
+          "senior": 35,
           "lead_plus": 4,
           "unknown": 9
         },
@@ -2065,6 +2252,13 @@
         "nestjs"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 143,
         "jobs_nice": 22,
@@ -2078,6 +2272,14 @@
           "senior": 58,
           "lead_plus": 13,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 13,
+          "mid": 51,
+          "senior": 52,
+          "lead_plus": 11,
+          "unknown": 6
         },
         "by_role": {
           "Fullstack Developer": 165
@@ -2235,6 +2437,13 @@
         "csharp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 110,
         "jobs_nice": 6,
@@ -2246,6 +2455,14 @@
           "junior": 14,
           "mid": 40,
           "senior": 32,
+          "lead_plus": 8,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 16,
+          "junior": 13,
+          "mid": 37,
+          "senior": 30,
           "lead_plus": 8,
           "unknown": 6
         },
@@ -2405,6 +2622,13 @@
         "dotnet"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 95,
         "jobs_nice": 5,
@@ -2416,6 +2640,14 @@
           "junior": 9,
           "mid": 36,
           "senior": 37,
+          "lead_plus": 8,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 8,
+          "mid": 34,
+          "senior": 35,
           "lead_plus": 8,
           "unknown": 4
         },
@@ -2575,6 +2807,13 @@
         "python"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 100,
         "jobs_nice": 22,
@@ -2588,6 +2827,14 @@
           "senior": 44,
           "lead_plus": 6,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 5,
+          "mid": 34,
+          "senior": 38,
+          "lead_plus": 5,
+          "unknown": 7
         },
         "by_role": {
           "Fullstack Developer": 122
@@ -2745,6 +2992,13 @@
         "go"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 44,
         "jobs_nice": 15,
@@ -2758,6 +3012,14 @@
           "senior": 30,
           "lead_plus": 4,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 15,
+          "senior": 24,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
           "Fullstack Developer": 59
@@ -2915,6 +3177,13 @@
         "sql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 115,
         "jobs_nice": 4,
@@ -2925,6 +3194,14 @@
           "intern_fresher": 9,
           "junior": 11,
           "mid": 35,
+          "senior": 49,
+          "lead_plus": 8,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 11,
+          "mid": 34,
           "senior": 49,
           "lead_plus": 8,
           "unknown": 7
@@ -3085,6 +3362,13 @@
         "postgresql"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 151,
         "jobs_nice": 8,
@@ -3098,6 +3382,14 @@
           "senior": 68,
           "lead_plus": 5,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 17,
+          "mid": 57,
+          "senior": 64,
+          "lead_plus": 5,
+          "unknown": 4
         },
         "by_role": {
           "Fullstack Developer": 159
@@ -3255,6 +3547,13 @@
         "mysql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 84,
         "jobs_nice": 7,
@@ -3267,6 +3566,14 @@
           "mid": 31,
           "senior": 33,
           "lead_plus": 6,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 9,
+          "mid": 29,
+          "senior": 32,
+          "lead_plus": 5,
           "unknown": 6
         },
         "by_role": {
@@ -3426,6 +3733,13 @@
         "nosql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 100,
         "jobs_nice": 15,
@@ -3439,6 +3753,14 @@
           "senior": 46,
           "lead_plus": 13,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 32,
+          "senior": 42,
+          "lead_plus": 11,
+          "unknown": 5
         },
         "by_role": {
           "Fullstack Developer": 115
@@ -3597,6 +3919,13 @@
         "caching"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 54,
         "jobs_nice": 22,
@@ -3610,6 +3939,14 @@
           "senior": 20,
           "lead_plus": 4,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 24,
+          "senior": 15,
+          "lead_plus": 4,
+          "unknown": 6
         },
         "by_role": {
           "Fullstack Developer": 76
@@ -3768,6 +4105,13 @@
         "api-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 271,
         "jobs_nice": 9,
@@ -3779,6 +4123,14 @@
           "junior": 27,
           "mid": 89,
           "senior": 116,
+          "lead_plus": 19,
+          "unknown": 18
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 22,
+          "mid": 89,
+          "senior": 113,
           "lead_plus": 19,
           "unknown": 18
         },
@@ -3938,6 +4290,13 @@
         "graphql"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 15,
@@ -3951,6 +4310,14 @@
           "senior": 25,
           "lead_plus": 3,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 10,
+          "senior": 20,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
           "Fullstack Developer": 52
@@ -4108,6 +4475,13 @@
         "oauth2"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 17,
@@ -4121,6 +4495,14 @@
           "senior": 27,
           "lead_plus": 1,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 13,
+          "senior": 20,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Fullstack Developer": 54
@@ -4278,6 +4660,13 @@
         "web-security"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 3,
@@ -4291,6 +4680,14 @@
           "senior": 12,
           "lead_plus": 2,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 11,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
           "Fullstack Developer": 22
@@ -4370,6 +4767,13 @@
         "microservices"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 112,
         "jobs_nice": 31,
@@ -4382,6 +4786,14 @@
           "mid": 46,
           "senior": 65,
           "lead_plus": 14,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 33,
+          "senior": 55,
+          "lead_plus": 13,
           "unknown": 8
         },
         "by_role": {
@@ -4541,6 +4953,13 @@
         "solid-principles"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 58,
         "jobs_nice": 5,
@@ -4551,6 +4970,14 @@
           "intern_fresher": 2,
           "junior": 3,
           "mid": 22,
+          "senior": 27,
+          "lead_plus": 6,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 17,
           "senior": 27,
           "lead_plus": 6,
           "unknown": 3
@@ -4711,6 +5138,13 @@
         "oop"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 52,
         "jobs_nice": 2,
@@ -4724,6 +5158,14 @@
           "senior": 15,
           "lead_plus": 3,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 6,
+          "mid": 16,
+          "senior": 15,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
           "Fullstack Developer": 54
@@ -4881,6 +5323,13 @@
         "system-design"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 5,
@@ -4894,6 +5343,14 @@
           "senior": 24,
           "lead_plus": 7,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 9,
+          "senior": 24,
+          "lead_plus": 7,
+          "unknown": 2
         },
         "by_role": {
           "Fullstack Developer": 48
@@ -5052,6 +5509,13 @@
         "message-queues"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "optional",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 27,
@@ -5064,6 +5528,14 @@
           "mid": 26,
           "senior": 23,
           "lead_plus": 6,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 18,
+          "senior": 12,
+          "lead_plus": 3,
           "unknown": 4
         },
         "by_role": {
@@ -5222,6 +5694,13 @@
         "kafka"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 27,
@@ -5234,6 +5713,14 @@
           "mid": 21,
           "senior": 21,
           "lead_plus": 4,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 12,
+          "senior": 10,
+          "lead_plus": 1,
           "unknown": 5
         },
         "by_role": {
@@ -5392,6 +5879,13 @@
         "unit-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 89,
         "jobs_nice": 6,
@@ -5404,6 +5898,14 @@
           "mid": 32,
           "senior": 41,
           "lead_plus": 7,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 29,
+          "senior": 41,
+          "lead_plus": 6,
           "unknown": 6
         },
         "by_role": {
@@ -5562,6 +6064,13 @@
         "integration-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 3,
@@ -5574,6 +6083,14 @@
           "mid": 15,
           "senior": 19,
           "lead_plus": 6,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 13,
+          "senior": 19,
+          "lead_plus": 5,
           "unknown": 1
         },
         "by_role": {
@@ -5732,6 +6249,13 @@
         "jest"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 17,
@@ -5743,6 +6267,14 @@
           "junior": 6,
           "mid": 14,
           "senior": 13,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 8,
+          "senior": 9,
           "lead_plus": 1,
           "unknown": 0
         },
@@ -5851,6 +6383,13 @@
         "cypress"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 11,
         "jobs_nice": 19,
@@ -5864,6 +6403,14 @@
           "senior": 11,
           "lead_plus": 1,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Fullstack Developer": 30
@@ -5969,6 +6516,13 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 113,
         "jobs_nice": 72,
@@ -5982,6 +6536,14 @@
           "senior": 79,
           "lead_plus": 13,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 38,
+          "senior": 53,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "by_role": {
           "Fullstack Developer": 185
@@ -6139,6 +6701,13 @@
         "kubernetes"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 55,
         "jobs_nice": 53,
@@ -6152,6 +6721,14 @@
           "senior": 50,
           "lead_plus": 9,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 13,
+          "senior": 30,
+          "lead_plus": 6,
+          "unknown": 5
         },
         "by_role": {
           "Fullstack Developer": 108
@@ -6309,6 +6886,13 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 166,
         "jobs_nice": 47,
@@ -6322,6 +6906,14 @@
           "senior": 95,
           "lead_plus": 16,
           "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 7,
+          "mid": 54,
+          "senior": 80,
+          "lead_plus": 16,
+          "unknown": 8
         },
         "by_role": {
           "Fullstack Developer": 213
@@ -6479,6 +7071,13 @@
         "aws"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 126,
         "jobs_nice": 60,
@@ -6492,6 +7091,14 @@
           "senior": 85,
           "lead_plus": 16,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 5,
+          "mid": 32,
+          "senior": 60,
+          "lead_plus": 12,
+          "unknown": 7
         },
         "by_role": {
           "Fullstack Developer": 186
@@ -6649,6 +7256,13 @@
         "azure"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 71,
         "jobs_nice": 46,
@@ -6662,6 +7276,14 @@
           "senior": 58,
           "lead_plus": 12,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 10,
+          "junior": 2,
+          "mid": 13,
+          "senior": 32,
+          "lead_plus": 10,
+          "unknown": 4
         },
         "by_role": {
           "Fullstack Developer": 117
@@ -6820,6 +7442,13 @@
         "scrum"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 99,
         "jobs_nice": 21,
@@ -6833,6 +7462,14 @@
           "senior": 53,
           "lead_plus": 11,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 6,
+          "mid": 32,
+          "senior": 43,
+          "lead_plus": 10,
+          "unknown": 7
         },
         "by_role": {
           "Fullstack Developer": 120
@@ -6990,6 +7627,13 @@
         "ai-coding-tools"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 60,
         "jobs_nice": 40,
@@ -7003,6 +7647,14 @@
           "senior": 38,
           "lead_plus": 5,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 4,
+          "mid": 13,
+          "senior": 26,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
           "Fullstack Developer": 100
@@ -7161,6 +7813,13 @@
         "prompt-engineering"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 49,
         "jobs_nice": 40,
@@ -7174,6 +7833,14 @@
           "senior": 36,
           "lead_plus": 6,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 11,
+          "junior": 4,
+          "mid": 7,
+          "senior": 19,
+          "lead_plus": 4,
+          "unknown": 4
         },
         "by_role": {
           "Fullstack Developer": 89

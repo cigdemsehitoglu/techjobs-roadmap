@@ -15,6 +15,11 @@
     "lead_plus": 22,
     "unknown": 18
   },
+  "ranked_levels": [
+    "junior",
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "Automation Tester": 273,
     "Software Engineer in Test (SDET)": 86,
@@ -26,6 +31,11 @@
         "manual-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 166,
         "jobs_nice": 3,
@@ -36,6 +46,14 @@
           "intern_fresher": 8,
           "junior": 14,
           "mid": 72,
+          "senior": 61,
+          "lead_plus": 6,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 12,
+          "mid": 71,
           "senior": 61,
           "lead_plus": 6,
           "unknown": 8
@@ -197,6 +215,11 @@
         "test-case-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 113,
         "jobs_nice": 1,
@@ -207,6 +230,14 @@
           "intern_fresher": 3,
           "junior": 14,
           "mid": 45,
+          "senior": 37,
+          "lead_plus": 5,
+          "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 14,
+          "mid": 44,
           "senior": 37,
           "lead_plus": 5,
           "unknown": 10
@@ -368,6 +399,11 @@
         "regression-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 76,
         "jobs_nice": 1,
@@ -377,6 +413,14 @@
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 8,
+          "mid": 34,
+          "senior": 27,
+          "lead_plus": 3,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 7,
           "mid": 34,
           "senior": 27,
           "lead_plus": 3,
@@ -540,6 +584,11 @@
         "sdlc"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 0,
@@ -547,6 +596,14 @@
         "pct_must": 0.093,
         "pct_any": 0.093,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 17,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 17,
@@ -674,6 +731,11 @@
         "scrum"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 104,
         "jobs_nice": 18,
@@ -687,6 +749,14 @@
           "senior": 48,
           "lead_plus": 7,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 42,
+          "senior": 45,
+          "lead_plus": 6,
+          "unknown": 2
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 21,
@@ -845,6 +915,11 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 162,
         "jobs_nice": 25,
@@ -858,6 +933,14 @@
           "senior": 83,
           "lead_plus": 11,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 14,
+          "mid": 52,
+          "senior": 73,
+          "lead_plus": 10,
+          "unknown": 6
         },
         "by_role": {
           "Automation Tester": 126,
@@ -1017,6 +1100,11 @@
         "java"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 115,
         "jobs_nice": 10,
@@ -1029,6 +1117,14 @@
           "mid": 40,
           "senior": 54,
           "lead_plus": 4,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 13,
+          "mid": 38,
+          "senior": 49,
+          "lead_plus": 3,
           "unknown": 4
         },
         "by_role": {
@@ -1189,6 +1285,11 @@
         "javascript"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 98,
         "jobs_nice": 16,
@@ -1201,6 +1302,14 @@
           "mid": 41,
           "senior": 47,
           "lead_plus": 2,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 11,
+          "mid": 36,
+          "senior": 41,
+          "lead_plus": 1,
           "unknown": 3
         },
         "by_role": {
@@ -1361,6 +1470,11 @@
         "typescript"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 80,
         "jobs_nice": 15,
@@ -1373,6 +1487,14 @@
           "mid": 31,
           "senior": 46,
           "lead_plus": 7,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 26,
+          "senior": 39,
+          "lead_plus": 6,
           "unknown": 2
         },
         "by_role": {
@@ -1532,6 +1654,11 @@
         "sql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 81,
         "jobs_nice": 22,
@@ -1545,6 +1672,14 @@
           "senior": 39,
           "lead_plus": 3,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 9,
+          "mid": 30,
+          "senior": 34,
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
           "Automation Tester": 83,
@@ -1704,6 +1839,11 @@
         "git"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 80,
         "jobs_nice": 16,
@@ -1717,6 +1857,14 @@
           "senior": 37,
           "lead_plus": 3,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 10,
+          "mid": 29,
+          "senior": 33,
+          "lead_plus": 3,
+          "unknown": 0
         },
         "by_role": {
           "Automation Tester": 75,
@@ -1876,6 +2024,11 @@
         "test-automation"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 195,
         "jobs_nice": 9,
@@ -1889,6 +2042,14 @@
           "senior": 80,
           "lead_plus": 11,
           "unknown": 11
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 20,
+          "mid": 73,
+          "senior": 78,
+          "lead_plus": 10,
+          "unknown": 10
         },
         "by_role": {
           "Automation Tester": 156,
@@ -2048,6 +2209,11 @@
         "api-testing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 174,
         "jobs_nice": 27,
@@ -2061,6 +2227,14 @@
           "senior": 94,
           "lead_plus": 9,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 12,
+          "mid": 56,
+          "senior": 89,
+          "lead_plus": 9,
+          "unknown": 5
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 34,
@@ -2220,6 +2394,11 @@
         "integration-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 65,
         "jobs_nice": 2,
@@ -2233,6 +2412,14 @@
           "senior": 31,
           "lead_plus": 4,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 24,
+          "senior": 31,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 14,
@@ -2352,6 +2539,11 @@
         "playwright"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 127,
         "jobs_nice": 28,
@@ -2364,6 +2556,14 @@
           "mid": 61,
           "senior": 61,
           "lead_plus": 10,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 7,
+          "mid": 48,
+          "senior": 54,
+          "lead_plus": 9,
           "unknown": 4
         },
         "by_role": {
@@ -2524,6 +2724,11 @@
         "selenium"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 112,
         "jobs_nice": 40,
@@ -2536,6 +2741,14 @@
           "mid": 57,
           "senior": 55,
           "lead_plus": 9,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 12,
+          "mid": 37,
+          "senior": 47,
+          "lead_plus": 8,
           "unknown": 3
         },
         "by_role": {
@@ -2696,6 +2909,11 @@
         "cypress"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 65,
         "jobs_nice": 24,
@@ -2708,6 +2926,14 @@
           "mid": 40,
           "senior": 36,
           "lead_plus": 4,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 28,
+          "senior": 30,
+          "lead_plus": 3,
           "unknown": 1
         },
         "by_role": {
@@ -2867,6 +3093,11 @@
         "page-object-model"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 2,
@@ -2877,6 +3108,14 @@
           "intern_fresher": 0,
           "junior": 1,
           "mid": 9,
+          "senior": 9,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 8,
           "senior": 9,
           "lead_plus": 2,
           "unknown": 1
@@ -2986,6 +3225,11 @@
         "robot-framework"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 9,
@@ -2998,6 +3242,14 @@
           "mid": 9,
           "senior": 25,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 8,
+          "senior": 19,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
@@ -3158,6 +3410,11 @@
         "bdd"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 17,
@@ -3169,6 +3426,14 @@
           "junior": 2,
           "mid": 15,
           "senior": 23,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 6,
+          "senior": 18,
           "lead_plus": 0,
           "unknown": 1
         },
@@ -3329,6 +3594,11 @@
         "appium"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 16,
@@ -3340,6 +3610,14 @@
           "junior": 3,
           "mid": 19,
           "senior": 29,
+          "lead_plus": 4,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 11,
+          "senior": 24,
           "lead_plus": 4,
           "unknown": 1
         },
@@ -3500,6 +3778,11 @@
         "mobile-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 11,
@@ -3513,6 +3796,14 @@
           "senior": 14,
           "lead_plus": 2,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 13,
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 1
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 4,
@@ -3619,6 +3910,11 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 124,
         "jobs_nice": 33,
@@ -3632,6 +3928,14 @@
           "senior": 75,
           "lead_plus": 10,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 4,
+          "mid": 36,
+          "senior": 69,
+          "lead_plus": 10,
+          "unknown": 1
         },
         "by_role": {
           "Automation Tester": 119,
@@ -3791,6 +4095,11 @@
         "jenkins"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 67,
         "jobs_nice": 29,
@@ -3804,6 +4113,14 @@
           "senior": 47,
           "lead_plus": 3,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 20,
+          "senior": 39,
+          "lead_plus": 3,
+          "unknown": 0
         },
         "by_role": {
           "Automation Tester": 77,
@@ -3963,6 +4280,11 @@
         "github-actions"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 37,
         "jobs_nice": 16,
@@ -3976,6 +4298,14 @@
           "senior": 26,
           "lead_plus": 4,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 13,
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 0
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 14,
@@ -4134,6 +4464,11 @@
         "docker"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 22,
         "jobs_nice": 22,
@@ -4147,6 +4482,14 @@
           "senior": 18,
           "lead_plus": 4,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 6,
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 0
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 15,
@@ -4306,6 +4649,11 @@
         "linux"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 33,
         "jobs_nice": 13,
@@ -4318,6 +4666,14 @@
           "mid": 13,
           "senior": 26,
           "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 9,
+          "senior": 20,
+          "lead_plus": 1,
           "unknown": 1
         },
         "by_role": {
@@ -4478,6 +4834,11 @@
         "performance-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 84,
         "jobs_nice": 70,
@@ -4491,6 +4852,14 @@
           "senior": 68,
           "lead_plus": 11,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 32,
+          "senior": 37,
+          "lead_plus": 7,
+          "unknown": 2
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 31,
@@ -4650,6 +5019,11 @@
         "security-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 26,
@@ -4663,6 +5037,14 @@
           "senior": 19,
           "lead_plus": 2,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 8,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 10,
@@ -4796,6 +5178,11 @@
         "jira"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 80,
         "jobs_nice": 15,
@@ -4809,6 +5196,14 @@
           "senior": 28,
           "lead_plus": 8,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 8,
+          "mid": 39,
+          "senior": 23,
+          "lead_plus": 7,
+          "unknown": 2
         },
         "by_role": {
           "Software Engineer in Test (SDET)": 18,
@@ -4967,6 +5362,11 @@
         "test-management-tools"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 26,
         "jobs_nice": 11,
@@ -4979,6 +5379,14 @@
           "mid": 17,
           "senior": 12,
           "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 15,
+          "senior": 5,
+          "lead_plus": 2,
           "unknown": 0
         },
         "by_role": {
@@ -5138,6 +5546,11 @@
         "ai-assisted-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "optional",
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 24,
@@ -5150,6 +5563,14 @@
           "mid": 16,
           "senior": 17,
           "lead_plus": 3,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 7,
+          "senior": 4,
+          "lead_plus": 2,
           "unknown": 1
         },
         "by_role": {

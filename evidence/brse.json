@@ -15,6 +15,9 @@
     "lead_plus": 3,
     "unknown": 10
   },
+  "ranked_levels": [
+    "mid"
+  ],
   "jobs_by_role": {
     "Bridge System Engineer": 78
   },
@@ -24,6 +27,9 @@
         "japanese"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 0,
@@ -31,6 +37,14 @@
         "pct_must": 0.295,
         "pct_any": 0.295,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 13,
+          "senior": 4,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
           "mid": 13,
@@ -194,6 +208,9 @@
         "japanese-business"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 0,
@@ -201,6 +218,14 @@
         "pct_must": 0.167,
         "pct_any": 0.167,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 5,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
@@ -247,6 +272,9 @@
         "communication"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 2,
@@ -258,6 +286,14 @@
           "junior": 1,
           "mid": 6,
           "senior": 1,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 6,
+          "senior": 0,
           "lead_plus": 1,
           "unknown": 1
         },
@@ -339,6 +375,9 @@
         "requirements-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 0,
@@ -346,6 +385,14 @@
         "pct_must": 0.5,
         "pct_any": 0.5,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 23,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 23,
@@ -496,6 +543,9 @@
         "requirements-documentation"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 3,
@@ -507,6 +557,14 @@
           "junior": 2,
           "mid": 17,
           "senior": 8,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 15,
+          "senior": 7,
           "lead_plus": 2,
           "unknown": 1
         },
@@ -666,6 +724,9 @@
         "business-analysis"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 1,
@@ -678,6 +739,14 @@
           "mid": 7,
           "senior": 1,
           "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 7,
+          "senior": 1,
+          "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
@@ -719,6 +788,9 @@
         "project-management"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 6,
@@ -732,6 +804,14 @@
           "senior": 11,
           "lead_plus": 2,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 20,
+          "senior": 10,
+          "lead_plus": 1,
+          "unknown": 4
         },
         "by_role": {
           "Bridge System Engineer": 45
@@ -863,6 +943,9 @@
         "sdlc"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "core"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 0,
@@ -870,6 +953,14 @@
         "pct_must": 0.231,
         "pct_any": 0.231,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 10,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 3,
           "mid": 10,
@@ -982,6 +1073,9 @@
         "scrum"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 1,
@@ -991,6 +1085,14 @@
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 3,
+          "mid": 7,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
           "mid": 7,
           "senior": 1,
           "lead_plus": 0,
@@ -1126,6 +1228,9 @@
         "waterfall"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 4,
         "jobs_nice": 0,
@@ -1133,6 +1238,14 @@
         "pct_must": 0.051,
         "pct_any": 0.051,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 1,
@@ -1192,6 +1305,9 @@
         "manual-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "mid": "optional"
+      },
       "demand": {
         "jobs_must": 2,
         "jobs_nice": 1,
@@ -1204,6 +1320,14 @@
           "mid": 0,
           "senior": 1,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
@@ -1227,6 +1351,9 @@
         "java"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 17,
         "jobs_nice": 3,
@@ -1240,6 +1367,14 @@
           "senior": 6,
           "lead_plus": 1,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 7,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Bridge System Engineer": 20
@@ -1371,6 +1506,9 @@
         "dotnet"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 10,
         "jobs_nice": 2,
@@ -1381,6 +1519,14 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 7,
+          "senior": 3,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 5,
           "senior": 3,
           "lead_plus": 1,
           "unknown": 0
@@ -1476,6 +1622,9 @@
         "system-design"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended"
+      },
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 2,
@@ -1486,6 +1635,14 @@
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
           "senior": 2,
           "lead_plus": 1,
           "unknown": 0

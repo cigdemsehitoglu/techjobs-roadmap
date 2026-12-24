@@ -7,7 +7,7 @@ Lộ trình nghề IT tại Việt Nam, dựng từ mô tả công việc thật
 Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike roadmap.sh, every topic carries evidence from job postings on [techjobs.vn](https://techjobs.vn), which collects jobs from Vietnamese companies' own career pages:
 
 - **Demand:** how many jobs open at some point in the last 90 days list the topic as a requirement or a plus, split by seniority.
-- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier.
+- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier. A level with at least 30 jobs at 15 companies, none above 20%, also has tiers of its own (`tier_by_level`).
 - **Citations:** open postings on the employers' own career pages, each with the company, the job title, the JD line that asks for the skill and a link.
 - **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough; techjobs.vn counts them as one when it compares a CV.
 

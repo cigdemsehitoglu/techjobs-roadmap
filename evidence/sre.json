@@ -15,6 +15,9 @@
     "lead_plus": 7,
     "unknown": 6
   },
+  "ranked_levels": [
+    "senior"
+  ],
   "jobs_by_role": {
     "Site Reliability Engineer (SRE)": 79
   },
@@ -24,6 +27,9 @@
         "linux"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 2,
@@ -35,6 +41,14 @@
           "junior": 3,
           "mid": 17,
           "senior": 22,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 17,
+          "senior": 21,
           "lead_plus": 1,
           "unknown": 1
         },
@@ -198,6 +212,9 @@
         "load-balancing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 1,
@@ -206,6 +223,14 @@
         "pct_any": 0.456,
         "by_seniority": {
           "intern_fresher": 1,
+          "junior": 2,
+          "mid": 14,
+          "senior": 16,
+          "lead_plus": 1,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
           "junior": 2,
           "mid": 14,
           "senior": 16,
@@ -368,6 +393,9 @@
         "bash"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 32,
         "jobs_nice": 5,
@@ -381,6 +409,14 @@
           "senior": 17,
           "lead_plus": 0,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 10,
+          "senior": 16,
+          "lead_plus": 0,
+          "unknown": 2
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 37
@@ -538,6 +574,9 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 44,
         "jobs_nice": 5,
@@ -551,6 +590,14 @@
           "senior": 20,
           "lead_plus": 2,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 16,
+          "senior": 19,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 49
@@ -708,6 +755,9 @@
         "go"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 25,
         "jobs_nice": 2,
@@ -718,6 +768,14 @@
           "intern_fresher": 1,
           "junior": 1,
           "mid": 12,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 11,
           "senior": 11,
           "lead_plus": 1,
           "unknown": 1
@@ -878,6 +936,9 @@
         "docker"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 2,
@@ -889,6 +950,14 @@
           "junior": 4,
           "mid": 10,
           "senior": 12,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 10,
+          "senior": 11,
           "lead_plus": 2,
           "unknown": 2
         },
@@ -1048,6 +1117,9 @@
         "kubernetes"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 56,
         "jobs_nice": 5,
@@ -1061,6 +1133,14 @@
           "senior": 30,
           "lead_plus": 5,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 17,
+          "senior": 27,
+          "lead_plus": 5,
+          "unknown": 3
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 61
@@ -1218,6 +1298,9 @@
         "terraform"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 9,
@@ -1231,6 +1314,14 @@
           "senior": 24,
           "lead_plus": 7,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 11,
+          "senior": 20,
+          "lead_plus": 7,
+          "unknown": 2
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 52
@@ -1388,6 +1479,9 @@
         "ansible"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 5,
@@ -1399,6 +1493,14 @@
           "junior": 2,
           "mid": 8,
           "senior": 7,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 5,
+          "senior": 5,
           "lead_plus": 2,
           "unknown": 1
         },
@@ -1545,6 +1647,9 @@
         "aws"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 8,
@@ -1557,6 +1662,14 @@
           "mid": 12,
           "senior": 22,
           "lead_plus": 6,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 8,
+          "senior": 19,
+          "lead_plus": 5,
           "unknown": 2
         },
         "by_role": {
@@ -1715,6 +1828,9 @@
         "azure"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 10,
@@ -1728,6 +1844,14 @@
           "senior": 12,
           "lead_plus": 2,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 6,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 26
@@ -1872,6 +1996,9 @@
         "gcp"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 4,
@@ -1885,6 +2012,14 @@
           "senior": 15,
           "lead_plus": 5,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 8,
+          "senior": 12,
+          "lead_plus": 5,
+          "unknown": 2
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 32
@@ -2042,6 +2177,9 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 49,
         "jobs_nice": 1,
@@ -2054,6 +2192,14 @@
           "mid": 11,
           "senior": 27,
           "lead_plus": 5,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 11,
+          "senior": 27,
+          "lead_plus": 4,
           "unknown": 2
         },
         "by_role": {
@@ -2212,6 +2358,9 @@
         "argocd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 7,
@@ -2223,6 +2372,14 @@
           "junior": 3,
           "mid": 9,
           "senior": 16,
+          "lead_plus": 2,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 9,
+          "senior": 11,
           "lead_plus": 2,
           "unknown": 1
         },
@@ -2382,6 +2539,9 @@
         "git"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 1,
@@ -2393,6 +2553,14 @@
           "junior": 2,
           "mid": 5,
           "senior": 10,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 5,
+          "senior": 9,
           "lead_plus": 3,
           "unknown": 0
         },
@@ -2501,6 +2669,9 @@
         "monitoring"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 54,
         "jobs_nice": 3,
@@ -2512,6 +2683,14 @@
           "junior": 5,
           "mid": 19,
           "senior": 24,
+          "lead_plus": 2,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 19,
+          "senior": 23,
           "lead_plus": 2,
           "unknown": 6
         },
@@ -2671,6 +2850,9 @@
         "elk"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 0,
@@ -2678,6 +2860,14 @@
         "pct_must": 0.38,
         "pct_any": 0.38,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 12,
+          "senior": 12,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 12,
@@ -2841,6 +3031,9 @@
         "observability"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 43,
         "jobs_nice": 4,
@@ -2852,6 +3045,14 @@
           "junior": 2,
           "mid": 14,
           "senior": 25,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 13,
+          "senior": 24,
           "lead_plus": 3,
           "unknown": 3
         },
@@ -3012,6 +3213,9 @@
         "root-cause-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 1,
@@ -3021,6 +3225,14 @@
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
+          "mid": 7,
+          "senior": 14,
+          "lead_plus": 0,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
           "mid": 7,
           "senior": 14,
           "lead_plus": 0,
@@ -3170,6 +3382,9 @@
         "disaster-recovery"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 1,
@@ -3181,6 +3396,14 @@
           "junior": 1,
           "mid": 4,
           "senior": 9,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 8,
           "lead_plus": 1,
           "unknown": 0
         },
@@ -3236,6 +3459,9 @@
         "distributed-systems"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 3,
@@ -3249,6 +3475,14 @@
           "senior": 15,
           "lead_plus": 3,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 15,
+          "lead_plus": 3,
+          "unknown": 0
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 26
@@ -3393,6 +3627,9 @@
         "microservices"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 3,
@@ -3406,6 +3643,14 @@
           "senior": 7,
           "lead_plus": 1,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 7,
+          "lead_plus": 1,
+          "unknown": 0
         },
         "by_role": {
           "Site Reliability Engineer (SRE)": 15
@@ -3485,6 +3730,9 @@
         "postgresql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 5,
@@ -3497,6 +3745,14 @@
           "mid": 3,
           "senior": 7,
           "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {

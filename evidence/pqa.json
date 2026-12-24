@@ -15,6 +15,7 @@
     "lead_plus": 17,
     "unknown": 8
   },
+  "ranked_levels": [],
   "jobs_by_role": {
     "Process Quality Assurance (PQA)": 78
   },
@@ -24,6 +25,7 @@
         "iso-9001"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 25,
         "jobs_nice": 6,
@@ -36,6 +38,14 @@
           "mid": 7,
           "senior": 5,
           "lead_plus": 6,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 7,
+          "mid": 6,
+          "senior": 3,
+          "lead_plus": 5,
           "unknown": 4
         },
         "by_role": {
@@ -194,6 +204,7 @@
         "sdlc"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 0,
@@ -201,6 +212,14 @@
         "pct_must": 0.179,
         "pct_any": 0.179,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 4,
+          "senior": 1,
+          "lead_plus": 3,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
           "mid": 4,
@@ -269,6 +288,7 @@
         "internal-audit"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 4,
         "jobs_nice": 0,
@@ -276,6 +296,14 @@
         "pct_must": 0.051,
         "pct_any": 0.051,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 0,
@@ -322,6 +350,7 @@
         "capa"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 0,
@@ -329,6 +358,14 @@
         "pct_must": 0.115,
         "pct_any": 0.115,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 3,
+          "senior": 4,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 3,
@@ -375,6 +412,7 @@
         "root-cause-analysis"
       ],
       "tier": "core",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 1,
@@ -384,6 +422,14 @@
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
+          "mid": 4,
+          "senior": 9,
+          "lead_plus": 6,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
           "mid": 4,
           "senior": 9,
           "lead_plus": 6,
@@ -493,6 +539,7 @@
         "fmea"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 1,
@@ -505,6 +552,14 @@
           "mid": 0,
           "senior": 5,
           "lead_plus": 2,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 0,
+          "senior": 5,
+          "lead_plus": 1,
           "unknown": 0
         },
         "by_role": {
@@ -572,6 +627,7 @@
         "spc"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 2,
@@ -584,6 +640,14 @@
           "mid": 1,
           "senior": 6,
           "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 1,
+          "senior": 5,
+          "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
@@ -664,6 +728,7 @@
         "design-of-experiments"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 1,
         "jobs_nice": 3,
@@ -676,6 +741,14 @@
           "mid": 1,
           "senior": 2,
           "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
+          "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
@@ -739,6 +812,7 @@
         "six-sigma"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 4,
@@ -749,6 +823,14 @@
           "intern_fresher": 0,
           "junior": 5,
           "mid": 7,
+          "senior": 5,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 4,
           "senior": 5,
           "lead_plus": 3,
           "unknown": 2
@@ -896,6 +978,7 @@
         "data-analysis"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 12,
         "jobs_nice": 1,
@@ -908,6 +991,14 @@
           "mid": 5,
           "senior": 1,
           "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 5,
+          "senior": 1,
+          "lead_plus": 2,
           "unknown": 2
         },
         "by_role": {
@@ -975,6 +1066,7 @@
         "excel"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 15,
         "jobs_nice": 0,
@@ -982,6 +1074,14 @@
         "pct_must": 0.192,
         "pct_any": 0.192,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 4,
+          "senior": 2,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 5,
           "mid": 4,
@@ -1054,6 +1154,7 @@
         "power-bi"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 2,
         "jobs_nice": 3,
@@ -1065,6 +1166,14 @@
           "junior": 1,
           "mid": 1,
           "senior": 2,
+          "lead_plus": 0,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 1,
           "lead_plus": 0,
           "unknown": 0
         },
@@ -1120,6 +1229,7 @@
         "office-suite"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 0,
@@ -1127,6 +1237,14 @@
         "pct_must": 0.167,
         "pct_any": 0.167,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 3,
+          "senior": 5,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
           "mid": 3,
@@ -1199,6 +1317,7 @@
         "project-management"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
         "jobs_nice": 3,
@@ -1212,6 +1331,14 @@
           "senior": 2,
           "lead_plus": 1,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 0
         },
         "by_role": {
           "Process Quality Assurance (PQA)": 10
@@ -1300,6 +1427,7 @@
         "vendor-management"
       ],
       "tier": "optional",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 1,
         "jobs_nice": 1,
@@ -1312,6 +1440,14 @@
           "mid": 1,
           "senior": 0,
           "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
@@ -1345,6 +1481,7 @@
         "jira"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 8,
         "jobs_nice": 3,
@@ -1356,6 +1493,14 @@
           "junior": 3,
           "mid": 4,
           "senior": 2,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 3,
+          "mid": 3,
+          "senior": 0,
           "lead_plus": 1,
           "unknown": 0
         },
@@ -1420,6 +1565,7 @@
         "communication"
       ],
       "tier": "recommended",
+      "tier_by_level": {},
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 0,
@@ -1427,6 +1573,14 @@
         "pct_must": 0.205,
         "pct_any": 0.205,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 1,
+          "senior": 2,
+          "lead_plus": 4,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
           "mid": 1,

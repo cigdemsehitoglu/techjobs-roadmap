@@ -47,6 +47,13 @@ export const MAX_EMPLOYER_SHARE = 0.15;
 /** A roadmap that showed tiers keeps them until it misses a limit by this share, so they do not come and go. */
 export const SAMPLE_SLACK = 0.1;
 
+/** A level (junior, senior…) gets tiers of its own from this many of the role's jobs… */
+export const MIN_LEVEL_JOBS = 30;
+/** …at this many companies… */
+export const MIN_LEVEL_COMPANIES = 15;
+/** …with no employer above this share. Below any of these, readers show the whole role instead. */
+export const MAX_LEVEL_EMPLOYER_SHARE = 0.2;
+
 /**
  * Job boards. Their jobs count as demand, but are not quoted or linked: evidence points to the
  * employer's own posting.

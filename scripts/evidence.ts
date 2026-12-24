@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dbPath, parseArgs } from "./lib/args.ts";
 import { evidencePath, findRole, loadEvidence, loadRoadmap, loadTaxonomy, paths, writtenRoadmaps } from "./lib/content.ts";
 import { loadRoleJobs, openJobsDb, snapshotDate } from "./lib/db.ts";
-import { previousTier, roadmapEvidence } from "./lib/evidence.ts";
+import { previousTiers, roadmapEvidence } from "./lib/evidence.ts";
 
 const args = parseArgs(process.argv.slice(2));
 const only = typeof args.role === "string" ? [args.role] : writtenRoadmaps();
@@ -28,7 +28,7 @@ for (const slug of only) {
   const moved = roadmap.sections
     .flatMap((s) => s.topics)
     .flatMap((ref) => {
-      const was = previousTier(previous, ref);
+      const was = previousTiers(previous, ref)?.tier;
       const now = evidence.topics[ref.topic].tier;
       return was && was !== now ? [`${ref.topic} ${was}→${now}`] : [];
     });

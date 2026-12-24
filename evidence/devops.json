@@ -15,6 +15,11 @@
     "lead_plus": 26,
     "unknown": 29
   },
+  "ranked_levels": [
+    "junior",
+    "mid",
+    "senior"
+  ],
   "jobs_by_role": {
     "DevOps Engineer": 290,
     "Cloud Engineer": 68,
@@ -26,6 +31,11 @@
         "linux"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 188,
         "jobs_nice": 4,
@@ -34,6 +44,14 @@
         "pct_any": 0.515,
         "by_seniority": {
           "intern_fresher": 10,
+          "junior": 35,
+          "mid": 71,
+          "senior": 62,
+          "lead_plus": 7,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
           "junior": 35,
           "mid": 71,
           "senior": 62,
@@ -202,6 +220,11 @@
         "load-balancing"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 137,
         "jobs_nice": 10,
@@ -213,6 +236,14 @@
           "junior": 23,
           "mid": 64,
           "senior": 45,
+          "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 22,
+          "mid": 62,
+          "senior": 42,
           "lead_plus": 4,
           "unknown": 2
         },
@@ -374,6 +405,11 @@
         "git"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 103,
         "jobs_nice": 5,
@@ -385,6 +421,14 @@
           "junior": 18,
           "mid": 40,
           "senior": 30,
+          "lead_plus": 8,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 16,
+          "mid": 40,
+          "senior": 29,
           "lead_plus": 8,
           "unknown": 4
         },
@@ -546,6 +590,11 @@
         "bash"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 167,
         "jobs_nice": 13,
@@ -559,6 +608,14 @@
           "senior": 68,
           "lead_plus": 9,
           "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 20,
+          "mid": 60,
+          "senior": 64,
+          "lead_plus": 8,
+          "unknown": 9
         },
         "by_role": {
           "DevOps Engineer": 158,
@@ -718,6 +775,11 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 197,
         "jobs_nice": 17,
@@ -731,6 +793,14 @@
           "senior": 80,
           "lead_plus": 15,
           "unknown": 11
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 18,
+          "mid": 72,
+          "senior": 76,
+          "lead_plus": 14,
+          "unknown": 9
         },
         "by_role": {
           "DevOps Engineer": 179,
@@ -890,6 +960,11 @@
         "go"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 10,
@@ -903,6 +978,14 @@
           "senior": 30,
           "lead_plus": 5,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 5,
+          "mid": 12,
+          "senior": 29,
+          "lead_plus": 4,
+          "unknown": 0
         },
         "by_role": {
           "Cloud Engineer": 8,
@@ -1062,6 +1145,11 @@
         "docker"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 187,
         "jobs_nice": 21,
@@ -1074,6 +1162,14 @@
           "mid": 85,
           "senior": 57,
           "lead_plus": 13,
+          "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 26,
+          "mid": 79,
+          "senior": 52,
+          "lead_plus": 12,
           "unknown": 12
         },
         "by_role": {
@@ -1234,6 +1330,11 @@
         "kubernetes"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 229,
         "jobs_nice": 30,
@@ -1246,6 +1347,14 @@
           "mid": 99,
           "senior": 91,
           "lead_plus": 20,
+          "unknown": 12
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 26,
+          "mid": 87,
+          "senior": 79,
+          "lead_plus": 19,
           "unknown": 12
         },
         "by_role": {
@@ -1406,6 +1515,11 @@
         "helm"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 60,
         "jobs_nice": 10,
@@ -1417,6 +1531,14 @@
           "junior": 6,
           "mid": 31,
           "senior": 27,
+          "lead_plus": 3,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 27,
+          "senior": 22,
           "lead_plus": 3,
           "unknown": 2
         },
@@ -1577,6 +1699,11 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 210,
         "jobs_nice": 11,
@@ -1588,6 +1715,14 @@
           "junior": 20,
           "mid": 71,
           "senior": 86,
+          "lead_plus": 17,
+          "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 19,
+          "mid": 69,
+          "senior": 83,
           "lead_plus": 17,
           "unknown": 16
         },
@@ -1749,6 +1884,11 @@
         "jenkins"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 131,
         "jobs_nice": 14,
@@ -1760,6 +1900,14 @@
           "junior": 18,
           "mid": 57,
           "senior": 45,
+          "lead_plus": 11,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 14,
+          "mid": 54,
+          "senior": 39,
           "lead_plus": 11,
           "unknown": 7
         },
@@ -1920,6 +2068,11 @@
         "gitlab-ci"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 109,
         "jobs_nice": 17,
@@ -1931,6 +2084,14 @@
           "junior": 18,
           "mid": 46,
           "senior": 47,
+          "lead_plus": 6,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 14,
+          "mid": 42,
+          "senior": 39,
           "lead_plus": 6,
           "unknown": 5
         },
@@ -2092,6 +2253,11 @@
         "github-actions"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 75,
         "jobs_nice": 12,
@@ -2105,6 +2271,14 @@
           "senior": 39,
           "lead_plus": 4,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 30,
+          "senior": 33,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "by_role": {
           "DevOps Engineer": 78,
@@ -2264,6 +2438,11 @@
         "argocd"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 59,
         "jobs_nice": 22,
@@ -2277,6 +2456,14 @@
           "senior": 36,
           "lead_plus": 11,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 19,
+          "senior": 29,
+          "lead_plus": 9,
+          "unknown": 0
         },
         "by_role": {
           "Cloud Engineer": 7,
@@ -2436,6 +2623,11 @@
         "terraform"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 217,
         "jobs_nice": 19,
@@ -2449,6 +2641,14 @@
           "senior": 97,
           "lead_plus": 15,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 13,
+          "mid": 80,
+          "senior": 92,
+          "lead_plus": 15,
+          "unknown": 14
         },
         "by_role": {
           "DevOps Engineer": 189,
@@ -2608,6 +2808,11 @@
         "ansible"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 112,
         "jobs_nice": 23,
@@ -2621,6 +2826,14 @@
           "senior": 48,
           "lead_plus": 11,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 12,
+          "mid": 33,
+          "senior": 46,
+          "lead_plus": 11,
+          "unknown": 8
         },
         "by_role": {
           "DevOps Engineer": 109,
@@ -2780,6 +2993,11 @@
         "aws"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 179,
         "jobs_nice": 36,
@@ -2793,6 +3011,14 @@
           "senior": 81,
           "lead_plus": 18,
           "unknown": 16
+        },
+        "must_by_seniority": {
+          "intern_fresher": 8,
+          "junior": 12,
+          "mid": 63,
+          "senior": 64,
+          "lead_plus": 17,
+          "unknown": 15
         },
         "by_role": {
           "DevOps Engineer": 167,
@@ -2952,6 +3178,11 @@
         "aws-core-services"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 87,
         "jobs_nice": 5,
@@ -2963,6 +3194,14 @@
           "junior": 4,
           "mid": 31,
           "senior": 40,
+          "lead_plus": 8,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 28,
+          "senior": 38,
           "lead_plus": 8,
           "unknown": 7
         },
@@ -3124,6 +3363,11 @@
         "azure"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 101,
         "jobs_nice": 28,
@@ -3136,6 +3380,14 @@
           "mid": 48,
           "senior": 42,
           "lead_plus": 8,
+          "unknown": 10
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 9,
+          "mid": 37,
+          "senior": 34,
+          "lead_plus": 6,
           "unknown": 10
         },
         "by_role": {
@@ -3296,6 +3548,11 @@
         "gcp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 73,
         "jobs_nice": 26,
@@ -3308,6 +3565,14 @@
           "mid": 33,
           "senior": 35,
           "lead_plus": 7,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 27,
+          "senior": 23,
+          "lead_plus": 5,
           "unknown": 9
         },
         "by_role": {
@@ -3469,6 +3734,11 @@
         "monitoring"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "core",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 177,
         "jobs_nice": 30,
@@ -3482,6 +3752,14 @@
           "senior": 87,
           "lead_plus": 9,
           "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 13,
+          "mid": 64,
+          "senior": 79,
+          "lead_plus": 9,
+          "unknown": 7
         },
         "by_role": {
           "DevOps Engineer": 175,
@@ -3641,6 +3919,11 @@
         "elk"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 87,
         "jobs_nice": 21,
@@ -3654,6 +3937,14 @@
           "senior": 42,
           "lead_plus": 3,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 38,
+          "senior": 34,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
           "DevOps Engineer": 90,
@@ -3813,6 +4104,11 @@
         "observability"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 108,
         "jobs_nice": 17,
@@ -3825,6 +4121,14 @@
           "mid": 37,
           "senior": 60,
           "lead_plus": 7,
+          "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 32,
+          "senior": 53,
+          "lead_plus": 6,
           "unknown": 5
         },
         "by_role": {
@@ -3986,6 +4290,11 @@
         "root-cause-analysis"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "optional",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 57,
         "jobs_nice": 0,
@@ -3993,6 +4302,14 @@
         "pct_must": 0.153,
         "pct_any": 0.153,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 22,
+          "senior": 26,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 22,
@@ -4160,6 +4477,11 @@
         "iam"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "core",
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 101,
         "jobs_nice": 15,
@@ -4173,6 +4495,14 @@
           "senior": 52,
           "lead_plus": 8,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 5,
+          "mid": 34,
+          "senior": 47,
+          "lead_plus": 6,
+          "unknown": 7
         },
         "by_role": {
           "DevOps Engineer": 84,
@@ -4332,6 +4662,11 @@
         "microservices"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "junior": "recommended",
+        "mid": "recommended",
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 41,
         "jobs_nice": 10,
@@ -4345,6 +4680,14 @@
           "senior": 15,
           "lead_plus": 6,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 15,
+          "senior": 14,
+          "lead_plus": 5,
+          "unknown": 1
         },
         "by_role": {
           "DevOps Engineer": 41,

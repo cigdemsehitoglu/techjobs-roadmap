@@ -15,6 +15,10 @@
     "lead_plus": 90,
     "unknown": 33
   },
+  "ranked_levels": [
+    "senior",
+    "lead_plus"
+  ],
   "jobs_by_role": {
     "Software/Technical Architect": 123,
     "Solution Architect": 116,
@@ -27,6 +31,10 @@
         "system-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 76,
         "jobs_nice": 0,
@@ -34,6 +42,14 @@
         "pct_must": 0.27,
         "pct_any": 0.27,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 28,
+          "lead_plus": 37,
+          "unknown": 7
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 3,
@@ -198,6 +214,10 @@
         "design-patterns"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 0,
@@ -205,6 +225,14 @@
         "pct_must": 0.121,
         "pct_any": 0.121,
         "by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 4,
+          "senior": 15,
+          "lead_plus": 10,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 4,
@@ -367,6 +395,10 @@
         "domain-driven-design"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 2,
@@ -379,6 +411,14 @@
           "mid": 2,
           "senior": 15,
           "lead_plus": 9,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 15,
+          "lead_plus": 7,
           "unknown": 0
         },
         "by_role": {
@@ -461,6 +501,10 @@
         "java"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 65,
         "jobs_nice": 5,
@@ -473,6 +517,14 @@
           "mid": 2,
           "senior": 38,
           "lead_plus": 25,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 2,
+          "senior": 35,
+          "lead_plus": 23,
           "unknown": 3
         },
         "by_role": {
@@ -632,6 +684,10 @@
         "python"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 10,
@@ -644,6 +700,14 @@
           "mid": 0,
           "senior": 22,
           "lead_plus": 18,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 0,
+          "senior": 19,
+          "lead_plus": 11,
           "unknown": 4
         },
         "by_role": {
@@ -805,6 +869,10 @@
         "node-js"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 7,
@@ -817,6 +885,14 @@
           "mid": 2,
           "senior": 12,
           "lead_plus": 11,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 2,
+          "senior": 10,
+          "lead_plus": 6,
           "unknown": 1
         },
         "by_role": {
@@ -950,6 +1026,10 @@
         "microservices"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 99,
         "jobs_nice": 5,
@@ -963,6 +1043,14 @@
           "senior": 61,
           "lead_plus": 28,
           "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 6,
+          "senior": 61,
+          "lead_plus": 25,
+          "unknown": 7
         },
         "by_role": {
           "Software/Technical Architect": 44,
@@ -1123,6 +1211,10 @@
         "distributed-systems"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 85,
         "jobs_nice": 0,
@@ -1130,6 +1222,14 @@
         "pct_must": 0.301,
         "pct_any": 0.301,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 5,
+          "senior": 42,
+          "lead_plus": 31,
+          "unknown": 7
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
@@ -1296,6 +1396,10 @@
         "event-driven-architecture"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 55,
         "jobs_nice": 4,
@@ -1309,6 +1413,14 @@
           "senior": 35,
           "lead_plus": 16,
           "unknown": 5
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 34,
+          "lead_plus": 14,
+          "unknown": 4
         },
         "by_role": {
           "Software/Technical Architect": 25,
@@ -1469,6 +1581,10 @@
         "enterprise-architecture"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 50,
         "jobs_nice": 8,
@@ -1481,6 +1597,14 @@
           "mid": 4,
           "senior": 39,
           "lead_plus": 11,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 36,
+          "lead_plus": 7,
           "unknown": 4
         },
         "by_role": {
@@ -1642,6 +1766,10 @@
         "api-design"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 96,
         "jobs_nice": 2,
@@ -1654,6 +1782,14 @@
           "mid": 3,
           "senior": 50,
           "lead_plus": 36,
+          "unknown": 8
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 3,
+          "senior": 49,
+          "lead_plus": 35,
           "unknown": 8
         },
         "by_role": {
@@ -1814,6 +1950,10 @@
         "api-gateway"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 2,
@@ -1826,6 +1966,14 @@
           "mid": 2,
           "senior": 13,
           "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 13,
+          "lead_plus": 2,
           "unknown": 2
         },
         "by_role": {
@@ -1961,6 +2109,10 @@
         "kafka"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 3,
@@ -1972,6 +2124,14 @@
           "junior": 0,
           "mid": 1,
           "senior": 22,
+          "lead_plus": 13,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 19,
           "lead_plus": 13,
           "unknown": 1
         },
@@ -2134,6 +2294,10 @@
         "postgresql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 25,
         "jobs_nice": 5,
@@ -2146,6 +2310,14 @@
           "mid": 1,
           "senior": 20,
           "lead_plus": 9,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 8,
           "unknown": 0
         },
         "by_role": {
@@ -2305,6 +2477,10 @@
         "mysql"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 18,
         "jobs_nice": 1,
@@ -2316,6 +2492,14 @@
           "junior": 0,
           "mid": 0,
           "senior": 11,
+          "lead_plus": 7,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 10,
           "lead_plus": 7,
           "unknown": 1
         },
@@ -2412,6 +2596,10 @@
         "nosql"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 36,
         "jobs_nice": 5,
@@ -2424,6 +2612,14 @@
           "mid": 1,
           "senior": 24,
           "lead_plus": 12,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 1,
+          "mid": 1,
+          "senior": 20,
+          "lead_plus": 11,
           "unknown": 2
         },
         "by_role": {
@@ -2584,6 +2780,10 @@
         "redis"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 2,
@@ -2595,6 +2795,14 @@
           "junior": 1,
           "mid": 0,
           "senior": 5,
+          "lead_plus": 4,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 4,
           "lead_plus": 4,
           "unknown": 1
         },
@@ -2690,6 +2898,10 @@
         "aws"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 79,
         "jobs_nice": 15,
@@ -2703,6 +2915,14 @@
           "senior": 55,
           "lead_plus": 27,
           "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 47,
+          "lead_plus": 22,
+          "unknown": 6
         },
         "by_role": {
           "Software/Technical Architect": 28,
@@ -2863,6 +3083,10 @@
         "azure"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 57,
         "jobs_nice": 16,
@@ -2876,6 +3100,14 @@
           "senior": 48,
           "lead_plus": 17,
           "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 39,
+          "lead_plus": 11,
+          "unknown": 5
         },
         "by_role": {
           "Software/Technical Architect": 18,
@@ -3036,6 +3268,10 @@
         "gcp"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 47,
         "jobs_nice": 14,
@@ -3049,6 +3285,14 @@
           "senior": 37,
           "lead_plus": 18,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 28,
+          "lead_plus": 14,
+          "unknown": 3
         },
         "by_role": {
           "Solution Architect": 31,
@@ -3209,6 +3453,10 @@
         "docker"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 57,
         "jobs_nice": 13,
@@ -3221,6 +3469,14 @@
           "mid": 4,
           "senior": 38,
           "lead_plus": 21,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 3,
+          "senior": 30,
+          "lead_plus": 18,
           "unknown": 6
         },
         "by_role": {
@@ -3382,6 +3638,10 @@
         "kubernetes"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 63,
         "jobs_nice": 18,
@@ -3394,6 +3654,14 @@
           "mid": 5,
           "senior": 45,
           "lead_plus": 24,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 34,
+          "lead_plus": 18,
           "unknown": 7
         },
         "by_role": {
@@ -3555,6 +3823,10 @@
         "terraform"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 8,
@@ -3567,6 +3839,14 @@
           "mid": 1,
           "senior": 22,
           "lead_plus": 7,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 16,
+          "lead_plus": 5,
           "unknown": 2
         },
         "by_role": {
@@ -3714,6 +3994,10 @@
         "ci-cd"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "core"
+      },
       "demand": {
         "jobs_must": 72,
         "jobs_nice": 6,
@@ -3727,6 +4011,14 @@
           "senior": 39,
           "lead_plus": 32,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 4,
+          "senior": 36,
+          "lead_plus": 30,
+          "unknown": 2
         },
         "by_role": {
           "Software/Technical Architect": 44,
@@ -3887,6 +4179,10 @@
         "security-architecture"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 22,
         "jobs_nice": 1,
@@ -3899,6 +4195,14 @@
           "mid": 2,
           "senior": 10,
           "lead_plus": 9,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 10,
+          "lead_plus": 8,
           "unknown": 2
         },
         "by_role": {
@@ -3977,6 +4281,10 @@
         "iam"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 3,
@@ -3989,6 +4297,14 @@
           "mid": 2,
           "senior": 13,
           "lead_plus": 9,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 11,
+          "lead_plus": 8,
           "unknown": 2
         },
         "by_role": {
@@ -4097,6 +4413,10 @@
         "observability"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 39,
         "jobs_nice": 6,
@@ -4109,6 +4429,14 @@
           "mid": 3,
           "senior": 21,
           "lead_plus": 20,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 2,
+          "senior": 18,
+          "lead_plus": 18,
           "unknown": 1
         },
         "by_role": {
@@ -4269,6 +4597,10 @@
         "llm"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 12,
@@ -4281,6 +4613,14 @@
           "mid": 0,
           "senior": 19,
           "lead_plus": 16,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 0,
+          "senior": 13,
+          "lead_plus": 10,
           "unknown": 4
         },
         "by_role": {
@@ -4442,6 +4782,10 @@
         "rag"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 10,
@@ -4454,6 +4798,14 @@
           "mid": 1,
           "senior": 11,
           "lead_plus": 12,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 8,
+          "lead_plus": 6,
           "unknown": 2
         },
         "by_role": {
@@ -4601,6 +4953,10 @@
         "solution-architecture"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 61,
         "jobs_nice": 2,
@@ -4612,6 +4968,14 @@
           "junior": 2,
           "mid": 5,
           "senior": 41,
+          "lead_plus": 9,
+          "unknown": 6
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 5,
+          "senior": 40,
           "lead_plus": 9,
           "unknown": 6
         },
@@ -4773,6 +5137,10 @@
         "risk-management"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 0,
@@ -4780,6 +5148,14 @@
         "pct_must": 0.071,
         "pct_any": 0.071,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 15,
+          "lead_plus": 5,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
@@ -4851,6 +5227,10 @@
         "stakeholder-management"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "recommended"
+      },
       "demand": {
         "jobs_must": 53,
         "jobs_nice": 0,
@@ -4858,6 +5238,14 @@
         "pct_must": 0.188,
         "pct_any": 0.188,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 0,
+          "senior": 31,
+          "lead_plus": 19,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
@@ -5025,6 +5413,10 @@
         "scrum"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "recommended",
+        "lead_plus": "optional"
+      },
       "demand": {
         "jobs_must": 22,
         "jobs_nice": 9,
@@ -5038,6 +5430,14 @@
           "senior": 16,
           "lead_plus": 11,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 12,
+          "lead_plus": 7,
+          "unknown": 3
         },
         "by_role": {
           "Software/Technical Architect": 17,

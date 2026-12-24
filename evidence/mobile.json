@@ -15,6 +15,9 @@
     "lead_plus": 20,
     "unknown": 11
   },
+  "ranked_levels": [
+    "senior"
+  ],
   "jobs_by_role": {
     "Mobile Application Developer": 167,
     "Mobile": 2
@@ -25,6 +28,9 @@
         "oop"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 0,
@@ -32,6 +38,14 @@
         "pct_must": 0.172,
         "pct_any": 0.172,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 4,
+          "mid": 12,
+          "senior": 7,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 4,
           "mid": 12,
@@ -195,6 +209,9 @@
         "data-structures"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 0,
@@ -202,6 +219,14 @@
         "pct_must": 0.136,
         "pct_any": 0.136,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
+          "mid": 7,
+          "senior": 8,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 2,
           "mid": 7,
@@ -309,6 +334,9 @@
         "git"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 49,
         "jobs_nice": 0,
@@ -316,6 +344,14 @@
         "pct_must": 0.29,
         "pct_any": 0.29,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 25,
+          "senior": 10,
+          "lead_plus": 6,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 3,
           "mid": 25,
@@ -479,6 +515,9 @@
         "kotlin"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 71,
         "jobs_nice": 13,
@@ -492,6 +531,14 @@
           "senior": 26,
           "lead_plus": 11,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 28,
+          "senior": 24,
+          "lead_plus": 9,
+          "unknown": 1
         },
         "by_role": {
           "Mobile Application Developer": 84
@@ -649,6 +696,9 @@
         "android"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 88,
         "jobs_nice": 7,
@@ -660,6 +710,14 @@
           "junior": 11,
           "mid": 38,
           "senior": 25,
+          "lead_plus": 13,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 10,
+          "mid": 35,
+          "senior": 22,
           "lead_plus": 13,
           "unknown": 4
         },
@@ -820,6 +878,9 @@
         "jetpack-compose"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 4,
@@ -832,6 +893,14 @@
           "mid": 12,
           "senior": 8,
           "lead_plus": 2,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 12,
+          "senior": 6,
+          "lead_plus": 1,
           "unknown": 0
         },
         "by_role": {
@@ -912,6 +981,9 @@
         "java"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 49,
         "jobs_nice": 11,
@@ -925,6 +997,14 @@
           "senior": 17,
           "lead_plus": 9,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 7,
+          "mid": 14,
+          "senior": 15,
+          "lead_plus": 8,
+          "unknown": 1
         },
         "by_role": {
           "Mobile Application Developer": 59,
@@ -1083,6 +1163,9 @@
         "swift"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 64,
         "jobs_nice": 13,
@@ -1095,6 +1178,14 @@
           "mid": 28,
           "senior": 26,
           "lead_plus": 11,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 6,
+          "mid": 21,
+          "senior": 23,
+          "lead_plus": 9,
           "unknown": 2
         },
         "by_role": {
@@ -1253,6 +1344,9 @@
         "ios"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 59,
         "jobs_nice": 8,
@@ -1265,6 +1359,14 @@
           "mid": 29,
           "senior": 20,
           "lead_plus": 8,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 3,
+          "junior": 4,
+          "mid": 27,
+          "senior": 16,
+          "lead_plus": 7,
           "unknown": 2
         },
         "by_role": {
@@ -1423,6 +1525,9 @@
         "swiftui"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 20,
         "jobs_nice": 2,
@@ -1433,6 +1538,14 @@
           "intern_fresher": 0,
           "junior": 3,
           "mid": 7,
+          "senior": 8,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 5,
           "senior": 8,
           "lead_plus": 3,
           "unknown": 1
@@ -1528,6 +1641,9 @@
         "objective-c"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 4,
@@ -1539,6 +1655,14 @@
           "junior": 2,
           "mid": 9,
           "senior": 14,
+          "lead_plus": 5,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 2,
+          "mid": 7,
+          "senior": 12,
           "lead_plus": 5,
           "unknown": 1
         },
@@ -1699,6 +1823,9 @@
         "dart"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 34,
         "jobs_nice": 15,
@@ -1712,6 +1839,14 @@
           "senior": 12,
           "lead_plus": 7,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 2,
+          "mid": 20,
+          "senior": 6,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
           "Mobile Application Developer": 49
@@ -1869,6 +2004,9 @@
         "react-native"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 35,
         "jobs_nice": 13,
@@ -1882,6 +2020,14 @@
           "senior": 16,
           "lead_plus": 6,
           "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 5,
+          "junior": 2,
+          "mid": 15,
+          "senior": 9,
+          "lead_plus": 2,
+          "unknown": 2
         },
         "by_role": {
           "Mobile Application Developer": 48
@@ -2039,6 +2185,9 @@
         "mobile-architecture"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 64,
         "jobs_nice": 5,
@@ -2051,6 +2200,14 @@
           "mid": 20,
           "senior": 30,
           "lead_plus": 10,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 6,
+          "mid": 20,
+          "senior": 28,
+          "lead_plus": 8,
           "unknown": 2
         },
         "by_role": {
@@ -2209,6 +2366,9 @@
         "clean-architecture"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 42,
         "jobs_nice": 5,
@@ -2221,6 +2381,14 @@
           "mid": 12,
           "senior": 21,
           "lead_plus": 12,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 11,
+          "senior": 20,
+          "lead_plus": 10,
           "unknown": 0
         },
         "by_role": {
@@ -2380,6 +2548,9 @@
         "solid-principles"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 30,
         "jobs_nice": 1,
@@ -2393,6 +2564,14 @@
           "senior": 7,
           "lead_plus": 8,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 11,
+          "senior": 7,
+          "lead_plus": 8,
+          "unknown": 0
         },
         "by_role": {
           "Mobile Application Developer": 31
@@ -2511,6 +2690,9 @@
         "coroutines"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 32,
         "jobs_nice": 1,
@@ -2523,6 +2705,14 @@
           "mid": 12,
           "senior": 11,
           "lead_plus": 4,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 12,
+          "senior": 11,
+          "lead_plus": 3,
           "unknown": 2
         },
         "by_role": {
@@ -2655,6 +2845,9 @@
         "rest-api"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 69,
         "jobs_nice": 3,
@@ -2667,6 +2860,14 @@
           "mid": 30,
           "senior": 13,
           "lead_plus": 10,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 14,
+          "mid": 30,
+          "senior": 13,
+          "lead_plus": 8,
           "unknown": 3
         },
         "by_role": {
@@ -2825,6 +3026,9 @@
         "graphql"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 6,
@@ -2837,6 +3041,14 @@
           "mid": 1,
           "senior": 5,
           "lead_plus": 7,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 0,
+          "mid": 1,
+          "senior": 3,
+          "lead_plus": 4,
           "unknown": 0
         },
         "by_role": {
@@ -2913,6 +3125,9 @@
         "firebase"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 16,
         "jobs_nice": 6,
@@ -2925,6 +3140,14 @@
           "mid": 14,
           "senior": 3,
           "lead_plus": 4,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 10,
+          "senior": 3,
+          "lead_plus": 2,
           "unknown": 1
         },
         "by_role": {
@@ -3044,6 +3267,9 @@
         "unit-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 29,
         "jobs_nice": 3,
@@ -3055,6 +3281,14 @@
           "junior": 1,
           "mid": 11,
           "senior": 13,
+          "lead_plus": 6,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 11,
+          "senior": 11,
           "lead_plus": 6,
           "unknown": 1
         },
@@ -3162,6 +3396,9 @@
         "mobile-testing"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 2,
         "jobs_nice": 0,
@@ -3169,6 +3406,14 @@
         "pct_must": 0.012,
         "pct_any": 0.012,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 1,
+          "senior": 0,
+          "lead_plus": 1,
+          "unknown": 0
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
@@ -3212,6 +3457,9 @@
         "memory-management"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 48,
         "jobs_nice": 6,
@@ -3223,6 +3471,14 @@
           "junior": 2,
           "mid": 20,
           "senior": 20,
+          "lead_plus": 11,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 17,
+          "senior": 17,
           "lead_plus": 11,
           "unknown": 1
         },
@@ -3382,6 +3638,9 @@
         "ci-cd"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 33,
         "jobs_nice": 13,
@@ -3394,6 +3653,14 @@
           "mid": 16,
           "senior": 20,
           "lead_plus": 10,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 12,
+          "senior": 14,
+          "lead_plus": 7,
           "unknown": 0
         },
         "by_role": {
@@ -3552,6 +3819,9 @@
         "mobile-release"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 3,
         "jobs_nice": 4,
@@ -3564,6 +3834,14 @@
           "mid": 1,
           "senior": 1,
           "lead_plus": 4,
+          "unknown": 0
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 0,
+          "senior": 0,
+          "lead_plus": 3,
           "unknown": 0
         },
         "by_role": {
@@ -3606,6 +3884,9 @@
         "scrum"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 4,
@@ -3617,6 +3898,14 @@
           "junior": 1,
           "mid": 12,
           "senior": 8,
+          "lead_plus": 1,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 10,
+          "senior": 6,
           "lead_plus": 1,
           "unknown": 1
         },

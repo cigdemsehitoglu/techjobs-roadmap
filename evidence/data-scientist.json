@@ -15,6 +15,9 @@
     "lead_plus": 14,
     "unknown": 17
   },
+  "ranked_levels": [
+    "senior"
+  ],
   "jobs_by_role": {
     "Data Scientist": 127
   },
@@ -24,6 +27,9 @@
         "python"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 90,
         "jobs_nice": 5,
@@ -35,6 +41,14 @@
           "junior": 14,
           "mid": 20,
           "senior": 36,
+          "lead_plus": 9,
+          "unknown": 7
+        },
+        "must_by_seniority": {
+          "intern_fresher": 7,
+          "junior": 12,
+          "mid": 20,
+          "senior": 35,
           "lead_plus": 9,
           "unknown": 7
         },
@@ -194,6 +208,9 @@
         "r"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 4,
@@ -205,6 +222,14 @@
           "junior": 5,
           "mid": 3,
           "senior": 11,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 3,
+          "senior": 9,
           "lead_plus": 2,
           "unknown": 2
         },
@@ -338,6 +363,9 @@
         "sql"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 70,
         "jobs_nice": 0,
@@ -345,6 +373,14 @@
         "pct_must": 0.551,
         "pct_any": 0.551,
         "by_seniority": {
+          "intern_fresher": 2,
+          "junior": 10,
+          "mid": 17,
+          "senior": 28,
+          "lead_plus": 8,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 10,
           "mid": 17,
@@ -508,6 +544,9 @@
         "statistics"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 73,
         "jobs_nice": 0,
@@ -515,6 +554,14 @@
         "pct_must": 0.575,
         "pct_any": 0.575,
         "by_seniority": {
+          "intern_fresher": 7,
+          "junior": 13,
+          "mid": 17,
+          "senior": 24,
+          "lead_plus": 6,
+          "unknown": 6
+        },
+        "must_by_seniority": {
           "intern_fresher": 7,
           "junior": 13,
           "mid": 17,
@@ -678,6 +725,9 @@
         "mathematics"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 21,
         "jobs_nice": 2,
@@ -687,6 +737,14 @@
         "by_seniority": {
           "intern_fresher": 6,
           "junior": 3,
+          "mid": 5,
+          "senior": 5,
+          "lead_plus": 2,
+          "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 6,
+          "junior": 1,
           "mid": 5,
           "senior": 5,
           "lead_plus": 2,
@@ -848,6 +906,9 @@
         "pandas"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 22,
         "jobs_nice": 0,
@@ -855,6 +916,14 @@
         "pct_must": 0.173,
         "pct_any": 0.173,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 7,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 4
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 7,
@@ -1018,6 +1087,9 @@
         "data-visualization"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 13,
         "jobs_nice": 4,
@@ -1029,6 +1101,14 @@
           "junior": 1,
           "mid": 5,
           "senior": 8,
+          "lead_plus": 0,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 1,
+          "mid": 4,
+          "senior": 5,
           "lead_plus": 0,
           "unknown": 3
         },
@@ -1110,6 +1190,9 @@
         "ab-testing"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 23,
         "jobs_nice": 4,
@@ -1123,6 +1206,14 @@
           "senior": 14,
           "lead_plus": 5,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 3,
+          "senior": 12,
+          "lead_plus": 5,
+          "unknown": 0
         },
         "by_role": {
           "Data Scientist": 27
@@ -1280,6 +1371,9 @@
         "machine-learning"
       ],
       "tier": "core",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 69,
         "jobs_nice": 4,
@@ -1292,6 +1386,14 @@
           "mid": 16,
           "senior": 27,
           "lead_plus": 7,
+          "unknown": 9
+        },
+        "must_by_seniority": {
+          "intern_fresher": 4,
+          "junior": 9,
+          "mid": 16,
+          "senior": 25,
+          "lead_plus": 6,
           "unknown": 9
         },
         "by_role": {
@@ -1450,6 +1552,9 @@
         "scikit-learn"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 31,
         "jobs_nice": 1,
@@ -1460,6 +1565,14 @@
           "intern_fresher": 1,
           "junior": 5,
           "mid": 10,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 5,
+          "mid": 9,
           "senior": 10,
           "lead_plus": 2,
           "unknown": 4
@@ -1620,6 +1733,9 @@
         "feature-engineering"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 0,
@@ -1627,6 +1743,14 @@
         "pct_must": 0.213,
         "pct_any": 0.213,
         "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 8,
+          "senior": 10,
+          "lead_plus": 3,
+          "unknown": 3
+        },
+        "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 8,
@@ -1790,6 +1914,9 @@
         "deep-learning"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 1,
@@ -1801,6 +1928,14 @@
           "junior": 3,
           "mid": 5,
           "senior": 11,
+          "lead_plus": 5,
+          "unknown": 3
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 3,
+          "mid": 5,
+          "senior": 10,
           "lead_plus": 5,
           "unknown": 3
         },
@@ -1960,6 +2095,9 @@
         "pytorch"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 28,
         "jobs_nice": 2,
@@ -1973,6 +2111,14 @@
           "senior": 13,
           "lead_plus": 6,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 4,
+          "mid": 6,
+          "senior": 12,
+          "lead_plus": 6,
+          "unknown": 0
         },
         "by_role": {
           "Data Scientist": 30
@@ -2130,6 +2276,9 @@
         "tensorflow"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "core"
+      },
       "demand": {
         "jobs_must": 27,
         "jobs_nice": 2,
@@ -2143,6 +2292,14 @@
           "senior": 13,
           "lead_plus": 4,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 1,
+          "junior": 4,
+          "mid": 5,
+          "senior": 12,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "by_role": {
           "Data Scientist": 29
@@ -2300,6 +2457,9 @@
         "nlp"
       ],
       "tier": "optional",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 6,
         "jobs_nice": 7,
@@ -2313,6 +2473,14 @@
           "senior": 4,
           "lead_plus": 0,
           "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 2,
+          "junior": 0,
+          "mid": 2,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 0
         },
         "by_role": {
           "Data Scientist": 13
@@ -2392,6 +2560,9 @@
         "llm"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 14,
         "jobs_nice": 11,
@@ -2405,6 +2576,14 @@
           "senior": 10,
           "lead_plus": 2,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 4,
+          "senior": 6,
+          "lead_plus": 1,
+          "unknown": 1
         },
         "by_role": {
           "Data Scientist": 25
@@ -2562,6 +2741,9 @@
         "spark"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 19,
         "jobs_nice": 6,
@@ -2575,6 +2757,14 @@
           "senior": 9,
           "lead_plus": 6,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 4,
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 0
         },
         "by_role": {
           "Data Scientist": 25
@@ -2732,6 +2922,9 @@
         "mlops"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "recommended"
+      },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 11,
@@ -2745,6 +2938,14 @@
           "senior": 15,
           "lead_plus": 5,
           "unknown": 4
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 3,
+          "mid": 5,
+          "senior": 9,
+          "lead_plus": 5,
+          "unknown": 2
         },
         "by_role": {
           "Data Scientist": 35
@@ -2902,6 +3103,9 @@
         "aws"
       ],
       "tier": "recommended",
+      "tier_by_level": {
+        "senior": "optional"
+      },
       "demand": {
         "jobs_must": 9,
         "jobs_nice": 10,
@@ -2915,6 +3119,14 @@
           "senior": 6,
           "lead_plus": 0,
           "unknown": 2
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 4,
+          "senior": 2,
+          "lead_plus": 0,
+          "unknown": 1
         },
         "by_role": {
           "Data Scientist": 19

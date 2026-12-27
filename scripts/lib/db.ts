@@ -16,10 +16,10 @@ export interface JobRow {
   external_id: string;
   title: string;
   apply_url: string | null;
-  /** Empty for a closed job: only open ones are quoted, and the text of a year of jobs does not fit the daily job's memory. */
+  /** Read from the database on each use: the text of a year of jobs does not fit the daily job's memory. */
   description: string;
   seen_at: string | null;
-  /** Still open and still listed; a closed job counts as demand but is never cited. */
+  /** Still open and still listed. A closed job counts as demand and is cited after the open ones. */
   open: boolean;
   first_seen_at: string;
   role_bucket: string;
@@ -52,7 +52,6 @@ interface RawRow {
   external_id: string;
   title: string;
   apply_url: string | null;
-  description: string | null;
   posted_at: string | null;
   first_seen_at: string | null;
   last_seen_at: string | null;
@@ -135,7 +134,7 @@ function loadJobs(
   const rows = db
     .prepare(
       `SELECT j.id, j.company_slug, c.name AS company_name, j.external_id, j.title, j.apply_url,
-              CASE WHEN j.closed_at IS NULL THEN j.description END AS description, j.posted_at, j.first_seen_at, j.last_seen_at, j.closed_at, j.missing_since,
+              j.posted_at, j.first_seen_at, j.last_seen_at, j.closed_at, j.missing_since,
               p.role_bucket, p.seniority, p.geo_city, p.skills_must_have, p.skills_nice_to_have
          FROM jobs j
          JOIN job_profiles p ON p.job_id = j.id
@@ -145,6 +144,7 @@ function loadJobs(
     )
     .all(date, daysBefore(date, windowDays), ...params) as unknown as RawRow[];
   const seenSince = daysBefore(date, STALE_AFTER_DAYS);
+  const text = db.prepare("SELECT description FROM jobs WHERE id = ?");
   const jobs = rows.filter((row) => titleMatches(row.title)).map((row) => ({
     id: Number(row.id),
     company_slug: row.company_slug,
@@ -152,7 +152,9 @@ function loadJobs(
     external_id: row.external_id,
     title: row.title,
     apply_url: row.apply_url || null,
-    description: row.description ?? "",
+    get description() {
+      return (text.get(row.id) as { description: string | null } | undefined)?.description ?? "";
+    },
     seen_at: (row.posted_at || row.first_seen_at || "").slice(0, 10) || null,
     open: !row.closed_at && !row.missing_since && (row.last_seen_at ?? "").slice(0, 10) >= seenSince,
     first_seen_at: row.first_seen_at ?? "",

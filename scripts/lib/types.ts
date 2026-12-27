@@ -152,6 +152,8 @@ export interface Citation {
   /** The JD line that asks for the skill. */
   quote: string;
   abroad?: true;
+  /** The job had closed when the citation was picked: a reference, not an opening. */
+  closed?: true;
 }
 
 export interface TopicDemand {

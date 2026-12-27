@@ -138,10 +138,20 @@ describe("citations", () => {
   const cite = (partial: Partial<JobRow>) =>
     roadmapEvidence(roadmap, [job({ must: ["kafka"], description: line, ...partial })], taxonomy, "2026-12-22").topics.kafka;
 
-  it("counts a closed job as demand but never cites it", () => {
-    const topic = cite({ open: false });
-    assert.equal(topic.demand.jobs_must, 1);
-    assert.deepEqual(topic.citations, []);
+  it("cites closed jobs after every open one, marked closed, without reading more ads than it needs", () => {
+    let reads = 0;
+    const ad = (id: number, open: boolean, seen_at: string) => {
+      const row = job({ id, company_slug: `co-${id}`, open, seen_at, must: ["kafka"] });
+      Object.defineProperty(row, "description", { get: () => (reads++, `<p>Kafka experience, team ${id}.</p>`) });
+      return row;
+    };
+    const closed = Array.from({ length: 30 }, (_, i) => ad(100 + i, false, "2026-12-20"));
+    const ev = roadmapEvidence(roadmap, [...closed, ad(1, true, "2026-01-01"), ad(2, true, "2026-01-02")], taxonomy, "2026-12-21");
+    const { citations, demand } = ev.topics.kafka;
+    assert.equal(demand.jobs_must, 32);
+    assert.deepEqual(citations.map((c) => [c.job_id, c.closed ?? false]).slice(0, 3), [[2, false], [1, false], [100, true]]);
+    assert.equal(citations.length, 10);
+    assert.equal(reads, 10);
   });
 
   it("leaves out job boards and jobs without a line to quote", () => {
@@ -265,7 +275,7 @@ describe("loadRoleJobs", () => {
     add(8, "2026-06-01T00:00:00Z", null, null, "0", "2026-09-01T00:00:00Z"); // the same, before the window
     const jobs = loadRoleJobs(db, ["Backend Developer"], "2026-12-22", 90);
     assert.deepEqual(jobs.map((j) => [j.id, j.open]), [[1, true], [2, false], [6, false], [7, false]]);
-    assert.deepEqual(jobs.map((j) => j.description), ["jd", "", "jd", "jd"]);
+    assert.deepEqual(jobs.map((j) => j.description), ["jd", "jd", "jd", "jd"]);
     db.close();
   });
 });

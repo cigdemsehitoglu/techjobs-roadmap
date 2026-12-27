@@ -1,5 +1,5 @@
 // Demand, tier and citations for each topic of a roadmap. Demand counts every job of the window;
-// citations come only from jobs still open on the employer's own site.
+// citations come from the employers' own sites, jobs still open first, then closed ones as a reference.
 
 import { isEmployerPosting, jobUrl, type JobRow } from "./db.ts";
 import { htmlToLines } from "./html.ts";
@@ -122,35 +122,45 @@ function abroadQuote(job: JobRow, kind: "must" | "nice", profileSlugs: Set<strin
   return skill ? job.quotes![skill] : null;
 }
 
-interface Candidate {
+interface Match {
   job: JobRow;
   kind: "must" | "nice";
+}
+
+interface Candidate extends Match {
   quote: string;
 }
 
-function pickCitations(candidates: Candidate[]): Candidate[] {
-  const ordered = [...candidates].sort((a, b) => {
-    // Jobs on techjobs.vn first: they have a page there and are checked daily.
-    if (!a.job.quotes !== !b.job.quotes) return a.job.quotes ? 1 : -1;
+/** `quoteOf` finds the line, null when the ad has none; it is only asked until there are enough. */
+function pickCitations(matches: Match[], quoteOf: (match: Match) => string | null): Candidate[] {
+  // Openings on techjobs.vn, which have a page there and are checked daily; jobs abroad; closed jobs.
+  const rank = ({ job }: Match) => (job.open ? 0 : job.quotes ? 1 : 2);
+  const ordered = [...matches].sort((a, b) => {
+    if (rank(a) !== rank(b)) return rank(a) - rank(b);
     if (a.kind !== b.kind) return a.kind === "must" ? -1 : 1;
     const seen = (b.job.seen_at ?? "").localeCompare(a.job.seen_at ?? "");
     return seen !== 0 ? seen : a.job.id - b.job.id;
   });
+  const found = new Map<JobRow, string | null>();
   const picked: Candidate[] = [];
   const perCompany = new Map<string, number>();
   const quotes = new Set<string>();
-  // First pass keeps companies varied; the second fills up when a role has few employers.
-  for (const limit of [MAX_CITATIONS_PER_COMPANY, Infinity]) {
-    for (const c of ordered) {
-      if (picked.length >= MAX_CITATIONS) break;
-      if (picked.includes(c)) continue;
-      // Reposted jobs share their text; the same line twice adds no evidence.
-      if (quotes.has(c.quote)) continue;
-      const n = perCompany.get(c.job.company_slug) ?? 0;
-      if (n >= limit) continue;
-      picked.push(c);
-      perCompany.set(c.job.company_slug, n + 1);
-      quotes.add(c.quote);
+  // Closed jobs only fill what the others leave. In each group the first pass keeps companies varied;
+  // the second fills up when a role has few employers.
+  for (const group of [ordered.filter((m) => rank(m) < 2), ordered.filter((m) => rank(m) === 2)]) {
+    for (const limit of [MAX_CITATIONS_PER_COMPANY, Infinity]) {
+      for (const match of group) {
+        if (picked.length >= MAX_CITATIONS) return picked;
+        const n = perCompany.get(match.job.company_slug) ?? 0;
+        if (n >= limit) continue;
+        let quote = found.get(match.job);
+        if (quote === undefined) found.set(match.job, (quote = quoteOf(match)));
+        // Reposted jobs share their text, and a picked job comes by again: the same line twice adds no evidence.
+        if (!quote || quotes.has(quote)) continue;
+        picked.push({ ...match, quote });
+        perCompany.set(match.job.company_slug, n + 1);
+        quotes.add(quote);
+      }
     }
   }
   return picked;
@@ -171,7 +181,7 @@ export function topicEvidence(
   const mustBySeniority = emptyBands();
   const byRole: Record<string, number> = {};
   const byCity = new Map<string, number>();
-  const matches: { job: JobRow; kind: "must" | "nice" }[] = [];
+  const matches: Match[] = [];
   let must = 0;
   let nice = 0;
   for (const job of jobs) {
@@ -188,12 +198,11 @@ export function topicEvidence(
     matches.push({ job, kind });
   }
   // A citation is a link a reader can open and a line they can read there, so both are required.
-  const candidates: Candidate[] = [];
-  for (const { job, kind } of matches) {
-    if (!(job.open || job.quotes) || !isEmployerPosting(job.apply_url)) continue;
-    const quote = job.quotes ? abroadQuote(job, kind, profileSlugs) : findQuote(texts.lines(job), patterns);
-    if (quote) candidates.push({ job, kind, quote });
-  }
+  // The page of a closed job keeps the JD, so its line can still be read there.
+  const picked = pickCitations(
+    matches.filter(({ job }) => isEmployerPosting(job.apply_url)),
+    ({ job, kind }) => (job.quotes ? abroadQuote(job, kind, profileSlugs) : findQuote(texts.lines(job), patterns)),
+  );
 
   const total = jobs.length || 1;
   const demand: TopicDemand = {
@@ -210,7 +219,7 @@ export function topicEvidence(
       .slice(0, 3)
       .map(([city, n]) => ({ city, jobs: n })),
   };
-  const citations: Citation[] = pickCitations(candidates).map(({ job, kind, quote }) => ({
+  const citations: Citation[] = picked.map(({ job, kind, quote }) => ({
     job_id: job.id,
     company_slug: job.company_slug,
     company_name: job.company_name,
@@ -222,7 +231,7 @@ export function topicEvidence(
     seniority: job.seniority,
     seen_at: job.seen_at,
     quote,
-    ...(job.quotes ? { abroad: true as const } : {}),
+    ...(job.quotes ? { abroad: true as const } : job.open ? {} : { closed: true as const }),
   }));
   return {
     skills: [...ref.skills],

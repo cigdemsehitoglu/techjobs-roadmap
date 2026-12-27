@@ -1,1 +1,0 @@
-A roadmap for Technical Account Managers and technical Customer Success in Vietnam, built from the jobs on techjobs.vn. Communication and negotiation are the two biggest requirements, along with business development, B2B sales and a technical base in Linux, cloud and open source.

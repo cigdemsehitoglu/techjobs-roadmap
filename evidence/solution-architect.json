@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "roadmap": "solution-architect",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 282,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 338,
   "open_jobs": 120,
   "sample": "ok",
-  "companies": 116,
+  "companies": 140,
   "jobs_by_seniority": {
     "intern_fresher": 4,
     "junior": 4,
     "mid": 15,
-    "senior": 136,
-    "lead_plus": 90,
-    "unknown": 33
+    "senior": 149,
+    "lead_plus": 105,
+    "unknown": 61
   },
   "ranked_levels": [
     "senior",
     "lead_plus"
   ],
   "jobs_by_role": {
-    "Software/Technical Architect": 123,
-    "Solution Architect": 116,
-    "AI Architect": 9,
-    "Enterprise Architect": 34
+    "Software/Technical Architect": 146,
+    "Solution Architect": 145,
+    "Enterprise Architect": 37,
+    "AI Architect": 10
   },
   "topics": {
     "system-design": {
@@ -36,39 +36,39 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 76,
+        "jobs_must": 92,
         "jobs_nice": 0,
-        "jobs_any": 76,
-        "pct_must": 0.27,
-        "pct_any": 0.27,
+        "jobs_any": 92,
+        "pct_must": 0.272,
+        "pct_any": 0.272,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 3,
-          "senior": 28,
-          "lead_plus": 37,
-          "unknown": 7
+          "senior": 30,
+          "lead_plus": 44,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 3,
-          "senior": 28,
-          "lead_plus": 37,
-          "unknown": 7
+          "senior": 30,
+          "lead_plus": 44,
+          "unknown": 14
         },
         "by_role": {
-          "Software/Technical Architect": 55,
-          "Solution Architect": 21
+          "Software/Technical Architect": 66,
+          "Solution Architect": 26
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 34
+            "jobs": 43
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 32
           },
           {
             "city": "remote-worldwide",
@@ -156,19 +156,6 @@
           "quote": "Strong software architecture and system design skills, with demonstrated experience designing scalable, cloud-native applications."
         },
         {
-          "job_id": 3965964,
-          "company_slug": "keyloop",
-          "company_name": "Keyloop",
-          "external_id": "5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "title": "Senior Software Engineer (5 - 8 years)",
-          "url": "https://techjobs.vn/companies/keyloop/jobs/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "apply_url": "https://jobs.lever.co/keyloop/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-19",
-          "quote": "Deep software engineering fundamentals: data structures, algorithms, design patterns, system design, and distributed systems principles"
-        },
-        {
           "job_id": 3966059,
           "company_slug": "orange-logic",
           "company_name": "Orange Logic",
@@ -206,6 +193,19 @@
           "seniority": "senior",
           "seen_at": "2026-10-07",
           "quote": "Strong background in software architecture , including system design, integration, and performance optimization."
+        },
+        {
+          "job_id": 3925089,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ac34a49417b710b17f8975a",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ac34a49417b710b17f8975a",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ac34a49417b710b17f8975a",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-05",
+          "quote": "Solid system design skills: microservices, distributed systems and event-driven architecture."
         }
       ]
     },
@@ -219,40 +219,40 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 34,
+        "jobs_must": 36,
         "jobs_nice": 0,
-        "jobs_any": 34,
-        "pct_must": 0.121,
-        "pct_any": 0.121,
+        "jobs_any": 36,
+        "pct_must": 0.107,
+        "pct_any": 0.107,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 4,
           "senior": 15,
-          "lead_plus": 10,
-          "unknown": 3
+          "lead_plus": 11,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 4,
           "senior": 15,
-          "lead_plus": 10,
-          "unknown": 3
+          "lead_plus": 11,
+          "unknown": 4
         },
         "by_role": {
-          "Software/Technical Architect": 22,
+          "Software/Technical Architect": 24,
           "Solution Architect": 9,
           "Enterprise Architect": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 19
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 16
           }
         ]
       },
@@ -297,32 +297,6 @@
           "quote": "Strong hands-on programming skills and solid understanding of software architecture, system design, design patterns, and engineering best practices."
         },
         {
-          "job_id": 4011023,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43042",
-          "title": "Chuyên viên chính Giải pháp kiến trúc",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43042",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43042",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-06",
-          "quote": "Có kiến thức, hiểu biết về design patterns, lựa chọn phù hợp cho các trường hợp và vấn đề thường gặp khi thiêt kế phần mềm."
-        },
-        {
-          "job_id": 3965964,
-          "company_slug": "keyloop",
-          "company_name": "Keyloop",
-          "external_id": "5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "title": "Senior Software Engineer (5 - 8 years)",
-          "url": "https://techjobs.vn/companies/keyloop/jobs/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "apply_url": "https://jobs.lever.co/keyloop/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-19",
-          "quote": "Deep software engineering fundamentals: data structures, algorithms, design patterns, system design, and distributed systems principles"
-        },
-        {
           "job_id": 3943617,
           "company_slug": "viettel-cyber-security",
           "company_name": "Viettel Cyber Security",
@@ -349,19 +323,6 @@
           "quote": "You have at least 5 years of experience applying microservices design principles, SOLID principles, and common design patterns."
         },
         {
-          "job_id": 3757580,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5050",
-          "title": "Kiến trúc sư giải pháp",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5050",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/kien-truc-su-giai-phap-jid5050.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-09-28",
-          "quote": "Có kiến thức về design patterns cơ bản"
-        },
-        {
           "job_id": 2994773,
           "company_slug": "vndirect",
           "company_name": "VNDIRECT",
@@ -386,6 +347,32 @@
           "seniority": "senior",
           "seen_at": "2026-07-17",
           "quote": "Strong knowledge of software architecture principles and design patterns."
+        },
+        {
+          "job_id": 3943629,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "3833",
+          "title": "Solution Architect (Telecomunication)",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3833",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/solution-architect-4/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-10",
+          "quote": "Proficient in designing and managing overall enterprise architecture (EA) , and designing/developing software following modern principles (Design Patterns, CI/CD, DevSecOps)."
+        },
+        {
+          "job_id": 3943644,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "3326",
+          "title": "Solution Architect",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3326",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/solution-architect-2/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-10",
+          "quote": "Proficient in technology architecture management, with a solid understanding of advanced standards and management methods in enterprise architecture (EA) management, software design and development (Design patterns, CI/CD, DevSecOps)"
         }
       ]
     },
@@ -400,40 +387,40 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 24,
-        "jobs_nice": 2,
-        "jobs_any": 26,
-        "pct_must": 0.085,
-        "pct_any": 0.092,
+        "jobs_must": 30,
+        "jobs_nice": 3,
+        "jobs_any": 33,
+        "pct_must": 0.089,
+        "pct_any": 0.098,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 15,
-          "lead_plus": 9,
-          "unknown": 0
+          "senior": 17,
+          "lead_plus": 11,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 15,
-          "lead_plus": 7,
-          "unknown": 0
+          "senior": 16,
+          "lead_plus": 9,
+          "unknown": 3
         },
         "by_role": {
-          "Software/Technical Architect": 17,
-          "Solution Architect": 6,
+          "Software/Technical Architect": 20,
+          "Solution Architect": 10,
           "Enterprise Architect": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 18
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 13
           },
           {
             "city": "da-nang",
@@ -506,47 +493,74 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 65,
-        "jobs_nice": 5,
-        "jobs_any": 70,
-        "pct_must": 0.23,
-        "pct_any": 0.248,
+        "jobs_must": 78,
+        "jobs_nice": 7,
+        "jobs_any": 85,
+        "pct_must": 0.231,
+        "pct_any": 0.251,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 2,
-          "senior": 38,
-          "lead_plus": 25,
-          "unknown": 3
+          "senior": 42,
+          "lead_plus": 29,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 2,
-          "senior": 35,
-          "lead_plus": 23,
-          "unknown": 3
+          "senior": 38,
+          "lead_plus": 27,
+          "unknown": 9
         },
         "by_role": {
-          "Software/Technical Architect": 39,
-          "Solution Architect": 31
+          "Software/Technical Architect": 44,
+          "Solution Architect": 40,
+          "Enterprise Architect": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 42
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 31
+            "jobs": 35
           },
           {
-            "city": "singapore",
+            "city": "vietnam",
             "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Strong experience with Java and the Spring ecosystem (Spring Boot, Spring Cloud)."
+        },
+        {
+          "job_id": 4134349,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "484",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/484",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/technical-lead-ha-noi",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Thành thạo ít nhất một backend stack (Java/Spring, PHP/Laravel, Node.js hoặc .NET) và một frontend framework (React hoặc Vue), review được các stack khác."
+        },
         {
           "job_id": 3757599,
           "company_slug": "vnpt",
@@ -650,32 +664,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-19",
           "quote": "Knowledge of various backend development languages like Java, Go and Python"
-        },
-        {
-          "job_id": 4021023,
-          "company_slug": "moneyforward",
-          "company_name": "Money Forward Vietnam",
-          "external_id": "216",
-          "title": "Technical Architect (Digital Banking)",
-          "url": "https://techjobs.vn/companies/moneyforward/jobs/216",
-          "apply_url": "https://careers.moneyforward.vn/job/technical-architect-digital-banking",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-10",
-          "quote": "Core Java Expertise: Expert-level mastery of Java, core concurrency models, memory management, garbage collection tuning, and JVM internals."
-        },
-        {
-          "job_id": 4049316,
-          "company_slug": "tma-solutions",
-          "company_name": "Tma Solutions",
-          "external_id": "1088",
-          "title": "Technical Architect – AI-First Platform Development",
-          "url": "https://techjobs.vn/companies/tma-solutions/jobs/1088",
-          "apply_url": "https://www.tma.vn/tuyen-dung/chi-tiet/technical-architect-ai-first-platform-development-1088",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-21",
-          "quote": "Strong backend engineering experience with Java/Kotlin, Spring Boot, relational databases, messaging, and API design."
         }
       ]
     },
@@ -689,41 +677,41 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 36,
-        "jobs_nice": 10,
-        "jobs_any": 46,
-        "pct_must": 0.128,
-        "pct_any": 0.163,
+        "jobs_must": 46,
+        "jobs_nice": 14,
+        "jobs_any": 60,
+        "pct_must": 0.136,
+        "pct_any": 0.178,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 0,
-          "senior": 22,
-          "lead_plus": 18,
-          "unknown": 4
+          "senior": 26,
+          "lead_plus": 21,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 0,
-          "senior": 19,
-          "lead_plus": 11,
-          "unknown": 4
+          "senior": 22,
+          "lead_plus": 14,
+          "unknown": 8
         },
         "by_role": {
-          "Software/Technical Architect": 17,
-          "Solution Architect": 20,
-          "AI Architect": 3,
-          "Enterprise Architect": 6
+          "Software/Technical Architect": 22,
+          "Solution Architect": 28,
+          "Enterprise Architect": 7,
+          "AI Architect": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 20
+            "jobs": 27
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 22
           },
           {
             "city": "remote-worldwide",
@@ -824,6 +812,19 @@
           "quote": "Knowledge of various backend development languages like Java, Go and Python"
         },
         {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo ít nhất một nền tảng backend: Java (Spring Boot), .NET Core, Python (FastAPI) hoặc Node.js; có kinh nghiệm với một frontend: ReactJS, VueJS hoặc Angular."
+        },
+        {
           "job_id": 3943617,
           "company_slug": "viettel-cyber-security",
           "company_name": "Viettel Cyber Security",
@@ -848,19 +849,6 @@
           "seniority": "senior",
           "seen_at": "2026-09-18",
           "quote": "Kinh nghiệm thiết kế hệ thống với các ngôn ngữ lập trình như Java, .NET, Python, hoặc Node.js."
-        },
-        {
-          "job_id": 681767,
-          "company_slug": "amazon",
-          "company_name": "Amazon",
-          "external_id": "10496639",
-          "title": "Associate Solutions Architect, PACE, APJ ECT SA",
-          "url": "https://techjobs.vn/companies/amazon/jobs/10496639",
-          "apply_url": "https://www.amazon.jobs/en/jobs/10496639/associate-solutions-architect-pace-apj-ect-sa",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-08-10",
-          "quote": "Experience with one of the following programming languages: Python, Ruby, Node.js, C#, or C++"
         }
       ]
     },
@@ -868,53 +856,66 @@
       "skills": [
         "node-js"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "tier_by_level": {
         "senior": "optional",
-        "lead_plus": "optional"
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 21,
+        "jobs_must": 33,
         "jobs_nice": 7,
-        "jobs_any": 28,
-        "pct_must": 0.074,
-        "pct_any": 0.099,
+        "jobs_any": 40,
+        "pct_must": 0.098,
+        "pct_any": 0.118,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 2,
-          "senior": 12,
-          "lead_plus": 11,
-          "unknown": 1
+          "senior": 14,
+          "lead_plus": 17,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 2,
-          "senior": 10,
-          "lead_plus": 6,
-          "unknown": 1
+          "senior": 12,
+          "lead_plus": 12,
+          "unknown": 5
         },
         "by_role": {
-          "Software/Technical Architect": 15,
-          "Solution Architect": 13
+          "Software/Technical Architect": 20,
+          "Solution Architect": 20
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 20
+            "jobs": 22
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 12
           },
           {
-            "city": "da-nang",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4134349,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "484",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/484",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/technical-lead-ha-noi",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Thành thạo ít nhất một backend stack (Java/Spring, PHP/Laravel, Node.js hoặc .NET) và một frontend framework (React hoặc Vue), review được các stack khác."
+        },
         {
           "job_id": 4126973,
           "company_slug": "dataxight",
@@ -940,6 +941,19 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Full-stack Development Expertise: Extensive experience in both backend (Node.js/NestJS) and frontend (React/Next.js) development."
+        },
+        {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo ít nhất một nền tảng backend: Java (Spring Boot), .NET Core, Python (FastAPI) hoặc Node.js; có kinh nghiệm với một frontend: ReactJS, VueJS hoặc Angular."
         },
         {
           "job_id": 2994773,
@@ -1031,49 +1045,62 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 99,
-        "jobs_nice": 5,
-        "jobs_any": 104,
-        "pct_must": 0.351,
-        "pct_any": 0.369,
+        "jobs_must": 122,
+        "jobs_nice": 8,
+        "jobs_any": 130,
+        "pct_must": 0.361,
+        "pct_any": 0.385,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
-          "senior": 61,
-          "lead_plus": 28,
-          "unknown": 8
+          "senior": 66,
+          "lead_plus": 35,
+          "unknown": 22
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 6,
-          "senior": 61,
-          "lead_plus": 25,
-          "unknown": 7
+          "senior": 64,
+          "lead_plus": 32,
+          "unknown": 20
         },
         "by_role": {
-          "Software/Technical Architect": 44,
-          "Solution Architect": 47,
+          "Solution Architect": 65,
+          "Software/Technical Architect": 51,
           "Enterprise Architect": 12,
-          "AI Architect": 1
+          "AI Architect": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 51
+            "jobs": 66
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 45
+            "jobs": 53
           },
           {
-            "city": "singapore",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Experience designing and operating microservices architectures on cloud (AWS/GCP/Azure)."
+        },
         {
           "job_id": 4126973,
           "company_slug": "dataxight",
@@ -1112,19 +1139,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-08",
           "quote": "A solid understanding of modern web architectures, APIs, microservices and integration patterns."
-        },
-        {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Experience designing RESTful APIs and microservices"
         },
         {
           "job_id": 4065084,
@@ -1216,41 +1230,41 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 85,
-        "jobs_nice": 0,
-        "jobs_any": 85,
-        "pct_must": 0.301,
-        "pct_any": 0.301,
+        "jobs_must": 101,
+        "jobs_nice": 1,
+        "jobs_any": 102,
+        "pct_must": 0.299,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
-          "senior": 42,
-          "lead_plus": 31,
-          "unknown": 7
+          "senior": 47,
+          "lead_plus": 37,
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
-          "senior": 42,
-          "lead_plus": 31,
-          "unknown": 7
+          "senior": 47,
+          "lead_plus": 37,
+          "unknown": 12
         },
         "by_role": {
-          "Solution Architect": 26,
-          "Software/Technical Architect": 50,
+          "Solution Architect": 37,
+          "Software/Technical Architect": 56,
           "Enterprise Architect": 7,
           "AI Architect": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 44
+            "jobs": 52
           },
           {
             "city": "hanoi",
-            "jobs": 27
+            "jobs": 35
           },
           {
             "city": "remote-worldwide",
@@ -1259,6 +1273,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Drive large-scale technical decisions around platformization, infrastructure, high availability, observability, and cost optimization."
+        },
         {
           "job_id": 4100671,
           "company_slug": "opswat",
@@ -1284,19 +1311,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-10",
           "quote": "Strong systems thinking and the ability to evaluate architecture trade-offs based on business value, delivery speed, cost, scalability and operational practicality."
-        },
-        {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Contribute to system performance, reliability, and scalability improvements"
         },
         {
           "job_id": 4065573,
@@ -1401,45 +1415,45 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 55,
+        "jobs_must": 73,
         "jobs_nice": 4,
-        "jobs_any": 59,
-        "pct_must": 0.195,
-        "pct_any": 0.209,
+        "jobs_any": 77,
+        "pct_must": 0.216,
+        "pct_any": 0.228,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
-          "senior": 35,
-          "lead_plus": 16,
-          "unknown": 5
+          "senior": 40,
+          "lead_plus": 20,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
-          "senior": 34,
-          "lead_plus": 14,
-          "unknown": 4
+          "senior": 39,
+          "lead_plus": 18,
+          "unknown": 13
         },
         "by_role": {
-          "Software/Technical Architect": 25,
-          "Solution Architect": 25,
+          "Solution Architect": 39,
+          "Software/Technical Architect": 29,
           "Enterprise Architect": 8,
           "AI Architect": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 31
+            "jobs": 37
           },
           {
             "city": "hanoi",
-            "jobs": 25
+            "jobs": 33
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
@@ -1549,19 +1563,6 @@
           "quote": "Strong knowledge of DDD, distributed systems, microservices, event-driven architecture, and contract-first design."
         },
         {
-          "job_id": 3965964,
-          "company_slug": "keyloop",
-          "company_name": "Keyloop",
-          "external_id": "5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "title": "Senior Software Engineer (5 - 8 years)",
-          "url": "https://techjobs.vn/companies/keyloop/jobs/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "apply_url": "https://jobs.lever.co/keyloop/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-19",
-          "quote": "Understanding of API design, service-oriented architectures, event-driven patterns, and integration strategies"
-        },
-        {
           "job_id": 3960320,
           "company_slug": "ocb",
           "company_name": "OCB - Ngân hàng TMCP Phương Đông",
@@ -1573,6 +1574,19 @@
           "seniority": "lead_plus",
           "seen_at": "2026-10-16",
           "quote": "Strong background in microservices architecture, RESTful APIs, event-driven design (e.g., Kafka), and system integration in a complex enterprise environment."
+        },
+        {
+          "job_id": 3925089,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ac34a49417b710b17f8975a",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ac34a49417b710b17f8975a",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ac34a49417b710b17f8975a",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-05",
+          "quote": "Solid system design skills: microservices, distributed systems and event-driven architecture."
         }
       ]
     },
@@ -1586,40 +1600,40 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 50,
-        "jobs_nice": 8,
-        "jobs_any": 58,
-        "pct_must": 0.177,
-        "pct_any": 0.206,
+        "jobs_must": 54,
+        "jobs_nice": 9,
+        "jobs_any": 63,
+        "pct_must": 0.16,
+        "pct_any": 0.186,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 39,
+          "senior": 43,
           "lead_plus": 11,
-          "unknown": 4
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
-          "senior": 36,
+          "senior": 39,
           "lead_plus": 7,
-          "unknown": 4
+          "unknown": 5
         },
         "by_role": {
+          "Solution Architect": 28,
           "Enterprise Architect": 27,
-          "Solution Architect": 25,
-          "Software/Technical Architect": 6
+          "Software/Technical Architect": 8
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 34
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 26
+            "jobs": 28
           },
           {
             "city": "bac-ninh",
@@ -1771,40 +1785,41 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 96,
-        "jobs_nice": 2,
-        "jobs_any": 98,
-        "pct_must": 0.34,
-        "pct_any": 0.348,
+        "jobs_must": 117,
+        "jobs_nice": 3,
+        "jobs_any": 120,
+        "pct_must": 0.346,
+        "pct_any": 0.355,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 3,
-          "senior": 50,
-          "lead_plus": 36,
-          "unknown": 8
+          "senior": 56,
+          "lead_plus": 41,
+          "unknown": 19
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 3,
-          "senior": 49,
-          "lead_plus": 35,
-          "unknown": 8
+          "senior": 54,
+          "lead_plus": 40,
+          "unknown": 19
         },
         "by_role": {
-          "Solution Architect": 36,
+          "Solution Architect": 50,
+          "Software/Technical Architect": 60,
           "Enterprise Architect": 9,
-          "Software/Technical Architect": 53
+          "AI Architect": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 43
+            "jobs": 53
           },
           {
             "city": "hanoi",
-            "jobs": 36
+            "jobs": 46
           },
           {
             "city": "remote-worldwide",
@@ -1813,6 +1828,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4128829,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46143",
+          "title": "AI Solution Architect",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46143",
+          "apply_url": "https://careers.amaris.com/jobs/46143",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "Good understanding of APIs, data processing, system integration, architecture design, and security controls."
+        },
         {
           "job_id": 4126973,
           "company_slug": "dataxight",
@@ -1918,19 +1946,6 @@
           "quote": "Experience designing integrations across APIs, CRM, ERP, marketing technology and other enterprise systems."
         },
         {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Experience designing RESTful APIs and microservices"
-        },
-        {
           "job_id": 4057684,
           "company_slug": "thoughtworks",
           "company_name": "Thoughtworks",
@@ -1955,29 +1970,29 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 19,
+        "jobs_must": 27,
         "jobs_nice": 2,
-        "jobs_any": 21,
-        "pct_must": 0.067,
-        "pct_any": 0.074,
+        "jobs_any": 29,
+        "pct_must": 0.08,
+        "pct_any": 0.086,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 13,
+          "senior": 16,
           "lead_plus": 4,
-          "unknown": 2
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 13,
+          "senior": 16,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 7
         },
         "by_role": {
-          "Solution Architect": 10,
+          "Solution Architect": 18,
           "AI Architect": 1,
           "Software/Technical Architect": 7,
           "Enterprise Architect": 3
@@ -1985,15 +2000,15 @@
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 9
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
@@ -2114,41 +2129,41 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 34,
-        "jobs_nice": 3,
-        "jobs_any": 37,
+        "jobs_must": 41,
+        "jobs_nice": 7,
+        "jobs_any": 48,
         "pct_must": 0.121,
-        "pct_any": 0.131,
+        "pct_any": 0.142,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 22,
-          "lead_plus": 13,
-          "unknown": 1
+          "senior": 24,
+          "lead_plus": 15,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 19,
-          "lead_plus": 13,
-          "unknown": 1
+          "senior": 20,
+          "lead_plus": 14,
+          "unknown": 6
         },
         "by_role": {
-          "Solution Architect": 14,
-          "Software/Technical Architect": 20,
-          "AI Architect": 2,
-          "Enterprise Architect": 1
+          "Solution Architect": 22,
+          "Software/Technical Architect": 22,
+          "Enterprise Architect": 2,
+          "AI Architect": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 23
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 21
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2158,17 +2173,17 @@
       },
       "citations": [
         {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Experience with event streaming systems (e.g., Kafka)"
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Kafka, MySQL, Spark, Temporal, Saga patterns."
         },
         {
           "job_id": 4065084,
@@ -2299,43 +2314,43 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 30,
         "jobs_nice": 5,
-        "jobs_any": 30,
+        "jobs_any": 35,
         "pct_must": 0.089,
-        "pct_any": 0.106,
+        "pct_any": 0.104,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
           "senior": 20,
-          "lead_plus": 9,
-          "unknown": 0
+          "lead_plus": 12,
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
           "senior": 16,
-          "lead_plus": 8,
-          "unknown": 0
+          "lead_plus": 11,
+          "unknown": 2
         },
         "by_role": {
-          "Solution Architect": 10,
-          "Software/Technical Architect": 20
+          "Solution Architect": 14,
+          "Software/Technical Architect": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 14
           },
           {
             "city": "singapore",
-            "jobs": 3
+            "jobs": 2
           }
         ]
       },
@@ -2365,19 +2380,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-10",
           "quote": "Thành thạo Python, Java/Spring Boot, React, PostgreSQL, Redis, message queue hoặc công nghệ tương đương"
-        },
-        {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Strong SQL knowledge and experience with PostgreSQL or similar RDBMS"
         },
         {
           "job_id": 4049256,
@@ -2458,6 +2460,19 @@
           "quote": "We are seeking a hands-on Technical Architect to design secure, scalable, and reliable cloud-native systems built on AWS and PostgreSQL."
         },
         {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo cơ sở dữ liệu: PostgreSQL, Oracle, SQL Server hoặc MongoDB."
+        },
+        {
           "job_id": 2994773,
           "company_slug": "vndirect",
           "company_name": "VNDIRECT",
@@ -2482,39 +2497,40 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 18,
-        "jobs_nice": 1,
-        "jobs_any": 19,
-        "pct_must": 0.064,
-        "pct_any": 0.067,
+        "jobs_must": 23,
+        "jobs_nice": 3,
+        "jobs_any": 26,
+        "pct_must": 0.068,
+        "pct_any": 0.077,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 11,
-          "lead_plus": 7,
-          "unknown": 1
+          "senior": 13,
+          "lead_plus": 10,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 10,
-          "lead_plus": 7,
-          "unknown": 1
+          "senior": 11,
+          "lead_plus": 9,
+          "unknown": 3
         },
         "by_role": {
-          "Solution Architect": 10,
-          "Software/Technical Architect": 9
+          "Enterprise Architect": 1,
+          "Software/Technical Architect": 13,
+          "Solution Architect": 12
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 19
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 5
           },
           {
             "city": "singapore",
@@ -2576,17 +2592,17 @@
           "quote": "Knowledge of various database technologies like MySQL, MongoDB and Oracle"
         },
         {
-          "job_id": 4011023,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43042",
-          "title": "Chuyên viên chính Giải pháp kiến trúc",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43042",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43042",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-06",
-          "quote": "Database Design: Thiết kế chi tiết CSDL (Oracle/MySQL), bao gồm mô hình dữ liệu (ERD), chiến lược đánh Index, Partitioning cho các bảng dữ liệu lớn."
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Kafka, MySQL, Spark, Temporal, Saga patterns."
         }
       ]
     },
@@ -2601,44 +2617,44 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 36,
+        "jobs_must": 45,
         "jobs_nice": 5,
-        "jobs_any": 41,
-        "pct_must": 0.128,
-        "pct_any": 0.145,
+        "jobs_any": 50,
+        "pct_must": 0.133,
+        "pct_any": 0.148,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 1,
-          "senior": 24,
-          "lead_plus": 12,
-          "unknown": 2
+          "senior": 25,
+          "lead_plus": 15,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 1,
-          "senior": 20,
-          "lead_plus": 11,
-          "unknown": 2
+          "senior": 21,
+          "lead_plus": 14,
+          "unknown": 7
         },
         "by_role": {
-          "Solution Architect": 22,
-          "Software/Technical Architect": 18,
-          "Enterprise Architect": 1
+          "Solution Architect": 28,
+          "Enterprise Architect": 2,
+          "Software/Technical Architect": 20
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 25
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 18
           },
           {
             "city": "da-nang",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -2761,17 +2777,17 @@
           "quote": "Data & Flow: Align integration and data‑flow patterns; recommend persistence choices (relational/NoSQL/search/cache) appropriate to use cases; ensure backup/restore considerations are in place."
         },
         {
-          "job_id": 2994773,
-          "company_slug": "vndirect",
-          "company_name": "VNDIRECT",
-          "external_id": "35ac0b81",
-          "title": "Chuyên Gia Kiến Trúc Sư Giải Pháp (Solution Architecture Expert)",
-          "url": "https://techjobs.vn/companies/vndirect/jobs/35ac0b81",
-          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-gia-kien-truc-su-giai-phap-solution-architecture-expert.35ac0b81.html",
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-18",
-          "quote": "Kỹ năng tối ưu hóa hiệu năng cơ sở dữ liệu, làm việc với SQL và NoSQL databases (e.g., PostgreSQL, MongoDB)."
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo cơ sở dữ liệu: PostgreSQL, Oracle, SQL Server hoặc MongoDB."
         }
       ]
     },
@@ -2785,39 +2801,39 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 2,
-        "jobs_any": 11,
-        "pct_must": 0.032,
-        "pct_any": 0.039,
+        "jobs_must": 13,
+        "jobs_nice": 3,
+        "jobs_any": 16,
+        "pct_must": 0.038,
+        "pct_any": 0.047,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 5,
-          "lead_plus": 4,
-          "unknown": 1
+          "senior": 6,
+          "lead_plus": 6,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
           "senior": 4,
-          "lead_plus": 4,
-          "unknown": 1
+          "lead_plus": 6,
+          "unknown": 3
         },
         "by_role": {
-          "Solution Architect": 3,
-          "Software/Technical Architect": 8
+          "Software/Technical Architect": 11,
+          "Solution Architect": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 8
           },
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 6
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2900,52 +2916,91 @@
       "tier": "core",
       "tier_by_level": {
         "senior": "core",
-        "lead_plus": "recommended"
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 79,
-        "jobs_nice": 15,
-        "jobs_any": 94,
-        "pct_must": 0.28,
-        "pct_any": 0.333,
+        "jobs_must": 98,
+        "jobs_nice": 23,
+        "jobs_any": 121,
+        "pct_must": 0.29,
+        "pct_any": 0.358,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 4,
-          "senior": 55,
-          "lead_plus": 27,
-          "unknown": 7
+          "senior": 61,
+          "lead_plus": 37,
+          "unknown": 18
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 47,
-          "lead_plus": 22,
-          "unknown": 6
+          "senior": 50,
+          "lead_plus": 30,
+          "unknown": 14
         },
         "by_role": {
-          "Software/Technical Architect": 28,
-          "Solution Architect": 53,
+          "Solution Architect": 70,
+          "Software/Technical Architect": 38,
           "AI Architect": 3,
           "Enterprise Architect": 10
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 43
+            "city": "hanoi",
+            "jobs": 58
           },
           {
-            "city": "hanoi",
-            "jobs": 42
+            "city": "ho-chi-minh-city",
+            "jobs": 53
           },
           {
             "city": "singapore",
-            "jobs": 3
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Experience designing and operating microservices architectures on cloud (AWS/GCP/Azure)."
+        },
+        {
+          "job_id": 4134349,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "484",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/484",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/technical-lead-ha-noi",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm thiết kế hệ thống trên cloud (ưu tiên AWS), CI/CD, tối ưu hiệu năng và bảo mật."
+        },
+        {
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Flink, Kafka Connect, Kubernetes, Gitlab CI, AWS, Terraform."
+        },
         {
           "job_id": 4126973,
           "company_slug": "dataxight",
@@ -2984,19 +3039,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-08",
           "quote": "Strong cloud architecture knowledge, particularly Azure and/or AWS."
-        },
-        {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Familiarity with cloud-native deployments (eg. Azure or AWS)"
         },
         {
           "job_id": 4073598,
@@ -3049,32 +3091,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-23",
           "quote": "Breadth of expertise in private and public Cloud Computing (i.e. AWS platform), technologies and architectural best practices."
-        },
-        {
-          "job_id": 4049186,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5403",
-          "title": "Chuyên gia/CVCC Nghiên cứu công nghệ & AI Ứng dụng (AIOps)",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5403",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/chuyen-giacvcc-nghien-cuu-cong-nghe--ai-ung-dung-aiops",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Hạ tầng: Virtualization, Kubernetes, Hybrid/Multi-cloud (AWS, Azure, GCP)."
-        },
-        {
-          "job_id": 4046803,
-          "company_slug": "vinova",
-          "company_name": "Vinova",
-          "external_id": "ef7f03ca-bf37-446b-bd31-907fca645540",
-          "title": "Technical Lead (Java) - SG",
-          "url": "https://techjobs.vn/companies/vinova/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
-          "apply_url": "https://vinova.careers-page.com/jobs/ef7f03ca-bf37-446b-bd31-907fca645540",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-20",
-          "quote": "Hands-on experience with Docker, Kubernetes and at least one major cloud platform (AWS, Azure or GCP), including CI/CD pipelines."
         }
       ]
     },
@@ -3088,49 +3104,62 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 57,
-        "jobs_nice": 16,
-        "jobs_any": 73,
-        "pct_must": 0.202,
-        "pct_any": 0.259,
+        "jobs_must": 74,
+        "jobs_nice": 21,
+        "jobs_any": 95,
+        "pct_must": 0.219,
+        "pct_any": 0.281,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 48,
-          "lead_plus": 17,
-          "unknown": 6
+          "senior": 51,
+          "lead_plus": 26,
+          "unknown": 16
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 39,
-          "lead_plus": 11,
-          "unknown": 5
+          "senior": 41,
+          "lead_plus": 18,
+          "unknown": 13
         },
         "by_role": {
-          "Software/Technical Architect": 18,
-          "Solution Architect": 44,
+          "Solution Architect": 58,
+          "Software/Technical Architect": 26,
           "AI Architect": 2,
           "Enterprise Architect": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 34
+            "jobs": 47
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 30
+            "jobs": 38
           },
           {
-            "city": "singapore",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Experience designing and operating microservices architectures on cloud (AWS/GCP/Azure)."
+        },
         {
           "job_id": 3288785,
           "company_slug": "niteco",
@@ -3143,19 +3172,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-08",
           "quote": "Strong cloud architecture knowledge, particularly Azure and/or AWS."
-        },
-        {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Familiarity with cloud-native deployments (eg. Azure or AWS)"
         },
         {
           "job_id": 4073598,
@@ -3236,6 +3252,19 @@
           "quote": "Experienced working at least 1 Public Cloud such as AWS, GCP, MS Azure, etc."
         },
         {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo Cloud & DevOps: AWS/Azure/GCP, Docker, Kubernetes, CI/CD."
+        },
+        {
           "job_id": 4010454,
           "company_slug": "ntt-limited",
           "company_name": "NTT Ltd",
@@ -3247,19 +3276,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-07",
           "quote": "Familiarity with cloud platforms (AWS, Azure, GCP), microservices , and DevOps practices ."
-        },
-        {
-          "job_id": 2994773,
-          "company_slug": "vndirect",
-          "company_name": "VNDIRECT",
-          "external_id": "35ac0b81",
-          "title": "Chuyên Gia Kiến Trúc Sư Giải Pháp (Solution Architecture Expert)",
-          "url": "https://techjobs.vn/companies/vndirect/jobs/35ac0b81",
-          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-gia-kien-truc-su-giai-phap-solution-architecture-expert.35ac0b81.html",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-18",
-          "quote": "Am hiểu sâu về các công nghệ Cloud (AWS, Azure, GCP) và các công cụ DevOps (CI/CD pipelines, Kubernetes, Docker)."
         }
       ]
     },
@@ -3273,49 +3289,62 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 47,
-        "jobs_nice": 14,
-        "jobs_any": 61,
-        "pct_must": 0.167,
-        "pct_any": 0.216,
+        "jobs_must": 58,
+        "jobs_nice": 18,
+        "jobs_any": 76,
+        "pct_must": 0.172,
+        "pct_any": 0.225,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 37,
-          "lead_plus": 18,
-          "unknown": 4
+          "senior": 40,
+          "lead_plus": 23,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 28,
-          "lead_plus": 14,
-          "unknown": 3
+          "senior": 29,
+          "lead_plus": 19,
+          "unknown": 8
         },
         "by_role": {
-          "Solution Architect": 31,
+          "Solution Architect": 39,
+          "Software/Technical Architect": 28,
           "AI Architect": 2,
-          "Software/Technical Architect": 21,
           "Enterprise Architect": 7
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 42
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 26
           },
           {
             "city": "da-nang",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Experience designing and operating microservices architectures on cloud (AWS/GCP/Azure)."
+        },
         {
           "job_id": 4073598,
           "company_slug": "smartosc",
@@ -3408,6 +3437,19 @@
           "quote": "Experienced working at least 1 Public Cloud such as AWS, GCP, MS Azure, etc."
         },
         {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Thành thạo Cloud & DevOps: AWS/Azure/GCP, Docker, Kubernetes, CI/CD."
+        },
+        {
           "job_id": 4010454,
           "company_slug": "ntt-limited",
           "company_name": "NTT Ltd",
@@ -3419,32 +3461,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-07",
           "quote": "Familiarity with cloud platforms (AWS, Azure, GCP), microservices , and DevOps practices ."
-        },
-        {
-          "job_id": 2994773,
-          "company_slug": "vndirect",
-          "company_name": "VNDIRECT",
-          "external_id": "35ac0b81",
-          "title": "Chuyên Gia Kiến Trúc Sư Giải Pháp (Solution Architecture Expert)",
-          "url": "https://techjobs.vn/companies/vndirect/jobs/35ac0b81",
-          "apply_url": "https://vndirectcareers.com/viec-lam/chuyen-gia-kien-truc-su-giai-phap-solution-architecture-expert.35ac0b81.html",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-18",
-          "quote": "Am hiểu sâu về các công nghệ Cloud (AWS, Azure, GCP) và các công cụ DevOps (CI/CD pipelines, Kubernetes, Docker)."
-        },
-        {
-          "job_id": 281098,
-          "company_slug": "vindynamics",
-          "company_name": "VinDynamics",
-          "external_id": "senior-ai-system-architect-000487",
-          "title": "Senior AI System Architect",
-          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-ai-system-architect-000487",
-          "apply_url": "https://vindynamics.net/career/senior-ai-system-architect-000487.html",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-05",
-          "quote": "Cloud / Edge AI: Strong grasp of cloud AI services (AWS, GCP, or Azure AI stacks) and edge inference frameworks (TensorRT, ONNX Runtime, TFLite); ability to design cost-efficient, latency-aware hybrid architectures."
         }
       ]
     },
@@ -3458,61 +3474,61 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 57,
-        "jobs_nice": 13,
-        "jobs_any": 70,
-        "pct_must": 0.202,
-        "pct_any": 0.248,
+        "jobs_must": 76,
+        "jobs_nice": 15,
+        "jobs_any": 91,
+        "pct_must": 0.225,
+        "pct_any": 0.269,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 4,
-          "senior": 38,
-          "lead_plus": 21,
-          "unknown": 6
+          "senior": 40,
+          "lead_plus": 28,
+          "unknown": 18
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
-          "senior": 30,
-          "lead_plus": 18,
-          "unknown": 6
+          "senior": 31,
+          "lead_plus": 24,
+          "unknown": 18
         },
         "by_role": {
-          "Software/Technical Architect": 39,
-          "Solution Architect": 27,
-          "AI Architect": 1,
-          "Enterprise Architect": 3
+          "Software/Technical Architect": 45,
+          "Solution Architect": 41,
+          "Enterprise Architect": 4,
+          "AI Architect": 1
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 33
-          },
-          {
             "city": "hanoi",
-            "jobs": 28
+            "jobs": 43
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 2
+            "city": "ho-chi-minh-city",
+            "jobs": 37
+          },
+          {
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Experience with containerization and orchestration (Docker, Kubernetes)"
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Knowledge of containerization & orchestration (Docker, Kubernetes)."
         },
         {
           "job_id": 4073598,
@@ -3643,41 +3659,41 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 63,
-        "jobs_nice": 18,
-        "jobs_any": 81,
-        "pct_must": 0.223,
-        "pct_any": 0.287,
+        "jobs_must": 79,
+        "jobs_nice": 23,
+        "jobs_any": 102,
+        "pct_must": 0.234,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
-          "senior": 45,
-          "lead_plus": 24,
-          "unknown": 7
+          "senior": 48,
+          "lead_plus": 30,
+          "unknown": 19
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 34,
-          "lead_plus": 18,
-          "unknown": 7
+          "senior": 35,
+          "lead_plus": 23,
+          "unknown": 17
         },
         "by_role": {
-          "Software/Technical Architect": 43,
-          "Solution Architect": 32,
-          "AI Architect": 1,
-          "Enterprise Architect": 5
+          "Solution Architect": 47,
+          "Software/Technical Architect": 48,
+          "Enterprise Architect": 6,
+          "AI Architect": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 37
+            "jobs": 50
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 33
+            "jobs": 38
           },
           {
             "city": "remote-worldwide",
@@ -3687,17 +3703,30 @@
       },
       "citations": [
         {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
+          "job_id": 4133891,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5217",
+          "title": "Senior Java (Tech Lead)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5217",
+          "apply_url": "https://careers.eastgate-software.com/job/senior-java-tech-lead-5217",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Experience with containerization and orchestration (Docker, Kubernetes)"
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Knowledge of containerization & orchestration (Docker, Kubernetes)."
+        },
+        {
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Flink, Kafka Connect, Kubernetes, Gitlab CI, AWS, Terraform."
         },
         {
           "job_id": 4073598,
@@ -3802,19 +3831,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-20",
           "quote": "Hands-on experience with Docker, Kubernetes and at least one major cloud platform (AWS, Azure or GCP), including CI/CD pipelines."
-        },
-        {
-          "job_id": 3992789,
-          "company_slug": "cmc-global",
-          "company_name": "CMC Global",
-          "external_id": "17062",
-          "title": "Solution Architect",
-          "url": "https://techjobs.vn/companies/cmc-global/jobs/17062",
-          "apply_url": "https://cmcglobal.com.vn/career/solution-architect/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-19",
-          "quote": "Experienced working with Containerization, Virtual Machines such as Docker, VMWare, and Orchestrators such as Kubernetes Engine"
         }
       ]
     },
@@ -3828,40 +3844,40 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 24,
-        "jobs_nice": 8,
-        "jobs_any": 32,
-        "pct_must": 0.085,
-        "pct_any": 0.113,
+        "jobs_must": 31,
+        "jobs_nice": 10,
+        "jobs_any": 41,
+        "pct_must": 0.092,
+        "pct_any": 0.121,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 22,
-          "lead_plus": 7,
-          "unknown": 2
+          "senior": 24,
+          "lead_plus": 10,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 16,
-          "lead_plus": 5,
-          "unknown": 2
+          "senior": 17,
+          "lead_plus": 8,
+          "unknown": 5
         },
         "by_role": {
-          "Solution Architect": 14,
-          "Software/Technical Architect": 16,
-          "Enterprise Architect": 2
+          "Solution Architect": 19,
+          "Enterprise Architect": 3,
+          "Software/Technical Architect": 19
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 21
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 17
           },
           {
             "city": "hanoi-or-ho-chi-minh-city",
@@ -3870,6 +3886,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Flink, Kafka Connect, Kubernetes, Gitlab CI, AWS, Terraform."
+        },
         {
           "job_id": 4118225,
           "company_slug": "code-leap",
@@ -3949,17 +3978,17 @@
           "quote": "Practical experience with cloud platforms and Infrastructure as Code tooling."
         },
         {
-          "job_id": 4073339,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "160",
-          "title": "Solution Architect Golang (Onsite Singapore Long-term)",
-          "url": "https://techjobs.vn/companies/techvify/jobs/160",
-          "apply_url": "https://careers.techvify.com/jobs/sa-golang-onsite-sing-long-term",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Exposure to Infrastructure-as-Code (Terraform or similar)"
+          "job_id": 3925089,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ac34a49417b710b17f8975a",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ac34a49417b710b17f8975a",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ac34a49417b710b17f8975a",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-05",
+          "quote": "DevOps practices including CI/CD, Infrastructure as Code and automated testing."
         },
         {
           "job_id": 3983827,
@@ -3973,19 +4002,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-26",
           "quote": "Docker, Kubernetes (EKS), Terraform or CloudFormation, GitHub Actions / Jenkins."
-        },
-        {
-          "job_id": 3965964,
-          "company_slug": "keyloop",
-          "company_name": "Keyloop",
-          "external_id": "5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "title": "Senior Software Engineer (5 - 8 years)",
-          "url": "https://techjobs.vn/companies/keyloop/jobs/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "apply_url": "https://jobs.lever.co/keyloop/5e01594a-91a5-4cad-b80b-b79f8bafca0b",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-10-19",
-          "quote": "Experience with containerization, orchestration, and infrastructure-as-code concepts"
         }
       ]
     },
@@ -3999,49 +4015,62 @@
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 72,
-        "jobs_nice": 6,
-        "jobs_any": 78,
-        "pct_must": 0.255,
-        "pct_any": 0.277,
+        "jobs_must": 95,
+        "jobs_nice": 7,
+        "jobs_any": 102,
+        "pct_must": 0.281,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 39,
-          "lead_plus": 32,
-          "unknown": 3
+          "senior": 44,
+          "lead_plus": 43,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 36,
-          "lead_plus": 30,
-          "unknown": 2
+          "senior": 40,
+          "lead_plus": 41,
+          "unknown": 10
         },
         "by_role": {
-          "Software/Technical Architect": 44,
-          "Solution Architect": 29,
+          "Software/Technical Architect": 56,
+          "Solution Architect": 41,
           "AI Architect": 3,
           "Enterprise Architect": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 42
+            "jobs": 51
           },
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 43
           },
           {
-            "city": "remote-vietnam",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4134349,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "484",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/484",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/technical-lead-ha-noi",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm thiết kế hệ thống trên cloud (ưu tiên AWS), CI/CD, tối ưu hiệu năng và bảo mật."
+        },
         {
           "job_id": 4126973,
           "company_slug": "dataxight",
@@ -4158,19 +4187,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-21",
           "quote": "Experience building CI/CD pipelines with tools such as Git, Jenkins or GitLab CI; knowledge of Docker; Kubernetes experience is preferred."
-        },
-        {
-          "job_id": 4046135,
-          "company_slug": "sacombank",
-          "company_name": "Sacombank",
-          "external_id": "60241344",
-          "title": "CHUYÊN VIÊN GIẢI PHÁP KỸ THUẬT - PHÒNG PHÁT TRIỂN ỨNG DỤNG - KHỐI CÔNG NGHỆ THÔNG TIN (Thành phố Hồ Chí Minh, VN)",
-          "url": "https://techjobs.vn/companies/sacombank/jobs/60241344",
-          "apply_url": "https://sacombankcareer.com/job/Th%C3%A0nh-ph%E1%BB%91-H%E1%BB%93-Ch%C3%AD-Minh-CHUY%C3%8AN-VI%C3%8AN-GI%E1%BA%A2I-PH%C3%81P-K%E1%BB%B8-THU%E1%BA%ACT-PH%C3%92NG-PH%C3%81T-TRI%E1%BB%82N-%E1%BB%A8NG-D%E1%BB%A4NG-KH%E1%BB%90I-C%C3%94NG-NGH%E1%BB%86-TH%C3%94NG-TIN/60241344/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-20",
-          "quote": "Phối hợp với DevOps, Infrastructure và Security trong triển khai CI/CD, container/Kubernetes, monitoring và các yêu cầu an toàn bảo mật."
         }
       ]
     },
@@ -4184,18 +4200,18 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 22,
+        "jobs_must": 23,
         "jobs_nice": 1,
-        "jobs_any": 23,
-        "pct_must": 0.078,
-        "pct_any": 0.082,
+        "jobs_any": 24,
+        "pct_must": 0.068,
+        "pct_any": 0.071,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
           "senior": 10,
           "lead_plus": 9,
-          "unknown": 2
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -4203,17 +4219,17 @@
           "mid": 2,
           "senior": 10,
           "lead_plus": 8,
-          "unknown": 2
+          "unknown": 3
         },
         "by_role": {
-          "Solution Architect": 10,
+          "Solution Architect": 11,
           "Software/Technical Architect": 5,
           "Enterprise Architect": 8
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 17
           },
           {
             "city": "ho-chi-minh-city",
@@ -4286,40 +4302,40 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 23,
-        "jobs_nice": 3,
-        "jobs_any": 26,
-        "pct_must": 0.082,
+        "jobs_must": 26,
+        "jobs_nice": 5,
+        "jobs_any": 31,
+        "pct_must": 0.077,
         "pct_any": 0.092,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
-          "senior": 13,
-          "lead_plus": 9,
-          "unknown": 2
+          "senior": 14,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
           "senior": 11,
-          "lead_plus": 8,
-          "unknown": 2
+          "lead_plus": 9,
+          "unknown": 4
         },
         "by_role": {
-          "Solution Architect": 10,
-          "Software/Technical Architect": 8,
-          "Enterprise Architect": 8
+          "Solution Architect": 14,
+          "Enterprise Architect": 9,
+          "Software/Technical Architect": 8
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 16
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 13
           },
           {
             "city": "hanoi-or-ho-chi-minh-city",
@@ -4418,40 +4434,40 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 39,
+        "jobs_must": 44,
         "jobs_nice": 6,
-        "jobs_any": 45,
-        "pct_must": 0.138,
-        "pct_any": 0.16,
+        "jobs_any": 50,
+        "pct_must": 0.13,
+        "pct_any": 0.148,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
           "senior": 21,
-          "lead_plus": 20,
-          "unknown": 1
+          "lead_plus": 22,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 2,
           "senior": 18,
-          "lead_plus": 18,
-          "unknown": 1
+          "lead_plus": 20,
+          "unknown": 4
         },
         "by_role": {
-          "Software/Technical Architect": 31,
-          "Solution Architect": 11,
+          "Software/Technical Architect": 33,
+          "Solution Architect": 14,
           "Enterprise Architect": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 21
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 19
           },
           {
             "city": "remote-vietnam",
@@ -4460,6 +4476,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131591,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000168702172",
+          "title": "Lead Software Engineer, Streaming Data",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000168702172",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000168702172",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-23",
+          "quote": "Drive large-scale technical decisions around platformization, infrastructure, high availability, observability, and cost optimization."
+        },
         {
           "job_id": 4118225,
           "company_slug": "code-leap",
@@ -4565,19 +4594,6 @@
           "quote": "Microservices Architecture: Proven track record in designing large-scale distributed systems, incorporating microservices patterns (Circuit Breaker, API Gateway, Service Mesh, Event Sourcing, Distributed Tracing, Saga Pattern)."
         },
         {
-          "job_id": 4011023,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43042",
-          "title": "Chuyên viên chính Giải pháp kiến trúc",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43042",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43042",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-06",
-          "quote": "Security & Operations: Thiết kế các phương án bảo mật, phương án giám sát (Monitoring/Logging) và phương án dự phòng/khôi phục thảm họa (Disaster Recovery)."
-        },
-        {
           "job_id": 4049316,
           "company_slug": "tma-solutions",
           "company_name": "Tma Solutions",
@@ -4602,41 +4618,41 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 28,
-        "jobs_nice": 12,
-        "jobs_any": 40,
-        "pct_must": 0.099,
-        "pct_any": 0.142,
+        "jobs_must": 34,
+        "jobs_nice": 17,
+        "jobs_any": 51,
+        "pct_must": 0.101,
+        "pct_any": 0.151,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 0,
-          "senior": 19,
-          "lead_plus": 16,
-          "unknown": 4
+          "senior": 21,
+          "lead_plus": 19,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 0,
-          "senior": 13,
-          "lead_plus": 10,
-          "unknown": 4
+          "senior": 14,
+          "lead_plus": 13,
+          "unknown": 6
         },
         "by_role": {
-          "Solution Architect": 18,
-          "AI Architect": 8,
+          "Solution Architect": 25,
+          "AI Architect": 9,
           "Enterprise Architect": 3,
-          "Software/Technical Architect": 11
+          "Software/Technical Architect": 14
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 20
+            "jobs": 27
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 19
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -4645,6 +4661,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4128829,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46143",
+          "title": "AI Solution Architect",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46143",
+          "apply_url": "https://careers.amaris.com/jobs/46143",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "7+ years’ experience in software architecture, solution design, or AI engineering, including hands-on generative AI delivery."
+        },
         {
           "job_id": 4097578,
           "company_slug": "sapo",
@@ -4683,6 +4712,19 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-02",
           "quote": "Hands-on experience applying AI-assisted software engineering techniques, including LLMs, AI coding agents, or automated code generation tools, to improve engineering productivity."
+        },
+        {
+          "job_id": 4131289,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "truong-nhom-ky-thuat-tech-lead",
+          "title": "Trưởng Nhóm Kỹ Thuật (TechLead)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/truong-nhom-ky-thuat-tech-lead",
+          "apply_url": "https://etc.vn/jobs/truong-nhom-ky-thuat-tech-lead",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-12",
+          "quote": "Đào tạo đội ngũ kỹ năng dùng AI (Copilot, Cursor, Claude Code...), tổ chức Tech Sharing về AI, xây dựng kho prompt và quy chuẩn dùng AI nội bộ."
         },
         {
           "job_id": 3925438,
@@ -4748,32 +4790,6 @@
           "seniority": "unknown",
           "seen_at": "2026-08-05",
           "quote": "Proven experience in designing and delivering AI/genAI/ML/AI Agent solutions."
-        },
-        {
-          "job_id": 2234961,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "73",
-          "title": "Solution Architect",
-          "url": "https://techjobs.vn/companies/techvify/jobs/73",
-          "apply_url": "https://careers.techvify.com/jobs/solution-architect-hn",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-21",
-          "quote": "Experience integrating AI/Generative AI solutions into business applications."
-        },
-        {
-          "job_id": 330989,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "32949",
-          "title": "Senior Solution Architect/ Technical Manager",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/32949",
-          "apply_url": "https://careers.smartosc.com/job/senior-solution-architect-technical-manager/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-06-30",
-          "quote": "Hands-on experience with AI/GenAI technologies (LLMs, AI Agents, RAG, Azure OpenAI, AWS AI Services, etc.)."
         }
       ]
     },
@@ -4787,40 +4803,40 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 16,
-        "jobs_nice": 10,
-        "jobs_any": 26,
-        "pct_must": 0.057,
-        "pct_any": 0.092,
+        "jobs_must": 19,
+        "jobs_nice": 11,
+        "jobs_any": 30,
+        "pct_must": 0.056,
+        "pct_any": 0.089,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
           "senior": 11,
-          "lead_plus": 12,
-          "unknown": 2
+          "lead_plus": 13,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
           "senior": 8,
-          "lead_plus": 6,
-          "unknown": 2
+          "lead_plus": 7,
+          "unknown": 4
         },
         "by_role": {
-          "Solution Architect": 12,
-          "AI Architect": 6,
-          "Software/Technical Architect": 8
+          "Solution Architect": 14,
+          "AI Architect": 7,
+          "Software/Technical Architect": 9
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 11
+            "city": "hanoi",
+            "jobs": 13
           },
           {
-            "city": "hanoi",
-            "jobs": 10
+            "city": "ho-chi-minh-city",
+            "jobs": 12
           },
           {
             "city": "vietnam",
@@ -4908,19 +4924,6 @@
           "quote": "Work with retrieval-augmented generation, agent evaluation, and AI observability."
         },
         {
-          "job_id": 3757580,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5050",
-          "title": "Kiến trúc sư giải pháp",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5050",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/kien-truc-su-giai-phap-jid5050.html",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-09-28",
-          "quote": "Có hiểu biết về kiến trúc hệ thống AI (LLM Application, RAG, AI Agent, MCP, ...)"
-        },
-        {
           "job_id": 412072,
           "company_slug": "katalon",
           "company_name": "Katalon",
@@ -4958,36 +4961,36 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 61,
+        "jobs_must": 67,
         "jobs_nice": 2,
-        "jobs_any": 63,
-        "pct_must": 0.216,
-        "pct_any": 0.223,
+        "jobs_any": 69,
+        "pct_must": 0.198,
+        "pct_any": 0.204,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 5,
-          "senior": 41,
+          "senior": 43,
           "lead_plus": 9,
-          "unknown": 6
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 5,
-          "senior": 40,
+          "senior": 42,
           "lead_plus": 9,
-          "unknown": 6
+          "unknown": 10
         },
         "by_role": {
-          "Solution Architect": 48,
+          "Solution Architect": 54,
           "Enterprise Architect": 9,
           "Software/Technical Architect": 6
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 39
           },
           {
             "city": "ho-chi-minh-city",
@@ -5118,17 +5121,17 @@
           "quote": "Từ 7 năm kinh nghiệm trong lĩnh vực CNTT, tối thiểu 3 năm ở vai trò Solution Architect hoặc tương đương."
         },
         {
-          "job_id": 3757590,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5364",
-          "title": "Kỹ sư kiến trúc sư giải pháp tự động hóa",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5364",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-kien-truc-su-giai-phap-tu-dong-hoa-jid5364.html",
+          "job_id": 4049316,
+          "company_slug": "tma-solutions",
+          "company_name": "Tma Solutions",
+          "external_id": "1088",
+          "title": "Technical Architect – AI-First Platform Development",
+          "url": "https://techjobs.vn/companies/tma-solutions/jobs/1088",
+          "apply_url": "https://www.tma.vn/tuyen-dung/chi-tiet/technical-architect-ai-first-platform-development-1088",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-10-27",
-          "quote": "Kỹ năng thiết kế hệ thống phần mềm tự động hóa, hệ thống CNTT quy mô lớn (Senior System Architect), thiết kế giải pháp tự động hóa, giải pháp CNTT quy mô lớn (Senior Solution Architect)."
+          "seen_at": "2026-10-21",
+          "quote": "At least 7 years of software development experience , including 2 years as a Technical Architect, Solution Architect, or in an equivalent architectural role ."
         }
       ]
     },
@@ -5143,17 +5146,17 @@
       },
       "demand": {
         "jobs_must": 20,
-        "jobs_nice": 0,
-        "jobs_any": 20,
-        "pct_must": 0.071,
-        "pct_any": 0.071,
+        "jobs_nice": 1,
+        "jobs_any": 21,
+        "pct_must": 0.059,
+        "pct_any": 0.062,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
           "senior": 15,
           "lead_plus": 5,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -5164,7 +5167,7 @@
           "unknown": 0
         },
         "by_role": {
-          "Solution Architect": 11,
+          "Solution Architect": 12,
           "Software/Technical Architect": 4,
           "Enterprise Architect": 4,
           "AI Architect": 1
@@ -5172,7 +5175,7 @@
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
@@ -5232,41 +5235,41 @@
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 53,
+        "jobs_must": 56,
         "jobs_nice": 0,
-        "jobs_any": 53,
-        "pct_must": 0.188,
-        "pct_any": 0.188,
+        "jobs_any": 56,
+        "pct_must": 0.166,
+        "pct_any": 0.166,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 31,
-          "lead_plus": 19,
+          "senior": 32,
+          "lead_plus": 21,
           "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 31,
-          "lead_plus": 19,
+          "senior": 32,
+          "lead_plus": 21,
           "unknown": 2
         },
         "by_role": {
-          "Solution Architect": 24,
+          "Solution Architect": 25,
+          "Software/Technical Architect": 19,
           "AI Architect": 3,
-          "Software/Technical Architect": 17,
           "Enterprise Architect": 9
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 29
+            "jobs": 31
           },
           {
             "city": "hanoi",
-            "jobs": 22
+            "jobs": 23
           },
           {
             "city": "remote-worldwide",
@@ -5275,6 +5278,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4128829,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46143",
+          "title": "AI Solution Architect",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46143",
+          "apply_url": "https://careers.amaris.com/jobs/46143",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with proofs of concept, technical feasibility assessments, stakeholder communication, and professional fluency in English."
+        },
         {
           "job_id": 4100671,
           "company_slug": "opswat",
@@ -5391,19 +5407,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-23",
           "quote": "Strong consulting skills such as targeted communications, engagement management, stakeholder management and business development."
-        },
-        {
-          "job_id": 3960320,
-          "company_slug": "ocb",
-          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
-          "external_id": "01000000-4f98-aa6d-2e7e-08dedb159b71",
-          "title": "IT - Principal Engineer – Backbase Platform",
-          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-4f98-aa6d-2e7e-08dedb159b71",
-          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PwwxjP",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-16",
-          "quote": "Communicate complex technical trade-offs clearly to both engineering teams and non-technical stakeholders, including senior leadership."
         }
       ]
     },
@@ -5418,41 +5421,45 @@
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 22,
-        "jobs_nice": 9,
-        "jobs_any": 31,
-        "pct_must": 0.078,
-        "pct_any": 0.11,
+        "jobs_must": 30,
+        "jobs_nice": 15,
+        "jobs_any": 45,
+        "pct_must": 0.089,
+        "pct_any": 0.133,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 16,
-          "lead_plus": 11,
-          "unknown": 4
+          "senior": 22,
+          "lead_plus": 14,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 12,
-          "lead_plus": 7,
-          "unknown": 3
+          "senior": 14,
+          "lead_plus": 10,
+          "unknown": 6
         },
         "by_role": {
-          "Software/Technical Architect": 17,
-          "Solution Architect": 10,
-          "Enterprise Architect": 3,
+          "Solution Architect": 17,
+          "Software/Technical Architect": 23,
+          "Enterprise Architect": 4,
           "AI Architect": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 25
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 18
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
           }
         ]
       },
@@ -5482,6 +5489,19 @@
           "seniority": "senior",
           "seen_at": "2026-11-19",
           "quote": "Understanding and knowledge of system development life cycle methodologies (such as waterfall, spiral, agile software development, rapid prototyping, incremental, synchronize and stabilize, and DevOps)"
+        },
+        {
+          "job_id": 3925089,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ac34a49417b710b17f8975a",
+          "title": "Technical Lead",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ac34a49417b710b17f8975a",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ac34a49417b710b17f8975a",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-05",
+          "quote": "Agile delivery within cross-functional Scrum teams."
         },
         {
           "job_id": 2996412,

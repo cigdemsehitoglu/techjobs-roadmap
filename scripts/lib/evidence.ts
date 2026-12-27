@@ -256,6 +256,8 @@ export function roadmapEvidence(
   previous: RoadmapEvidence | null = null,
   /** The day the jobs outside Vietnam among `jobs` were collected. */
   abroadCollectedAt?: string,
+  /** The days the jobs really cover, see coveredDays. */
+  windowDays: number = DEMAND_WINDOW_DAYS,
 ): RoadmapEvidence {
   const texts = new JobTextCache();
   const jobsBySeniority = emptyBands();
@@ -277,7 +279,7 @@ export function roadmapEvidence(
     schema_version: SCHEMA_VERSION,
     roadmap: roadmap.slug,
     snapshot_date: snapshotDate,
-    window_days: DEMAND_WINDOW_DAYS,
+    window_days: windowDays,
     jobs: jobs.length,
     open_jobs: jobs.filter((j) => j.open).length,
     ...(abroad.length > 0 && abroadCollectedAt

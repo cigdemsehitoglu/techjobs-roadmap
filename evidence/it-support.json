@@ -1,25 +1,28 @@
 {
   "schema_version": 2,
   "roadmap": "it-support",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 123,
-  "open_jobs": 36,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 188,
+  "open_jobs": 37,
   "sample": "ok",
-  "companies": 80,
+  "companies": 102,
   "jobs_by_seniority": {
-    "intern_fresher": 28,
-    "junior": 29,
-    "mid": 27,
-    "senior": 12,
-    "lead_plus": 4,
-    "unknown": 23
+    "intern_fresher": 37,
+    "junior": 32,
+    "mid": 28,
+    "senior": 16,
+    "lead_plus": 5,
+    "unknown": 70
   },
-  "ranked_levels": [],
+  "ranked_levels": [
+    "intern_fresher",
+    "junior"
+  ],
   "jobs_by_role": {
-    "Technical Customer Support": 28,
-    "IT Helpdesk": 41,
-    "IT Support": 54
+    "Technical Customer Support": 63,
+    "IT Helpdesk": 55,
+    "IT Support": 70
   },
   "topics": {
     "troubleshooting": {
@@ -27,42 +30,45 @@
         "troubleshooting"
       ],
       "tier": "core",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core"
+      },
       "demand": {
-        "jobs_must": 43,
+        "jobs_must": 53,
         "jobs_nice": 0,
-        "jobs_any": 43,
-        "pct_must": 0.35,
-        "pct_any": 0.35,
+        "jobs_any": 53,
+        "pct_must": 0.282,
+        "pct_any": 0.282,
         "by_seniority": {
           "intern_fresher": 8,
-          "junior": 10,
+          "junior": 12,
           "mid": 15,
           "senior": 6,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 8,
-          "junior": 10,
+          "junior": 12,
           "mid": 15,
           "senior": 6,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 12
         },
         "by_role": {
-          "IT Helpdesk": 15,
-          "Technical Customer Support": 6,
-          "IT Support": 22
+          "Technical Customer Support": 11,
+          "IT Helpdesk": 17,
+          "IT Support": 25
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 30
+            "jobs": 35
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 16
           },
           {
             "city": "vietnam",
@@ -71,6 +77,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4041774,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45834",
+          "title": "IT Helpdesk Consultant | On-site",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45834",
+          "apply_url": "https://careers.amaris.com/jobs/45834",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-25",
+          "quote": "Practical troubleshooting skills for hardware, printers, software, and basic network issues."
+        },
+        {
+          "job_id": 4134570,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1381945455",
+          "title": "Sr Administrator (Support & Operations) (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1381945455",
+          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1381945455/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "To offer advanced technical support , troubleshooting and doing root cause analysis to ensure positive customer feedback."
+        },
         {
           "job_id": 4119107,
           "company_slug": "vti",
@@ -98,19 +130,6 @@
           "quote": "The top skills for a successful candidate are extremely strong technical troubleshooting, the ability to manage high-pressure situations and build trust with customers and stakeholders, and concise, crisp communication."
         },
         {
-          "job_id": 4097455,
-          "company_slug": "skylink-studio",
-          "company_name": "Skylink Studio",
-          "external_id": "it-support",
-          "title": "IT Support",
-          "url": "https://techjobs.vn/companies/skylink-studio/jobs/it-support",
-          "apply_url": "https://www.skylinkstudio.com/careers/it-support/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-10",
-          "quote": "Practical knowledge of hardware, software, network and troubleshooting."
-        },
-        {
           "job_id": 4094862,
           "company_slug": "dxc-technology",
           "company_name": "DXC Technology",
@@ -135,19 +154,6 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-12-04",
           "quote": "Xử lý sự cố kỹ thuật cấp L1 theo SOP/Runbook và phạm vi được phân quyền; kiểm tra trạng thái dịch vụ, tài nguyên và log hệ thống."
-        },
-        {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "Strong Microsoft Operating System installation (Win10 / MAC OS X) and troubleshooting skills."
         },
         {
           "job_id": 4049253,
@@ -207,43 +213,46 @@
       "skills": [
         "windows-server"
       ],
-      "tier": "core",
-      "tier_by_level": {},
+      "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "core"
+      },
       "demand": {
-        "jobs_must": 34,
+        "jobs_must": 38,
         "jobs_nice": 0,
-        "jobs_any": 34,
-        "pct_must": 0.276,
-        "pct_any": 0.276,
+        "jobs_any": 38,
+        "pct_must": 0.202,
+        "pct_any": 0.202,
         "by_seniority": {
-          "intern_fresher": 12,
+          "intern_fresher": 13,
           "junior": 9,
           "mid": 8,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 7
         },
         "must_by_seniority": {
-          "intern_fresher": 12,
+          "intern_fresher": 13,
           "junior": 9,
           "mid": 8,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 7
         },
         "by_role": {
-          "IT Helpdesk": 15,
-          "IT Support": 17,
+          "IT Helpdesk": 16,
+          "IT Support": 20,
           "Technical Customer Support": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 21
           },
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 17
           }
         ]
       },
@@ -314,19 +323,6 @@
           "quote": "Cài đặt, cấu hình và sửa lỗi hệ điều hành (Windows, macOS), phần mềm văn phòng và ứng dụng nội bộ."
         },
         {
-          "job_id": 4097455,
-          "company_slug": "skylink-studio",
-          "company_name": "Skylink Studio",
-          "external_id": "it-support",
-          "title": "IT Support",
-          "url": "https://techjobs.vn/companies/skylink-studio/jobs/it-support",
-          "apply_url": "https://www.skylinkstudio.com/careers/it-support/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-10",
-          "quote": "Experience supporting Windows, computers, peripheral devices and internal networks."
-        },
-        {
           "job_id": 3912547,
           "company_slug": "solaredge",
           "company_name": "SolarEdge",
@@ -377,6 +373,19 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "3-5 years of experience in service desk support for windows ecosystem, software, and hardware troubleshooting for end users."
+        },
+        {
+          "job_id": 4049261,
+          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
+          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
+          "external_id": "15454",
+          "title": "IT Infrastructure Support (L1) (Network | Microsoft 365 | ITSM)",
+          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/15454",
+          "apply_url": "https://tuyendung.gpbank.com.vn/job/it-infrastructure-support-l1-network-microsoft-365-itsm-15454",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-21",
+          "quote": "Có kiến thức về Windows, Active Directory, DNS, DHCP, Group Policy ."
         }
       ]
     },
@@ -385,20 +394,23 @@
         "linux"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 18,
-        "jobs_nice": 1,
-        "jobs_any": 19,
-        "pct_must": 0.146,
-        "pct_any": 0.154,
+        "jobs_must": 22,
+        "jobs_nice": 3,
+        "jobs_any": 25,
+        "pct_must": 0.117,
+        "pct_any": 0.133,
         "by_seniority": {
           "intern_fresher": 9,
           "junior": 7,
           "mid": 1,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 8,
@@ -406,21 +418,21 @@
           "mid": 1,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 5
         },
         "by_role": {
-          "IT Support": 12,
-          "Technical Customer Support": 2,
-          "IT Helpdesk": 5
+          "IT Helpdesk": 6,
+          "IT Support": 15,
+          "Technical Customer Support": 4
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 13
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 11
           },
           {
             "city": "remote-worldwide",
@@ -503,42 +515,45 @@
         "dns-dhcp"
       ],
       "tier": "core",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core"
+      },
       "demand": {
-        "jobs_must": 32,
+        "jobs_must": 44,
         "jobs_nice": 0,
-        "jobs_any": 32,
-        "pct_must": 0.26,
-        "pct_any": 0.26,
+        "jobs_any": 44,
+        "pct_must": 0.234,
+        "pct_any": 0.234,
         "by_seniority": {
-          "intern_fresher": 5,
+          "intern_fresher": 6,
           "junior": 11,
           "mid": 6,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 1,
-          "unknown": 7
+          "unknown": 17
         },
         "must_by_seniority": {
-          "intern_fresher": 5,
+          "intern_fresher": 6,
           "junior": 11,
           "mid": 6,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 1,
-          "unknown": 7
+          "unknown": 17
         },
         "by_role": {
-          "IT Helpdesk": 19,
-          "IT Support": 9,
-          "Technical Customer Support": 4
+          "IT Helpdesk": 26,
+          "IT Support": 13,
+          "Technical Customer Support": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 19
+            "jobs": 26
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 16
           },
           {
             "city": "dong-nai",
@@ -657,62 +672,65 @@
       "skills": [
         "hardware-support"
       ],
-      "tier": "core",
-      "tier_by_level": {},
+      "tier": "recommended",
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core"
+      },
       "demand": {
-        "jobs_must": 31,
+        "jobs_must": 36,
         "jobs_nice": 0,
-        "jobs_any": 31,
-        "pct_must": 0.252,
-        "pct_any": 0.252,
+        "jobs_any": 36,
+        "pct_must": 0.191,
+        "pct_any": 0.191,
         "by_seniority": {
-          "intern_fresher": 7,
+          "intern_fresher": 8,
           "junior": 11,
           "mid": 5,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 5
+          "unknown": 10
         },
         "must_by_seniority": {
-          "intern_fresher": 7,
+          "intern_fresher": 8,
           "junior": 11,
           "mid": 5,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 5
+          "unknown": 10
         },
         "by_role": {
-          "IT Helpdesk": 18,
+          "IT Helpdesk": 23,
           "IT Support": 13
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 21
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 13
           },
           {
-            "city": "vietnam",
-            "jobs": 2
+            "city": "bac-ninh",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4097455,
-          "company_slug": "skylink-studio",
-          "company_name": "Skylink Studio",
-          "external_id": "it-support",
-          "title": "IT Support",
-          "url": "https://techjobs.vn/companies/skylink-studio/jobs/it-support",
-          "apply_url": "https://www.skylinkstudio.com/careers/it-support/",
+          "job_id": 4041774,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45834",
+          "title": "IT Helpdesk Consultant | On-site",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45834",
+          "apply_url": "https://careers.amaris.com/jobs/45834",
           "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-10",
-          "quote": "Practical knowledge of hardware, software, network and troubleshooting."
+          "seniority": "unknown",
+          "seen_at": "2026-12-25",
+          "quote": "Practical troubleshooting skills for hardware, printers, software, and basic network issues."
         },
         {
           "job_id": 4095303,
@@ -739,19 +757,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-04",
           "quote": "Đây không phải là vị trí chỉ ngồi chờ tiếp nhận yêu cầu (ticket), mà là người trực tiếp giữ cho hạ tầng làm việc và thiết bị của đội ngũ vận hành thông suốt."
-        },
-        {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "Strong desktop support knowledge including hardware, software, and networking concepts"
         },
         {
           "job_id": 4065826,
@@ -786,41 +791,44 @@
         "active-directory"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 15,
+        "jobs_must": 19,
         "jobs_nice": 0,
-        "jobs_any": 15,
-        "pct_must": 0.122,
-        "pct_any": 0.122,
+        "jobs_any": 19,
+        "pct_must": 0.101,
+        "pct_any": 0.101,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 4,
           "mid": 7,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 5
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 4,
           "mid": 7,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 5
         },
         "by_role": {
-          "IT Support": 9,
-          "IT Helpdesk": 6
+          "IT Helpdesk": 10,
+          "IT Support": 9
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 9
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 8
           },
           {
             "city": "bac-ninh",
@@ -854,19 +862,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-04",
           "quote": "Nắm vững kiến thức về Active Directory, Microsoft 365, DNS, DHCP, VPN và các giao thức mạng cơ bản (TCP/IP, LAN/WAN)."
-        },
-        {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "Good knowledge on SCCM, Intune, AD and JAMF"
         },
         {
           "job_id": 4049253,
@@ -914,41 +909,44 @@
         "microsoft-365"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 28,
         "jobs_nice": 0,
-        "jobs_any": 20,
-        "pct_must": 0.163,
-        "pct_any": 0.163,
+        "jobs_any": 28,
+        "pct_must": 0.149,
+        "pct_any": 0.149,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 5,
           "mid": 9,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 10
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 5,
           "mid": 9,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 10
         },
         "by_role": {
-          "IT Support": 9,
-          "IT Helpdesk": 11
+          "IT Helpdesk": 18,
+          "IT Support": 10
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 15
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 11
           },
           {
             "city": "bac-ninh",
@@ -1055,42 +1053,45 @@
         "office-suite"
       ],
       "tier": "core",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "core",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 31,
+        "jobs_must": 54,
         "jobs_nice": 0,
-        "jobs_any": 31,
-        "pct_must": 0.252,
-        "pct_any": 0.252,
+        "jobs_any": 54,
+        "pct_must": 0.287,
+        "pct_any": 0.287,
         "by_seniority": {
-          "intern_fresher": 7,
+          "intern_fresher": 11,
           "junior": 7,
           "mid": 8,
           "senior": 0,
           "lead_plus": 3,
-          "unknown": 6
+          "unknown": 25
         },
         "must_by_seniority": {
-          "intern_fresher": 7,
+          "intern_fresher": 11,
           "junior": 7,
           "mid": 8,
           "senior": 0,
           "lead_plus": 3,
-          "unknown": 6
+          "unknown": 25
         },
         "by_role": {
-          "Technical Customer Support": 7,
-          "IT Support": 8,
-          "IT Helpdesk": 16
+          "Technical Customer Support": 20,
+          "IT Helpdesk": 23,
+          "IT Support": 11
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 16
+            "city": "hanoi",
+            "jobs": 27
           },
           {
-            "city": "hanoi",
-            "jobs": 11
+            "city": "ho-chi-minh-city",
+            "jobs": 23
           },
           {
             "city": "an-phuoc",
@@ -1163,19 +1164,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Tiếp nhận yêu cầu hỗ trợ qua ITSM, Email, Microsoft Teams, Hotline hoặc các kênh hỗ trợ khác."
-        },
-        {
-          "job_id": 954726,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "customer-services-collaborator",
-          "title": "Customer Services Collaborator",
-          "url": "https://techjobs.vn/companies/zalo/jobs/customer-services-collaborator",
-          "apply_url": "https://zalo.careers/job/customer-services-collaborator-n-Xgsb3kDDX2zMr1GK",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-15",
-          "quote": "Proficient in Microsoft Office applications;"
         }
       ]
     },
@@ -1184,50 +1172,79 @@
         "ticketing"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "core"
+      },
       "demand": {
-        "jobs_must": 29,
-        "jobs_nice": 2,
-        "jobs_any": 31,
-        "pct_must": 0.236,
-        "pct_any": 0.252,
+        "jobs_must": 39,
+        "jobs_nice": 4,
+        "jobs_any": 43,
+        "pct_must": 0.207,
+        "pct_any": 0.229,
         "by_seniority": {
-          "intern_fresher": 6,
-          "junior": 9,
+          "intern_fresher": 7,
+          "junior": 10,
           "mid": 9,
-          "senior": 5,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 10
         },
         "must_by_seniority": {
-          "intern_fresher": 6,
-          "junior": 8,
+          "intern_fresher": 7,
+          "junior": 9,
           "mid": 9,
-          "senior": 4,
+          "senior": 6,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 8
         },
         "by_role": {
-          "IT Helpdesk": 11,
-          "IT Support": 16,
-          "Technical Customer Support": 4
+          "Technical Customer Support": 11,
+          "IT Helpdesk": 15,
+          "IT Support": 17
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 25
           },
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 16
           },
           {
-            "city": "singapore",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4041774,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "45834",
+          "title": "IT Helpdesk Consultant | On-site",
+          "url": "https://techjobs.vn/companies/amaris/jobs/45834",
+          "apply_url": "https://careers.amaris.com/jobs/45834",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-25",
+          "quote": "Experience in IT Helpdesk, Service Desk, Desktop Support, or a similar role."
+        },
+        {
+          "job_id": 4129293,
+          "company_slug": "inspectorio",
+          "company_name": "Inspectorio",
+          "external_id": "fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "title": "Technical Support Engineer (Tier 1)",
+          "url": "https://techjobs.vn/companies/inspectorio/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "apply_url": "https://ats.rippling.com/inspectoriocareers/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "You’ll report to the Manager of Customer Support."
+        },
         {
           "job_id": 4119107,
           "company_slug": "vti",
@@ -1331,19 +1348,6 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-10-07",
           "quote": "Under guidance, proactively supports the service desk by receiving calls and incidents, problems, requests, and events when required."
-        },
-        {
-          "job_id": 920209,
-          "company_slug": "canonical",
-          "company_name": "Canonical",
-          "external_id": "7569126",
-          "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
-          "url": "https://techjobs.vn/companies/canonical/jobs/7569126",
-          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/7569126",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-05-29",
-          "quote": "Extensive Customer support experience is key:"
         }
       ]
     },
@@ -1352,42 +1356,45 @@
         "itil"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional"
+      },
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 4,
-        "jobs_any": 24,
-        "pct_must": 0.163,
-        "pct_any": 0.195,
+        "jobs_must": 25,
+        "jobs_nice": 6,
+        "jobs_any": 31,
+        "pct_must": 0.133,
+        "pct_any": 0.165,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 2,
           "mid": 11,
-          "senior": 4,
+          "senior": 6,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 2,
           "mid": 9,
-          "senior": 3,
+          "senior": 5,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 7
         },
         "by_role": {
-          "IT Helpdesk": 6,
-          "IT Support": 13,
-          "Technical Customer Support": 5
+          "IT Helpdesk": 8,
+          "IT Support": 16,
+          "Technical Customer Support": 7
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 17
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "vietnam",
@@ -1533,50 +1540,66 @@
         "incident-management"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional"
+      },
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 1,
-        "jobs_any": 18,
-        "pct_must": 0.138,
-        "pct_any": 0.146,
+        "jobs_must": 22,
+        "jobs_nice": 2,
+        "jobs_any": 24,
+        "pct_must": 0.117,
+        "pct_any": 0.128,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 2,
-          "mid": 7,
-          "senior": 4,
+          "mid": 8,
+          "senior": 5,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 2,
-          "mid": 7,
-          "senior": 4,
+          "mid": 8,
+          "senior": 5,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 5
         },
         "by_role": {
-          "IT Support": 9,
-          "IT Helpdesk": 5,
-          "Technical Customer Support": 4
+          "IT Support": 12,
+          "IT Helpdesk": 7,
+          "Technical Customer Support": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 13
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 7
           },
           {
-            "city": "vietnam",
+            "city": "da-nang",
             "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4129293,
+          "company_slug": "inspectorio",
+          "company_name": "Inspectorio",
+          "external_id": "fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "title": "Technical Support Engineer (Tier 1)",
+          "url": "https://techjobs.vn/companies/inspectorio/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "apply_url": "https://ats.rippling.com/inspectoriocareers/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "Recognize suspected incidents, capture the scope and urgency, and alert the appropriate team through the established incident process."
+        },
         {
           "job_id": 4082646,
           "company_slug": "gmo-z-com-runsystem",
@@ -1589,19 +1612,6 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-12-04",
           "quote": "Tuân thủ quy trình Incident/Change Management, bảo mật dữ liệu khách hàng; không tự ý thay đổi hệ thống Production ngoài phạm vi được phép."
-        },
-        {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "• On-call requirement for P1/Urgent issues outside regular support hours (local business hours)."
         },
         {
           "job_id": 4040080,
@@ -1649,42 +1659,45 @@
         "customer-service"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 11,
+        "jobs_must": 15,
         "jobs_nice": 1,
-        "jobs_any": 12,
-        "pct_must": 0.089,
-        "pct_any": 0.098,
+        "jobs_any": 16,
+        "pct_must": 0.08,
+        "pct_any": 0.085,
         "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 5,
+          "mid": 1,
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 5,
           "mid": 1,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 1
-        },
-        "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 5,
-          "mid": 1,
-          "senior": 2,
-          "lead_plus": 1,
-          "unknown": 1
+          "unknown": 5
         },
         "by_role": {
-          "Technical Customer Support": 3,
+          "Technical Customer Support": 8,
           "IT Helpdesk": 7,
-          "IT Support": 2
+          "IT Support": 1
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 7
+            "city": "hanoi",
+            "jobs": 8
           },
           {
-            "city": "hanoi",
-            "jobs": 3
+            "city": "ho-chi-minh-city",
+            "jobs": 7
           },
           {
             "city": "bac-ninh",
@@ -1707,19 +1720,6 @@
           "quote": "Strong customer service mindset and ability to support Expat users"
         },
         {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "• Strong Customer service skills"
-        },
-        {
           "job_id": 4046317,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -1731,19 +1731,6 @@
           "seniority": "junior",
           "seen_at": "2024-12-17",
           "quote": "Có kỹ năng về hỗ trợ, chăm sóc khách hàng/người dùng cuối sau bán hàng."
-        },
-        {
-          "job_id": 954726,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "customer-services-collaborator",
-          "title": "Customer Services Collaborator",
-          "url": "https://techjobs.vn/companies/zalo/jobs/customer-services-collaborator",
-          "apply_url": "https://zalo.careers/job/customer-services-collaborator-n-Xgsb3kDDX2zMr1GK",
-          "kind": "nice",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-15",
-          "quote": "Consulting/customer service experience preferred;"
         }
       ]
     },
@@ -1752,42 +1739,45 @@
         "communication"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "recommended",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 18,
-        "jobs_nice": 1,
-        "jobs_any": 19,
-        "pct_must": 0.146,
-        "pct_any": 0.154,
+        "jobs_must": 21,
+        "jobs_nice": 2,
+        "jobs_any": 23,
+        "pct_must": 0.112,
+        "pct_any": 0.122,
         "by_seniority": {
-          "intern_fresher": 3,
+          "intern_fresher": 4,
           "junior": 6,
           "mid": 6,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 5
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
+          "intern_fresher": 4,
           "junior": 5,
           "mid": 6,
-          "senior": 2,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 4
         },
         "by_role": {
-          "Technical Customer Support": 3,
+          "Technical Customer Support": 8,
           "IT Helpdesk": 6,
-          "IT Support": 10
+          "IT Support": 9
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 13
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "remote-worldwide",
@@ -1823,19 +1813,6 @@
           "quote": "Strong written and verbal communication skills"
         },
         {
-          "job_id": 4064641,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1378123155",
-          "title": "Sr Administrator (Support & Operations) (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1378123155",
-          "apply_url": "https://careers.hcltech.com/job/Sr-Administrator-%28Support-&-Operations%29/1378123155/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-27",
-          "quote": "Excellent communication and conversation skills (Verbal and Written) and good documentation skills."
-        },
-        {
           "job_id": 920194,
           "company_slug": "canonical",
           "company_name": "Canonical",
@@ -1868,46 +1845,49 @@
         "elk"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 16,
-        "jobs_nice": 3,
-        "jobs_any": 19,
-        "pct_must": 0.13,
-        "pct_any": 0.154,
+        "jobs_must": 18,
+        "jobs_nice": 4,
+        "jobs_any": 22,
+        "pct_must": 0.096,
+        "pct_any": 0.117,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 4,
-          "mid": 7,
+          "junior": 5,
+          "mid": 8,
           "senior": 5,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 3,
+          "junior": 4,
           "mid": 6,
           "senior": 4,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "IT Support": 7,
-          "Technical Customer Support": 10,
+          "IT Support": 9,
+          "Technical Customer Support": 11,
           "IT Helpdesk": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -1958,46 +1938,49 @@
         "sql"
       ],
       "tier": "recommended",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 15,
-        "jobs_nice": 3,
-        "jobs_any": 18,
-        "pct_must": 0.122,
-        "pct_any": 0.146,
+        "jobs_must": 19,
+        "jobs_nice": 5,
+        "jobs_any": 24,
+        "pct_must": 0.101,
+        "pct_any": 0.128,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 5,
-          "mid": 7,
-          "senior": 3,
+          "junior": 6,
+          "mid": 8,
+          "senior": 4,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 4,
-          "mid": 5,
+          "junior": 5,
+          "mid": 6,
           "senior": 3,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "IT Support": 9,
-          "Technical Customer Support": 7,
-          "IT Helpdesk": 2
+          "IT Support": 13,
+          "Technical Customer Support": 8,
+          "IT Helpdesk": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 13
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 7
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -2042,6 +2025,19 @@
           "quote": "Proficient in SQL language (DQL, DDL, DML, DCL, TCL)​"
         },
         {
+          "job_id": 4129293,
+          "company_slug": "inspectorio",
+          "company_name": "Inspectorio",
+          "external_id": "fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "title": "Technical Support Engineer (Tier 1)",
+          "url": "https://techjobs.vn/companies/inspectorio/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "apply_url": "https://ats.rippling.com/inspectoriocareers/jobs/fe0a9378-a322-43df-b237-6e0a2b6fae90",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "Familiarity with REST APIs, Postman for basic API checks, or SQL for reading and validating data."
+        },
+        {
           "job_id": 3915856,
           "company_slug": "uniqlo",
           "company_name": "Uniqlo",
@@ -2061,20 +2057,23 @@
         "bash"
       ],
       "tier": "optional",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "recommended"
+      },
       "demand": {
-        "jobs_must": 5,
-        "jobs_nice": 2,
-        "jobs_any": 7,
-        "pct_must": 0.041,
-        "pct_any": 0.057,
+        "jobs_must": 11,
+        "jobs_nice": 5,
+        "jobs_any": 16,
+        "pct_must": 0.059,
+        "pct_any": 0.085,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 2,
           "junior": 4,
           "mid": 0,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -2082,21 +2081,21 @@
           "mid": 0,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 7
         },
         "by_role": {
-          "IT Support": 2,
-          "IT Helpdesk": 3,
-          "Technical Customer Support": 2
+          "IT Helpdesk": 5,
+          "IT Support": 6,
+          "Technical Customer Support": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 10
           },
           {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 5
           },
           {
             "city": "remote-worldwide",
@@ -2138,42 +2137,49 @@
         "aws"
       ],
       "tier": "optional",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional"
+      },
       "demand": {
-        "jobs_must": 1,
-        "jobs_nice": 4,
-        "jobs_any": 5,
-        "pct_must": 0.008,
-        "pct_any": 0.041,
+        "jobs_must": 3,
+        "jobs_nice": 5,
+        "jobs_any": 8,
+        "pct_must": 0.016,
+        "pct_any": 0.043,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 0,
-          "senior": 1,
+          "senior": 3,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 0,
+          "senior": 2,
           "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
-          "IT Helpdesk": 3,
-          "Technical Customer Support": 1,
-          "IT Support": 1
+          "Technical Customer Support": 2,
+          "IT Support": 3,
+          "IT Helpdesk": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
+          },
+          {
+            "city": "da-nang",
+            "jobs": 1
           }
         ]
       },
@@ -2198,13 +2204,16 @@
         "docker"
       ],
       "tier": "optional",
-      "tier_by_level": {},
+      "tier_by_level": {
+        "intern_fresher": "optional",
+        "junior": "optional"
+      },
       "demand": {
         "jobs_must": 0,
         "jobs_nice": 4,
         "jobs_any": 4,
         "pct_must": 0,
-        "pct_any": 0.033,
+        "pct_any": 0.021,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,

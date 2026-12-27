@@ -11,7 +11,10 @@ export const RECOMMENDED_ANY_SHARE = 0.15;
  * Demand counts every job open at some point in this many days, closed ones included. Counting only
  * the jobs open today makes tiers jump whenever one employer posts or closes a batch.
  */
-export const DEMAND_WINDOW_DAYS = 90;
+export const DEMAND_WINDOW_DAYS = 365;
+
+/** Jobs abroad are read once and never checked again, so they count for less time. */
+export const ABROAD_WINDOW_DAYS = 90;
 
 /**
  * The crawler sees every open job several times a day. A job not seen for this many days is gone,

@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
   "roadmap": "robotics",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 65,
-  "open_jobs": 41,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 96,
+  "open_jobs": 44,
   "sample": "small",
-  "companies": 14,
+  "companies": 17,
   "jobs_by_seniority": {
-    "intern_fresher": 5,
-    "junior": 14,
-    "mid": 8,
-    "senior": 18,
-    "lead_plus": 8,
-    "unknown": 12
+    "intern_fresher": 7,
+    "junior": 16,
+    "mid": 9,
+    "senior": 24,
+    "lead_plus": 12,
+    "unknown": 28
   },
   "ranked_levels": [],
   "jobs_by_role": {
-    "Robotics Software Engineer": 65
+    "Robotics Software Engineer": 96
   },
   "topics": {
     "cpp": {
@@ -27,46 +27,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 46,
+        "jobs_must": 65,
         "jobs_nice": 1,
-        "jobs_any": 47,
-        "pct_must": 0.708,
-        "pct_any": 0.723,
+        "jobs_any": 66,
+        "pct_must": 0.677,
+        "pct_any": 0.688,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 8,
-          "mid": 6,
-          "senior": 16,
-          "lead_plus": 5,
-          "unknown": 9
+          "junior": 10,
+          "mid": 7,
+          "senior": 22,
+          "lead_plus": 7,
+          "unknown": 17
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 8,
-          "mid": 6,
-          "senior": 15,
-          "lead_plus": 5,
-          "unknown": 9
+          "junior": 10,
+          "mid": 7,
+          "senior": 21,
+          "lead_plus": 7,
+          "unknown": 17
         },
         "by_role": {
-          "Robotics Software Engineer": 47
+          "Robotics Software Engineer": 66
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 27
-          },
-          {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 32
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 14
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 12
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "5+ years of professional software engineering experience , preferably in Python, C++, AI/ML, embedded systems, automation, or robotics."
+        },
         {
           "job_id": 1186147,
           "company_slug": "vinrobotics",
@@ -159,6 +172,19 @@
           "quote": "Proficiency in Python and C++."
         },
         {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "Write, debug and maintain robust C/C++ software to the entire Autopilot software stack;"
+        },
+        {
           "job_id": 4005672,
           "company_slug": "eureka-robotics",
           "company_name": "Eureka Robotics",
@@ -170,32 +196,6 @@
           "seniority": "junior",
           "seen_at": "2024-02-23",
           "quote": "Proficiency in Python, C++ or a similar programming language. Familiarity with git and shell scripting."
-        },
-        {
-          "job_id": 3932188,
-          "company_slug": "vinrobotics",
-          "company_name": "VinRobotics",
-          "external_id": "deploy-robotics-software-engineer",
-          "title": "[Deploy] Robotics Software Engineer",
-          "url": "https://techjobs.vn/companies/vinrobotics/jobs/deploy-robotics-software-engineer",
-          "apply_url": "https://vinrobotics.net/career/deploy-robotics-software-engineer",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-14",
-          "quote": "Strong proficiency in modern C++ and Python."
-        },
-        {
-          "job_id": 4035993,
-          "company_slug": "vinrobotics",
-          "company_name": "VinRobotics",
-          "external_id": "robotics-system-engineer-junior-senior",
-          "title": "Robotics System Engineer (Junior / Senior)",
-          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-system-engineer-junior-senior",
-          "apply_url": "https://vinrobotics.net/career/robotics-system-engineer-junior-senior",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-16",
-          "quote": "Proficiency in C++ and Python for development, debugging, and automation."
         }
       ]
     },
@@ -206,46 +206,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 46,
-        "jobs_nice": 1,
-        "jobs_any": 47,
-        "pct_must": 0.708,
-        "pct_any": 0.723,
+        "jobs_must": 67,
+        "jobs_nice": 4,
+        "jobs_any": 71,
+        "pct_must": 0.698,
+        "pct_any": 0.74,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 8,
-          "mid": 7,
-          "senior": 15,
-          "lead_plus": 5,
-          "unknown": 9
+          "junior": 10,
+          "mid": 8,
+          "senior": 21,
+          "lead_plus": 7,
+          "unknown": 22
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 8,
+          "junior": 10,
           "mid": 7,
-          "senior": 14,
-          "lead_plus": 5,
-          "unknown": 9
+          "senior": 20,
+          "lead_plus": 7,
+          "unknown": 20
         },
         "by_role": {
-          "Robotics Software Engineer": 47
+          "Robotics Software Engineer": 71
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 27
-          },
-          {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 36
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 15
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 12
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "5+ years of professional software engineering experience , preferably in Python, C++, AI/ML, embedded systems, automation, or robotics."
+        },
         {
           "job_id": 1186147,
           "company_slug": "vinrobotics",
@@ -362,19 +375,6 @@
           "seniority": "unknown",
           "seen_at": "2026-12-14",
           "quote": "Strong proficiency in modern C++ and Python."
-        },
-        {
-          "job_id": 4035993,
-          "company_slug": "vinrobotics",
-          "company_name": "VinRobotics",
-          "external_id": "robotics-system-engineer-junior-senior",
-          "title": "Robotics System Engineer (Junior / Senior)",
-          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-system-engineer-junior-senior",
-          "apply_url": "https://vinrobotics.net/career/robotics-system-engineer-junior-senior",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-16",
-          "quote": "Proficiency in C++ and Python for development, debugging, and automation."
         }
       ]
     },
@@ -385,46 +385,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 23,
-        "jobs_nice": 3,
-        "jobs_any": 26,
-        "pct_must": 0.354,
-        "pct_any": 0.4,
+        "jobs_must": 32,
+        "jobs_nice": 4,
+        "jobs_any": 36,
+        "pct_must": 0.333,
+        "pct_any": 0.375,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
-          "mid": 3,
-          "senior": 11,
-          "lead_plus": 2,
-          "unknown": 3
+          "junior": 7,
+          "mid": 4,
+          "senior": 16,
+          "lead_plus": 4,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
-          "mid": 3,
-          "senior": 10,
-          "lead_plus": 2,
+          "junior": 5,
+          "mid": 4,
+          "senior": 15,
+          "lead_plus": 4,
           "unknown": 3
         },
         "by_role": {
-          "Robotics Software Engineer": 26
+          "Robotics Software Engineer": 36
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 8
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Linux-based development environments."
+        },
         {
           "job_id": 1186147,
           "company_slug": "vinrobotics",
@@ -504,6 +517,19 @@
           "quote": "Hands-on experience with ROS / ROS2 , Linux, and modern software development workflows (Git, CI/CD)."
         },
         {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "…software design, object-oriented C++ and/or hardcore lower-level C code Proficient developing software on a Linux host, for embedded Linux targets (cross-compilation, etc.) Experience with at least one of the following: imaging…"
+        },
+        {
           "job_id": 4005669,
           "company_slug": "eureka-robotics",
           "company_name": "Eureka Robotics",
@@ -528,32 +554,6 @@
           "seniority": "unknown",
           "seen_at": "2026-12-14",
           "quote": "Strong experience with ROS2 and Linux-based development environments."
-        },
-        {
-          "job_id": 4035993,
-          "company_slug": "vinrobotics",
-          "company_name": "VinRobotics",
-          "external_id": "robotics-system-engineer-junior-senior",
-          "title": "Robotics System Engineer (Junior / Senior)",
-          "url": "https://techjobs.vn/companies/vinrobotics/jobs/robotics-system-engineer-junior-senior",
-          "apply_url": "https://vinrobotics.net/career/robotics-system-engineer-junior-senior",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-16",
-          "quote": "Experience working in Linux environments."
-        },
-        {
-          "job_id": 1186158,
-          "company_slug": "vinrobotics",
-          "company_name": "VinRobotics",
-          "external_id": "field-software-engineer",
-          "title": "Field Software Engineer",
-          "url": "https://techjobs.vn/companies/vinrobotics/jobs/field-software-engineer",
-          "apply_url": "https://vinrobotics.net/career/field-software-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-30",
-          "quote": "Proficiency with Linux environments, Python scripting, and configuration management tools (e.g., YAML, JSON)."
         }
       ]
     },
@@ -564,18 +564,18 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 10,
         "jobs_nice": 5,
-        "jobs_any": 13,
-        "pct_must": 0.123,
-        "pct_any": 0.2,
+        "jobs_any": 15,
+        "pct_must": 0.104,
+        "pct_any": 0.156,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 6,
           "mid": 1,
           "senior": 3,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 2,
@@ -583,15 +583,15 @@
           "mid": 0,
           "senior": 2,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Robotics Software Engineer": 13
+          "Robotics Software Engineer": 15
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 12
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -691,46 +691,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 36,
-        "jobs_nice": 5,
-        "jobs_any": 41,
-        "pct_must": 0.554,
-        "pct_any": 0.631,
+        "jobs_must": 51,
+        "jobs_nice": 8,
+        "jobs_any": 59,
+        "pct_must": 0.531,
+        "pct_any": 0.615,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 7,
-          "mid": 8,
-          "senior": 13,
-          "lead_plus": 5,
-          "unknown": 7
+          "junior": 9,
+          "mid": 9,
+          "senior": 19,
+          "lead_plus": 7,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 7,
+          "junior": 9,
           "mid": 7,
-          "senior": 12,
-          "lead_plus": 3,
-          "unknown": 7
+          "senior": 18,
+          "lead_plus": 5,
+          "unknown": 12
         },
         "by_role": {
-          "Robotics Software Engineer": 41
+          "Robotics Software Engineer": 59
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 20
-          },
-          {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 24
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 14
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 12
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Develop and integrate robotics applications using ROS 2."
+        },
         {
           "job_id": 1186147,
           "company_slug": "vinrobotics",
@@ -847,19 +860,6 @@
           "seniority": "unknown",
           "seen_at": "2026-11-16",
           "quote": "Proficiency in C++ and Python programming, with hands-on experience working with ROS/ROS2."
-        },
-        {
-          "job_id": 4036521,
-          "company_slug": "vinmotion",
-          "company_name": "VinMotion",
-          "external_id": "robotics-test-engineer",
-          "title": "Robotics Test Engineer",
-          "url": "https://techjobs.vn/companies/vinmotion/jobs/robotics-test-engineer",
-          "apply_url": "https://vinmotion.net/en/careers/#robotics-test-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-16",
-          "quote": "Hands-on experience with ROS2 and related tools such as MoveIt and RViz."
         }
       ]
     },
@@ -870,38 +870,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 4,
-        "jobs_any": 24,
-        "pct_must": 0.308,
-        "pct_any": 0.369,
+        "jobs_must": 23,
+        "jobs_nice": 5,
+        "jobs_any": 28,
+        "pct_must": 0.24,
+        "pct_any": 0.292,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 4,
           "senior": 7,
-          "lead_plus": 5,
-          "unknown": 5
+          "lead_plus": 6,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 2,
           "senior": 6,
-          "lead_plus": 4,
-          "unknown": 5
+          "lead_plus": 5,
+          "unknown": 6
         },
         "by_role": {
-          "Robotics Software Engineer": 24
+          "Robotics Software Engineer": 28
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 18
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 7
           },
           {
             "city": "ho-chi-minh-city",
@@ -961,6 +961,19 @@
           "seniority": "lead_plus",
           "seen_at": "2026-08-05",
           "quote": "Solid understanding of perception and sensor fusion (LiDAR, cameras, IMU), localization, and state estimation."
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "You will work on cutting-edge challenges in 3D object and occupancy detection, tracking, sensor fusion, scene understanding, and foundation models for self-driving, with direct impact on the safety and performance of our autonomous systems."
         },
         {
           "job_id": 4036515,
@@ -1026,19 +1039,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-05",
           "quote": "Work with estimation engineers to fuse sensor data (IMU, joint encoders, force/torque sensors, vision) for state estimation and feedback control."
-        },
-        {
-          "job_id": 281093,
-          "company_slug": "vindynamics",
-          "company_name": "VinDynamics",
-          "external_id": "slam-and-navigation-engineer-000493",
-          "title": "SLAM & Navigation Engineer",
-          "url": "https://techjobs.vn/companies/vindynamics/jobs/slam-and-navigation-engineer-000493",
-          "apply_url": "https://vindynamics.net/career/slam-and-navigation-engineer-000493.html",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-08-05",
-          "quote": "Solid understanding of sensor modelling, calibration, and multi-sensor fusion."
         }
       ]
     },
@@ -1049,42 +1049,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 14,
-        "jobs_nice": 1,
-        "jobs_any": 15,
-        "pct_must": 0.215,
-        "pct_any": 0.231,
+        "jobs_must": 15,
+        "jobs_nice": 4,
+        "jobs_any": 19,
+        "pct_must": 0.156,
+        "pct_any": 0.198,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 3,
-          "senior": 2,
-          "lead_plus": 3,
-          "unknown": 4
+          "senior": 3,
+          "lead_plus": 5,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 2,
           "senior": 2,
-          "lead_plus": 3,
+          "lead_plus": 4,
           "unknown": 4
         },
         "by_role": {
-          "Robotics Software Engineer": 15
+          "Robotics Software Engineer": 19
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 11
           },
           {
             "city": "hanoi-ho-chi-minh-city",
             "jobs": 3
           },
           {
-            "city": "ha-noi-ho-chi-minh",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 3
           }
         ]
       },
@@ -1228,42 +1228,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 11,
-        "jobs_nice": 8,
-        "jobs_any": 19,
-        "pct_must": 0.169,
-        "pct_any": 0.292,
+        "jobs_must": 14,
+        "jobs_nice": 11,
+        "jobs_any": 25,
+        "pct_must": 0.146,
+        "pct_any": 0.26,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
           "mid": 4,
-          "senior": 5,
-          "lead_plus": 4,
-          "unknown": 0
+          "senior": 8,
+          "lead_plus": 6,
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 2,
-          "senior": 4,
-          "lead_plus": 4,
-          "unknown": 0
+          "senior": 5,
+          "lead_plus": 5,
+          "unknown": 1
         },
         "by_role": {
-          "Robotics Software Engineer": 19
+          "Robotics Software Engineer": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 11
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 7
           },
           {
             "city": "hanoi-ho-chi-minh-city",
             "jobs": 5
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 4
           }
         ]
       },
@@ -1306,6 +1306,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-17",
           "quote": "Expertise in object detection, 6D pose estimation, tracking, and scene understanding."
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "This is an opportunity to contribute at the intersection of deep learning, computer vision, robotics, and system engineering, while collaborating with a world-class team of researchers and engineers."
         },
         {
           "job_id": 4005672,
@@ -1381,42 +1394,42 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 19,
-        "jobs_nice": 11,
-        "jobs_any": 30,
-        "pct_must": 0.292,
-        "pct_any": 0.462,
+        "jobs_must": 25,
+        "jobs_nice": 14,
+        "jobs_any": 39,
+        "pct_must": 0.26,
+        "pct_any": 0.406,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
+          "junior": 7,
           "mid": 1,
-          "senior": 9,
-          "lead_plus": 5,
-          "unknown": 8
+          "senior": 10,
+          "lead_plus": 8,
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 0,
           "senior": 4,
-          "lead_plus": 5,
-          "unknown": 7
+          "lead_plus": 7,
+          "unknown": 10
         },
         "by_role": {
-          "Robotics Software Engineer": 30
+          "Robotics Software Engineer": 39
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 20
+            "jobs": 23
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 8
           },
           {
-            "city": "hanoi-or-ho-chi-minh-city",
-            "jobs": 2
+            "city": "ho-chi-minh-city",
+            "jobs": 3
           }
         ]
       },
@@ -1560,38 +1573,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 5,
-        "jobs_any": 18,
-        "pct_must": 0.2,
-        "pct_any": 0.277,
+        "jobs_must": 16,
+        "jobs_nice": 6,
+        "jobs_any": 22,
+        "pct_must": 0.167,
+        "pct_any": 0.229,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 3,
+          "junior": 4,
           "mid": 2,
           "senior": 7,
-          "lead_plus": 1,
-          "unknown": 4
+          "lead_plus": 2,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 2,
+          "junior": 3,
           "mid": 2,
           "senior": 5,
-          "lead_plus": 1,
-          "unknown": 2
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Robotics Software Engineer": 18
+          "Robotics Software Engineer": 22
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 15
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
           }
         ]
       },
@@ -1735,46 +1752,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 18,
-        "jobs_nice": 17,
-        "jobs_any": 35,
-        "pct_must": 0.277,
-        "pct_any": 0.538,
+        "jobs_must": 28,
+        "jobs_nice": 23,
+        "jobs_any": 51,
+        "pct_must": 0.292,
+        "pct_any": 0.531,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
+          "junior": 7,
           "mid": 4,
-          "senior": 11,
-          "lead_plus": 5,
-          "unknown": 8
+          "senior": 16,
+          "lead_plus": 8,
+          "unknown": 15
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 1,
-          "senior": 5,
-          "lead_plus": 3,
-          "unknown": 6
+          "senior": 7,
+          "lead_plus": 4,
+          "unknown": 12
         },
         "by_role": {
-          "Robotics Software Engineer": 35
+          "Robotics Software Engineer": 51
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 20
-          },
-          {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 25
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 11
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 9
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Work with robotics frameworks and tools such as RViz, Gazebo, and ROS 2 Navigation (Nav2)."
+        },
         {
           "job_id": 237358,
           "company_slug": "vinmotion",
@@ -1891,19 +1921,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-16",
           "quote": "Familiarity with robotic simulation platforms such as Gazebo, Webots, and NVIDIA Isaac Sim."
-        },
-        {
-          "job_id": 281061,
-          "company_slug": "vindynamics",
-          "company_name": "VinDynamics",
-          "external_id": "senior-controls-engineer-000600",
-          "title": "Senior Controls Engineer",
-          "url": "https://techjobs.vn/companies/vindynamics/jobs/senior-controls-engineer-000600",
-          "apply_url": "https://vindynamics.net/vi/career/senior-controls-engineer-000600.html",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-05",
-          "quote": "Experience with dynamic simulation tools (e.g., Gazebo, PyBullet, MuJoCo, Drake, RaiSim)."
         }
       ]
     },
@@ -1914,34 +1931,34 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 5,
-        "jobs_any": 14,
-        "pct_must": 0.138,
-        "pct_any": 0.215,
+        "jobs_must": 14,
+        "jobs_nice": 7,
+        "jobs_any": 21,
+        "pct_must": 0.146,
+        "pct_any": 0.219,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 2,
           "mid": 0,
-          "senior": 3,
-          "lead_plus": 3,
-          "unknown": 4
+          "senior": 4,
+          "lead_plus": 4,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 0,
           "senior": 2,
-          "lead_plus": 2,
-          "unknown": 3
+          "lead_plus": 3,
+          "unknown": 7
         },
         "by_role": {
-          "Robotics Software Engineer": 14
+          "Robotics Software Engineer": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 12
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -1949,7 +1966,7 @@
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -2090,37 +2107,41 @@
       "skills": [
         "robot-learning"
       ],
-      "tier": "optional",
+      "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 5,
+        "jobs_must": 11,
         "jobs_nice": 0,
-        "jobs_any": 5,
-        "pct_must": 0.077,
-        "pct_any": 0.077,
+        "jobs_any": 11,
+        "pct_must": 0.115,
+        "pct_any": 0.115,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 0,
-          "lead_plus": 2,
-          "unknown": 2
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 0,
-          "lead_plus": 2,
-          "unknown": 2
+          "senior": 2,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
-          "Robotics Software Engineer": 5
+          "Robotics Software Engineer": 11
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 6
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 3
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2129,6 +2150,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130816,
+          "company_slug": "hitachi-digital-services",
+          "company_name": "Hitachi Digital Services",
+          "external_id": "R0156599",
+          "title": "Senior Robotics & AI Engineer",
+          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0156599",
+          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Robotics---AI-Engineer_R0156599",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "This role focuses on building engineering capabilities across robotics software, simulation, artificial intelligence, computer vision, and robot learning."
+        },
         {
           "job_id": 4036513,
           "company_slug": "vinmotion",
@@ -2178,42 +2212,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 10,
-        "jobs_nice": 8,
-        "jobs_any": 18,
-        "pct_must": 0.154,
-        "pct_any": 0.277,
+        "jobs_must": 17,
+        "jobs_nice": 12,
+        "jobs_any": 29,
+        "pct_must": 0.177,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 6,
           "mid": 0,
-          "senior": 4,
-          "lead_plus": 4,
-          "unknown": 3
+          "senior": 7,
+          "lead_plus": 6,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 0,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 9
         },
         "by_role": {
-          "Robotics Software Engineer": 18
+          "Robotics Software Engineer": 29
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 19
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
           },
           {
             "city": "hanoi-ho-chi-minh-city",
             "jobs": 2
-          },
-          {
-            "city": "ha-noi-ho-chi-minh",
-            "jobs": 1
           }
         ]
       },
@@ -2256,6 +2290,19 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-09-03",
           "quote": "Practical experience with PyTorch or an equivalent deep learning framework, acquired through coursework, thesis work, or personal projects."
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "This is an opportunity to contribute at the intersection of deep learning, computer vision, robotics, and system engineering, while collaborating with a world-class team of researchers and engineers."
         },
         {
           "job_id": 1186144,
@@ -2334,19 +2381,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-08-05",
           "quote": "Background in perception or scene understanding (classical or deep learning-based)."
-        },
-        {
-          "job_id": 4005672,
-          "company_slug": "eureka-robotics",
-          "company_name": "Eureka Robotics",
-          "external_id": "breezy-c6211d6dccf301",
-          "title": "Software Engineer",
-          "url": "https://techjobs.vn/companies/eureka-robotics/jobs/breezy-c6211d6dccf301",
-          "apply_url": "https://eurekarobotics.breezy.hr/p/c6211d6dccf301-software-engineer",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2024-02-23",
-          "quote": "Background in Computer Vision and AI: deep learning frameworks, model optimization."
         }
       ]
     },
@@ -2357,42 +2391,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 9,
+        "jobs_must": 15,
         "jobs_nice": 6,
-        "jobs_any": 15,
-        "pct_must": 0.138,
-        "pct_any": 0.231,
+        "jobs_any": 21,
+        "pct_must": 0.156,
+        "pct_any": 0.219,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 8,
-          "mid": 1,
-          "senior": 2,
-          "lead_plus": 1,
+          "junior": 9,
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 3,
           "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 1,
-          "senior": 1,
-          "lead_plus": 1,
+          "junior": 6,
+          "mid": 2,
+          "senior": 3,
+          "lead_plus": 3,
           "unknown": 1
         },
         "by_role": {
-          "Robotics Software Engineer": 15
+          "Robotics Software Engineer": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 12
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 4
           },
           {
-            "city": "ha-noi-ho-chi-minh",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 3
           }
         ]
       },
@@ -2472,17 +2506,17 @@
       "tier_by_level": {},
       "demand": {
         "jobs_must": 7,
-        "jobs_nice": 7,
-        "jobs_any": 14,
-        "pct_must": 0.108,
-        "pct_any": 0.215,
+        "jobs_nice": 9,
+        "jobs_any": 16,
+        "pct_must": 0.073,
+        "pct_any": 0.167,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 1,
+          "mid": 2,
           "senior": 6,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -2493,7 +2527,7 @@
           "unknown": 2
         },
         "by_role": {
-          "Robotics Software Engineer": 14
+          "Robotics Software Engineer": 16
         },
         "top_cities": [
           {
@@ -2611,17 +2645,17 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 7,
+        "jobs_must": 8,
         "jobs_nice": 2,
-        "jobs_any": 9,
-        "pct_must": 0.108,
-        "pct_any": 0.138,
+        "jobs_any": 10,
+        "pct_must": 0.083,
+        "pct_any": 0.104,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 0,
           "senior": 4,
-          "lead_plus": 1,
+          "lead_plus": 2,
           "unknown": 1
         },
         "must_by_seniority": {
@@ -2629,16 +2663,16 @@
           "junior": 3,
           "mid": 0,
           "senior": 3,
-          "lead_plus": 1,
+          "lead_plus": 2,
           "unknown": 0
         },
         "by_role": {
-          "Robotics Software Engineer": 9
+          "Robotics Software Engineer": 10
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2715,8 +2749,8 @@
         "jobs_must": 9,
         "jobs_nice": 1,
         "jobs_any": 10,
-        "pct_must": 0.138,
-        "pct_any": 0.154,
+        "pct_must": 0.094,
+        "pct_any": 0.104,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -2777,6 +2811,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-21",
           "quote": "Strong knowledge of multithreading, concurrency, distributed systems, software design patterns, automated testing, and CI/CD."
+        },
+        {
+          "job_id": 1091899,
+          "company_slug": "vinfast",
+          "company_name": "VinFast",
+          "external_id": "789504000014529883",
+          "title": "Technical Team Leader - Self Driving",
+          "url": "https://techjobs.vn/companies/vinfast/jobs/789504000014529883",
+          "apply_url": "https://vinfast.zohorecruit.com/jobs/Careers/789504000014529883",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-03-04",
+          "quote": "Experience programming C/C++ software, including modern C/C++ (C++11/14) and multithreading Experience or familiarity with Computer Vision & related software concepts Experience with performant software design, object-oriented C++ and/or…"
         },
         {
           "job_id": 4005672,

@@ -1,1 +1,0 @@
-Lộ trình cho Technical Account Manager và Customer Success kỹ thuật tại Việt Nam, dựng từ các job trên techjobs.vn. Giao tiếp và đàm phán là hai yêu cầu lớn nhất, cùng với phát triển kinh doanh, bán hàng B2B và nền tảng kỹ thuật như Linux, cloud và mã nguồn mở.

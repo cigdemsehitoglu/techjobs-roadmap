@@ -1,25 +1,25 @@
 {
   "schema_version": 2,
   "roadmap": "sre",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 79,
-  "open_jobs": 36,
-  "sample": "small",
-  "companies": 44,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 109,
+  "open_jobs": 38,
+  "sample": "ok",
+  "companies": 57,
   "jobs_by_seniority": {
     "intern_fresher": 1,
-    "junior": 5,
-    "mid": 24,
-    "senior": 36,
-    "lead_plus": 7,
-    "unknown": 6
+    "junior": 6,
+    "mid": 27,
+    "senior": 46,
+    "lead_plus": 12,
+    "unknown": 17
   },
   "ranked_levels": [
     "senior"
   ],
   "jobs_by_role": {
-    "Site Reliability Engineer (SRE)": 79
+    "Site Reliability Engineer (SRE)": 109
   },
   "topics": {
     "linux": {
@@ -31,38 +31,38 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 43,
+        "jobs_must": 57,
         "jobs_nice": 2,
-        "jobs_any": 45,
-        "pct_must": 0.544,
-        "pct_any": 0.57,
+        "jobs_any": 59,
+        "pct_must": 0.523,
+        "pct_any": 0.541,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 3,
+          "junior": 4,
           "mid": 17,
-          "senior": 22,
-          "lead_plus": 1,
-          "unknown": 1
+          "senior": 27,
+          "lead_plus": 3,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 17,
-          "senior": 21,
-          "lead_plus": 1,
-          "unknown": 1
+          "senior": 26,
+          "lead_plus": 3,
+          "unknown": 7
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 45
+          "Site Reliability Engineer (SRE)": 59
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 20
+            "jobs": 27
           },
           {
             "city": "hanoi",
-            "jobs": 17
+            "jobs": 21
           },
           {
             "city": "remote-worldwide",
@@ -71,6 +71,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4095004,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "168",
+          "title": "Production Support - AMS",
+          "url": "https://techjobs.vn/companies/techvify/jobs/168",
+          "apply_url": "https://careers.techvify.com/jobs/production-support-ams",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-09",
+          "quote": "Familiarity with Linux server administration; basic Windows server experience is a plus"
+        },
         {
           "job_id": 4095300,
           "company_slug": "one-mount",
@@ -187,19 +200,6 @@
           "seniority": "mid",
           "seen_at": "2026-10-19",
           "quote": "Strong knowledge of Linux administration and troubleshooting."
-        },
-        {
-          "job_id": 3965615,
-          "company_slug": "motorola-solutions",
-          "company_name": "Motorola Solutions",
-          "external_id": "R69835-1",
-          "title": "Site Reliability Engineer",
-          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R69835-1",
-          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Site-Reliability-Engineer_R69835-1",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-19",
-          "quote": "Strong Linux/Unix internals knowledge and a firm grasp of networking protocols (TCP/IP, DNS, HTTP/3)."
         }
       ]
     },
@@ -216,38 +216,38 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 35,
+        "jobs_must": 42,
         "jobs_nice": 1,
-        "jobs_any": 36,
-        "pct_must": 0.443,
-        "pct_any": 0.456,
+        "jobs_any": 43,
+        "pct_must": 0.385,
+        "pct_any": 0.394,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
-          "mid": 14,
-          "senior": 16,
-          "lead_plus": 1,
-          "unknown": 2
+          "mid": 15,
+          "senior": 17,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 14,
-          "senior": 16,
-          "lead_plus": 1,
-          "unknown": 2
+          "mid": 15,
+          "senior": 17,
+          "lead_plus": 3,
+          "unknown": 5
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 36
+          "Site Reliability Engineer (SRE)": 43
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 17
+            "city": "ho-chi-minh-city",
+            "jobs": 20
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 15
+            "city": "hanoi",
+            "jobs": 18
           },
           {
             "city": "vietnam",
@@ -380,7 +380,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -397,42 +397,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 32,
-        "jobs_nice": 5,
-        "jobs_any": 37,
-        "pct_must": 0.405,
+        "jobs_must": 43,
+        "jobs_nice": 8,
+        "jobs_any": 51,
+        "pct_must": 0.394,
         "pct_any": 0.468,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 3,
-          "mid": 12,
-          "senior": 17,
+          "junior": 4,
+          "mid": 14,
+          "senior": 23,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
-          "mid": 10,
-          "senior": 16,
+          "mid": 12,
+          "senior": 21,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 37
+          "Site Reliability Engineer (SRE)": 51
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 19
+            "jobs": 26
           },
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 18
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -578,38 +578,38 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 44,
-        "jobs_nice": 5,
-        "jobs_any": 49,
-        "pct_must": 0.557,
-        "pct_any": 0.62,
+        "jobs_must": 59,
+        "jobs_nice": 9,
+        "jobs_any": 68,
+        "pct_must": 0.541,
+        "pct_any": 0.624,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
-          "mid": 18,
-          "senior": 20,
-          "lead_plus": 2,
-          "unknown": 4
+          "junior": 5,
+          "mid": 20,
+          "senior": 28,
+          "lead_plus": 3,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 16,
-          "senior": 19,
+          "mid": 18,
+          "senior": 26,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 8
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 49
+          "Site Reliability Engineer (SRE)": 68
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 37
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 18
           },
           {
             "city": "remote-worldwide",
@@ -759,34 +759,34 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 32,
         "jobs_nice": 2,
-        "jobs_any": 27,
-        "pct_must": 0.316,
-        "pct_any": 0.342,
+        "jobs_any": 34,
+        "pct_must": 0.294,
+        "pct_any": 0.312,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
-          "mid": 12,
-          "senior": 11,
+          "mid": 13,
+          "senior": 14,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 11,
-          "senior": 11,
+          "mid": 12,
+          "senior": 14,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 4
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 27
+          "Site Reliability Engineer (SRE)": 34
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 22
           },
           {
             "city": "hanoi",
@@ -897,7 +897,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -940,42 +940,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 29,
-        "jobs_nice": 2,
-        "jobs_any": 31,
+        "jobs_must": 40,
+        "jobs_nice": 5,
+        "jobs_any": 45,
         "pct_must": 0.367,
-        "pct_any": 0.392,
+        "pct_any": 0.413,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
+          "junior": 5,
           "mid": 10,
-          "senior": 12,
+          "senior": 19,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 10,
-          "senior": 11,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 7
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 31
+          "Site Reliability Engineer (SRE)": 45
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 15
+            "city": "ho-chi-minh-city",
+            "jobs": 19
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 11
+            "city": "hanoi",
+            "jobs": 18
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -1098,17 +1098,17 @@
           "quote": "Knowledge of containerization using Docker"
         },
         {
-          "job_id": 4028684,
-          "company_slug": "opencommerce-group",
-          "company_name": "OpenCommerce Group",
-          "external_id": "reliability-engineer-fresher-junior",
-          "title": "Reliability Engineer (Fresher/ Junior)",
-          "url": "https://techjobs.vn/companies/opencommerce-group/jobs/reliability-engineer-fresher-junior",
-          "apply_url": "https://jobs.opencommercegroup.com/jobs/reliability-engineer-fresher-junior/",
+          "job_id": 4095004,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "168",
+          "title": "Production Support - AMS",
+          "url": "https://techjobs.vn/companies/techvify/jobs/168",
+          "apply_url": "https://careers.techvify.com/jobs/production-support-ams",
           "kind": "nice",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-13",
-          "quote": "Có kiến thức cơ bản về hệ điều hành linux/unix, mạng máy tính (TCP/IP, HTTP/DNS), database, caching và containerization"
+          "seniority": "junior",
+          "seen_at": "2026-12-09",
+          "quote": "Basic container knowledge (Docker); exposure to Kubernetes is a plus"
         }
       ]
     },
@@ -1121,42 +1121,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 56,
-        "jobs_nice": 5,
-        "jobs_any": 61,
-        "pct_must": 0.709,
-        "pct_any": 0.772,
+        "jobs_must": 69,
+        "jobs_nice": 9,
+        "jobs_any": 78,
+        "pct_must": 0.633,
+        "pct_any": 0.716,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
-          "mid": 17,
-          "senior": 30,
-          "lead_plus": 5,
-          "unknown": 4
+          "junior": 5,
+          "mid": 19,
+          "senior": 37,
+          "lead_plus": 6,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 17,
-          "senior": 27,
+          "mid": 19,
+          "senior": 33,
           "lead_plus": 5,
-          "unknown": 3
+          "unknown": 8
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 61
+          "Site Reliability Engineer (SRE)": 78
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 31
+            "jobs": 41
           },
           {
             "city": "hanoi",
-            "jobs": 21
+            "jobs": 25
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 5
           }
         ]
       },
@@ -1302,42 +1302,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 43,
-        "jobs_nice": 9,
-        "jobs_any": 52,
-        "pct_must": 0.544,
-        "pct_any": 0.658,
+        "jobs_must": 56,
+        "jobs_nice": 12,
+        "jobs_any": 68,
+        "pct_must": 0.514,
+        "pct_any": 0.624,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 14,
-          "senior": 24,
-          "lead_plus": 7,
-          "unknown": 4
+          "senior": 31,
+          "lead_plus": 9,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 11,
-          "senior": 20,
-          "lead_plus": 7,
-          "unknown": 2
+          "senior": 26,
+          "lead_plus": 8,
+          "unknown": 8
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 52
+          "Site Reliability Engineer (SRE)": 68
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 38
           },
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 18
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 5
           }
         ]
       },
@@ -1440,7 +1440,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -1483,38 +1483,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 15,
-        "jobs_nice": 5,
-        "jobs_any": 20,
-        "pct_must": 0.19,
-        "pct_any": 0.253,
+        "jobs_must": 23,
+        "jobs_nice": 7,
+        "jobs_any": 30,
+        "pct_must": 0.211,
+        "pct_any": 0.275,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 8,
-          "senior": 7,
+          "senior": 11,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 5,
-          "senior": 5,
+          "senior": 8,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 6
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 20
+          "Site Reliability Engineer (SRE)": 30
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 18
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 10
           },
           {
             "city": "ho-chi-minh-city|hanoi|jakarta",
@@ -1634,7 +1634,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "nice",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -1651,42 +1651,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 36,
-        "jobs_nice": 8,
-        "jobs_any": 44,
-        "pct_must": 0.456,
-        "pct_any": 0.557,
+        "jobs_must": 51,
+        "jobs_nice": 11,
+        "jobs_any": 62,
+        "pct_must": 0.468,
+        "pct_any": 0.569,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 12,
-          "senior": 22,
-          "lead_plus": 6,
-          "unknown": 2
+          "mid": 13,
+          "senior": 29,
+          "lead_plus": 10,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 8,
-          "senior": 19,
-          "lead_plus": 5,
-          "unknown": 2
+          "mid": 9,
+          "senior": 25,
+          "lead_plus": 8,
+          "unknown": 7
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 44
+          "Site Reliability Engineer (SRE)": 62
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 25
+            "jobs": 37
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 19
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -1832,42 +1832,42 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 16,
-        "jobs_nice": 10,
-        "jobs_any": 26,
-        "pct_must": 0.203,
-        "pct_any": 0.329,
+        "jobs_must": 25,
+        "jobs_nice": 13,
+        "jobs_any": 38,
+        "pct_must": 0.229,
+        "pct_any": 0.349,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 9,
-          "senior": 12,
-          "lead_plus": 2,
-          "unknown": 3
+          "mid": 10,
+          "senior": 18,
+          "lead_plus": 3,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 6,
-          "senior": 7,
+          "mid": 7,
+          "senior": 11,
           "lead_plus": 1,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 26
+          "Site Reliability Engineer (SRE)": 38
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 20
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 15
           },
           {
-            "city": "ho-chi-minh-city|hanoi|jakarta",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
@@ -2000,38 +2000,38 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 28,
-        "jobs_nice": 4,
-        "jobs_any": 32,
-        "pct_must": 0.354,
-        "pct_any": 0.405,
+        "jobs_must": 34,
+        "jobs_nice": 6,
+        "jobs_any": 40,
+        "pct_must": 0.312,
+        "pct_any": 0.367,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 8,
-          "senior": 15,
-          "lead_plus": 5,
-          "unknown": 3
+          "mid": 9,
+          "senior": 19,
+          "lead_plus": 6,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 8,
-          "senior": 12,
+          "mid": 9,
+          "senior": 15,
           "lead_plus": 5,
-          "unknown": 2
+          "unknown": 4
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 32
+          "Site Reliability Engineer (SRE)": 40
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 23
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "vietnam",
@@ -2181,42 +2181,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 49,
-        "jobs_nice": 1,
-        "jobs_any": 50,
-        "pct_must": 0.62,
-        "pct_any": 0.633,
+        "jobs_must": 59,
+        "jobs_nice": 3,
+        "jobs_any": 62,
+        "pct_must": 0.541,
+        "pct_any": 0.569,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 11,
-          "senior": 27,
-          "lead_plus": 5,
-          "unknown": 2
+          "mid": 12,
+          "senior": 30,
+          "lead_plus": 8,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 11,
-          "senior": 27,
-          "lead_plus": 4,
-          "unknown": 2
+          "mid": 12,
+          "senior": 29,
+          "lead_plus": 6,
+          "unknown": 7
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 50
+          "Site Reliability Engineer (SRE)": 62
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 38
           },
           {
             "city": "hanoi",
             "jobs": 16
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
@@ -2362,42 +2362,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 24,
-        "jobs_nice": 7,
-        "jobs_any": 31,
-        "pct_must": 0.304,
-        "pct_any": 0.392,
+        "jobs_must": 29,
+        "jobs_nice": 9,
+        "jobs_any": 38,
+        "pct_must": 0.266,
+        "pct_any": 0.349,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 9,
-          "senior": 16,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 10,
+          "senior": 18,
+          "lead_plus": 3,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 9,
-          "senior": 11,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 10,
+          "senior": 12,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 31
+          "Site Reliability Engineer (SRE)": 38
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 22
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 11
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 4
           }
         ]
       },
@@ -2538,23 +2538,23 @@
       "skills": [
         "git"
       ],
-      "tier": "core",
+      "tier": "recommended",
       "tier_by_level": {
-        "senior": "core"
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 21,
         "jobs_nice": 1,
-        "jobs_any": 21,
-        "pct_must": 0.253,
-        "pct_any": 0.266,
+        "jobs_any": 22,
+        "pct_must": 0.193,
+        "pct_any": 0.202,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 5,
           "senior": 10,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 1,
@@ -2562,19 +2562,19 @@
           "mid": 5,
           "senior": 9,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 21
+          "Site Reliability Engineer (SRE)": 22
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 5
           },
           {
             "city": "da-nang,hanoi",
@@ -2673,42 +2673,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 54,
-        "jobs_nice": 3,
-        "jobs_any": 57,
-        "pct_must": 0.684,
-        "pct_any": 0.722,
+        "jobs_must": 74,
+        "jobs_nice": 4,
+        "jobs_any": 78,
+        "pct_must": 0.679,
+        "pct_any": 0.716,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 5,
-          "mid": 19,
-          "senior": 24,
-          "lead_plus": 2,
-          "unknown": 6
+          "junior": 6,
+          "mid": 22,
+          "senior": 31,
+          "lead_plus": 4,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 19,
-          "senior": 23,
-          "lead_plus": 2,
-          "unknown": 6
+          "mid": 22,
+          "senior": 30,
+          "lead_plus": 4,
+          "unknown": 14
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 57
+          "Site Reliability Engineer (SRE)": 78
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 42
           },
           {
             "city": "hanoi",
-            "jobs": 21
+            "jobs": 24
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
@@ -2798,7 +2798,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -2854,38 +2854,38 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 30,
+        "jobs_must": 44,
         "jobs_nice": 0,
-        "jobs_any": 30,
-        "pct_must": 0.38,
-        "pct_any": 0.38,
+        "jobs_any": 44,
+        "pct_must": 0.404,
+        "pct_any": 0.404,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 12,
-          "senior": 12,
-          "lead_plus": 0,
-          "unknown": 3
+          "mid": 15,
+          "senior": 17,
+          "lead_plus": 2,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 12,
-          "senior": 12,
-          "lead_plus": 0,
-          "unknown": 3
+          "mid": 15,
+          "senior": 17,
+          "lead_plus": 2,
+          "unknown": 7
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 30
+          "Site Reliability Engineer (SRE)": 44
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 19
           },
           {
             "city": "da-nang,hanoi",
@@ -3035,42 +3035,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 43,
+        "jobs_must": 59,
         "jobs_nice": 4,
-        "jobs_any": 47,
-        "pct_must": 0.544,
-        "pct_any": 0.595,
+        "jobs_any": 63,
+        "pct_must": 0.541,
+        "pct_any": 0.578,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 14,
-          "senior": 25,
-          "lead_plus": 3,
-          "unknown": 3
+          "mid": 16,
+          "senior": 30,
+          "lead_plus": 6,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 13,
-          "senior": 24,
-          "lead_plus": 3,
-          "unknown": 3
+          "mid": 15,
+          "senior": 29,
+          "lead_plus": 6,
+          "unknown": 9
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 47
+          "Site Reliability Engineer (SRE)": 63
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 36
           },
           {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 20
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
@@ -3134,7 +3134,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -3217,42 +3217,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 27,
+        "jobs_must": 40,
         "jobs_nice": 1,
-        "jobs_any": 28,
-        "pct_must": 0.342,
-        "pct_any": 0.354,
+        "jobs_any": 41,
+        "pct_must": 0.367,
+        "pct_any": 0.376,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 7,
-          "senior": 14,
-          "lead_plus": 0,
-          "unknown": 5
+          "junior": 3,
+          "mid": 8,
+          "senior": 18,
+          "lead_plus": 2,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 7,
-          "senior": 14,
-          "lead_plus": 0,
-          "unknown": 5
+          "junior": 2,
+          "mid": 8,
+          "senior": 18,
+          "lead_plus": 2,
+          "unknown": 10
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 28
+          "Site Reliability Engineer (SRE)": 41
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 22
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 12
           },
           {
-            "city": "da-nang,hanoi",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
@@ -3269,6 +3269,19 @@
           "seniority": "senior",
           "seen_at": "2026-12-15",
           "quote": "Experience following structured incident, escalation, change, and operational support processes."
+        },
+        {
+          "job_id": 4095004,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "168",
+          "title": "Production Support - AMS",
+          "url": "https://techjobs.vn/companies/techvify/jobs/168",
+          "apply_url": "https://careers.techvify.com/jobs/production-support-ams",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-09",
+          "quote": "Participate in on-call rotations and customer support handoffs as required"
         },
         {
           "job_id": 4040081,
@@ -3316,7 +3329,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -3386,38 +3399,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 14,
-        "jobs_nice": 1,
-        "jobs_any": 15,
-        "pct_must": 0.177,
-        "pct_any": 0.19,
+        "jobs_must": 20,
+        "jobs_nice": 3,
+        "jobs_any": 23,
+        "pct_must": 0.183,
+        "pct_any": 0.211,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 4,
-          "senior": 9,
-          "lead_plus": 1,
-          "unknown": 0
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 4,
-          "senior": 8,
-          "lead_plus": 1,
-          "unknown": 0
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 15
+          "Site Reliability Engineer (SRE)": 23
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 6
+            "city": "ho-chi-minh-city",
+            "jobs": 9
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 6
+            "city": "hanoi",
+            "jobs": 8
           },
           {
             "city": "remote-worldwide",
@@ -3463,42 +3476,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 23,
-        "jobs_nice": 3,
-        "jobs_any": 26,
-        "pct_must": 0.291,
-        "pct_any": 0.329,
+        "jobs_must": 27,
+        "jobs_nice": 4,
+        "jobs_any": 31,
+        "pct_must": 0.248,
+        "pct_any": 0.284,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 5,
-          "senior": 15,
-          "lead_plus": 3,
-          "unknown": 2
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 4,
-          "senior": 15,
-          "lead_plus": 3,
-          "unknown": 0
+          "senior": 17,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 26
+          "Site Reliability Engineer (SRE)": 31
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 15
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 9
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
@@ -3536,7 +3549,7 @@
           "external_id": "lead-senior-site-reliability-engineer-zalo",
           "title": "Lead/Senior Site Reliability Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/lead-senior-site-reliability-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-as0oGn5k04YnFm8y",
+          "apply_url": "https://zalo.careers/job/lead-senior-site-reliability-engineer-zalo-n-gCMHExoVw5adQqbL",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-12",
@@ -3631,38 +3644,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 12,
+        "jobs_must": 18,
         "jobs_nice": 3,
-        "jobs_any": 15,
-        "pct_must": 0.152,
-        "pct_any": 0.19,
+        "jobs_any": 21,
+        "pct_must": 0.165,
+        "pct_any": 0.193,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 5,
-          "senior": 7,
-          "lead_plus": 1,
+          "senior": 10,
+          "lead_plus": 4,
           "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
-          "senior": 7,
-          "lead_plus": 1,
+          "senior": 10,
+          "lead_plus": 4,
           "unknown": 0
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 15
+          "Site Reliability Engineer (SRE)": 21
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 9
+            "jobs": 14
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
             "city": "vietnam",
@@ -3734,38 +3747,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 7,
-        "jobs_nice": 5,
-        "jobs_any": 12,
-        "pct_must": 0.089,
-        "pct_any": 0.152,
+        "jobs_must": 12,
+        "jobs_nice": 6,
+        "jobs_any": 18,
+        "pct_must": 0.11,
+        "pct_any": 0.165,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
-          "senior": 7,
-          "lead_plus": 1,
-          "unknown": 1
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 5,
-          "lead_plus": 0,
-          "unknown": 1
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
-          "Site Reliability Engineer (SRE)": 12
+          "Site Reliability Engineer (SRE)": 18
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 5
+            "city": "ho-chi-minh-city",
+            "jobs": 9
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 4
+            "city": "hanoi",
+            "jobs": 6
           },
           {
             "city": "vietnam",

@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
   "roadmap": "network-engineer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 75,
-  "open_jobs": 27,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 94,
+  "open_jobs": 24,
   "sample": "small",
-  "companies": 38,
+  "companies": 46,
   "jobs_by_seniority": {
-    "intern_fresher": 4,
-    "junior": 14,
-    "mid": 18,
-    "senior": 22,
+    "intern_fresher": 6,
+    "junior": 15,
+    "mid": 19,
+    "senior": 27,
     "lead_plus": 4,
-    "unknown": 13
+    "unknown": 23
   },
   "ranked_levels": [],
   "jobs_by_role": {
-    "Network Engineer": 75
+    "Network Engineer": 94
   },
   "topics": {
     "networking": {
@@ -27,38 +27,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 18,
+        "jobs_must": 25,
         "jobs_nice": 1,
-        "jobs_any": 19,
-        "pct_must": 0.24,
-        "pct_any": 0.253,
+        "jobs_any": 26,
+        "pct_must": 0.266,
+        "pct_any": 0.277,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 7,
-          "mid": 3,
-          "senior": 6,
+          "intern_fresher": 1,
+          "junior": 8,
+          "mid": 4,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 6
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 7,
-          "mid": 3,
-          "senior": 6,
+          "intern_fresher": 1,
+          "junior": 8,
+          "mid": 4,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 5
         },
         "by_role": {
-          "Network Engineer": 19
+          "Network Engineer": 26
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 11
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 9
           },
           {
             "city": "da-nang",
@@ -133,6 +133,19 @@
           "quote": "Thiết kế, triển khai thiết bị Network: Router, Switch."
         },
         {
+          "job_id": 4131309,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "ky-su-trien-khai-du-an-mang-bao-mat",
+          "title": "Kỹ Sư Triển Khai Dự Án Mạng - Bảo Mật (Postsales NetSec)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+          "apply_url": "https://etc.vn/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2024-07-10",
+          "quote": "WAN, Router, Loadbalancer, VPN, Data Center, Radius Server, Proxy/Firewall;"
+        },
+        {
           "job_id": 4046305,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -154,38 +167,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 23,
+        "jobs_must": 31,
         "jobs_nice": 0,
-        "jobs_any": 23,
-        "pct_must": 0.307,
-        "pct_any": 0.307,
+        "jobs_any": 31,
+        "pct_must": 0.33,
+        "pct_any": 0.33,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 5,
-          "mid": 7,
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 8,
           "senior": 6,
           "lead_plus": 1,
-          "unknown": 3
+          "unknown": 7
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 5,
-          "mid": 7,
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 8,
           "senior": 6,
           "lead_plus": 1,
-          "unknown": 3
+          "unknown": 7
         },
         "by_role": {
-          "Network Engineer": 23
+          "Network Engineer": 31
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 16
           },
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 13
           },
           {
             "city": "da-nang",
@@ -281,38 +294,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 44,
+        "jobs_must": 56,
         "jobs_nice": 1,
-        "jobs_any": 45,
-        "pct_must": 0.587,
-        "pct_any": 0.6,
+        "jobs_any": 57,
+        "pct_must": 0.596,
+        "pct_any": 0.606,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 8,
-          "mid": 11,
-          "senior": 17,
+          "intern_fresher": 3,
+          "junior": 10,
+          "mid": 12,
+          "senior": 21,
           "lead_plus": 3,
-          "unknown": 5
+          "unknown": 8
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 7,
-          "mid": 11,
-          "senior": 17,
+          "intern_fresher": 3,
+          "junior": 9,
+          "mid": 12,
+          "senior": 21,
           "lead_plus": 3,
-          "unknown": 5
+          "unknown": 8
         },
         "by_role": {
-          "Network Engineer": 45
+          "Network Engineer": 57
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 22
+            "city": "ho-chi-minh-city",
+            "jobs": 29
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 21
+            "city": "hanoi",
+            "jobs": 25
           },
           {
             "city": "da-nang",
@@ -321,6 +334,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4128588,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "7020",
+          "title": "Network Intern, GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/7020",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/7020-network-intern-greennode-vi",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-22",
+          "quote": "…nghiệp (Còn hạn thẻ sinh viên trong vòng 6 tháng tới) Nắm vững các kiến thức về Network liên quan đến Routing, Switching, Security Đã tham gia chương trình đào tạo về network tương đương CCNA, CCNP là một lợi thế Có kiến thức cơ bản…"
+        },
         {
           "job_id": 4083470,
           "company_slug": "opswat",
@@ -400,32 +426,6 @@
           "quote": "Certified Cisco CCNP, Aruba ACMP preferred."
         },
         {
-          "job_id": 3816323,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "115243",
-          "title": "Senior Network Engineer",
-          "url": "https://techjobs.vn/companies/timo/jobs/115243",
-          "apply_url": "https://timo.vn/career/senior-network-engineer/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-29",
-          "quote": "Following our infrastructure restructuring, this role focuses deeply on DC-to-DC connectivity, high-availability switching/routing, FortiGate firewall management, and supporting regular regulatory network drills (SBV & PCI DSS)."
-        },
-        {
-          "job_id": 3757583,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5040",
-          "title": "Kỹ sư Quản trị mạng và ATTT",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5040",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-mang-va-attt-jid5040.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có kiến thức chuyên môn và thực tiễn trong công tác vận hành các thiết bị mạng và bảo mật: Cisco, Juniper, F5, Palo altoCheckpoint, Citrix..."
-        },
-        {
           "job_id": 3530196,
           "company_slug": "customized-energy-solutions",
           "company_name": "Customized Energy Solutions",
@@ -450,6 +450,19 @@
           "seniority": "junior",
           "seen_at": "2026-09-17",
           "quote": "Has CCNA certification or equivalent. CCNP / CCIE or any equivalent is a plus"
+        },
+        {
+          "job_id": 2355355,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "it-network-engineer",
+          "title": "IT Network Engineer",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/it-network-engineer",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.00c01b17d99c290047ed04cc3b2b1e2d1d8d5c87bd174a75fb32bfcf6a1d09daa65ae692c3902236",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-09-06",
+          "quote": "Network Operations and Maintenance (Load balancer, router, switch, firewall…)"
         }
       ]
     },
@@ -460,38 +473,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 11,
-        "jobs_nice": 1,
-        "jobs_any": 12,
-        "pct_must": 0.147,
-        "pct_any": 0.16,
+        "jobs_must": 15,
+        "jobs_nice": 2,
+        "jobs_any": 17,
+        "pct_must": 0.16,
+        "pct_any": 0.181,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
-          "mid": 4,
-          "senior": 3,
+          "junior": 5,
+          "mid": 5,
+          "senior": 4,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
-          "mid": 3,
+          "junior": 5,
+          "mid": 4,
           "senior": 3,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Network Engineer": 12
+          "Network Engineer": 17
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 9
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
             "city": "da-nang",
@@ -548,38 +561,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 28,
+        "jobs_must": 36,
         "jobs_nice": 1,
-        "jobs_any": 29,
-        "pct_must": 0.373,
-        "pct_any": 0.387,
+        "jobs_any": 37,
+        "pct_must": 0.383,
+        "pct_any": 0.394,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 8,
-          "mid": 6,
-          "senior": 10,
+          "intern_fresher": 2,
+          "junior": 9,
+          "mid": 7,
+          "senior": 13,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 3
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 7,
-          "mid": 6,
-          "senior": 10,
+          "intern_fresher": 2,
+          "junior": 8,
+          "mid": 7,
+          "senior": 13,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Network Engineer": 29
+          "Network Engineer": 37
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 14
+            "city": "ho-chi-minh-city",
+            "jobs": 17
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 12
+            "city": "hanoi",
+            "jobs": 16
           },
           {
             "city": "da-nang",
@@ -727,38 +740,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 24,
         "jobs_nice": 1,
-        "jobs_any": 21,
-        "pct_must": 0.267,
-        "pct_any": 0.28,
+        "jobs_any": 25,
+        "pct_must": 0.255,
+        "pct_any": 0.266,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 3,
-          "mid": 5,
-          "senior": 9,
+          "mid": 6,
+          "senior": 10,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 2,
-          "mid": 5,
-          "senior": 9,
+          "mid": 6,
+          "senior": 10,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Network Engineer": 21
+          "Network Engineer": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 15
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 10
           }
         ]
       },
@@ -824,38 +837,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 16,
+        "jobs_must": 20,
         "jobs_nice": 1,
-        "jobs_any": 17,
+        "jobs_any": 21,
         "pct_must": 0.213,
-        "pct_any": 0.227,
+        "pct_any": 0.223,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 4,
-          "senior": 9,
+          "junior": 2,
+          "mid": 5,
+          "senior": 10,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 4,
-          "senior": 8,
+          "junior": 2,
+          "mid": 5,
+          "senior": 9,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Network Engineer": 17
+          "Network Engineer": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 6
+          },
+          {
+            "city": "hanoi;ho-chi-minh-city",
+            "jobs": 1
           }
         ]
       },
@@ -885,19 +902,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-20",
           "quote": "Có kiến thức về Routing/Switching (Định tuyến/Chuyển mạch), WAF, Proxy, Reverse Proxy, SSL và Load Balancer (Cân bằng tải)."
-        },
-        {
-          "job_id": 3757583,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5040",
-          "title": "Kỹ sư Quản trị mạng và ATTT",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5040",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-mang-va-attt-jid5040.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có kiến thức chuyên môn và thực tiễn trong công tác vận hành các thiết bị mạng và bảo mật: Cisco, Juniper, F5, Palo altoCheckpoint, Citrix..."
         },
         {
           "job_id": 2355355,
@@ -934,38 +938,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 2,
-        "jobs_any": 22,
-        "pct_must": 0.267,
-        "pct_any": 0.293,
+        "jobs_must": 23,
+        "jobs_nice": 4,
+        "jobs_any": 27,
+        "pct_must": 0.245,
+        "pct_any": 0.287,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
+          "junior": 8,
           "mid": 5,
-          "senior": 8,
+          "senior": 10,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 5,
+          "junior": 6,
           "mid": 5,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 1,
           "unknown": 0
         },
         "by_role": {
-          "Network Engineer": 22
+          "Network Engineer": 27
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 15
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "da-nang",
@@ -1040,6 +1044,19 @@
           "quote": "Monitor giám sát hệ thống mạng."
         },
         {
+          "job_id": 4131309,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "ky-su-trien-khai-du-an-mang-bao-mat",
+          "title": "Kỹ Sư Triển Khai Dự Án Mạng - Bảo Mật (Postsales NetSec)",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+          "apply_url": "https://etc.vn/jobs/ky-su-trien-khai-du-an-mang-bao-mat",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2024-07-10",
+          "quote": "Triển khai và giám sát thi công các dự án công nghệ thông tin;"
+        },
+        {
           "job_id": 3530196,
           "company_slug": "customized-energy-solutions",
           "company_name": "Customized Energy Solutions",
@@ -1090,8 +1107,8 @@
         "jobs_must": 16,
         "jobs_nice": 0,
         "jobs_any": 16,
-        "pct_must": 0.213,
-        "pct_any": 0.213,
+        "pct_must": 0.17,
+        "pct_any": 0.17,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
@@ -1162,18 +1179,18 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 6,
+        "jobs_must": 7,
         "jobs_nice": 1,
-        "jobs_any": 7,
-        "pct_must": 0.08,
-        "pct_any": 0.093,
+        "jobs_any": 8,
+        "pct_must": 0.074,
+        "pct_any": 0.085,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 1,
           "senior": 3,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -1181,10 +1198,10 @@
           "mid": 0,
           "senior": 3,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Network Engineer": 7
+          "Network Engineer": 8
         },
         "top_cities": [
           {
@@ -1246,38 +1263,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 3,
-        "jobs_any": 15,
-        "pct_must": 0.16,
-        "pct_any": 0.2,
+        "jobs_must": 16,
+        "jobs_nice": 5,
+        "jobs_any": 21,
+        "pct_must": 0.17,
+        "pct_any": 0.223,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 7,
           "mid": 5,
-          "senior": 0,
+          "senior": 2,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 4
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 5,
           "mid": 4,
-          "senior": 0,
+          "senior": 1,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 4
         },
         "by_role": {
-          "Network Engineer": 15
+          "Network Engineer": 21
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 10
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "da-nang",
@@ -1324,6 +1341,19 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-01-30",
           "quote": "Hệ điều hành: Linux/Unix, Windows Server"
+        },
+        {
+          "job_id": 4128588,
+          "company_slug": "vng",
+          "company_name": "VNG",
+          "external_id": "7020",
+          "title": "Network Intern, GreenNode",
+          "url": "https://techjobs.vn/companies/vng/jobs/7020",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/7020-network-intern-greennode-vi",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-22",
+          "quote": "…tham gia chương trình đào tạo về network tương đương CCNA, CCNP là một lợi thế Có kiến thức cơ bản về hệ điều hành Linux là một lợi thế Kỹ năng: Giao tiếp, teamwork tốt Chủ động trong việc lắng nghe, tìm hiểu và trình bày Cẩn thận, kỹ…"
         }
       ]
     },
@@ -1334,41 +1364,41 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 11,
-        "jobs_any": 20,
-        "pct_must": 0.12,
-        "pct_any": 0.267,
+        "jobs_must": 15,
+        "jobs_nice": 13,
+        "jobs_any": 28,
+        "pct_must": 0.16,
+        "pct_any": 0.298,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 3,
           "mid": 6,
-          "senior": 6,
+          "senior": 9,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 0,
           "mid": 3,
-          "senior": 1,
+          "senior": 3,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 7
         },
         "by_role": {
-          "Network Engineer": 20
+          "Network Engineer": 28
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 16
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 9
           },
           {
-            "city": "philadelphia",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
@@ -1425,19 +1455,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-04",
           "quote": "AWS hybrid cloud networking and automation with Python, Ansible, or REST APIs."
-        },
-        {
-          "job_id": 3816323,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "115243",
-          "title": "Senior Network Engineer",
-          "url": "https://techjobs.vn/companies/timo/jobs/115243",
-          "apply_url": "https://timo.vn/career/senior-network-engineer/",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-09-29",
-          "quote": "Basic Infrastructure as Code (Terraform) or scripting skills (Python/Bash) for cloud network automation."
         },
         {
           "job_id": 3530196,

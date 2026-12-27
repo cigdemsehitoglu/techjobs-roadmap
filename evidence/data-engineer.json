@@ -1,30 +1,31 @@
 {
   "schema_version": 2,
   "roadmap": "data-engineer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 334,
-  "open_jobs": 133,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 406,
+  "open_jobs": 131,
   "sample": "ok",
-  "companies": 150,
+  "companies": 178,
   "jobs_by_seniority": {
     "intern_fresher": 15,
-    "junior": 29,
-    "mid": 93,
-    "senior": 139,
-    "lead_plus": 34,
-    "unknown": 24
+    "junior": 35,
+    "mid": 98,
+    "senior": 163,
+    "lead_plus": 45,
+    "unknown": 50
   },
   "ranked_levels": [
+    "junior",
     "mid",
     "senior",
     "lead_plus"
   ],
   "jobs_by_role": {
-    "Data Engineer": 275,
+    "Data Engineer": 338,
     "Big Data Engineer": 12,
-    "Analytics Engineer": 15,
-    "Data Architect": 32
+    "Analytics Engineer": 20,
+    "Data Architect": 36
   },
   "topics": {
     "sql": {
@@ -33,54 +34,120 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 248,
-        "jobs_nice": 5,
-        "jobs_any": 253,
-        "pct_must": 0.743,
-        "pct_any": 0.757,
+        "jobs_must": 298,
+        "jobs_nice": 8,
+        "jobs_any": 306,
+        "pct_must": 0.734,
+        "pct_any": 0.754,
         "by_seniority": {
           "intern_fresher": 12,
-          "junior": 23,
-          "mid": 78,
-          "senior": 99,
-          "lead_plus": 22,
-          "unknown": 19
+          "junior": 28,
+          "mid": 83,
+          "senior": 118,
+          "lead_plus": 25,
+          "unknown": 40
         },
         "must_by_seniority": {
           "intern_fresher": 10,
-          "junior": 23,
-          "mid": 76,
-          "senior": 99,
-          "lead_plus": 22,
-          "unknown": 18
+          "junior": 28,
+          "mid": 81,
+          "senior": 118,
+          "lead_plus": 24,
+          "unknown": 37
         },
         "by_role": {
-          "Data Engineer": 217,
-          "Analytics Engineer": 15,
-          "Big Data Engineer": 7,
-          "Data Architect": 14
+          "Data Engineer": 266,
+          "Analytics Engineer": 20,
+          "Big Data Engineer": 5,
+          "Data Architect": 15
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 124
+            "jobs": 153
           },
           {
             "city": "hanoi",
-            "jobs": 103
+            "jobs": 120
           },
           {
             "city": "vietnam",
-            "jobs": 8
+            "jobs": 11
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "ETL/ELT/CDC/API, SQL, Spark, Python;"
+        },
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Strong working knowledge of SQL for querying, transforming, validating and troubleshooting data"
+        },
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong SQL expertise (ClickHouse, Spark SQL) and solid Python programming"
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Expert Python and SQL: you can read a query plan and say why it is slow."
+        },
+        {
+          "job_id": 4131424,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "35ac2392",
+          "title": "Data Engineer - Dự án CNTT",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2392",
+          "apply_url": "https://tuyendung.shb.com.vn/viec-lam/data-engineer-du-an-cntt.35ac2392.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Thành thạo tối thiểu 1 công cụ quản lý, khai thác dữ liệu (PL SQL, NoSQL,…)"
+        },
         {
           "job_id": 3214614,
           "company_slug": "gem-corp",
@@ -121,6 +188,19 @@
           "quote": "Proficiency in Apache-Spark, Python and SQL languages ."
         },
         {
+          "job_id": 4115382,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46124",
+          "title": "Data Engineer",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46124",
+          "apply_url": "https://careers.amaris.com/jobs/46124",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-17",
+          "quote": "Advanced SQL skills, including query performance analysis, tuning, and optimization; query work represents approximately 50% of the role."
+        },
+        {
           "job_id": 4116497,
           "company_slug": "google",
           "company_name": "Google",
@@ -132,84 +212,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-17",
           "quote": "Có kinh nghiệm sử dụng SQL để trích xuất dữ liệu, chuyển đổi và phân tích."
-        },
-        {
-          "job_id": 4112521,
-          "company_slug": "qode",
-          "company_name": "Qode",
-          "external_id": "816B7AFF89",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/qode/jobs/816B7AFF89",
-          "apply_url": "https://apply.workable.com/j/816B7AFF89",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-16",
-          "quote": "Hands-on experience with SQL and Python."
-        },
-        {
-          "job_id": 4112962,
-          "company_slug": "amigo",
-          "company_name": "Amigo",
-          "external_id": "9952",
-          "title": "Senior Data Engineer",
-          "url": "https://techjobs.vn/companies/amigo/jobs/9952",
-          "apply_url": "https://amigo.vn/tuyen-dung/senior-data-engineer/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Có kinh nghiệm phát triển ETL hoặc báo cáo như: SQL, DataStage, Tableau, PowerBI, Python.."
-        },
-        {
-          "job_id": 4113403,
-          "company_slug": "netcompany",
-          "company_name": "Netcompany",
-          "external_id": "6506",
-          "title": "Senior Data Consultant",
-          "url": "https://techjobs.vn/companies/netcompany/jobs/6506",
-          "apply_url": "https://netcompany.com/job/REF6146Y-Ho-Chi-Minh-City/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Must-have skills: Snowflake, dbt, SQL"
-        },
-        {
-          "job_id": 4111040,
-          "company_slug": "aswhite-global",
-          "company_name": "AS White Global",
-          "external_id": "52060",
-          "title": "Analytics Engineer",
-          "url": "https://techjobs.vn/companies/aswhite-global/jobs/52060",
-          "apply_url": "https://asw.vincere.io/careers/job/52060",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-15",
-          "quote": "Strong SQL skills, including complex queries, views, stored procedures and functions across large structured datasets."
-        },
-        {
-          "job_id": 4108212,
-          "company_slug": "airr-labs",
-          "company_name": "Airr Labs",
-          "external_id": "6b1fc2113523d9657d3b3813",
-          "title": "Data Platform Lead (CDP)",
-          "url": "https://techjobs.vn/companies/airr-labs/jobs/6b1fc2113523d9657d3b3813",
-          "apply_url": "https://boards.briohr.com/airrlabs-y7wy65dwij/details/6b1fc2113523d9657d3b3813",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "Expert SQL and data modelling (dimensional, partitioning, performance tuning)"
-        },
-        {
-          "job_id": 3929227,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1370390055",
-          "title": "GCP Senior Data Engineer (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1370390055",
-          "apply_url": "https://careers.hcltech.com/job/GCP-Senior-Data-Engineer/1370390055/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-11",
-          "quote": "2. Strong sql skills for data extraction, transformation, and loading"
         }
       ]
     },
@@ -219,54 +221,107 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 219,
-        "jobs_nice": 22,
-        "jobs_any": 241,
-        "pct_must": 0.656,
-        "pct_any": 0.722,
+        "jobs_must": 267,
+        "jobs_nice": 28,
+        "jobs_any": 295,
+        "pct_must": 0.658,
+        "pct_any": 0.727,
         "by_seniority": {
           "intern_fresher": 11,
-          "junior": 23,
-          "mid": 76,
-          "senior": 99,
-          "lead_plus": 19,
-          "unknown": 13
+          "junior": 28,
+          "mid": 80,
+          "senior": 116,
+          "lead_plus": 23,
+          "unknown": 37
         },
         "must_by_seniority": {
           "intern_fresher": 8,
-          "junior": 20,
-          "mid": 69,
-          "senior": 93,
-          "lead_plus": 18,
-          "unknown": 11
+          "junior": 25,
+          "mid": 72,
+          "senior": 108,
+          "lead_plus": 22,
+          "unknown": 32
         },
         "by_role": {
-          "Data Engineer": 214,
-          "Analytics Engineer": 12,
-          "Data Architect": 9,
-          "Big Data Engineer": 6
+          "Data Engineer": 265,
+          "Analytics Engineer": 15,
+          "Data Architect": 11,
+          "Big Data Engineer": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 117
+            "jobs": 144
           },
           {
             "city": "hanoi",
-            "jobs": 99
+            "jobs": 119
           },
           {
             "city": "vietnam",
-            "jobs": 8
+            "jobs": 11
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "ETL/ELT/CDC/API, SQL, Spark, Python;"
+        },
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on experience with Azure Databricks, using Python / PySpark and SQL for data preparation and transformation."
+        },
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong SQL expertise (ClickHouse, Spark SQL) and solid Python programming"
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Expert Python and SQL: you can read a query plan and say why it is slow."
+        },
         {
           "job_id": 4125922,
           "company_slug": "epam",
@@ -344,58 +399,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-14",
           "quote": "…or curated video or computer-vision datasets for model training, including annotation and quality control Strong Python, and comfort with large files and S3-compatible object storage Professional English for daily work with partners…"
-        },
-        {
-          "job_id": 4107678,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "46089",
-          "title": "Data Engineer Consultant | ETL & Data Platforms | On-site",
-          "url": "https://techjobs.vn/companies/amaris/jobs/46089",
-          "apply_url": "https://careers.amaris.com/jobs/46089",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-14",
-          "quote": "You want to work hands-on with Python and Databricks while contributing to a connected industrial-device product built with strong engineering and DevOps practices."
-        },
-        {
-          "job_id": 4108212,
-          "company_slug": "airr-labs",
-          "company_name": "Airr Labs",
-          "external_id": "6b1fc2113523d9657d3b3813",
-          "title": "Data Platform Lead (CDP)",
-          "url": "https://techjobs.vn/companies/airr-labs/jobs/6b1fc2113523d9657d3b3813",
-          "apply_url": "https://boards.briohr.com/airrlabs-y7wy65dwij/details/6b1fc2113523d9657d3b3813",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "Strong Python, including building data APIs (FastAPI, REST or GraphQL)"
-        },
-        {
-          "job_id": 3929227,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1370390055",
-          "title": "GCP Senior Data Engineer (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1370390055",
-          "apply_url": "https://careers.hcltech.com/job/GCP-Senior-Data-Engineer/1370390055/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-11",
-          "quote": "3. Advanced knowledge of python programming for data manipulation and analysis"
-        },
-        {
-          "job_id": 4100668,
-          "company_slug": "worldquant",
-          "company_name": "WorldQuant",
-          "external_id": "4653495006",
-          "title": "NLP Data Engineer ",
-          "url": "https://techjobs.vn/companies/worldquant/jobs/4653495006",
-          "apply_url": "https://job-boards.greenhouse.io/worldquant/jobs/4653495006",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-11",
-          "quote": "3 years of demonstrated experience programming scalable and robust software in Python"
         }
       ]
     },
@@ -405,45 +408,46 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "optional",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 45,
-        "jobs_nice": 15,
-        "jobs_any": 60,
-        "pct_must": 0.135,
-        "pct_any": 0.18,
+        "jobs_must": 56,
+        "jobs_nice": 20,
+        "jobs_any": 76,
+        "pct_must": 0.138,
+        "pct_any": 0.187,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 5,
-          "mid": 12,
-          "senior": 24,
-          "lead_plus": 9,
-          "unknown": 8
+          "junior": 6,
+          "mid": 13,
+          "senior": 29,
+          "lead_plus": 10,
+          "unknown": 16
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
+          "junior": 5,
           "mid": 7,
-          "senior": 18,
-          "lead_plus": 8,
-          "unknown": 7
+          "senior": 22,
+          "lead_plus": 9,
+          "unknown": 12
         },
         "by_role": {
-          "Data Engineer": 50,
-          "Big Data Engineer": 6,
+          "Data Engineer": 68,
+          "Big Data Engineer": 4,
           "Data Architect": 4
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 39
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 32
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -505,32 +509,6 @@
           "quote": "Sử dụng một trong các ngôn ngữ lập trình: Java, Scala, Python"
         },
         {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Proficient in Python , with working knowledge of Java or Scala ."
-        },
-        {
-          "job_id": 4011051,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41587",
-          "title": "Kỹ sư Dữ liệu - Kỹ sư Dữ liệu",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41587",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41587",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng sử dụng một loại ngôn ngữ lập trình (Java, Scala, ...),"
-        },
-        {
           "job_id": 3943609,
           "company_slug": "viettel-cyber-security",
           "company_name": "Viettel Cyber Security",
@@ -581,6 +559,32 @@
           "seniority": "unknown",
           "seen_at": "2026-07-10",
           "quote": "✔ Kỹ năng sử dụng ngôn ngữ lập trình (Java, Python, Scala, …);"
+        },
+        {
+          "job_id": 3928063,
+          "company_slug": "cmc-global",
+          "company_name": "CMC Global",
+          "external_id": "40624",
+          "title": "(Senior/Lead) Data Engineer",
+          "url": "https://techjobs.vn/companies/cmc-global/jobs/40624",
+          "apply_url": "https://cmcglobal.com.vn/career/senior-data-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-01",
+          "quote": "Experience with object-oriented/object function scripting languages: Python, Java, Scala, etc."
+        },
+        {
+          "job_id": 409,
+          "company_slug": "grab",
+          "company_name": "Grab",
+          "external_id": "744000122383854",
+          "title": "Senior Software Engineer, Customer Data Platform",
+          "url": "https://techjobs.vn/companies/grab/jobs/744000122383854",
+          "apply_url": "https://jobs.smartrecruiters.com/Grab/744000122383854",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-04-23",
+          "quote": "Proficient or willing to learn one of the following programing languages: Python, Go, or Scala"
         }
       ]
     },
@@ -590,46 +594,47 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 50,
-        "jobs_nice": 12,
-        "jobs_any": 62,
-        "pct_must": 0.15,
-        "pct_any": 0.186,
+        "jobs_must": 62,
+        "jobs_nice": 18,
+        "jobs_any": 80,
+        "pct_must": 0.153,
+        "pct_any": 0.197,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
-          "mid": 17,
-          "senior": 25,
-          "lead_plus": 4,
-          "unknown": 8
+          "junior": 7,
+          "mid": 20,
+          "senior": 27,
+          "lead_plus": 6,
+          "unknown": 18
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 12,
-          "senior": 22,
-          "lead_plus": 4,
-          "unknown": 7
+          "mid": 14,
+          "senior": 23,
+          "lead_plus": 6,
+          "unknown": 14
         },
         "by_role": {
-          "Data Engineer": 52,
-          "Big Data Engineer": 5,
+          "Data Engineer": 71,
+          "Big Data Engineer": 4,
           "Analytics Engineer": 2,
           "Data Architect": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 37
+            "jobs": 45
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 23
+            "jobs": 32
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -691,32 +696,6 @@
           "quote": "Sử dụng một trong các ngôn ngữ lập trình: Java, Scala, Python"
         },
         {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Proficient in Python , with working knowledge of Java or Scala ."
-        },
-        {
-          "job_id": 4011051,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41587",
-          "title": "Kỹ sư Dữ liệu - Kỹ sư Dữ liệu",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41587",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41587",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng sử dụng một loại ngôn ngữ lập trình (Java, Scala, ...),"
-        },
-        {
           "job_id": 4001528,
           "company_slug": "gap-global",
           "company_name": "GAP GLOBAL",
@@ -756,17 +735,43 @@
           "quote": "Basic scripting or programming capability in Python, Java, shell script, or similar language."
         },
         {
-          "job_id": 102954,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "data-engineer-2",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/data-engineer-2",
-          "apply_url": "https://about.kiotviet.vn/jobs/data-engineer-2/",
+          "job_id": 4046232,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202610666T00769",
+          "title": "CV/CVC/CVCC Data Engineer",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202610666T00769",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202610666T00769",
           "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-08-02",
-          "quote": "You should be proficient in one or more of the following programming languages: Python, Java"
+          "seniority": "unknown",
+          "seen_at": "2026-07-10",
+          "quote": "✔ Kỹ năng sử dụng ngôn ngữ lập trình (Java, Python, Scala, …);"
+        },
+        {
+          "job_id": 3928063,
+          "company_slug": "cmc-global",
+          "company_name": "CMC Global",
+          "external_id": "40624",
+          "title": "(Senior/Lead) Data Engineer",
+          "url": "https://techjobs.vn/companies/cmc-global/jobs/40624",
+          "apply_url": "https://cmcglobal.com.vn/career/senior-data-engineer/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-06-01",
+          "quote": "Experience with object-oriented/object function scripting languages: Python, Java, Scala, etc."
+        },
+        {
+          "job_id": 328,
+          "company_slug": "worldquant",
+          "company_name": "WorldQuant",
+          "external_id": "4672066006",
+          "title": "Senior Software Engineer ",
+          "url": "https://techjobs.vn/companies/worldquant/jobs/4672066006",
+          "apply_url": "https://job-boards.greenhouse.io/worldquant/jobs/4672066006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-04-11",
+          "quote": "Strong programming proficiency : Mastery of at least one major programming language (Python, Java, Go, C++, or equivalent)."
         }
       ]
     },
@@ -776,53 +781,67 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "core",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 69,
-        "jobs_nice": 13,
-        "jobs_any": 82,
-        "pct_must": 0.207,
+        "jobs_must": 85,
+        "jobs_nice": 15,
+        "jobs_any": 100,
+        "pct_must": 0.209,
         "pct_any": 0.246,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 8,
-          "mid": 35,
-          "senior": 29,
+          "junior": 9,
+          "mid": 37,
+          "senior": 38,
           "lead_plus": 3,
-          "unknown": 3
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 5,
-          "mid": 28,
-          "senior": 28,
+          "junior": 6,
+          "mid": 30,
+          "senior": 36,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 7
         },
         "by_role": {
-          "Data Engineer": 76,
-          "Analytics Engineer": 4,
+          "Data Engineer": 92,
+          "Analytics Engineer": 6,
           "Big Data Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 47
+            "jobs": 56
           },
           {
             "city": "hanoi",
-            "jobs": 26
+            "jobs": 31
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Working experience with Git for version control."
+        },
         {
           "job_id": 4126189,
           "company_slug": "tyme",
@@ -902,19 +921,6 @@
           "quote": "Hands-on experience working in a team environment using Git"
         },
         {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Familiarity with CI/CD, Docker, Git, and automation in data workflows."
-        },
-        {
           "job_id": 4020795,
           "company_slug": "everfit",
           "company_name": "Everfit",
@@ -961,47 +967,48 @@
       ],
       "tier": "optional",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "optional",
         "senior": "optional",
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 3,
-        "jobs_any": 20,
-        "pct_must": 0.051,
-        "pct_any": 0.06,
+        "jobs_must": 20,
+        "jobs_nice": 4,
+        "jobs_any": 24,
+        "pct_must": 0.049,
+        "pct_any": 0.059,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 5,
           "mid": 7,
-          "senior": 4,
+          "senior": 6,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 4,
           "mid": 6,
-          "senior": 4,
+          "senior": 5,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Data Engineer": 19,
+          "Data Engineer": 23,
           "Big Data Engineer": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 9
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
@@ -1073,19 +1080,6 @@
           "quote": "1+ years working with Linux (Ubuntu, Debian, etc.) & in web data engineering, API integration."
         },
         {
-          "job_id": 4011019,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43372",
-          "title": "Kỹ sư Tối ưu Dịch vụ Internet (OP)",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43372",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43372",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-06",
-          "quote": "Có hiểu biết về hệ điều hành Linux, cơ sở dữ liệu và các mô hình xử lý dữ liệu."
-        },
-        {
           "job_id": 3932262,
           "company_slug": "elcom",
           "company_name": "ELCOM Corporation",
@@ -1145,49 +1139,50 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
-        "lead_plus": "optional"
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 50,
-        "jobs_nice": 5,
-        "jobs_any": 55,
-        "pct_must": 0.15,
-        "pct_any": 0.165,
+        "jobs_must": 66,
+        "jobs_nice": 8,
+        "jobs_any": 74,
+        "pct_must": 0.163,
+        "pct_any": 0.182,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
-          "mid": 19,
-          "senior": 26,
-          "lead_plus": 2,
-          "unknown": 1
+          "junior": 8,
+          "mid": 21,
+          "senior": 33,
+          "lead_plus": 5,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 19,
-          "senior": 23,
-          "lead_plus": 2,
-          "unknown": 1
+          "junior": 7,
+          "mid": 21,
+          "senior": 28,
+          "lead_plus": 5,
+          "unknown": 5
         },
         "by_role": {
-          "Data Engineer": 51,
+          "Data Engineer": 70,
           "Data Architect": 2,
           "Big Data Engineer": 2
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 26
+            "city": "ho-chi-minh-city",
+            "jobs": 38
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 23
+            "city": "hanoi",
+            "jobs": 28
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
@@ -1330,49 +1325,50 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 37,
+        "jobs_must": 43,
         "jobs_nice": 2,
-        "jobs_any": 39,
-        "pct_must": 0.111,
-        "pct_any": 0.117,
+        "jobs_any": 45,
+        "pct_must": 0.106,
+        "pct_any": 0.111,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 6,
-          "mid": 15,
-          "senior": 13,
+          "junior": 7,
+          "mid": 16,
+          "senior": 14,
           "lead_plus": 4,
-          "unknown": 1
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 15,
-          "senior": 12,
+          "junior": 6,
+          "mid": 16,
+          "senior": 13,
           "lead_plus": 4,
-          "unknown": 1
+          "unknown": 4
         },
         "by_role": {
-          "Data Engineer": 34,
-          "Big Data Engineer": 3,
+          "Data Engineer": 41,
+          "Big Data Engineer": 2,
           "Data Architect": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 25
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -1495,17 +1491,17 @@
           "quote": "Strong knowledge of data stores such as PostgreSQL, MySQL, MongoDB, or Redis."
         },
         {
-          "job_id": 3757576,
+          "job_id": 3757561,
           "company_slug": "vnpt",
           "company_name": "VNPT",
-          "external_id": "5062",
-          "title": "Kỹ sư dữ liệu - Data Engineer",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5062",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-du-lieu-data-engineer-jid5062.html",
+          "external_id": "5145",
+          "title": "Kỹ sư dữ liệu (Data Engineer)",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/5145",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-du-lieu-data-engineer-jid5145.html",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-09-28",
-          "quote": "Làm việc với các hệ quản trị cơ sở dữ liệu SQL, NoSQL như: MySQL, Hive, Presto, Hbase, Cassandra"
+          "quote": "Làm việc với các hệ quản trị cơ sở dữ liệu SQL, NoSQL như: MySQL, Hive, Presto, Trino, Cassandra"
         }
       ]
     },
@@ -1515,45 +1511,46 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 37,
+        "jobs_must": 42,
         "jobs_nice": 2,
-        "jobs_any": 39,
-        "pct_must": 0.111,
-        "pct_any": 0.117,
+        "jobs_any": 44,
+        "pct_must": 0.103,
+        "pct_any": 0.108,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
+          "junior": 6,
           "mid": 12,
-          "senior": 16,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 5
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 5,
           "mid": 12,
-          "senior": 15,
+          "senior": 16,
           "lead_plus": 2,
-          "unknown": 5
+          "unknown": 7
         },
         "by_role": {
+          "Data Engineer": 30,
           "Big Data Engineer": 3,
-          "Data Architect": 10,
-          "Data Engineer": 26
+          "Data Architect": 11
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 25
+            "jobs": 26
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 15
           },
           {
             "city": "da-nang",
@@ -1628,19 +1625,6 @@
           "quote": "Experience working with SQL Server, Oracle, PostgreSQL, Snowflake, or BigQuery."
         },
         {
-          "job_id": 4011051,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41587",
-          "title": "Kỹ sư Dữ liệu - Kỹ sư Dữ liệu",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41587",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41587",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng sử dụng một trong các loại CSDL (Hive, Oracle, Neo4j, HBase, Cassandra, MongoDB, ..)"
-        },
-        {
           "job_id": 4003955,
           "company_slug": "tpbank",
           "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
@@ -1691,6 +1675,19 @@
           "seniority": "senior",
           "seen_at": "2026-09-15",
           "quote": "Proficiency in various database technologies (e.g., SQL, NoSQL, Oracle, Hadoop...)"
+        },
+        {
+          "job_id": 625130,
+          "company_slug": "crossian",
+          "company_name": "Crossian",
+          "external_id": "9dde378a-d851-4a2e-aa47-c340f67dbb18",
+          "title": "Data Engineer, Global E-commerce Data Platform",
+          "url": "https://techjobs.vn/companies/crossian/jobs/9dde378a-d851-4a2e-aa47-c340f67dbb18",
+          "apply_url": "https://talent.cake.hr/jobs/9dde378a-d851-4a2e-aa47-c340f67dbb18",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-09",
+          "quote": "Experience with relational databases such as PostgreSQL, MySQL, Oracle, or MS SQL Server."
         }
       ]
     },
@@ -1701,45 +1698,46 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 40,
-        "jobs_nice": 4,
-        "jobs_any": 44,
-        "pct_must": 0.12,
-        "pct_any": 0.132,
+        "jobs_must": 52,
+        "jobs_nice": 5,
+        "jobs_any": 57,
+        "pct_must": 0.128,
+        "pct_any": 0.14,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 12,
-          "senior": 17,
-          "lead_plus": 1,
-          "unknown": 9
+          "mid": 14,
+          "senior": 22,
+          "lead_plus": 5,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 10,
-          "senior": 17,
-          "lead_plus": 1,
-          "unknown": 8
+          "mid": 12,
+          "senior": 22,
+          "lead_plus": 4,
+          "unknown": 10
         },
         "by_role": {
-          "Data Engineer": 32,
-          "Big Data Engineer": 4,
+          "Data Engineer": 46,
+          "Big Data Engineer": 3,
           "Data Architect": 8
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 35
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 20
           },
           {
             "city": "da-nang",
@@ -1748,6 +1746,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "các công nghệ open-source (Kafka, Presto, Hive) và hệ CSDL SQL/NoSQL/Graph;"
+        },
+        {
+          "job_id": 4131424,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "35ac2392",
+          "title": "Data Engineer - Dự án CNTT",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2392",
+          "apply_url": "https://tuyendung.shb.com.vn/viec-lam/data-engineer-du-an-cntt.35ac2392.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Thành thạo tối thiểu 1 công cụ quản lý, khai thác dữ liệu (PL SQL, NoSQL,…)"
+        },
         {
           "job_id": 3757598,
           "company_slug": "vnpt",
@@ -1814,19 +1838,6 @@
           "quote": "Experience with CDC or incremental ingestion from MongoDB and/or Postgres."
         },
         {
-          "job_id": 4011051,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41587",
-          "title": "Kỹ sư Dữ liệu - Kỹ sư Dữ liệu",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41587",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41587",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng sử dụng một trong các loại CSDL (Hive, Oracle, Neo4j, HBase, Cassandra, MongoDB, ..)"
-        },
-        {
           "job_id": 4001528,
           "company_slug": "gap-global",
           "company_name": "GAP GLOBAL",
@@ -1864,19 +1875,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-10",
           "quote": "Comprehensive understanding of various database paradigms (RDBMS, Graph Databases, NoSQL Products, etc.)."
-        },
-        {
-          "job_id": 4003698,
-          "company_slug": "socotec",
-          "company_name": "SOCOTEC",
-          "external_id": "744000147850380",
-          "title": "Senior Data Engineer",
-          "url": "https://techjobs.vn/companies/socotec/jobs/744000147850380",
-          "apply_url": "https://jobs.smartrecruiters.com/Socotec/744000147850380",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-07",
-          "quote": "Strong mastery of SQL and NoSQL databases (modeling, optimized queries, integrity, and performance)."
         }
       ]
     },
@@ -1886,54 +1884,68 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 132,
-        "jobs_nice": 5,
-        "jobs_any": 137,
-        "pct_must": 0.395,
-        "pct_any": 0.41,
+        "jobs_must": 152,
+        "jobs_nice": 6,
+        "jobs_any": 158,
+        "pct_must": 0.374,
+        "pct_any": 0.389,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 13,
-          "mid": 45,
-          "senior": 57,
-          "lead_plus": 16,
-          "unknown": 5
+          "junior": 17,
+          "mid": 48,
+          "senior": 62,
+          "lead_plus": 17,
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 12,
-          "mid": 43,
-          "senior": 56,
-          "lead_plus": 15,
-          "unknown": 5
+          "junior": 15,
+          "mid": 46,
+          "senior": 61,
+          "lead_plus": 16,
+          "unknown": 13
         },
         "by_role": {
-          "Data Engineer": 105,
-          "Analytics Engineer": 8,
-          "Data Architect": 22,
+          "Data Engineer": 121,
+          "Analytics Engineer": 11,
+          "Data Architect": 24,
           "Big Data Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 71
+            "jobs": 81
           },
           {
             "city": "hanoi",
-            "jobs": 52
+            "jobs": 62
           },
           {
             "city": "vietnam",
-            "jobs": 4
+            "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Solid understanding of ETL/ELT, data modelling, Delta Lake and Medallion Architecture."
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -2050,19 +2062,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-07",
           "quote": "Good experience with at least one data modeling methodology (e.g., Kimball, Data Vault, One Big Table, Medallion)."
-        },
-        {
-          "job_id": 1510701,
-          "company_slug": "ocb",
-          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
-          "external_id": "01000000-28ab-bea5-872c-08dee22f6f75",
-          "title": "Senior Data Engineer/ Data Architect (Retail Banking Digital Transformation)",
-          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-28ab-bea5-872c-08dee22f6f75",
-          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PmmnNP",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-05",
-          "quote": "Strong knowledge of Data Warehouse, Data Lake, Lakehouse, Data Mart, Operational Data Store, and database design principles."
         }
       ]
     },
@@ -2072,46 +2071,47 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 123,
-        "jobs_nice": 9,
-        "jobs_any": 132,
-        "pct_must": 0.368,
-        "pct_any": 0.395,
+        "jobs_must": 148,
+        "jobs_nice": 11,
+        "jobs_any": 159,
+        "pct_must": 0.365,
+        "pct_any": 0.392,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 15,
-          "mid": 40,
-          "senior": 54,
-          "lead_plus": 14,
-          "unknown": 8
+          "junior": 18,
+          "mid": 42,
+          "senior": 65,
+          "lead_plus": 17,
+          "unknown": 16
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 12,
-          "mid": 36,
-          "senior": 52,
-          "lead_plus": 14,
-          "unknown": 8
+          "junior": 15,
+          "mid": 38,
+          "senior": 63,
+          "lead_plus": 15,
+          "unknown": 16
         },
         "by_role": {
+          "Data Engineer": 131,
           "Analytics Engineer": 5,
-          "Data Engineer": 105,
-          "Big Data Engineer": 6,
-          "Data Architect": 16
+          "Big Data Engineer": 5,
+          "Data Architect": 18
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 71
+            "jobs": 83
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 52
+            "jobs": 64
           },
           {
             "city": "da-nang",
@@ -2120,6 +2120,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Kinh nghiệm: tối thiểu 8 năm trong lĩnh vực dữ liệu (data architecture/engineering/platform), trong đó 3–5 năm ở vai trò quản lý; có kinh nghiệm triển khai Enterprise Data Warehouse quy mô lớn và am hiểu banking data model."
+        },
+        {
+          "job_id": 4131424,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "35ac2392",
+          "title": "Data Engineer - Dự án CNTT",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2392",
+          "apply_url": "https://tuyendung.shb.com.vn/viec-lam/data-engineer-du-an-cntt.35ac2392.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Triển khai các công cụ, thực hiện chuyển dữ liệu từ kho dữ liệu cũ sang kho dữ liệu mới và điều động các thành viên trong nhóm làm việc trên DWH mới;"
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -2199,6 +2225,19 @@
           "quote": "Nắm vững Data Modeling (Star Schema, Snowflake Schema, Dimensional Modeling); có kinh nghiệm thiết kế cấu trúc bảng tối ưu cho truy vấn và báo cáo."
         },
         {
+          "job_id": 2994870,
+          "company_slug": "fss",
+          "company_name": "FSS (Financial Software Solutions)",
+          "external_id": "10084",
+          "title": "[HN] Data Engineer",
+          "url": "https://techjobs.vn/companies/fss/jobs/10084",
+          "apply_url": "https://fss.com.vn/truyen-dung/data-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-09",
+          "quote": "Tham gia các dự án Data Warehouse & Business Intelligence (BI) của công ty"
+        },
+        {
           "job_id": 4091386,
           "company_slug": "qualgo",
           "company_name": "Qualgo",
@@ -2210,45 +2249,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-07",
           "quote": "You will be responsible for developing scalable data pipelines, managing our data warehouse and data lake environments, and ensuring data quality and reliability."
-        },
-        {
-          "job_id": 1510701,
-          "company_slug": "ocb",
-          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
-          "external_id": "01000000-28ab-bea5-872c-08dee22f6f75",
-          "title": "Senior Data Engineer/ Data Architect (Retail Banking Digital Transformation)",
-          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-28ab-bea5-872c-08dee22f6f75",
-          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PmmnNP",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-05",
-          "quote": "Strong background in Data Architecture, Data Engineering, Data Warehouse, or enterprise-scale data platforms."
-        },
-        {
-          "job_id": 4065607,
-          "company_slug": "vpbank",
-          "company_name": "VPBank",
-          "external_id": "1371010766",
-          "title": "Lead Data Engineer - Risk Data- Ho Chi Minh (Hồ Chí Minh, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1371010766",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%E1%BB%93-Ch%C3%AD-Minh-Lead-Data-Engineer-Risk-Data-Ho-Chi-Minh/1371010766/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-27",
-          "quote": "ETL/ELT, data warehouse, lakehouse, Data Lake, and Medallion Architecture."
-        },
-        {
-          "job_id": 4049269,
-          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
-          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
-          "external_id": "13968",
-          "title": "Data Analyst",
-          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/13968",
-          "apply_url": "https://tuyendung.gpbank.com.vn/job/data-analyst-13968",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Strong experience in data modeling and understanding of Data Warehouse (DWH) design methodologies (Kimball vs. Inmon)."
         }
       ]
     },
@@ -2258,54 +2258,81 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 156,
-        "jobs_nice": 11,
-        "jobs_any": 167,
-        "pct_must": 0.467,
-        "pct_any": 0.5,
+        "jobs_must": 193,
+        "jobs_nice": 13,
+        "jobs_any": 206,
+        "pct_must": 0.475,
+        "pct_any": 0.507,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 16,
-          "mid": 55,
-          "senior": 61,
-          "lead_plus": 16,
-          "unknown": 17
+          "junior": 20,
+          "mid": 60,
+          "senior": 72,
+          "lead_plus": 21,
+          "unknown": 31
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 16,
-          "mid": 52,
-          "senior": 57,
-          "lead_plus": 13,
-          "unknown": 17
+          "junior": 19,
+          "mid": 57,
+          "senior": 68,
+          "lead_plus": 18,
+          "unknown": 30
         },
         "by_role": {
-          "Data Engineer": 135,
-          "Analytics Engineer": 7,
-          "Data Architect": 19,
-          "Big Data Engineer": 6
+          "Data Engineer": 169,
+          "Analytics Engineer": 8,
+          "Big Data Engineer": 6,
+          "Data Architect": 23
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 82
+            "jobs": 98
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 73
+            "jobs": 92
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Tích hợp dữ liệu: thiết kế, phát triển và tối ưu các pipeline ETL/ELT/CDC và tích hợp qua API;"
+        },
+        {
+          "job_id": 4131424,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "35ac2392",
+          "title": "Data Engineer - Dự án CNTT",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2392",
+          "apply_url": "https://tuyendung.shb.com.vn/viec-lam/data-engineer-du-an-cntt.35ac2392.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Thực hiện điều chỉnh cần thiết đối với cơ sở dữ liệu, thực hiện ETL để đảm bảo đáp ứng các mục tiêu về thời gian và hiệu suất;"
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -2409,32 +2436,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-10",
           "quote": "Có kinh nghiệm thực tế với các bài toán dữ liệu tăng trưởng liên tục như CDC, streaming, batch / incremental processing, incremental upsert / merge, replay / recovery, update / delete handling và đồng bộ dữ liệu gần thời gian thực."
-        },
-        {
-          "job_id": 1061309,
-          "company_slug": "hcltech",
-          "company_name": "HCLTech",
-          "external_id": "1361357255",
-          "title": "GCP Data Lead (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1361357255",
-          "apply_url": "https://careers.hcltech.com/job/GCP-Data-Lead/1361357255/",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-08",
-          "quote": "Demonstrated experience with data pipeline orchestration and/or configuration as code"
-        },
-        {
-          "job_id": 4091386,
-          "company_slug": "qualgo",
-          "company_name": "Qualgo",
-          "external_id": "3531",
-          "title": "Senior Data Engineer",
-          "url": "https://techjobs.vn/companies/qualgo/jobs/3531",
-          "apply_url": "https://careers.qualgo.net/jobs/senior-data-engineer-en-3531",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "You will be responsible for developing scalable data pipelines, managing our data warehouse and data lake environments, and ensuring data quality and reliability."
         }
       ]
     },
@@ -2444,54 +2445,94 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 91,
-        "jobs_nice": 26,
-        "jobs_any": 117,
-        "pct_must": 0.272,
-        "pct_any": 0.35,
+        "jobs_must": 122,
+        "jobs_nice": 32,
+        "jobs_any": 154,
+        "pct_must": 0.3,
+        "pct_any": 0.379,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 11,
-          "mid": 34,
-          "senior": 51,
-          "lead_plus": 11,
-          "unknown": 7
+          "junior": 15,
+          "mid": 38,
+          "senior": 65,
+          "lead_plus": 17,
+          "unknown": 16
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 8,
-          "mid": 24,
-          "senior": 42,
-          "lead_plus": 10,
-          "unknown": 5
+          "junior": 12,
+          "mid": 27,
+          "senior": 54,
+          "lead_plus": 14,
+          "unknown": 13
         },
         "by_role": {
-          "Data Engineer": 108,
-          "Analytics Engineer": 3,
-          "Big Data Engineer": 2,
-          "Data Architect": 4
+          "Data Engineer": 142,
+          "Analytics Engineer": 6,
+          "Data Architect": 4,
+          "Big Data Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 60
+            "jobs": 85
           },
           {
             "city": "hanoi",
-            "jobs": 44
+            "jobs": 55
           },
           {
             "city": "vietnam",
-            "jobs": 5
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "CI/CD, orchestration, observability, FinOps và các khung ITIL 4/SRE."
+        },
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Experience building and maintaining data pipelines (Airflow, Spark, or equivalent)"
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Apache Airflow on AKS orchestrates it, dbt Core models it, and the warehouse is moving from Microsoft Fabric Warehouse to Azure Database for PostgreSQL while all of that stays running."
+        },
         {
           "job_id": 4113404,
           "company_slug": "netcompany",
@@ -2582,45 +2623,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Proficient in at least one ETL tool (e.g., Microsoft SSIS, Talend, Informatica) or modern data pipeline platforms (Airflow, dbt, NiFi, etc.), or hands-on experience in building custom ETL frameworks."
-        },
-        {
-          "job_id": 4046109,
-          "company_slug": "caddi-vietnam-co-ltd",
-          "company_name": "Caddi Vietnam Co Ltd",
-          "external_id": "6DCC2A43E6",
-          "title": "VN Technology Data Engineer - Analysis Platform",
-          "url": "https://techjobs.vn/companies/caddi-vietnam-co-ltd/jobs/6DCC2A43E6",
-          "apply_url": "https://apply.workable.com/j/6DCC2A43E6",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "Hands-on experience designing and operating ETL/ELT pipelines in production, including orchestration, scheduling, backfills, and failure handling (e.g. Airflow, dbt, Argo Workflows, Dagster, Spark, or equivalent)."
-        },
-        {
-          "job_id": 4038480,
-          "company_slug": "vpbank",
-          "company_name": "VPBank",
-          "external_id": "1370462066",
-          "title": "CVC Kỹ sư dữ liệu - HN - TA174 (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1370462066",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-CVC-K%E1%BB%B9-s%C6%B0-d%E1%BB%AF-li%E1%BB%87u-HN-TA174/1370462066/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-17",
-          "quote": "các dịch vụ xử lý dữ liệu và luồng dữ liệu dạng batch/stream, quản lý luồng vận hành ETL, ELT: SSIS, Datastage, ODI, Kafka, Spark, Nifi, Airflow, DBT, Databrick, Redshift v.v..."
-        },
-        {
-          "job_id": 4020795,
-          "company_slug": "everfit",
-          "company_name": "Everfit",
-          "external_id": "6aebfa402bd48a001b75e332",
-          "title": "Data Engineer (Sign-on Bonus)",
-          "url": "https://techjobs.vn/companies/everfit/jobs/6aebfa402bd48a001b75e332",
-          "apply_url": "https://jobs.everfit.vn/jobs/6aebfa402bd48a001b75e332",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-10",
-          "quote": "Hands-on experience with Databricks/Spark, Delta Lake, dbt and Airflow."
         }
       ]
     },
@@ -2630,54 +2632,81 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
-        "lead_plus": "core"
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 64,
-        "jobs_nice": 22,
-        "jobs_any": 86,
-        "pct_must": 0.192,
-        "pct_any": 0.257,
+        "jobs_must": 73,
+        "jobs_nice": 32,
+        "jobs_any": 105,
+        "pct_must": 0.18,
+        "pct_any": 0.259,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 7,
-          "mid": 29,
-          "senior": 33,
-          "lead_plus": 11,
-          "unknown": 4
+          "junior": 10,
+          "mid": 30,
+          "senior": 41,
+          "lead_plus": 12,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
+          "junior": 8,
           "mid": 17,
-          "senior": 29,
+          "senior": 33,
           "lead_plus": 9,
-          "unknown": 2
+          "unknown": 5
         },
         "by_role": {
-          "Analytics Engineer": 11,
-          "Data Engineer": 70,
-          "Big Data Engineer": 2,
-          "Data Architect": 3
+          "Data Engineer": 88,
+          "Analytics Engineer": 13,
+          "Data Architect": 3,
+          "Big Data Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 44
+            "jobs": 55
           },
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 39
           },
           {
             "city": "vietnam",
-            "jobs": 5
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Vận hành dữ liệu (DataOps): thiết lập CI/CD, GitOps và orchestration (Airflow/dbt);"
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Dimensional modelling judgement and hands-on dbt: you can state a grain, choose a key, and place logic in the right layer."
+        },
         {
           "job_id": 4112521,
           "company_slug": "qode",
@@ -2757,19 +2786,6 @@
           "quote": "Solid experience with workflow orchestration tools (e.g., Airflow, Flink, Dagster, dbt ... )."
         },
         {
-          "job_id": 4065596,
-          "company_slug": "globant",
-          "company_name": "Globant",
-          "external_id": "79272",
-          "title": "Data Engineers (GCP) - Vietnamese Only",
-          "url": "https://techjobs.vn/companies/globant/jobs/79272",
-          "apply_url": "https://career.globant.com/job/DataEngineersGCPVietnameseOnly/79272",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-27",
-          "quote": "Experience with BigQuery and dbt ."
-        },
-        {
           "job_id": 4065607,
           "company_slug": "vpbank",
           "company_name": "VPBank",
@@ -2794,19 +2810,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-21",
           "quote": "experience with dbt (or comparable) and analytical engines such as DuckDB, Spark, Snowflake or"
-        },
-        {
-          "job_id": 4049269,
-          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
-          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
-          "external_id": "13968",
-          "title": "Data Analyst",
-          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/13968",
-          "apply_url": "https://tuyendung.gpbank.com.vn/job/data-analyst-13968",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Experience with Data Pipeline/ETL and DBT ; familiarity with high-performance data formats in Lakehouse architectures (e.g., Iceberg, Delta, Hudi)."
         }
       ]
     },
@@ -2816,54 +2819,107 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 137,
-        "jobs_nice": 33,
-        "jobs_any": 170,
-        "pct_must": 0.41,
-        "pct_any": 0.509,
+        "jobs_must": 170,
+        "jobs_nice": 48,
+        "jobs_any": 218,
+        "pct_must": 0.419,
+        "pct_any": 0.537,
         "by_seniority": {
           "intern_fresher": 5,
-          "junior": 17,
-          "mid": 46,
-          "senior": 72,
-          "lead_plus": 17,
-          "unknown": 13
+          "junior": 20,
+          "mid": 50,
+          "senior": 89,
+          "lead_plus": 25,
+          "unknown": 29
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 12,
-          "mid": 40,
-          "senior": 60,
-          "lead_plus": 11,
-          "unknown": 11
+          "junior": 13,
+          "mid": 41,
+          "senior": 71,
+          "lead_plus": 17,
+          "unknown": 25
         },
         "by_role": {
-          "Data Engineer": 147,
+          "Data Engineer": 192,
           "Big Data Engineer": 11,
-          "Data Architect": 11,
-          "Analytics Engineer": 1
+          "Data Architect": 13,
+          "Analytics Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 78
+            "jobs": 102
           },
           {
             "city": "hanoi",
-            "jobs": 76
+            "jobs": 96
           },
           {
             "city": "vietnam",
-            "jobs": 4
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "ETL/ELT/CDC/API, SQL, Spark, Python;"
+        },
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on experience with Azure Databricks, using Python / PySpark and SQL for data preparation and transformation."
+        },
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong SQL expertise (ClickHouse, Spark SQL) and solid Python programming"
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "A dataframe engine at volume: Polars, duckDB, Spark and the judgement to know when not to pull the data into memory at all."
+        },
         {
           "job_id": 3214614,
           "company_slug": "gem-corp",
@@ -2904,6 +2960,19 @@
           "quote": "Proficiency in Apache-Spark, Python and SQL languages ."
         },
         {
+          "job_id": 4115382,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46124",
+          "title": "Data Engineer",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46124",
+          "apply_url": "https://careers.amaris.com/jobs/46124",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-17",
+          "quote": "Practical experience with Apache Spark and PySpark, including data transformation and processing at scale."
+        },
+        {
           "job_id": 3757598,
           "company_slug": "vnpt",
           "company_name": "VNPT",
@@ -2928,71 +2997,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-16",
           "quote": "Working knowledge of Apache Spark, Trino, Apache Iceberg, and S3-compatible object storage."
-        },
-        {
-          "job_id": 4097504,
-          "company_slug": "misa",
-          "company_name": "MISA",
-          "external_id": "6104",
-          "title": "Data Engineer (Customer Data & Analytics)",
-          "url": "https://techjobs.vn/companies/misa/jobs/6104",
-          "apply_url": "https://www.misa.vn/tuyen-dung/6104/data-engineer-customer-data-analytics",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-10",
-          "quote": "Thành thạo SQL và Python; có kinh nghiệm sử dụng Apache Spark (PySpark, Spark SQL) và các công cụ điều phối workflow như Apache Airflow."
-        },
-        {
-          "job_id": 4098054,
-          "company_slug": "gap-global",
-          "company_name": "GAP GLOBAL",
-          "external_id": "183",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/gap-global/jobs/183",
-          "apply_url": "https://hrm.gapsoftware.asia/gap/job/data-engineer-183",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Thành thạo Apache Spark (PySpark hoặc Scala)."
-        },
-        {
-          "job_id": 4089463,
-          "company_slug": "dataxight",
-          "company_name": "DataXight",
-          "external_id": "1053786177",
-          "title": "Senior Software Engineer (Cloud, Spark/Trino) - HCM",
-          "url": "https://techjobs.vn/companies/dataxight/jobs/1053786177",
-          "apply_url": "https://dataxight.com/careers/senior-software-engineer-cloud-spark-trino-hcm-1053786177",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Strong hands-on experience with distributed query engines and big data frameworks, specifically Apache Spark, Trino (formerly PrestoSQL), and Hadoop ecosystem"
-        },
-        {
-          "job_id": 4089913,
-          "company_slug": "viettel-cyber-security",
-          "company_name": "Viettel Cyber Security",
-          "external_id": "4446",
-          "title": "Data Engineer (LLM)",
-          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/4446",
-          "apply_url": "https://tuyendung.viettelsecurity.com/job/data-engineer-llm/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-07",
-          "quote": "Thành thạo Spark hoặc Ray; quen crawler, xử lý HTML/PDF"
-        },
-        {
-          "job_id": 3323439,
-          "company_slug": "vnpay",
-          "company_name": "VNPAY",
-          "external_id": "513",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/vnpay/jobs/513",
-          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-data-engineer.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-02",
-          "quote": "Làm việc với hệ sinh thái bigdata của Apache: Hadoop, Spark, Kafka, Nifi, Airflow, Flink, Kafka, Hive,..."
         }
       ]
     },
@@ -3002,54 +3006,94 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 163,
-        "jobs_nice": 39,
-        "jobs_any": 202,
+        "jobs_must": 198,
+        "jobs_nice": 47,
+        "jobs_any": 245,
         "pct_must": 0.488,
-        "pct_any": 0.605,
+        "pct_any": 0.603,
         "by_seniority": {
           "intern_fresher": 7,
-          "junior": 18,
-          "mid": 50,
-          "senior": 87,
-          "lead_plus": 24,
-          "unknown": 16
+          "junior": 21,
+          "mid": 53,
+          "senior": 101,
+          "lead_plus": 31,
+          "unknown": 32
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 12,
-          "mid": 37,
-          "senior": 80,
-          "lead_plus": 17,
-          "unknown": 14
+          "junior": 13,
+          "mid": 39,
+          "senior": 92,
+          "lead_plus": 23,
+          "unknown": 28
         },
         "by_role": {
+          "Data Engineer": 204,
           "Big Data Engineer": 12,
-          "Data Engineer": 164,
-          "Data Architect": 22,
-          "Analytics Engineer": 4
+          "Data Architect": 24,
+          "Analytics Engineer": 5
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 98
+            "jobs": 117
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 87
+            "jobs": 107
           },
           {
             "city": "vietnam",
-            "jobs": 5
+            "jobs": 7
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "Chuyên môn: thành thạo lakehouse trên cloud (Databricks trên AWS/Azure/GCP), Data Vault/Medallion, Feature Store;"
+        },
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on experience with Azure Databricks, using Python / PySpark and SQL for data preparation and transformation."
+        },
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Keep the lakehouse healthy: compaction, Z-ordering chosen from real query patterns, vacuum only inside retention, and schema evolution that does not break a consumer."
+        },
         {
           "job_id": 3214614,
           "company_slug": "gem-corp",
@@ -3090,6 +3134,19 @@
           "quote": "Proficiency in working with Text, Delta, Parquet, JSON, CSV, and XML data formats."
         },
         {
+          "job_id": 4115382,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46124",
+          "title": "Data Engineer",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46124",
+          "apply_url": "https://careers.amaris.com/jobs/46124",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-17",
+          "quote": "Experience with Apache Iceberg table format on an S3 data lake."
+        },
+        {
           "job_id": 3757598,
           "company_slug": "vnpt",
           "company_name": "VNPT",
@@ -3116,19 +3173,6 @@
           "quote": "At least 5 years of experience in systems engineering, platform engineering, Big Data, or related infrastructure engineering roles."
         },
         {
-          "job_id": 4107678,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "46089",
-          "title": "Data Engineer Consultant | ETL & Data Platforms | On-site",
-          "url": "https://techjobs.vn/companies/amaris/jobs/46089",
-          "apply_url": "https://careers.amaris.com/jobs/46089",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-14",
-          "quote": "You want to work hands-on with Python and Databricks while contributing to a connected industrial-device product built with strong engineering and DevOps practices."
-        },
-        {
           "job_id": 4097486,
           "company_slug": "misa",
           "company_name": "MISA",
@@ -3140,45 +3184,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-10",
           "quote": "Có trên 5 năm kinh nghiệm trong trong thiết kế, xây dựng, tối ưu hoặc vận hành Data Platform, Big Data Platform, Data Lake, Data Warehouse hoặc Lakehouse quy mô lớn, ưu tiên các hệ thống production có dung lượng từ hàng trăm TB đến vài PB."
-        },
-        {
-          "job_id": 4098054,
-          "company_slug": "gap-global",
-          "company_name": "GAP GLOBAL",
-          "external_id": "183",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/gap-global/jobs/183",
-          "apply_url": "https://hrm.gapsoftware.asia/gap/job/data-engineer-183",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Có kinh nghiệm làm việc với Apache Iceberg (hoặc các table format tương tự như Delta Lake, Hudi)."
-        },
-        {
-          "job_id": 4094393,
-          "company_slug": "worldquant",
-          "company_name": "WorldQuant",
-          "external_id": "4734413006",
-          "title": "Software Engineer (Data & AI)",
-          "url": "https://techjobs.vn/companies/worldquant/jobs/4734413006",
-          "apply_url": "https://job-boards.greenhouse.io/worldquant/jobs/4734413006",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-09",
-          "quote": "Storage and databases: Deep understanding of relational databases (PostgreSQL, MySQL) and analytical stores (ClickHouse, DuckDB, Spark SQL or similar); strong SQL; practical experience with Parquet, partitioning and open table formats"
-        },
-        {
-          "job_id": 4089463,
-          "company_slug": "dataxight",
-          "company_name": "DataXight",
-          "external_id": "1053786177",
-          "title": "Senior Software Engineer (Cloud, Spark/Trino) - HCM",
-          "url": "https://techjobs.vn/companies/dataxight/jobs/1053786177",
-          "apply_url": "https://dataxight.com/careers/senior-software-engineer-cloud-spark-trino-hcm-1053786177",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Strong hands-on experience with distributed query engines and big data frameworks, specifically Apache Spark, Trino (formerly PrestoSQL), and Hadoop ecosystem"
         }
       ]
     },
@@ -3188,45 +3193,46 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 63,
-        "jobs_nice": 22,
-        "jobs_any": 85,
-        "pct_must": 0.189,
-        "pct_any": 0.254,
+        "jobs_must": 78,
+        "jobs_nice": 30,
+        "jobs_any": 108,
+        "pct_must": 0.192,
+        "pct_any": 0.266,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 11,
-          "mid": 25,
-          "senior": 36,
-          "lead_plus": 9,
-          "unknown": 3
+          "junior": 14,
+          "mid": 27,
+          "senior": 44,
+          "lead_plus": 12,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 17,
-          "senior": 32,
-          "lead_plus": 8,
-          "unknown": 1
+          "junior": 8,
+          "mid": 18,
+          "senior": 37,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "by_role": {
-          "Analytics Engineer": 8,
-          "Data Engineer": 72,
+          "Data Engineer": 92,
+          "Analytics Engineer": 11,
           "Data Architect": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 42
+            "jobs": 56
           },
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 39
           },
           {
             "city": "vietnam",
@@ -3235,6 +3241,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Experience working with OLAP / columnar databases (ClickHouse, BigQuery, or equivalent)"
+        },
         {
           "job_id": 3214614,
           "company_slug": "gem-corp",
@@ -3301,19 +3320,6 @@
           "quote": "Experience with AWS and cloud services such as S3, Redshift, EMR, and Glue."
         },
         {
-          "job_id": 4065596,
-          "company_slug": "globant",
-          "company_name": "Globant",
-          "external_id": "79272",
-          "title": "Data Engineers (GCP) - Vietnamese Only",
-          "url": "https://techjobs.vn/companies/globant/jobs/79272",
-          "apply_url": "https://career.globant.com/job/DataEngineersGCPVietnameseOnly/79272",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-27",
-          "quote": "Experience with BigQuery and dbt ."
-        },
-        {
           "job_id": 4065607,
           "company_slug": "vpbank",
           "company_name": "VPBank",
@@ -3373,53 +3379,67 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 59,
-        "jobs_nice": 43,
-        "jobs_any": 102,
-        "pct_must": 0.177,
-        "pct_any": 0.305,
+        "jobs_must": 79,
+        "jobs_nice": 53,
+        "jobs_any": 132,
+        "pct_must": 0.195,
+        "pct_any": 0.325,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 10,
-          "mid": 29,
-          "senior": 43,
-          "lead_plus": 10,
-          "unknown": 9
+          "junior": 13,
+          "mid": 32,
+          "senior": 53,
+          "lead_plus": 14,
+          "unknown": 19
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 7,
-          "mid": 14,
-          "senior": 25,
-          "lead_plus": 5,
-          "unknown": 8
+          "junior": 8,
+          "mid": 16,
+          "senior": 30,
+          "lead_plus": 8,
+          "unknown": 17
         },
         "by_role": {
-          "Data Engineer": 83,
-          "Big Data Engineer": 8,
-          "Data Architect": 11
+          "Data Engineer": 114,
+          "Big Data Engineer": 6,
+          "Data Architect": 12
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 54
+            "jobs": 67
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 42
+            "jobs": 56
           },
           {
-            "city": "singapore",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "các công nghệ open-source (Kafka, Presto, Hive) và hệ CSDL SQL/NoSQL/Graph;"
+        },
         {
           "job_id": 3757598,
           "company_slug": "vnpt",
@@ -3486,19 +3506,6 @@
           "quote": "Solid understanding of RESTful APIs, JSON, XML, and integration protocols such as HTTP, FTP, and Kafka."
         },
         {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Strong experience with big data tools (Spark, Kafka, Flink, Hive, etc.)."
-        },
-        {
           "job_id": 4038480,
           "company_slug": "vpbank",
           "company_name": "VPBank",
@@ -3510,19 +3517,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-17",
           "quote": "các dịch vụ xử lý dữ liệu và luồng dữ liệu dạng batch/stream, quản lý luồng vận hành ETL, ELT: SSIS, Datastage, ODI, Kafka, Spark, Nifi, Airflow, DBT, Databrick, Redshift v.v..."
-        },
-        {
-          "job_id": 4011051,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41587",
-          "title": "Kỹ sư Dữ liệu - Kỹ sư Dữ liệu",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41587",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41587",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng thành thạo một trong các framework, thư viện lưu trữ, xử lý dữ liệu lớn (Hadoop, Spark, Kafka, Nifi)"
         },
         {
           "job_id": 3974436,
@@ -3549,6 +3543,19 @@
           "seniority": "senior",
           "seen_at": "2026-10-10",
           "quote": "Hands-on proficiency with major big data storage and processing frameworks/libraries (Hadoop, Spark, Kafka, Zookeeper, etc.)."
+        },
+        {
+          "job_id": 3858315,
+          "company_slug": "home-credit",
+          "company_name": "Home Credit Vietnam",
+          "external_id": "it-data-engineer",
+          "title": "IT Data Engineer",
+          "url": "https://techjobs.vn/companies/home-credit/jobs/it-data-engineer",
+          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.67380d5e90d94adf91c4df2a7ef7032b30ce741a6431e7f7b33c52fdc97934aed2a8baa387f67710",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-29",
+          "quote": "Kafka (proficient): creates and configures topics; builds producers and consumers in production; understands partitioning, consumer groups, offsets and schema management; handles late, duplicate or out-of-order events."
         }
       ]
     },
@@ -3558,45 +3565,46 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 42,
-        "jobs_nice": 9,
-        "jobs_any": 51,
-        "pct_must": 0.126,
-        "pct_any": 0.153,
+        "jobs_must": 53,
+        "jobs_nice": 17,
+        "jobs_any": 70,
+        "pct_must": 0.131,
+        "pct_any": 0.172,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
-          "mid": 12,
-          "senior": 25,
-          "lead_plus": 5,
-          "unknown": 5
+          "junior": 7,
+          "mid": 14,
+          "senior": 28,
+          "lead_plus": 7,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
-          "mid": 9,
-          "senior": 21,
-          "lead_plus": 3,
-          "unknown": 5
+          "junior": 6,
+          "mid": 10,
+          "senior": 22,
+          "lead_plus": 4,
+          "unknown": 11
         },
         "by_role": {
-          "Data Engineer": 41,
+          "Data Engineer": 60,
           "Big Data Engineer": 4,
           "Data Architect": 6
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 28
+            "jobs": 39
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 21
+            "jobs": 28
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -3651,7 +3659,7 @@
           "external_id": "data-engineer-data-platform-zalo",
           "title": "Data Engineer, Data Platform, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/data-engineer-data-platform-zalo",
-          "apply_url": "https://zalo.careers/job/data-engineer-data-platform-zalo-n-gkVoMORxW5WVA4ep",
+          "apply_url": "https://zalo.careers/job/data-engineer-data-platform-zalo-n-UH0pPoFJr2Dfzzzs",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-11-19",
@@ -3743,54 +3751,68 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 81,
-        "jobs_nice": 32,
-        "jobs_any": 113,
-        "pct_must": 0.243,
-        "pct_any": 0.338,
+        "jobs_must": 100,
+        "jobs_nice": 43,
+        "jobs_any": 143,
+        "pct_must": 0.246,
+        "pct_any": 0.352,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
-          "mid": 30,
-          "senior": 58,
-          "lead_plus": 14,
-          "unknown": 4
+          "junior": 9,
+          "mid": 34,
+          "senior": 70,
+          "lead_plus": 19,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 20,
-          "senior": 48,
-          "lead_plus": 10,
-          "unknown": 2
+          "mid": 23,
+          "senior": 54,
+          "lead_plus": 13,
+          "unknown": 9
         },
         "by_role": {
-          "Big Data Engineer": 1,
-          "Data Engineer": 97,
+          "Big Data Engineer": 3,
+          "Data Engineer": 124,
           "Analytics Engineer": 2,
-          "Data Architect": 13
+          "Data Architect": 14
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 60
+            "jobs": 78
           },
           {
             "city": "hanoi",
-            "jobs": 43
+            "jobs": 52
           },
           {
-            "city": "singapore",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "One cloud in depth: Azure, AWS or GCP including storage, identity, secrets, and the networking that makes a private endpoint actually work."
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -3818,17 +3840,17 @@
           "quote": "AWS infrastructure experience, specifically working with S3."
         },
         {
-          "job_id": 4108212,
-          "company_slug": "airr-labs",
-          "company_name": "Airr Labs",
-          "external_id": "6b1fc2113523d9657d3b3813",
-          "title": "Data Platform Lead (CDP)",
-          "url": "https://techjobs.vn/companies/airr-labs/jobs/6b1fc2113523d9657d3b3813",
-          "apply_url": "https://boards.briohr.com/airrlabs-y7wy65dwij/details/6b1fc2113523d9657d3b3813",
+          "job_id": 4115382,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46124",
+          "title": "Data Engineer",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46124",
+          "apply_url": "https://careers.amaris.com/jobs/46124",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "Hands-on AWS (S3, Lambda) and an analytical database (SingleStore, Snowflake, BigQuery, ClickHouse, Redshift or similar)"
+          "seniority": "mid",
+          "seen_at": "2026-12-17",
+          "quote": "Hands-on experience with AWS services, especially Amazon S3, Amazon Redshift, and Amazon Athena."
         },
         {
           "job_id": 4092344,
@@ -3883,6 +3905,19 @@
           "quote": "Experience with Cloud platforms (AWS / Azure / GCP) and cloud-based data architectures."
         },
         {
+          "job_id": 4049138,
+          "company_slug": "airr-labs",
+          "company_name": "Airr Labs",
+          "external_id": "69dcc7cc4805ed199572a66a",
+          "title": "Senior Data Platform Engineer",
+          "url": "https://techjobs.vn/companies/airr-labs/jobs/69dcc7cc4805ed199572a66a",
+          "apply_url": "https://boards.briohr.com/airrlabs-y7wy65dwij/details/69dcc7cc4805ed199572a66a",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-21",
+          "quote": "Hands-on AWS (S3, Lambda) and an analytical database (SingleStore, Snowflake, BigQuery, ClickHouse, Redshift or similar)."
+        },
+        {
           "job_id": 4046109,
           "company_slug": "caddi-vietnam-co-ltd",
           "company_name": "Caddi Vietnam Co Ltd",
@@ -3894,32 +3929,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Experience in development using public cloud platforms such as Google Cloud, AWS, etc."
-        },
-        {
-          "job_id": 4044352,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "45850",
-          "title": "Data Engineer (Middle/Senior)",
-          "url": "https://techjobs.vn/companies/amaris/jobs/45850",
-          "apply_url": "https://careers.amaris.com/jobs/45850",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-19",
-          "quote": "Strong SQL and Python skills for data processing, transformation, and automation, with experience using at least one cloud platform: Azure, AWS, or GCP."
-        },
-        {
-          "job_id": 4028463,
-          "company_slug": "hitachi-digital-services",
-          "company_name": "Hitachi Digital Services",
-          "external_id": "R0151528",
-          "title": "Senior Data Architect",
-          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0151528",
-          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Data-Architect_R0151528",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-13",
-          "quote": "Hands-on experience designing data lakehouse solutions on AWS."
         }
       ]
     },
@@ -3929,54 +3938,68 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "optional",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 56,
-        "jobs_nice": 27,
-        "jobs_any": 83,
-        "pct_must": 0.168,
-        "pct_any": 0.249,
+        "jobs_must": 64,
+        "jobs_nice": 35,
+        "jobs_any": 99,
+        "pct_must": 0.158,
+        "pct_any": 0.244,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 4,
-          "mid": 23,
-          "senior": 42,
-          "lead_plus": 9,
-          "unknown": 2
+          "junior": 5,
+          "mid": 25,
+          "senior": 50,
+          "lead_plus": 10,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
-          "mid": 16,
-          "senior": 31,
+          "mid": 17,
+          "senior": 34,
           "lead_plus": 6,
-          "unknown": 1
+          "unknown": 5
         },
         "by_role": {
-          "Data Engineer": 68,
+          "Data Engineer": 83,
           "Analytics Engineer": 4,
-          "Data Architect": 10,
+          "Data Architect": 11,
           "Big Data Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 44
+            "jobs": 55
           },
           {
             "city": "hanoi",
-            "jobs": 27
+            "jobs": 31
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Apache Airflow on AKS orchestrates it, dbt Core models it, and the warehouse is moving from Microsoft Fabric Warehouse to Azure Database for PostgreSQL while all of that stays running."
+        },
         {
           "job_id": 4092344,
           "company_slug": "qode",
@@ -4093,19 +4116,6 @@
           "seniority": "senior",
           "seen_at": "2026-06-01",
           "quote": "Experience working with Cloud services using one or more Cloud providers such as Azure, GCP, or AWS."
-        },
-        {
-          "job_id": 2761424,
-          "company_slug": "temus",
-          "company_name": "Temus",
-          "external_id": "5082560008",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/temus/jobs/5082560008",
-          "apply_url": "https://job-boards.greenhouse.io/temus/jobs/5082560008",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-01-23",
-          "quote": "Strong experience with cloud data services (AWS, Azure, GCP) including migration strategies and optimization"
         }
       ]
     },
@@ -4115,53 +4125,67 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 51,
-        "jobs_nice": 22,
-        "jobs_any": 73,
-        "pct_must": 0.153,
-        "pct_any": 0.219,
+        "jobs_must": 61,
+        "jobs_nice": 31,
+        "jobs_any": 92,
+        "pct_must": 0.15,
+        "pct_any": 0.227,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 5,
-          "mid": 18,
-          "senior": 38,
-          "lead_plus": 7,
-          "unknown": 4
+          "junior": 6,
+          "mid": 20,
+          "senior": 45,
+          "lead_plus": 11,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 13,
-          "senior": 31,
-          "lead_plus": 5,
-          "unknown": 2
+          "mid": 14,
+          "senior": 33,
+          "lead_plus": 7,
+          "unknown": 7
         },
         "by_role": {
-          "Data Engineer": 62,
+          "Data Engineer": 80,
           "Analytics Engineer": 1,
-          "Data Architect": 10
+          "Data Architect": 11
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 34
+            "jobs": 49
           },
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 33
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "One cloud in depth: Azure, AWS or GCP including storage, identity, secrets, and the networking that makes a private endpoint actually work."
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -4213,19 +4237,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-05",
           "quote": "Experience with Cloud platforms (AWS / Azure / GCP) and cloud-based data architectures."
-        },
-        {
-          "job_id": 4065596,
-          "company_slug": "globant",
-          "company_name": "Globant",
-          "external_id": "79272",
-          "title": "Data Engineers (GCP) - Vietnamese Only",
-          "url": "https://techjobs.vn/companies/globant/jobs/79272",
-          "apply_url": "https://career.globant.com/job/DataEngineersGCPVietnameseOnly/79272",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-27",
-          "quote": "Hands-on experience with Google Cloud Platform (GCP) ."
         },
         {
           "job_id": 4046109,
@@ -4300,54 +4311,67 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 35,
-        "jobs_nice": 22,
-        "jobs_any": 57,
-        "pct_must": 0.105,
-        "pct_any": 0.171,
+        "jobs_must": 48,
+        "jobs_nice": 24,
+        "jobs_any": 72,
+        "pct_must": 0.118,
+        "pct_any": 0.177,
         "by_seniority": {
           "intern_fresher": 4,
           "junior": 9,
-          "mid": 19,
-          "senior": 20,
-          "lead_plus": 3,
-          "unknown": 2
+          "mid": 21,
+          "senior": 28,
+          "lead_plus": 2,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
-          "mid": 13,
-          "senior": 13,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 15,
+          "senior": 20,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "by_role": {
-          "Data Engineer": 54,
-          "Big Data Engineer": 1,
+          "Data Engineer": 69,
           "Data Architect": 1,
-          "Analytics Engineer": 1
+          "Analytics Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 38
           },
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 27
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
+            "city": "da-nang",
             "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Containers and Kubernetes: an image, a pod spec, a resource limit, and what happens when the limit is wrong."
+        },
         {
           "job_id": 4107678,
           "company_slug": "amaris",
@@ -4373,19 +4397,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-09",
           "quote": "Operations: Hands-on experience with Docker, Kubernetes, CI/CD and observability – metrics, structured logs and distributed tracing (e.g. OpenTelemetry, Prometheus, Grafana, ELK) – and a methodical approach to diagnosing production issues"
-        },
-        {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Familiarity with CI/CD, Docker, Git, and automation in data workflows."
         },
         {
           "job_id": 4020795,
@@ -4472,7 +4483,7 @@
           "external_id": "senior-data-engineer-adtima",
           "title": "Senior Data Engineer, Adtima",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-engineer-adtima",
-          "apply_url": "https://zalo.careers/job/senior-data-engineer-adtima-n-eKaU7W2AlI2Iy906",
+          "apply_url": "https://zalo.careers/job/senior-data-engineer-adtima-n-VPeNMHKvAqrRa0yi",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-08-07",
@@ -4486,45 +4497,47 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 30,
-        "jobs_nice": 23,
-        "jobs_any": 53,
-        "pct_must": 0.09,
-        "pct_any": 0.159,
+        "jobs_must": 42,
+        "jobs_nice": 28,
+        "jobs_any": 70,
+        "pct_must": 0.103,
+        "pct_any": 0.172,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 5,
-          "mid": 16,
-          "senior": 23,
-          "lead_plus": 6,
-          "unknown": 2
+          "junior": 6,
+          "mid": 17,
+          "senior": 31,
+          "lead_plus": 9,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
-          "mid": 9,
-          "senior": 16,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 10,
+          "senior": 21,
+          "lead_plus": 5,
+          "unknown": 4
         },
         "by_role": {
           "Big Data Engineer": 6,
-          "Data Engineer": 46,
-          "Data Architect": 1
+          "Data Engineer": 61,
+          "Data Architect": 2,
+          "Analytics Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 26
+            "jobs": 36
           },
           {
             "city": "hanoi",
-            "jobs": 22
+            "jobs": 29
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -4533,6 +4546,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Apache Airflow on AKS orchestrates it, dbt Core models it, and the warehouse is moving from Microsoft Fabric Warehouse to Azure Database for PostgreSQL while all of that stays running."
+        },
         {
           "job_id": 4128074,
           "company_slug": "sotatek",
@@ -4649,19 +4675,6 @@
           "seniority": "mid",
           "seen_at": "2026-08-09",
           "quote": "Hands-on experience with dbt and Airflow for data transformation and workflow orchestration, including running Airflow on Kubernetes (AWS EKS) ."
-        },
-        {
-          "job_id": 954670,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "senior-data-engineer-adtima",
-          "title": "Senior Data Engineer, Adtima",
-          "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-engineer-adtima",
-          "apply_url": "https://zalo.careers/job/senior-data-engineer-adtima-n-eKaU7W2AlI2Iy906",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-07",
-          "quote": "Proficiency with orchestration and deployment workflows: Airflow, Docker/containerization, CI/CD, and Kubernetes (K8s);"
         }
       ]
     },
@@ -4671,54 +4684,68 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "core",
         "senior": "core",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 90,
-        "jobs_nice": 17,
-        "jobs_any": 107,
-        "pct_must": 0.269,
-        "pct_any": 0.32,
+        "jobs_must": 110,
+        "jobs_nice": 23,
+        "jobs_any": 133,
+        "pct_must": 0.271,
+        "pct_any": 0.328,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 9,
+          "junior": 10,
           "mid": 34,
-          "senior": 50,
-          "lead_plus": 9,
-          "unknown": 4
+          "senior": 65,
+          "lead_plus": 12,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 6,
           "mid": 28,
-          "senior": 45,
-          "lead_plus": 7,
-          "unknown": 3
+          "senior": 56,
+          "lead_plus": 9,
+          "unknown": 10
         },
         "by_role": {
-          "Data Engineer": 98,
+          "Data Engineer": 124,
           "Data Architect": 3,
-          "Big Data Engineer": 2,
-          "Analytics Engineer": 4
+          "Analytics Engineer": 5,
+          "Big Data Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 55
+            "jobs": 69
           },
           {
             "city": "hanoi",
-            "jobs": 38
+            "jobs": 45
           },
           {
             "city": "vietnam",
-            "jobs": 5
+            "jobs": 7
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 1510687,
+          "company_slug": "ocb",
+          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
+          "external_id": "01000000-173c-c29f-0746-08dee7b81324",
+          "title": "TRƯỞNG PHÒNG KIẾN TRÚC VÀ NỀN TẢNG DỮ LIỆU",
+          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-173c-c29f-0746-08dee7b81324",
+          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/yJk7GP",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-24",
+          "quote": "CI/CD, orchestration, observability, FinOps và các khung ITIL 4/SRE."
+        },
         {
           "job_id": 4125922,
           "company_slug": "epam",
@@ -4835,19 +4862,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-27",
           "quote": "Define engineering standards for SQL, dbt, Airflow, NiFi, testing, documentation, and CI/CD."
-        },
-        {
-          "job_id": 4049310,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "data-engineer",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/data-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/data-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Familiarity with CI/CD, Docker, Git, and automation in data workflows."
         }
       ]
     },
@@ -4857,54 +4871,68 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "optional",
         "mid": "recommended",
         "senior": "recommended",
         "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 28,
-        "jobs_nice": 22,
-        "jobs_any": 50,
-        "pct_must": 0.084,
-        "pct_any": 0.15,
+        "jobs_must": 33,
+        "jobs_nice": 32,
+        "jobs_any": 65,
+        "pct_must": 0.081,
+        "pct_any": 0.16,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 16,
-          "senior": 22,
+          "junior": 2,
+          "mid": 17,
+          "senior": 31,
           "lead_plus": 10,
-          "unknown": 1
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 10,
-          "senior": 15,
+          "mid": 11,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Data Engineer": 45,
+          "Data Engineer": 59,
           "Big Data Engineer": 3,
-          "Data Architect": 1,
+          "Data Architect": 2,
           "Analytics Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 36
           },
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 18
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Run the platform underneath: AKS workloads, Helm or Kustomize, Terraform, image builds and CI/CD, Key Vault and managed identity, least-privilege access to every store you touch."
+        },
         {
           "job_id": 4112272,
           "company_slug": "qode",
@@ -4930,19 +4958,6 @@
           "seniority": "unknown",
           "seen_at": "2026-12-08",
           "quote": "Work closely with the team to ensure data models align with stakeholder expectations and practical engineering patterns in DBT and Terraform"
-        },
-        {
-          "job_id": 4065596,
-          "company_slug": "globant",
-          "company_name": "Globant",
-          "external_id": "79272",
-          "title": "Data Engineers (GCP) - Vietnamese Only",
-          "url": "https://techjobs.vn/companies/globant/jobs/79272",
-          "apply_url": "https://career.globant.com/job/DataEngineersGCPVietnameseOnly/79272",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-27",
-          "quote": "Manage and maintain cloud infrastructure using Terraform ."
         },
         {
           "job_id": 4051933,
@@ -5043,46 +5058,47 @@
       ],
       "tier": "core",
       "tier_by_level": {
+        "junior": "core",
         "mid": "core",
         "senior": "core",
         "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 129,
-        "jobs_nice": 14,
-        "jobs_any": 143,
-        "pct_must": 0.386,
-        "pct_any": 0.428,
+        "jobs_must": 143,
+        "jobs_nice": 20,
+        "jobs_any": 163,
+        "pct_must": 0.352,
+        "pct_any": 0.401,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 12,
-          "mid": 36,
-          "senior": 67,
-          "lead_plus": 23,
-          "unknown": 3
+          "mid": 38,
+          "senior": 78,
+          "lead_plus": 22,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 10,
-          "mid": 31,
-          "senior": 62,
-          "lead_plus": 21,
-          "unknown": 3
+          "mid": 33,
+          "senior": 70,
+          "lead_plus": 20,
+          "unknown": 8
         },
         "by_role": {
-          "Analytics Engineer": 6,
-          "Data Engineer": 110,
-          "Data Architect": 22,
-          "Big Data Engineer": 5
+          "Data Engineer": 126,
+          "Analytics Engineer": 8,
+          "Data Architect": 25,
+          "Big Data Engineer": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 73
+            "jobs": 81
           },
           {
             "city": "hanoi",
-            "jobs": 57
+            "jobs": 68
           },
           {
             "city": "vietnam",
@@ -5091,6 +5107,45 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133442,
+          "company_slug": "eastgate-software",
+          "company_name": "Eastgate Software",
+          "external_id": "5818",
+          "title": "Data Engineer (Data & AI)",
+          "url": "https://techjobs.vn/companies/eastgate-software/jobs/5818",
+          "apply_url": "https://careers.eastgate-software.com/job/data-engineer-data-ai-5818",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Use Unity Catalog to manage data governance, including access controls, lineage, metadata and data discoverability."
+        },
+        {
+          "job_id": 4134129,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-analytics-engineer-adtima",
+          "title": "Senior Analytics Engineer, Adtima",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-analytics-engineer-adtima",
+          "apply_url": "https://zalo.careers/job/senior-analytics-engineer-adtima-n-GZA-1fFF42NYo9aH",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Knowledge of data quality and governance practices (validation frameworks, access control, data freshness monitoring)"
+        },
+        {
+          "job_id": 4131424,
+          "company_slug": "ngan-hang-tmcp-sai-gon-ha-noi-shb",
+          "company_name": "Ngan Hang Tmcp Sai Gon Ha Noi Shb",
+          "external_id": "35ac2392",
+          "title": "Data Engineer - Dự án CNTT",
+          "url": "https://techjobs.vn/companies/ngan-hang-tmcp-sai-gon-ha-noi-shb/jobs/35ac2392",
+          "apply_url": "https://tuyendung.shb.com.vn/viec-lam/data-engineer-du-an-cntt.35ac2392.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Ưu tiên: Ứng viên có chứng chỉ liên quan đến Data Governance, Data Quality, Data Management."
+        },
         {
           "job_id": 4125922,
           "company_slug": "epam",
@@ -5181,45 +5236,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Experience implementing initiatives to improve data quality for data-centric ML model improvement."
-        },
-        {
-          "job_id": 4043908,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "data-engineer-data-platform-zalo",
-          "title": "Data Engineer, Data Platform, Zalo",
-          "url": "https://techjobs.vn/companies/zalo/jobs/data-engineer-data-platform-zalo",
-          "apply_url": "https://zalo.careers/job/data-engineer-data-platform-zalo-n-gkVoMORxW5WVA4ep",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-19",
-          "quote": "Experience in building API, software services/tools for data management, data governance"
-        },
-        {
-          "job_id": 4044352,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "45850",
-          "title": "Data Engineer (Middle/Senior)",
-          "url": "https://techjobs.vn/companies/amaris/jobs/45850",
-          "apply_url": "https://careers.amaris.com/jobs/45850",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-19",
-          "quote": "Understanding of ETL/ELT, data warehousing, data modeling, data quality, and secure data handling practices."
-        },
-        {
-          "job_id": 4028463,
-          "company_slug": "hitachi-digital-services",
-          "company_name": "Hitachi Digital Services",
-          "external_id": "R0151528",
-          "title": "Senior Data Architect",
-          "url": "https://techjobs.vn/companies/hitachi-digital-services/jobs/R0151528",
-          "apply_url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Ho-Chi-Minh-City-Ho-Chi-Minh-Vietnam/Senior-Data-Architect_R0151528",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-13",
-          "quote": "Expertise in S3, Glue Data Catalog, Athena, Parquet, and preferably Apache Iceberg."
         }
       ]
     },
@@ -5229,42 +5245,43 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
+        "junior": "recommended",
         "mid": "optional",
         "senior": "recommended",
         "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 35,
-        "jobs_nice": 23,
-        "jobs_any": 58,
-        "pct_must": 0.105,
-        "pct_any": 0.174,
+        "jobs_must": 41,
+        "jobs_nice": 26,
+        "jobs_any": 67,
+        "pct_must": 0.101,
+        "pct_any": 0.165,
         "by_seniority": {
           "intern_fresher": 4,
           "junior": 9,
           "mid": 11,
-          "senior": 26,
-          "lead_plus": 4,
-          "unknown": 4
+          "senior": 30,
+          "lead_plus": 5,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 4,
           "mid": 7,
-          "senior": 18,
-          "lead_plus": 1,
-          "unknown": 3
+          "senior": 20,
+          "lead_plus": 2,
+          "unknown": 6
         },
         "by_role": {
           "Analytics Engineer": 7,
+          "Data Engineer": 55,
           "Data Architect": 4,
-          "Data Engineer": 46,
           "Big Data Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 29
+            "jobs": 34
           },
           {
             "city": "hanoi",
@@ -5272,7 +5289,7 @@
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -5336,7 +5353,7 @@
           "external_id": "senior-data-engineer-zalo",
           "title": "Senior Data Engineer, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-data-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/senior-data-engineer-zalo-n-EiS_CiDTRtJAgsHm",
+          "apply_url": "https://zalo.careers/job/senior-data-engineer-zalo-n-E_On95sme31LTwKY",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-08-17",
@@ -5369,6 +5386,19 @@
           "quote": "Experience with BI tools (e.g., Power BI, Tableau, QlikView)."
         },
         {
+          "job_id": 4131271,
+          "company_slug": "opswat",
+          "company_name": "OPSWAT",
+          "external_id": "4766764005",
+          "title": "Senior Data Engineer",
+          "url": "https://techjobs.vn/companies/opswat/jobs/4766764005",
+          "apply_url": "https://www.opswat.com/jobs/4766764005?gh_jid=4766764005",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Superset, Zenlytic, Power BI, or another tool where you owned the semantic model rather than only the chart."
+        },
+        {
           "job_id": 4125922,
           "company_slug": "epam",
           "company_name": "EPAM",
@@ -5393,19 +5423,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-16",
           "quote": "Có kinh nghiệm phát triển ETL hoặc báo cáo như: SQL, DataStage, Tableau, PowerBI, Python.."
-        },
-        {
-          "job_id": 4098054,
-          "company_slug": "gap-global",
-          "company_name": "GAP GLOBAL",
-          "external_id": "183",
-          "title": "Data Engineer",
-          "url": "https://techjobs.vn/companies/gap-global/jobs/183",
-          "apply_url": "https://hrm.gapsoftware.asia/gap/job/data-engineer-183",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Có kinh nghiệm làm dự án báo cáo, BI (Power BI, Tableau, QuickSight, Superset…)."
         }
       ]
     }

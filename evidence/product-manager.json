@@ -1,27 +1,29 @@
 {
   "schema_version": 2,
   "roadmap": "product-manager",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 422,
-  "open_jobs": 205,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 567,
+  "open_jobs": 195,
   "sample": "ok",
-  "companies": 119,
+  "companies": 146,
   "jobs_by_seniority": {
-    "intern_fresher": 16,
-    "junior": 35,
-    "mid": 74,
-    "senior": 164,
-    "lead_plus": 109,
-    "unknown": 24
+    "intern_fresher": 19,
+    "junior": 38,
+    "mid": 80,
+    "senior": 192,
+    "lead_plus": 144,
+    "unknown": 94
   },
   "ranked_levels": [
     "junior",
     "mid",
-    "senior"
+    "senior",
+    "lead_plus"
   ],
   "jobs_by_role": {
-    "Product Manager": 422
+    "Product Manager": 561,
+    "Product": 6
   },
   "topics": {
     "product-management": {
@@ -32,41 +34,42 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 193,
+        "jobs_must": 232,
         "jobs_nice": 3,
-        "jobs_any": 196,
-        "pct_must": 0.457,
-        "pct_any": 0.464,
+        "jobs_any": 235,
+        "pct_must": 0.409,
+        "pct_any": 0.414,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 17,
-          "mid": 33,
-          "senior": 81,
-          "lead_plus": 51,
-          "unknown": 13
+          "junior": 15,
+          "mid": 38,
+          "senior": 91,
+          "lead_plus": 59,
+          "unknown": 31
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 17,
-          "mid": 32,
-          "senior": 81,
-          "lead_plus": 51,
-          "unknown": 12
+          "junior": 15,
+          "mid": 37,
+          "senior": 91,
+          "lead_plus": 59,
+          "unknown": 30
         },
         "by_role": {
-          "Product Manager": 196
+          "Product Manager": 235
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 115
+            "jobs": 135
           },
           {
             "city": "hanoi",
-            "jobs": 40
+            "jobs": 54
           },
           {
             "city": "remote-worldwide",
@@ -76,13 +79,52 @@
       },
       "citations": [
         {
+          "job_id": 4133666,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/product-manager",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Product%20Manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Có từ 03 năm kinh nghiệm trong Product Management, Chief Product Officer."
+        },
+        {
+          "job_id": 4131051,
+          "company_slug": "hifriendz",
+          "company_name": "Hifriendz",
+          "external_id": "product-manager",
+          "title": "Quản lý Sản phẩm (Product Manager)",
+          "url": "https://techjobs.vn/companies/hifriendz/jobs/product-manager",
+          "apply_url": "https://hifriendz.com/tuyen-dung?role=product-manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Từ 4 năm làm quản lý sản phẩm, đã phát hành phần mềm B2B/SaaS hoặc sàn giao dịch mà người dùng thật phụ thuộc trên môi trường thật — không phải bản mẫu hay bản demo nội bộ."
+        },
+        {
+          "job_id": 4131325,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-manager-b2b-saas",
+          "title": "Product Manager (B2B SaaS)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-manager-b2b-saas",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-manager-b2b-saas/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Có từ 3 năm kinh nghiệm trong lĩnh vực phát triển sản phẩm phần mềm, ưu tiên đã đảm nhiệm vai trò Product Manager hoặc Product Owner. Ứng viên xuất phát từ BA có kinh nghiệm thực tế về quản lý sản phẩm cũng có thể phù hợp."
+        },
+        {
           "job_id": 4124398,
           "company_slug": "zalo",
           "company_name": "Zalo",
           "external_id": "product-manager-life-services",
           "title": "Product Manager, Life Services",
           "url": "https://techjobs.vn/companies/zalo/jobs/product-manager-life-services",
-          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-fv2VD3a4x2kjeKKi",
+          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-zis5ItOo_5Upoayl",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-21",
@@ -113,32 +155,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-17",
           "quote": "Minimum of 12 years of Banking experience, with at least 5 years in a senior Product Management or Cash Management Sales leadership capacity within a bank or financial institution"
-        },
-        {
-          "job_id": 4113442,
-          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
-          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
-          "external_id": "BPF5JB",
-          "title": "Product Strategy Lead",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/BPF5JB",
-          "apply_url": "https://mdpc.vn/jobs/product-strategy-lead",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "7+ years in product management or strategy roles within fintech or banking."
-        },
-        {
-          "job_id": 4107757,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120230",
-          "title": "Customer Program Delivery Senior Manager",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120230",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Customer-Program-Delivery-Senior-Manager_26120230",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "Customer program product ownership and development: Act as product owner for customer programs;"
         },
         {
           "job_id": 4108202,
@@ -191,19 +207,6 @@
           "seniority": "junior",
           "seen_at": "2026-12-10",
           "quote": "Triển khai công việc theo sự phân công của Product manager phụ trách sản phẩm Tài chính khối Cơ quan nhà nước, bao gồm:"
-        },
-        {
-          "job_id": 4097579,
-          "company_slug": "sapo",
-          "company_name": "Sapo Technology",
-          "external_id": "4032",
-          "title": "Senior Product Manager – Sabi Work",
-          "url": "https://techjobs.vn/companies/sapo/jobs/4032",
-          "apply_url": "https://tuyendung.sapo.vn/co-hoi-viec-lam/senior-product-manager-sabi-work-a4032.html",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-10",
-          "quote": "Tối thiểu 4 năm kinh nghiệm Product Management, ưu tiên người từng trực tiếp phụ trách sản phẩm từ ý tưởng đến ra mắt hoặc tăng trưởng"
         }
       ]
     },
@@ -215,41 +218,42 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 69,
-        "jobs_nice": 0,
-        "jobs_any": 69,
-        "pct_must": 0.164,
-        "pct_any": 0.164,
+        "jobs_must": 91,
+        "jobs_nice": 1,
+        "jobs_any": 92,
+        "pct_must": 0.16,
+        "pct_any": 0.162,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
-          "mid": 9,
-          "senior": 24,
-          "lead_plus": 30,
-          "unknown": 3
+          "mid": 10,
+          "senior": 28,
+          "lead_plus": 39,
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
-          "mid": 9,
-          "senior": 24,
-          "lead_plus": 30,
-          "unknown": 3
+          "mid": 10,
+          "senior": 27,
+          "lead_plus": 39,
+          "unknown": 12
         },
         "by_role": {
-          "Product Manager": 69
+          "Product Manager": 92
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 35
+            "jobs": 45
           },
           {
             "city": "hanoi",
-            "jobs": 22
+            "jobs": 30
           },
           {
             "city": "remote-worldwide",
@@ -259,17 +263,17 @@
       },
       "citations": [
         {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
+          "job_id": 4133666,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/product-manager",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Product%20Manager",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "1. Product Vision, Strategy & Roadmap"
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Xây dựng và chịu trách nhiệm product vision, product strategy và roadmap tổng thể cho hệ sinh thái sản phẩm SaaS hoặc Thương mại điện tử trong lĩnh vực ô tô / phụ tùng / aftermarket."
         },
         {
           "job_id": 4097579,
@@ -304,7 +308,7 @@
           "external_id": "senior-product-specialist-zalo-games",
           "title": "(Senior) Product Specialist, Zalo Games",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-zalo-games",
-          "apply_url": "https://zalo.careers/job/senior-product-specialist-zalo-games-n-S5zmUT0Y-cgJJhqa",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-zalo-games-n-1ILYK5Z5Jrvkqnev",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-30",
@@ -322,19 +326,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-10-05",
           "quote": "As Principal Product Manager, B2C , you will set the product vision and strategy for ELSA's consumer business, the experience that millions of learners use to improve their English with AI."
-        },
-        {
-          "job_id": 3757569,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5076",
-          "title": "Chuyên viên Quản lý sản phẩm (PdM)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5076",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/chuyen-vien-quan-ly-san-pham-pdm-jid5076.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Chịu trách nhiệm báo cáo Lãnh đạo đơn vị, Lãnh đạo Công ty, Ban CLSP về kết quả thực hiện theo roadmap trong Product Strategy. Chủ trì theo dõi hiệu quả SPDV, báo cáo định kỳ Product KPI cho Công ty."
         },
         {
           "job_id": 2937341,
@@ -387,6 +378,19 @@
           "seniority": "mid",
           "seen_at": "2026-08-05",
           "quote": "Define product strategy, vision, and execution plan for your domain"
+        },
+        {
+          "job_id": 4046328,
+          "company_slug": "vietinbank",
+          "company_name": "Vietinbank",
+          "external_id": "TSC202410206T00240",
+          "title": "Customer Insight Team Lead",
+          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202410206T00240",
+          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202410206T00240",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2024-11-10",
+          "quote": "1. Product Strategy Development:"
         }
       ]
     },
@@ -398,41 +402,42 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 120,
+        "jobs_must": 142,
         "jobs_nice": 0,
-        "jobs_any": 120,
-        "pct_must": 0.284,
-        "pct_any": 0.284,
+        "jobs_any": 142,
+        "pct_must": 0.25,
+        "pct_any": 0.25,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
-          "mid": 15,
-          "senior": 47,
-          "lead_plus": 41,
-          "unknown": 9
+          "junior": 5,
+          "mid": 20,
+          "senior": 53,
+          "lead_plus": 50,
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
-          "mid": 15,
-          "senior": 47,
-          "lead_plus": 41,
-          "unknown": 9
+          "junior": 5,
+          "mid": 20,
+          "senior": 53,
+          "lead_plus": 50,
+          "unknown": 12
         },
         "by_role": {
-          "Product Manager": 120
+          "Product Manager": 142
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 56
+            "jobs": 69
           },
           {
             "city": "hanoi",
-            "jobs": 27
+            "jobs": 33
           },
           {
             "city": "remote-vietnam",
@@ -441,6 +446,45 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133666,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/product-manager",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Product%20Manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Dẫn dắt việc ưu tiên và phân bổ nguồn lực trên nhiều sản phẩm và sáng kiến, đảm bảo tập trung vào tác động kinh doanh lớn nhất."
+        },
+        {
+          "job_id": 4136458,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7588",
+          "title": "Senior Product Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7588",
+          "apply_url": "https://mdpc.vn/jobs/senior-product-manager",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Xây dựng vision và roadmap 2–3 năm cho Switching Core và các dịch vụ giá trị gia tăng."
+        },
+        {
+          "job_id": 4131325,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-manager-b2b-saas",
+          "title": "Product Manager (B2B SaaS)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-manager-b2b-saas",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-manager-b2b-saas/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Định hướng sản phẩm: Xác định các vấn đề cần giải quyết, xây dựng roadmap và ưu tiên các tính năng, cải tiến dựa trên giá trị mang lại cho khách hàng và doanh nghiệp."
+        },
         {
           "job_id": 4125408,
           "company_slug": "grab",
@@ -453,45 +497,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-21",
           "quote": "Gather requirements, conduct user research with internal stakeholders, and prioritize the product backlog to ensure the team focuses on high-impact projects"
-        },
-        {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "LMP) và thúc đẩy kênh Đại lý và Phân phối Đối tác áp dụng, để các lead được thẩm định, xếp ưu tiên và phân bổ đúng lực lượng bán hàng, và chuyển đổi thành cuộc hẹn và hợp đồng."
-        },
-        {
-          "job_id": 4113442,
-          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
-          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
-          "external_id": "BPF5JB",
-          "title": "Product Strategy Lead",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/BPF5JB",
-          "apply_url": "https://mdpc.vn/jobs/product-strategy-lead",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Lead strategic initiatives to define roadmap priorities and deliver best-in-class payment experiences."
-        },
-        {
-          "job_id": 4097388,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "kv-retail-product-executive-2",
-          "title": "KV Retail – Product Executive",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/kv-retail-product-executive-2",
-          "apply_url": "https://about.kiotviet.vn/jobs/kv-retail-product-executive-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Nghiên cứu, đề xuất và quản lý lộ trình phát triển sản phẩm (Product Roadmap) và Product Backlog."
         },
         {
           "job_id": 4097496,
@@ -580,51 +585,105 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "junior": "optional",
+        "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 43,
+        "jobs_must": 59,
         "jobs_nice": 6,
-        "jobs_any": 49,
-        "pct_must": 0.102,
-        "pct_any": 0.116,
+        "jobs_any": 65,
+        "pct_must": 0.104,
+        "pct_any": 0.115,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 4,
           "mid": 11,
-          "senior": 20,
-          "lead_plus": 14,
-          "unknown": 2
+          "senior": 26,
+          "lead_plus": 19,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 4,
           "mid": 10,
-          "senior": 15,
-          "lead_plus": 14,
-          "unknown": 2
+          "senior": 21,
+          "lead_plus": 19,
+          "unknown": 5
         },
         "by_role": {
-          "Product Manager": 49
+          "Product Manager": 64,
+          "Product": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 32
+            "jobs": 36
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 23
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133666,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/product-manager",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Product%20Manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Nắm vững software development lifecycle, Agile/Scrum và có nền tảng sâu để làm việc hiệu quả với Engineering về kiến trúc, tích hợp và các quyết định kỹ thuật quan trọng."
+        },
+        {
+          "job_id": 4134030,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "233",
+          "title": "Group Tech Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/233",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Group-Tech-PM",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Project management: Ability to plan and drive delivery across scope, schedule, budget, risks and dependencies using Agile and hybrid approaches;"
+        },
+        {
+          "job_id": 4136458,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7588",
+          "title": "Senior Product Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7588",
+          "apply_url": "https://mdpc.vn/jobs/senior-product-manager",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Đặt chuẩn Discovery, Agile và OKR cho khối sản phẩm."
+        },
+        {
+          "job_id": 4131325,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-manager-b2b-saas",
+          "title": "Product Manager (B2B SaaS)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-manager-b2b-saas",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-manager-b2b-saas/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Hiểu quy trình phát triển phần mềm Agile/Scrum; có khả năng phối hợp tốt với Kinh doanh, BA, thiết kế, kỹ thuật và các bộ phận kinh doanh."
+        },
         {
           "job_id": 4125408,
           "company_slug": "grab",
@@ -639,17 +698,17 @@
           "quote": "Experience working in agile or iterative development environments**Preferred Qualifications:**"
         },
         {
-          "job_id": 4097388,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "kv-retail-product-executive-2",
-          "title": "KV Retail – Product Executive",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/kv-retail-product-executive-2",
-          "apply_url": "https://about.kiotviet.vn/jobs/kv-retail-product-executive-2/",
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
           "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Tương tác, làm việc với các thành viên trong Scrum team."
+          "seniority": "senior",
+          "seen_at": "2026-12-09",
+          "quote": "Solid understanding of Agile/Scrum practices and backlog management (mandatory)."
         },
         {
           "job_id": 4089592,
@@ -691,19 +750,6 @@
           "quote": "Experience working closely with engineering and QA teams in an Agile/Scrum environment."
         },
         {
-          "job_id": 4011018,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43465",
-          "title": "Nhân viên Quản lý sản phẩm Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43465",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43465",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Hiểu quy trình phát triển sản phẩm, Agile/Scrum và quản lý vòng đời sản phẩm."
-        },
-        {
           "job_id": 4008781,
           "company_slug": "tpbank",
           "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
@@ -715,45 +761,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-05",
           "quote": "Nắm vững Agile/Scrum, phối hợp hiệu quả với đội phát triển."
-        },
-        {
-          "job_id": 1510699,
-          "company_slug": "ocb",
-          "company_name": "OCB - Ngân hàng TMCP Phương Đông",
-          "external_id": "01000000-373d-f6a4-7991-08debfaa321b",
-          "title": "TT. Giải pháp số, Hội sở_Trưởng bộ phận/Phó phòng Giải pháp số doanh nghiệp/cá nhân (Product Manager - Squad Lead)",
-          "url": "https://techjobs.vn/companies/ocb/jobs/01000000-373d-f6a4-7991-08debfaa321b",
-          "apply_url": "https://tuyendung.ocb.com.vn/vi/jobs/PwAebq",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-23",
-          "quote": "Tối thiểu 05 năm kinh nghiệm ở các vị trí: Product Owner, Project Manager, Delivery Manager, Agile Lead, Squad Lead"
-        },
-        {
-          "job_id": 945871,
-          "company_slug": "nab-vietnam",
-          "company_name": "NAB Innovation Centre Vietnam",
-          "external_id": "JR120874",
-          "title": "Head of Product ( Merchant Services & HICAPS)​",
-          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR120874",
-          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Tower-A-The-Hallmark-Building-15-Tran-Bach-Dang-An-Khanh-Ward-Thu-Duc-Ho-Chi-Minh-City-VNM/Head-of-Product---Merchant-Services---HICAPS--_JR120874",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-13",
-          "quote": "Strong understanding of Agile delivery methodologies and customer-centric product development."
-        },
-        {
-          "job_id": 102977,
-          "company_slug": "qualgo",
-          "company_name": "Qualgo",
-          "external_id": "911",
-          "title": "Product Manager - Cyber Security Platform",
-          "url": "https://techjobs.vn/companies/qualgo/jobs/911",
-          "apply_url": "https://careers.qualgo.net/jobs/product-manager-cyber-security-product-en-911",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-02",
-          "quote": "Drive agile ceremonies and ensure on-time, high-quality product delivery."
         }
       ]
     },
@@ -765,45 +772,46 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 55,
-        "jobs_nice": 2,
-        "jobs_any": 57,
-        "pct_must": 0.13,
-        "pct_any": 0.135,
+        "jobs_must": 61,
+        "jobs_nice": 5,
+        "jobs_any": 66,
+        "pct_must": 0.108,
+        "pct_any": 0.116,
         "by_seniority": {
-          "intern_fresher": 5,
+          "intern_fresher": 4,
           "junior": 5,
           "mid": 6,
-          "senior": 16,
-          "lead_plus": 17,
-          "unknown": 8
+          "senior": 18,
+          "lead_plus": 20,
+          "unknown": 13
         },
         "must_by_seniority": {
-          "intern_fresher": 5,
+          "intern_fresher": 4,
           "junior": 4,
-          "mid": 6,
-          "senior": 15,
-          "lead_plus": 17,
-          "unknown": 8
+          "mid": 5,
+          "senior": 17,
+          "lead_plus": 19,
+          "unknown": 12
         },
         "by_role": {
-          "Product Manager": 57
+          "Product Manager": 66
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 39
+            "jobs": 46
+          },
+          {
+            "city": "hanoi",
+            "jobs": 9
           },
           {
             "city": "remote-vietnam",
             "jobs": 9
-          },
-          {
-            "city": "hanoi",
-            "jobs": 7
           }
         ]
       },
@@ -835,19 +843,6 @@
           "quote": "Conduct market and user research , and analyze insights to clearly identify the needs and problems the product should solve."
         },
         {
-          "job_id": 4065797,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "growth-ux-messaging-lead-zvas",
-          "title": "Growth UX & Messaging Lead, ZVAS",
-          "url": "https://techjobs.vn/companies/zalo/jobs/growth-ux-messaging-lead-zvas",
-          "apply_url": "https://zalo.careers/job/growth-ux-messaging-lead-zvas-n-dEnfKOs6CLyYMcux",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-27",
-          "quote": "Data & Research-Driven: Strong ability to interpret behavioral metrics, leverage user research, and convert qualitative feedback into effective copy;"
-        },
-        {
           "job_id": 4008920,
           "company_slug": "prudential",
           "company_name": "Prudential",
@@ -874,6 +869,19 @@
           "quote": "Customer experience: Product-related CSAT/NPS and support ticket volume per feature (Source: Surveys, Customer Support data)"
         },
         {
+          "job_id": 954783,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "associate-product-manager-storage-management",
+          "title": "Associate Product Manager, Storage Management",
+          "url": "https://techjobs.vn/companies/zalo/jobs/associate-product-manager-storage-management",
+          "apply_url": "https://zalo.careers/job/associate-product-manager-storage-management-n-vqISFemKO49POyj9",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-02-24",
+          "quote": "Integrate user research, usability studies, and data insights into product decisions"
+        },
+        {
           "job_id": 1790760,
           "company_slug": "everfit",
           "company_name": "Everfit",
@@ -887,16 +895,16 @@
           "quote": "Synthesize customer feedback, support insights, user research, and data into actionable product recommendations."
         },
         {
-          "job_id": 954783,
+          "job_id": 954788,
           "company_slug": "zalo",
           "company_name": "Zalo",
-          "external_id": "associate-product-manager-storage-management",
-          "title": "Associate Product Manager, Storage Management",
-          "url": "https://techjobs.vn/companies/zalo/jobs/associate-product-manager-storage-management",
-          "apply_url": "https://zalo.careers/job/associate-product-manager-storage-management-n-un3MT3_oE0pkqTbD",
+          "external_id": "product-manager-comm-core",
+          "title": "Product Manager, Comm Core",
+          "url": "https://techjobs.vn/companies/zalo/jobs/product-manager-comm-core",
+          "apply_url": "https://zalo.careers/job/product-manager-comm-core-n-iiyISIKlL4-bq7C9",
           "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-02-24",
+          "seniority": "lead_plus",
+          "seen_at": "2025-11-14",
           "quote": "Integrate user research, usability studies, and data insights into product decisions;"
         }
       ]
@@ -909,49 +917,63 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 84,
-        "jobs_nice": 2,
-        "jobs_any": 86,
-        "pct_must": 0.199,
-        "pct_any": 0.204,
+        "jobs_must": 106,
+        "jobs_nice": 4,
+        "jobs_any": 110,
+        "pct_must": 0.187,
+        "pct_any": 0.194,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 7,
-          "mid": 23,
-          "senior": 31,
-          "lead_plus": 17,
-          "unknown": 4
+          "junior": 6,
+          "mid": 26,
+          "senior": 36,
+          "lead_plus": 21,
+          "unknown": 17
         },
         "must_by_seniority": {
           "intern_fresher": 4,
-          "junior": 7,
-          "mid": 23,
-          "senior": 30,
-          "lead_plus": 16,
-          "unknown": 4
+          "junior": 6,
+          "mid": 26,
+          "senior": 34,
+          "lead_plus": 20,
+          "unknown": 16
         },
         "by_role": {
-          "Product Manager": 86
+          "Product Manager": 110
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 43
-          },
-          {
             "city": "hanoi",
-            "jobs": 37
+            "jobs": 52
           },
           {
-            "city": "vietnam",
+            "city": "ho-chi-minh-city",
+            "jobs": 50
+          },
+          {
+            "city": "bac-ninh",
             "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136458,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7588",
+          "title": "Senior Product Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7588",
+          "apply_url": "https://mdpc.vn/jobs/senior-product-manager",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Chuẩn sản phẩm & benchmarking"
+        },
         {
           "job_id": 4114920,
           "company_slug": "uob-vietnam",
@@ -990,19 +1012,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-11",
           "quote": "Lead Product Marketing Strategy: Analyze customer needs, industry developments, competitor activities, cultural movements, market trends, and UNIQLO’s global direction to identify communication opportunities for each LifeWear product…"
-        },
-        {
-          "job_id": 4100428,
-          "company_slug": "vietcombank",
-          "company_name": "Vietcombank",
-          "external_id": "62294944",
-          "title": "[CSKHBL 2026]_Chuyên viên Chính sách khách hàng bán lẻ",
-          "url": "https://techjobs.vn/companies/vietcombank/jobs/62294944",
-          "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-CSKHBL-2026_Chuy%C3%AAn-vi%C3%AAn-Ch%C3%ADnh-s%C3%A1ch-kh%C3%A1ch-h%C3%A0ng-b%C3%A1n-l%E1%BA%BB/62294944/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-11",
-          "quote": "Kỹ năng nghiên cứu thị trường"
         },
         {
           "job_id": 4097495,
@@ -1044,6 +1053,19 @@
           "quote": "Quản lý việc nghiên cứu, xây dựng và phát triển sản phẩm tiền gửi không kỳ hạn, sản phẩm Payroll và các dịch vụ thu phí thông qua việc quản lý công tác nghiên cứu thị trường, đối thủ cạnh tranh và tìm hiểu nhu cầu khách hàng;"
         },
         {
+          "job_id": 3928994,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02196849",
+          "title": "Business Product Management Executive - Product, SPX Express",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02196849",
+          "apply_url": "https://careers.shopee.vn/job-detail/137098",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-25",
+          "quote": "Assist in conducting market research to identify improvement areas and potential opportunities."
+        },
+        {
           "job_id": 4055028,
           "company_slug": "fwd-vtc",
           "company_name": "Fwd Vtc",
@@ -1068,19 +1090,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Nghiên cứu, xây dựng chiến lược và roadmap sản phẩm: Nghiên cứu thị trường, khách hàng, đối thủ và đề xuất kế hoạch phát triển sản phẩm/giải pháp CNTT."
-        },
-        {
-          "job_id": 4043847,
-          "company_slug": "vti",
-          "company_name": "VTI Group",
-          "external_id": "2863",
-          "title": "Senior Marketing",
-          "url": "https://techjobs.vn/companies/vti/jobs/2863",
-          "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2863",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-19",
-          "quote": "Thực hiện nghiên cứu thị trường nhằm thấu hiểu nhu cầu khách hàng, xu hướng thị trường và bối cảnh cạnh tranh trong lĩnh vực trọng điểm của VTI."
         }
       ]
     },
@@ -1092,41 +1101,42 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 16,
+        "jobs_must": 19,
         "jobs_nice": 2,
-        "jobs_any": 18,
-        "pct_must": 0.038,
-        "pct_any": 0.043,
+        "jobs_any": 21,
+        "pct_must": 0.034,
+        "pct_any": 0.037,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 1,
-          "mid": 4,
+          "mid": 2,
           "senior": 9,
-          "lead_plus": 1,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 1,
-          "mid": 3,
+          "mid": 1,
           "senior": 8,
-          "lead_plus": 1,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
-          "Product Manager": 18
+          "Product Manager": 21
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 15
           },
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 5
           },
           {
             "city": "tokyo",
@@ -1155,7 +1165,7 @@
           "external_id": "associate-solution-product-manager-zalo-open-platform",
           "title": "Associate Solution Product Manager, Zalo Open Platform",
           "url": "https://techjobs.vn/companies/zalo/jobs/associate-solution-product-manager-zalo-open-platform",
-          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-O5rVR_joqZke6xHZ",
+          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-Clb450tYdHGCB-0t",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-20",
@@ -1210,44 +1220,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 4,
-        "jobs_any": 17,
-        "pct_must": 0.031,
-        "pct_any": 0.04,
+        "jobs_must": 16,
+        "jobs_nice": 6,
+        "jobs_any": 22,
+        "pct_must": 0.028,
+        "pct_any": 0.039,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 4,
-          "mid": 4,
-          "senior": 5,
-          "lead_plus": 1,
-          "unknown": 1
+          "mid": 2,
+          "senior": 8,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 4,
-          "mid": 3,
-          "senior": 3,
+          "mid": 1,
+          "senior": 5,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Product Manager": 17
+          "Product Manager": 22
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 18
           },
           {
             "city": "hanoi",
             "jobs": 2
           },
           {
-            "city": "multiple-locations",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
@@ -1273,7 +1284,7 @@
           "external_id": "associate-product-manager-monetization",
           "title": "Associate Product Manager, Monetization",
           "url": "https://techjobs.vn/companies/zalo/jobs/associate-product-manager-monetization",
-          "apply_url": "https://zalo.careers/job/associate-product-manager-monetization-n-yE-i8H7_nHdI85aA",
+          "apply_url": "https://zalo.careers/job/associate-product-manager-monetization-n-EnjzJILhPpejG2f5",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-09-14",
@@ -1293,17 +1304,17 @@
           "quote": "Comfortable in Figma, Jira, and Confluence; able to read designs critically and spot flow gaps before they reach engineering."
         },
         {
-          "job_id": 76845,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "113329",
-          "title": "Product Manager",
-          "url": "https://techjobs.vn/companies/timo/jobs/113329",
-          "apply_url": "https://timo.vn/career/product-manager-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-04-20",
-          "quote": "Proficient with product and collaboration tools: Jira (or equivalent), Figma, Confluence."
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-12-09",
+          "quote": "Familiarity with product and collaboration tools such as JIRA, Confluence, and Figma (preferred)."
         }
       ]
     },
@@ -1315,41 +1326,42 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 31,
+        "jobs_must": 34,
         "jobs_nice": 1,
-        "jobs_any": 32,
-        "pct_must": 0.073,
-        "pct_any": 0.076,
+        "jobs_any": 35,
+        "pct_must": 0.06,
+        "pct_any": 0.062,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 9,
-          "senior": 14,
+          "junior": 6,
+          "mid": 8,
+          "senior": 16,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 8,
-          "senior": 14,
+          "junior": 6,
+          "mid": 7,
+          "senior": 16,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 3
         },
         "by_role": {
-          "Product Manager": 32
+          "Product Manager": 35
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 23
           },
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 9
           },
           {
             "city": "hanoi,ho-chi-minh-city",
@@ -1370,19 +1382,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-14",
           "quote": "Soạn thảo các tài liệu Phát triển giải pháp số bao gồm BRD, kịch bản kiểm thử."
-        },
-        {
-          "job_id": 4097388,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "kv-retail-product-executive-2",
-          "title": "KV Retail – Product Executive",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/kv-retail-product-executive-2",
-          "apply_url": "https://about.kiotviet.vn/jobs/kv-retail-product-executive-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Viết các tài liệu mô tả chức năng sản phẩm"
         },
         {
           "job_id": 4089555,
@@ -1428,7 +1427,7 @@
           "company_slug": "shopee",
           "company_name": "Shopee",
           "external_id": "J02196849",
-          "title": "Senior Business Product Management Executive - Product, SPX Express",
+          "title": "Business Product Management Executive - Product, SPX Express",
           "url": "https://techjobs.vn/companies/shopee/jobs/J02196849",
           "apply_url": "https://careers.shopee.vn/job-detail/137098",
           "kind": "must",
@@ -1450,32 +1449,6 @@
           "quote": "2. Product Requirements (PRD) and Feature List"
         },
         {
-          "job_id": 4018269,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6946",
-          "title": "Technical Product Manager, Business Operations",
-          "url": "https://techjobs.vn/companies/vng/jobs/6946",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6946-technical-product-manager-business-oeprations",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-09",
-          "quote": "Kỹ năng viết tài liệu kỹ thuật, trình bày và giao tiếp tốt;"
-        },
-        {
-          "job_id": 4011018,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43465",
-          "title": "Nhân viên Quản lý sản phẩm Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43465",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43465",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "4. Tham gia xây dựng tài liệu sản phẩm, chính sách giá, SLA và tổ chức đào tạo, hỗ trợ các đơn vị kinh doanh về dịch vụ Cloud."
-        },
-        {
           "job_id": 1841046,
           "company_slug": "bioturing",
           "company_name": "BioTuring",
@@ -1487,6 +1460,19 @@
           "seniority": "unknown",
           "seen_at": "2026-08-28",
           "quote": "Collaborate closely with cross-functional teams (e.g., product, engineer and commercial) to support product launches, documentation, and continuous improvement."
+        },
+        {
+          "job_id": 4097551,
+          "company_slug": "misa",
+          "company_name": "MISA",
+          "external_id": "5997",
+          "title": "Product Manager (Sản phẩm Kho/Mua hàng cho Doanh nghiệp)",
+          "url": "https://techjobs.vn/companies/misa/jobs/5997",
+          "apply_url": "https://www.misa.vn/tuyen-dung/5997/product-manager-san-pham-kho-mua-hang-cho-doanh-nghiep",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-12-10",
+          "quote": "Đã từng đảm nhiệm vai trò Business Analyst, Product Owner hoặc Product Manager, biết viết PRD, User Story hoặc mô tả yêu cầu nghiệp vụ."
         }
       ]
     },
@@ -1498,62 +1484,50 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 29,
         "jobs_nice": 1,
-        "jobs_any": 26,
-        "pct_must": 0.059,
-        "pct_any": 0.062,
+        "jobs_any": 30,
+        "pct_must": 0.051,
+        "pct_any": 0.053,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 5,
+          "junior": 3,
+          "mid": 6,
           "senior": 15,
-          "lead_plus": 4,
+          "lead_plus": 6,
           "unknown": 0
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 4,
+          "junior": 3,
+          "mid": 5,
           "senior": 15,
-          "lead_plus": 4,
+          "lead_plus": 6,
           "unknown": 0
         },
         "by_role": {
-          "Product Manager": 26
+          "Product Manager": 30
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 20
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
-            "city": "remote-vietnam",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
       "citations": [
-        {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "Own the product backlog, acceptance criteria and release decisions; test and accept deliverables before they go live."
-        },
         {
           "job_id": 4073184,
           "company_slug": "manulife-vietnam",
@@ -1659,17 +1633,17 @@
           "quote": "Đã từng đảm nhiệm vai trò Business Analyst, Product Owner hoặc Product Manager, biết viết PRD, User Story hoặc mô tả yêu cầu nghiệp vụ."
         },
         {
-          "job_id": 4107757,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120230",
-          "title": "Customer Program Delivery Senior Manager",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120230",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Customer-Program-Delivery-Senior-Manager_26120230",
+          "job_id": 2189756,
+          "company_slug": "trusting-social",
+          "company_name": "Trusting Social",
+          "external_id": "706603",
+          "title": "Technical Product Manager - Platform and Risk Decisioning (HCM)",
+          "url": "https://techjobs.vn/companies/trusting-social/jobs/706603",
+          "apply_url": "https://www.trustingsocial.com/careers/openings/technical-product-manager-platform-and-risk-decisioning-hcm-706603",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "xây dựng và phê duyệt yêu cầu, user story;"
+          "seniority": "senior",
+          "seen_at": "2026-09-04",
+          "quote": "Own PRDs, workflow diagrams, acceptance criteria, prototypes, release and rollout plans, and post-launch analysis"
         }
       ]
     },
@@ -1681,57 +1655,62 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 26,
         "jobs_nice": 1,
-        "jobs_any": 21,
-        "pct_must": 0.047,
-        "pct_any": 0.05,
+        "jobs_any": 27,
+        "pct_must": 0.046,
+        "pct_any": 0.048,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 4,
-          "senior": 10,
-          "lead_plus": 7,
-          "unknown": 0
+          "senior": 11,
+          "lead_plus": 10,
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 4,
-          "senior": 9,
-          "lead_plus": 7,
-          "unknown": 0
+          "senior": 10,
+          "lead_plus": 10,
+          "unknown": 1
         },
         "by_role": {
-          "Product Manager": 21
+          "Product Manager": 27
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 16
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 8
+          },
+          {
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "Xây dựng business case, xếp thứ tự ưu tiên backlog và đầu tư theo giá trị kinh doanh, tác động đến khách hàng và rủi ro; xin phê duyệt từ Phó Tổng giám đốc Khối Khách hàng, Tiếp thị và Sản phẩm và lãnh đạo cấp cao."
+          "seniority": "senior",
+          "seen_at": "2026-12-09",
+          "quote": "Solid understanding of Agile/Scrum practices and backlog management (mandatory)."
         },
         {
           "job_id": 4089555,
@@ -1792,7 +1771,7 @@
           "external_id": "associate-solution-product-manager-zalo-open-platform",
           "title": "Associate Solution Product Manager, Zalo Open Platform",
           "url": "https://techjobs.vn/companies/zalo/jobs/associate-solution-product-manager-zalo-open-platform",
-          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-O5rVR_joqZke6xHZ",
+          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-Clb450tYdHGCB-0t",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-20",
@@ -1838,17 +1817,17 @@
           "quote": "Kỹ năng chuyên môn: product Backlog Management, roadmap Planning, agile Delivery Management, data-driven Decision Making, business Analysis."
         },
         {
-          "job_id": 4107757,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120230",
-          "title": "Customer Program Delivery Senior Manager",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120230",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Customer-Program-Delivery-Senior-Manager_26120230",
+          "job_id": 3994264,
+          "company_slug": "zalo",
+          "company_name": "Zalo",
+          "external_id": "senior-product-specialist-zalo-games",
+          "title": "(Senior) Product Specialist, Zalo Games",
+          "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-zalo-games",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-zalo-games-n-1ILYK5Z5Jrvkqnev",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-14",
-          "quote": "Chuyển hóa nhu cầu khách hàng và kinh doanh thành tầm nhìn sản phẩm rõ ràng, danh mục ưu tiên công việc (backlog), đề án kinh doanh có cơ sở, lợi ích đo lường được và kế hoạch triển khai tích hợp."
+          "seniority": "senior",
+          "seen_at": "2026-10-30",
+          "quote": "manage the backlog and coordinate with developers and partners to launch at the right quality."
         }
       ]
     },
@@ -1860,49 +1839,63 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 19,
-        "jobs_nice": 3,
-        "jobs_any": 22,
-        "pct_must": 0.045,
-        "pct_any": 0.052,
+        "jobs_must": 26,
+        "jobs_nice": 8,
+        "jobs_any": 34,
+        "pct_must": 0.046,
+        "pct_any": 0.06,
         "by_seniority": {
+          "intern_fresher": 3,
+          "junior": 5,
+          "mid": 3,
+          "senior": 11,
+          "lead_plus": 7,
+          "unknown": 5
+        },
+        "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 4,
           "mid": 3,
-          "senior": 8,
-          "lead_plus": 4,
-          "unknown": 1
-        },
-        "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 3,
-          "mid": 3,
-          "senior": 8,
-          "lead_plus": 3,
-          "unknown": 1
+          "senior": 9,
+          "lead_plus": 5,
+          "unknown": 3
         },
         "by_role": {
-          "Product Manager": 22
+          "Product Manager": 34
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 21
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 9
           },
           {
-            "city": "multiple-locations",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131051,
+          "company_slug": "hifriendz",
+          "company_name": "Hifriendz",
+          "external_id": "product-manager",
+          "title": "Quản lý Sản phẩm (Product Manager)",
+          "url": "https://techjobs.vn/companies/hifriendz/jobs/product-manager",
+          "apply_url": "https://hifriendz.com/tuyen-dung?role=product-manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Viết đặc tả và tiêu chí nghiệm thu rõ ràng; thành thạo làm việc theo ticket (Jira / Linear hoặc tương đương)."
+        },
         {
           "job_id": 4094215,
           "company_slug": "elcom",
@@ -1995,19 +1988,6 @@
           "quote": "Analytical acumen; comfortable using tools like Google Sheets, Notion, or analytics dashboards to track KPIs."
         },
         {
-          "job_id": 76845,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "113329",
-          "title": "Product Manager",
-          "url": "https://techjobs.vn/companies/timo/jobs/113329",
-          "apply_url": "https://timo.vn/career/product-manager-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-04-20",
-          "quote": "Proficient with product and collaboration tools: Jira (or equivalent), Figma, Confluence."
-        },
-        {
           "job_id": 4097495,
           "company_slug": "misa",
           "company_name": "MISA",
@@ -2021,17 +2001,17 @@
           "quote": "Kỹ năng sử dụng các công cụ quản lý dự án (Trello, Asana, Jira), phân tích dữ liệu (Excel, Power BI, Tableau), hoặc công cụ thu thập dữ liệu (Google Analytics, Mixpanel), các công cụ AI sử dụng cho công tác phân tích, mô tả tài liệu là…"
         },
         {
-          "job_id": 4073184,
-          "company_slug": "manulife-vietnam",
-          "company_name": "Manulife Vietnam",
-          "external_id": "JR26111092",
-          "title": "Manager, Digital Platforms",
-          "url": "https://techjobs.vn/companies/manulife-vietnam/jobs/JR26111092",
-          "apply_url": "https://careers.manulife.com/vn/vi/job/JR26111092",
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
           "kind": "nice",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-30",
-          "quote": "Strong understanding of Agile product management practices and tools such as Jira and Confluence , or equivalent platforms."
+          "seniority": "senior",
+          "seen_at": "2026-12-09",
+          "quote": "Familiarity with product and collaboration tools such as JIRA, Confluence, and Figma (preferred)."
         }
       ]
     },
@@ -2043,45 +2023,46 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 35,
+        "jobs_must": 46,
         "jobs_nice": 1,
-        "jobs_any": 36,
-        "pct_must": 0.083,
-        "pct_any": 0.085,
+        "jobs_any": 47,
+        "pct_must": 0.081,
+        "pct_any": 0.083,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 10,
-          "senior": 14,
-          "lead_plus": 9,
-          "unknown": 2
+          "senior": 18,
+          "lead_plus": 12,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 9,
-          "senior": 14,
-          "lead_plus": 9,
-          "unknown": 2
+          "senior": 18,
+          "lead_plus": 12,
+          "unknown": 6
         },
         "by_role": {
-          "Product Manager": 36
+          "Product Manager": 47
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 22
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 19
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -2098,19 +2079,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-17",
           "quote": "Strong understanding of the product development lifecycle (BRD, UAT, go-to-market). Conversant in complex liquidity management structures, API banking, bulk payments, and virtual account ecosystems."
-        },
-        {
-          "job_id": 4113442,
-          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
-          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
-          "external_id": "BPF5JB",
-          "title": "Product Strategy Lead",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/BPF5JB",
-          "apply_url": "https://mdpc.vn/jobs/product-strategy-lead",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Partner with go-to-market teams on positioning and adoption strategies."
         },
         {
           "job_id": 4100223,
@@ -2150,19 +2118,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-07",
           "quote": "Hiểu biết về hoạt động marketing sản phẩm và chiến lược Go-to-market."
-        },
-        {
-          "job_id": 4065797,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "growth-ux-messaging-lead-zvas",
-          "title": "Growth UX & Messaging Lead, ZVAS",
-          "url": "https://techjobs.vn/companies/zalo/jobs/growth-ux-messaging-lead-zvas",
-          "apply_url": "https://zalo.careers/job/growth-ux-messaging-lead-zvas-n-dEnfKOs6CLyYMcux",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-27",
-          "quote": "You will transform core product capabilities into high-converting in-app experiences, persuasive messaging, and seamless Go-To-Market (GTM) packaging across Zalo VAS portfolios."
         },
         {
           "job_id": 4043847,
@@ -2215,6 +2170,32 @@
           "seniority": "senior",
           "seen_at": "2026-11-06",
           "quote": "Ưu tiên ứng viên đã trực tiếp tham gia phát triển hoặc thương mại hóa sản phẩm từ giai đoạn nghiên cứu đến Go-to-Market."
+        },
+        {
+          "job_id": 4003823,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "40d26751-887e-8074-997f-f99757956640",
+          "title": "Kyber is hiring a Product Marketing Specialist",
+          "url": "https://techjobs.vn/companies/kyber/jobs/40d26751-887e-8074-997f-f99757956640",
+          "apply_url": "https://careers.kyberswap.com/Kyber_is_hiring_a_Product_Marketing_Specialist-40d26751887e8074997ff99757956640",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "Proven track record in product positioning, messaging, and GTM execution."
+        },
+        {
+          "job_id": 3988938,
+          "company_slug": "zalopay",
+          "company_name": "Zalopay",
+          "external_id": "6936",
+          "title": "Product Marketing Lead (Cross-border Payments), Zalopay",
+          "url": "https://techjobs.vn/companies/zalopay/jobs/6936",
+          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6936-product-marketing-lead-cross-border-payments-zalopay",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-10-28",
+          "quote": "You’ll define how the product is positioned, discovered and adopted, and work closely with the Partnership, Product and Brand teams to co-design and run go-to-market for new features and marketing campaign launch."
         }
       ]
     },
@@ -2226,45 +2207,46 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 166,
-        "jobs_nice": 6,
-        "jobs_any": 172,
-        "pct_must": 0.393,
-        "pct_any": 0.408,
+        "jobs_must": 202,
+        "jobs_nice": 12,
+        "jobs_any": 214,
+        "pct_must": 0.356,
+        "pct_any": 0.377,
         "by_seniority": {
           "intern_fresher": 7,
           "junior": 17,
-          "mid": 34,
-          "senior": 61,
-          "lead_plus": 45,
-          "unknown": 8
+          "mid": 40,
+          "senior": 70,
+          "lead_plus": 53,
+          "unknown": 27
         },
         "must_by_seniority": {
           "intern_fresher": 7,
           "junior": 17,
-          "mid": 31,
-          "senior": 58,
-          "lead_plus": 45,
-          "unknown": 8
+          "mid": 36,
+          "senior": 66,
+          "lead_plus": 50,
+          "unknown": 26
         },
         "by_role": {
-          "Product Manager": 172
+          "Product Manager": 214
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 118
+            "jobs": 142
           },
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 47
           },
           {
             "city": "remote-vietnam",
-            "jobs": 11
+            "jobs": 12
           }
         ]
       },
@@ -2276,7 +2258,7 @@
           "external_id": "product-manager-life-services",
           "title": "Product Manager, Life Services",
           "url": "https://techjobs.vn/companies/zalo/jobs/product-manager-life-services",
-          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-fv2VD3a4x2kjeKKi",
+          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-zis5ItOo_5Upoayl",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-21",
@@ -2294,32 +2276,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-21",
           "quote": "Analytical and Problem-Solving: Proficient in data-driven decision-making"
-        },
-        {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "Track product performance and the results of campaigns and lead sources; use analytics to decide what to enhance, scale or stop, and feed results back into the product."
-        },
-        {
-          "job_id": 4107967,
-          "company_slug": "vietcombank",
-          "company_name": "Vietcombank",
-          "external_id": "62331544",
-          "title": "[PTSPBL]_Chuyên viên Nhóm sản phẩm Tín dụng bán lẻ không Tài sản đảm bảo",
-          "url": "https://techjobs.vn/companies/vietcombank/jobs/62331544",
-          "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-PTSPBL_Chuy%C3%AAn-vi%C3%AAn-Nh%C3%B3m-s%E1%BA%A3n-ph%E1%BA%A9m-T%C3%ADn-d%E1%BB%A5ng-b%C3%A1n-l%E1%BA%BB-kh%C3%B4ng-T%C3%A0i-s%E1%BA%A3n-%C4%91%E1%BA%A3m-b%E1%BA%A3o/62331544/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-14",
-          "quote": "Ứng dụng phân tích dữ liệu và các mô hình định lượng trong các sản phẩm tín dụng bán lẻ."
         },
         {
           "job_id": 4097453,
@@ -2398,6 +2354,32 @@
           "seniority": "mid",
           "seen_at": "2026-12-07",
           "quote": "Strong technical fluency to work effectively with Engineering (APIs, integrations, analytics/instrumentation). Computer engineering or related technical background a strong plus."
+        },
+        {
+          "job_id": 4067838,
+          "company_slug": "talotrace",
+          "company_name": "TaloTrace",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/talotrace/jobs/product-manager",
+          "apply_url": "https://talotrace.ai/careers/product-manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-28",
+          "quote": "Data analytics and product metrics"
+        },
+        {
+          "job_id": 3928994,
+          "company_slug": "shopee",
+          "company_name": "Shopee",
+          "external_id": "J02196849",
+          "title": "Business Product Management Executive - Product, SPX Express",
+          "url": "https://techjobs.vn/companies/shopee/jobs/J02196849",
+          "apply_url": "https://careers.shopee.vn/job-detail/137098",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-25",
+          "quote": "Perform basic data analysis on structured and unstructured datasets under guidance to support process improvements."
         }
       ]
     },
@@ -2409,44 +2391,46 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 31,
-        "jobs_nice": 14,
-        "jobs_any": 45,
-        "pct_must": 0.073,
-        "pct_any": 0.107,
+        "jobs_must": 40,
+        "jobs_nice": 24,
+        "jobs_any": 64,
+        "pct_must": 0.071,
+        "pct_any": 0.113,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 4,
+          "junior": 6,
           "mid": 12,
-          "senior": 17,
-          "lead_plus": 10,
-          "unknown": 1
+          "senior": 20,
+          "lead_plus": 14,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 6,
-          "senior": 13,
-          "lead_plus": 9,
-          "unknown": 1
+          "mid": 5,
+          "senior": 15,
+          "lead_plus": 12,
+          "unknown": 6
         },
         "by_role": {
-          "Product Manager": 45
+          "Product Manager": 63,
+          "Product": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 33
+            "jobs": 45
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 12
           },
           {
-            "city": "ha-noi-or-ho-chi-minh-city",
+            "city": "da-nang",
             "jobs": 1
           }
         ]
@@ -2498,7 +2482,7 @@
           "external_id": "associate-solution-product-manager-zalo-open-platform",
           "title": "Associate Solution Product Manager, Zalo Open Platform",
           "url": "https://techjobs.vn/companies/zalo/jobs/associate-solution-product-manager-zalo-open-platform",
-          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-O5rVR_joqZke6xHZ",
+          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-Clb450tYdHGCB-0t",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-20",
@@ -2516,19 +2500,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-19",
           "quote": "Có kỹ năng phân tích dữ liệu, xây dựng báo cáo và tư duy ra quyết định dựa trên dữ liệu (thành thạo Excel, SQL, Power BI hoặc các công cụ tương đương là một lợi thế)."
-        },
-        {
-          "job_id": 4018269,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6946",
-          "title": "Technical Product Manager, Business Operations",
-          "url": "https://techjobs.vn/companies/vng/jobs/6946",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6946-technical-product-manager-business-oeprations",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-09",
-          "quote": "Thành thạo SQL để truy vấn, phân tích và kiểm tra dữ liệu."
         },
         {
           "job_id": 3924901,
@@ -2557,6 +2528,19 @@
           "quote": "Proficiency in analytical tools (e.g., SQL, Python, Excel) and experience with business intelligence platforms (e.g., Tableau, Power BI)."
         },
         {
+          "job_id": 4131325,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-manager-b2b-saas",
+          "title": "Product Manager (B2B SaaS)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-manager-b2b-saas",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-manager-b2b-saas/",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm làm việc với dữ liệu sản phẩm, SQL cơ bản hoặc các công cụ Product Analytics."
+        },
+        {
           "job_id": 4125710,
           "company_slug": "prudential",
           "company_name": "Prudential",
@@ -2570,17 +2554,17 @@
           "quote": "Analytical: comfortable using claims and provider data (ICD-10, procedures, cost and utilisation) to make decisions; strong MS Excel, Word and PowerPoint skills, with Power BI or SQL as an advantage."
         },
         {
-          "job_id": 4062966,
-          "company_slug": "fpt-ai",
-          "company_name": "FPT AI",
-          "external_id": "13445",
-          "title": "Product Manager (AI Product Portfolio)",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13445",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/product-manager-ai-product-portfolio/",
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
           "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Data analysis (e.g. SQL) or prototyping skills"
+          "seniority": "senior",
+          "seen_at": "2026-12-09",
+          "quote": "Data-informed decision making: basic analytics, experimentation mindset, familiarity with analytics tools or SQL (preferred)."
         }
       ]
     },
@@ -2592,61 +2576,62 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 54,
-        "jobs_nice": 11,
-        "jobs_any": 65,
-        "pct_must": 0.128,
-        "pct_any": 0.154,
+        "jobs_must": 73,
+        "jobs_nice": 12,
+        "jobs_any": 85,
+        "pct_must": 0.129,
+        "pct_any": 0.15,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 10,
+          "junior": 11,
           "mid": 11,
-          "senior": 24,
-          "lead_plus": 17,
-          "unknown": 1
+          "senior": 29,
+          "lead_plus": 21,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 10,
+          "junior": 11,
           "mid": 8,
-          "senior": 19,
-          "lead_plus": 15,
-          "unknown": 0
+          "senior": 23,
+          "lead_plus": 19,
+          "unknown": 10
         },
         "by_role": {
-          "Product Manager": 65
+          "Product Manager": 85
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 50
+            "jobs": 64
           },
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 10
           },
           {
             "city": "remote-vietnam",
-            "jobs": 2
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4113442,
-          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
-          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
-          "external_id": "BPF5JB",
-          "title": "Product Strategy Lead",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/BPF5JB",
-          "apply_url": "https://mdpc.vn/jobs/product-strategy-lead",
+          "job_id": 4134030,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "233",
+          "title": "Group Tech Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/233",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Group-Tech-PM",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Champion a culture of experimentation and data-informed decisions."
+          "seen_at": "2026-12-24",
+          "quote": "…sales (performance and lifecycle marketing, marketing automation, personalization, funnel and cohort analysis, A/B testing, attribution) and to measure and improve customer experience on digital channels (journey analytics, NPS / CSAT,…"
         },
         {
           "job_id": 4110827,
@@ -2655,7 +2640,7 @@
           "external_id": "senior-product-specialist-core-open-platform",
           "title": "Senior Product Specialist, Core Open Platform",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-core-open-platform",
-          "apply_url": "https://zalo.careers/job/senior-product-specialist-core-open-platform-n-vM-KG2J6GLBodE0c",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-core-open-platform-n-2Qcf3BoDWp264Hy8",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-15",
@@ -2699,19 +2684,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-07",
           "quote": "Experience with data products: data contracts, data service levels, customer data platforms, recommendation or segmentation systems, experimentation on a two-sided marketplace"
-        },
-        {
-          "job_id": 4054885,
-          "company_slug": "fpt-telecom",
-          "company_name": "FPT Telecom",
-          "external_id": "26729",
-          "title": "Chuyên viên Vận Hành Ứng dụng  (Hà Nội)",
-          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26729",
-          "apply_url": "https://fptjobs.com/chuyen-vien-van-hanh-ung-dung-ha-noi-26729",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-23",
-          "quote": "Thực hiện A/B Testing đối với giao diện, nội dung, thông điệp, chương trình ưu đãi và luồng thanh toán nhằm cải thiện trải nghiệm và tỷ lệ chuyển đổi."
         },
         {
           "job_id": 4044601,
@@ -2764,6 +2736,19 @@
           "seniority": "junior",
           "seen_at": "2026-09-18",
           "quote": "Comfortable working with data to make decisions: funnels, cohorts, event tracking, A/B testing."
+        },
+        {
+          "job_id": 1674,
+          "company_slug": "kyber",
+          "company_name": "Kyber Network",
+          "external_id": "2bd26751-887e-80e9-a7db-e89f91684957",
+          "title": "Kyber Network is hiring a Growth Associate (Growth team)",
+          "url": "https://techjobs.vn/companies/kyber/jobs/2bd26751-887e-80e9-a7db-e89f91684957",
+          "apply_url": "https://careers.kyberswap.com/Kyber_Network_is_hiring_a_Growth_Associate_Growth_team-2bd26751887e80e9a7dbe89f91684957",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-07-29",
+          "quote": "Exposure to A/B testing tools, basic lifecycle marketing, or CRM tools"
         }
       ]
     },
@@ -2774,42 +2759,43 @@
       "tier": "recommended",
       "tier_by_level": {
         "junior": "recommended",
-        "mid": "optional",
-        "senior": "recommended"
+        "mid": "recommended",
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 45,
-        "jobs_nice": 5,
-        "jobs_any": 50,
-        "pct_must": 0.107,
-        "pct_any": 0.118,
+        "jobs_must": 55,
+        "jobs_nice": 6,
+        "jobs_any": 61,
+        "pct_must": 0.097,
+        "pct_any": 0.108,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 6,
-          "senior": 21,
-          "lead_plus": 18,
-          "unknown": 1
+          "mid": 8,
+          "senior": 23,
+          "lead_plus": 22,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 5,
-          "senior": 18,
-          "lead_plus": 18,
-          "unknown": 1
+          "mid": 8,
+          "senior": 20,
+          "lead_plus": 21,
+          "unknown": 3
         },
         "by_role": {
-          "Product Manager": 50
+          "Product Manager": 61
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 29
+            "jobs": 34
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 16
           },
           {
             "city": "vietnam",
@@ -2818,6 +2804,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136458,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7588",
+          "title": "Senior Product Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7588",
+          "apply_url": "https://mdpc.vn/jobs/senior-product-manager",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Đặt chuẩn Discovery, Agile và OKR cho khối sản phẩm."
+        },
+        {
+          "job_id": 4131325,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-manager-b2b-saas",
+          "title": "Product Manager (B2B SaaS)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-manager-b2b-saas",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-manager-b2b-saas/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm làm việc với dữ liệu sản phẩm, SQL cơ bản hoặc các công cụ Product Analytics."
+        },
         {
           "job_id": 4073621,
           "company_slug": "shopee",
@@ -2832,26 +2844,13 @@
           "quote": "Proficiency in tools such as Jira, Confluence, SQL (or similar querying tools), and product analytics platforms."
         },
         {
-          "job_id": 4054885,
-          "company_slug": "fpt-telecom",
-          "company_name": "FPT Telecom",
-          "external_id": "26729",
-          "title": "Chuyên viên Vận Hành Ứng dụng  (Hà Nội)",
-          "url": "https://techjobs.vn/companies/fpt-telecom/jobs/26729",
-          "apply_url": "https://fptjobs.com/chuyen-vien-van-hanh-ung-dung-ha-noi-26729",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-23",
-          "quote": "Sử dụng các công cụ phân tích dữ liệu và hành vi người dùng như Firebase, Google Analytics, Mixpanel, Amplitude hoặc các nền tảng tương đương."
-        },
-        {
           "job_id": 4047235,
           "company_slug": "zalo",
           "company_name": "Zalo",
           "external_id": "associate-solution-product-manager-zalo-open-platform",
           "title": "Associate Solution Product Manager, Zalo Open Platform",
           "url": "https://techjobs.vn/companies/zalo/jobs/associate-solution-product-manager-zalo-open-platform",
-          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-O5rVR_joqZke6xHZ",
+          "apply_url": "https://zalo.careers/job/associate-solution-product-manager-zalo-open-platform-n-Clb450tYdHGCB-0t",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-20",
@@ -2869,32 +2868,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-16",
           "quote": "Strong analytical skills: funnel analysis, metrics monitoring, anomaly detection, and data-driven prioritization. SQL/BigQuery is a plus."
-        },
-        {
-          "job_id": 4026596,
-          "company_slug": "tyme",
-          "company_name": "Tyme / GoTymeX",
-          "external_id": "0511930AF0",
-          "title": "Product Strategy",
-          "url": "https://techjobs.vn/companies/tyme/jobs/0511930AF0",
-          "apply_url": "https://apply.workable.com/j/0511930AF0",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-12",
-          "quote": "Own the governance rhythm of the product organisation: the Quarterly Business Review, the product leadership forum, monthly portfolio and pod reviews, and the OKR cycle. Commitments made in them should be commitments tracked out of them."
-        },
-        {
-          "job_id": 4010545,
-          "company_slug": "maersk",
-          "company_name": "Maersk",
-          "external_id": "R191631",
-          "title": "Vietnam LCL Product Manager",
-          "url": "https://techjobs.vn/companies/maersk/jobs/R191631",
-          "apply_url": "https://maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/Vietnam-H-Ch-Minh-Ho-Chi-Minh-City-71100/Vietnam-LCL-Product-Manager_R191631",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-07",
-          "quote": "Implement continuous improvement of standard processes, systems and KPI to enhance LCL service excellence."
         },
         {
           "job_id": 3924901,
@@ -2947,6 +2920,19 @@
           "seniority": "lead_plus",
           "seen_at": "2026-07-29",
           "quote": "Strong analytical mindset: comfortable with data, metrics, A/B testing, and tools like Mixpanel, Google Analytics, Dune, or similar."
+        },
+        {
+          "job_id": 1802,
+          "company_slug": "gfg",
+          "company_name": "Global Fashion Group",
+          "external_id": "job_20260313024913_0UM4GCXEEHZR8N2F",
+          "title": "Senior Product Manager - SC Operations (Orders & Finance)",
+          "url": "https://techjobs.vn/companies/gfg/jobs/job_20260313024913_0UM4GCXEEHZR8N2F",
+          "apply_url": "https://jobs.global-fashion-group.com/job/Senior%20Product%20Manager%20-%20SC%20Operations%20%28Orders%20%26%20Finance%29/bnFxXbFV4g",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-03-13",
+          "quote": "You will own the roadmap, backlog, priorities and outcome metrics for your area, leading product work from discovery through delivery and iteration."
         }
       ]
     },
@@ -2958,28 +2944,29 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "recommended"
       },
       "demand": {
         "jobs_must": 24,
         "jobs_nice": 0,
         "jobs_any": 24,
-        "pct_must": 0.057,
-        "pct_any": 0.057,
+        "pct_must": 0.042,
+        "pct_any": 0.042,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 2,
+          "mid": 1,
           "senior": 10,
-          "lead_plus": 11,
+          "lead_plus": 12,
           "unknown": 0
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 2,
+          "mid": 1,
           "senior": 10,
-          "lead_plus": 11,
+          "lead_plus": 12,
           "unknown": 0
         },
         "by_role": {
@@ -3028,19 +3015,6 @@
           "quote": "Strong technical foundation across system architecture, APIs, databases, workflows, failure modes and distributed systems."
         },
         {
-          "job_id": 76845,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "113329",
-          "title": "Product Manager",
-          "url": "https://techjobs.vn/companies/timo/jobs/113329",
-          "apply_url": "https://timo.vn/career/product-manager-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-04-20",
-          "quote": "Strong command of Kanban/Agile/Scrum processes, with the confidence to engage directly with engineers on technical trade-offs, API design, and system architecture — not just requirements-writing."
-        },
-        {
           "job_id": 1877645,
           "company_slug": "bjak",
           "company_name": "BJAK",
@@ -3063,21 +3037,22 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 4,
-        "jobs_any": 21,
-        "pct_must": 0.04,
-        "pct_any": 0.05,
+        "jobs_must": 18,
+        "jobs_nice": 5,
+        "jobs_any": 23,
+        "pct_must": 0.032,
+        "pct_any": 0.041,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
           "senior": 9,
           "lead_plus": 9,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -3085,15 +3060,15 @@
           "mid": 1,
           "senior": 7,
           "lead_plus": 9,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Product Manager": 21
+          "Product Manager": 23
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 17
           },
           {
             "city": "hanoi",
@@ -3114,19 +3089,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Am hiểu Internet/Mobile Banking, thanh toán và các phương thức kết nối như API, Host-to-Host, Payment Gateway; hiểu Cash Management là lợi thế."
-        },
-        {
-          "job_id": 4018269,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6946",
-          "title": "Technical Product Manager, Business Operations",
-          "url": "https://techjobs.vn/companies/vng/jobs/6946",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6946-technical-product-manager-business-oeprations",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-09",
-          "quote": "Chuyển hóa bài toán nghiệp vụ thành yêu cầu kỹ thuật rõ ràng, bao gồm luồng dữ liệu, đặc tả API/tích hợp, user story, tiêu chí nghiệm thu và yêu cầu phi chức năng (hiệu năng, bảo mật, khả năng mở rộng)."
         },
         {
           "job_id": 1510699,
@@ -3161,7 +3123,7 @@
           "external_id": "senior-product-specialist-zstyle",
           "title": "(Senior) Product Specialist, zStyle",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-product-specialist-zstyle",
-          "apply_url": "https://zalo.careers/job/senior-product-specialist-zstyle-n-3FwfIwnMmLMJdLWj",
+          "apply_url": "https://zalo.careers/job/senior-product-specialist-zstyle-n-FcN451e4MqGNLAzZ",
           "kind": "nice",
           "seniority": "senior",
           "seen_at": "2026-09-11",
@@ -3177,37 +3139,38 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 26,
-        "jobs_nice": 9,
-        "jobs_any": 35,
-        "pct_must": 0.062,
-        "pct_any": 0.083,
+        "jobs_must": 29,
+        "jobs_nice": 12,
+        "jobs_any": 41,
+        "pct_must": 0.051,
+        "pct_any": 0.072,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 2,
+          "intern_fresher": 2,
+          "junior": 3,
           "mid": 4,
-          "senior": 17,
-          "lead_plus": 9,
-          "unknown": 2
+          "senior": 19,
+          "lead_plus": 10,
+          "unknown": 3
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 1,
           "mid": 1,
-          "senior": 12,
+          "senior": 14,
           "lead_plus": 9,
           "unknown": 2
         },
         "by_role": {
-          "Product Manager": 35
+          "Product Manager": 41
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 20
           },
           {
             "city": "remote-worldwide",
@@ -3215,7 +3178,7 @@
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           }
         ]
       },
@@ -3232,32 +3195,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-08",
           "quote": "Translate AI research and platform capabilities (especially LLMs, conversational frameworks, and knowledge retrieval) into scalable product features."
-        },
-        {
-          "job_id": 4082471,
-          "company_slug": "kiotviet",
-          "company_name": "KiotViet",
-          "external_id": "data-ai-product-executive",
-          "title": "Data & AI – Product Executive",
-          "url": "https://techjobs.vn/companies/kiotviet/jobs/data-ai-product-executive",
-          "apply_url": "https://about.kiotviet.vn/jobs/data-ai-product-executive/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-04",
-          "quote": "Knowledge of modern AI technologies such as Large Language Models (LLMs), Computer Vision, AI Agents"
-        },
-        {
-          "job_id": 4018269,
-          "company_slug": "vng",
-          "company_name": "VNG",
-          "external_id": "6946",
-          "title": "Technical Product Manager, Business Operations",
-          "url": "https://techjobs.vn/companies/vng/jobs/6946",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6946-technical-product-manager-business-oeprations",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-09",
-          "quote": "Hiểu biết về Generative AI và AI Agent (LLM, RAG, tool calling) ở mức đủ để thiết kế giải pháp và đánh giá đánh đổi về chất lượng, chi phí và bảo mật."
         },
         {
           "job_id": 3924691,
@@ -3347,17 +3284,18 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 6,
+        "jobs_must": 7,
         "jobs_nice": 0,
-        "jobs_any": 6,
-        "pct_must": 0.014,
-        "pct_any": 0.014,
+        "jobs_any": 7,
+        "pct_must": 0.012,
+        "pct_any": 0.012,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 0,
           "senior": 3,
           "lead_plus": 3,
@@ -3365,14 +3303,14 @@
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 0,
           "senior": 3,
           "lead_plus": 3,
           "unknown": 0
         },
         "by_role": {
-          "Product Manager": 6
+          "Product Manager": 7
         },
         "top_cities": [
           {
@@ -3381,7 +3319,7 @@
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -3409,32 +3347,33 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "optional"
+        "senior": "optional",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 1,
-        "jobs_any": 18,
-        "pct_must": 0.04,
-        "pct_any": 0.043,
+        "jobs_must": 22,
+        "jobs_nice": 2,
+        "jobs_any": 24,
+        "pct_must": 0.039,
+        "pct_any": 0.042,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 11,
-          "lead_plus": 7,
-          "unknown": 0
+          "senior": 14,
+          "lead_plus": 8,
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 10,
-          "lead_plus": 7,
-          "unknown": 0
+          "senior": 12,
+          "lead_plus": 8,
+          "unknown": 2
         },
         "by_role": {
-          "Product Manager": 18
+          "Product Manager": 24
         },
         "top_cities": [
           {
@@ -3443,15 +3382,28 @@
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
           },
           {
             "city": "remote-vietnam",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4134030,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "233",
+          "title": "Group Tech Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/233",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Group-Tech-PM",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "KYC and banking business flows: In-depth knowledge of KYC / eKYC and customer onboarding (identity verification, AML and compliance checks, risk-based approach) and of end-to-end banking business flows such as account opening, payments…"
+        },
         {
           "job_id": 2040678,
           "company_slug": "bjak",
@@ -3501,41 +3453,42 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 214,
+        "jobs_must": 243,
         "jobs_nice": 0,
-        "jobs_any": 214,
-        "pct_must": 0.507,
-        "pct_any": 0.507,
+        "jobs_any": 243,
+        "pct_must": 0.429,
+        "pct_any": 0.429,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 14,
-          "mid": 44,
-          "senior": 89,
-          "lead_plus": 55,
-          "unknown": 11
+          "mid": 46,
+          "senior": 98,
+          "lead_plus": 64,
+          "unknown": 20
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 14,
-          "mid": 44,
-          "senior": 89,
-          "lead_plus": 55,
-          "unknown": 11
+          "mid": 46,
+          "senior": 98,
+          "lead_plus": 64,
+          "unknown": 20
         },
         "by_role": {
-          "Product Manager": 214
+          "Product Manager": 243
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 133
+            "jobs": 151
           },
           {
             "city": "hanoi",
-            "jobs": 47
+            "jobs": 53
           },
           {
             "city": "remote-vietnam",
@@ -3544,6 +3497,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133666,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "product-manager",
+          "title": "Product Manager",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/product-manager",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Product%20Manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Kỹ năng giao tiếp, quản lý stakeholder và ra quyết định tốt, có khả năng đại diện Product trong các cuộc họp cấp lãnh đạo."
+        },
+        {
+          "job_id": 4134030,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "233",
+          "title": "Group Tech Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/233",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Group-Tech-PM",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Communication and stakeholder management: Strong communication and ability to manage multiple stakeholder groups at the same time: internal business owners, internal sales and business teams, and external customers and partners;"
+        },
         {
           "job_id": 4125408,
           "company_slug": "grab",
@@ -3577,7 +3556,7 @@
           "external_id": "associcate-product-manager-zalo-social",
           "title": "Associcate Product Manager, Zalo Social",
           "url": "https://techjobs.vn/companies/zalo/jobs/associcate-product-manager-zalo-social",
-          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-r7ZA0HRkq2pmfICR",
+          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-iwqYHgmMgGyjYB9_",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-17",
@@ -3595,19 +3574,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-17",
           "quote": "Strategic thinker with strong project management capabilities and the ability to influence cross-functional teams."
-        },
-        {
-          "job_id": 4113442,
-          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
-          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
-          "external_id": "BPF5JB",
-          "title": "Product Strategy Lead",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/BPF5JB",
-          "apply_url": "https://mdpc.vn/jobs/product-strategy-lead",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-16",
-          "quote": "Experience leading cross-functional teams through ambiguous challenges."
         },
         {
           "job_id": 4100031,
@@ -3649,30 +3615,17 @@
           "quote": "Experience working with cross-functional teams including Game Design, Development, Art, QC/QA, Data, and Growth."
         },
         {
-          "job_id": 4095016,
-          "company_slug": "garena",
-          "company_name": "Garena",
-          "external_id": "J02221436",
-          "title": "[HCM, FC Games] Senior Product Specialist",
-          "url": "https://techjobs.vn/companies/garena/jobs/J02221436",
-          "apply_url": "https://careers.garena.vn/vn/careers/J02221436",
+          "job_id": 4095002,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "164",
+          "title": "Product Engineer (AI-augmented)",
+          "url": "https://techjobs.vn/companies/techvify/jobs/164",
+          "apply_url": "https://careers.techvify.com/jobs/product-engineer-ai-augmented",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-09",
-          "quote": "Prepare and present reports on campaign performance, acquisition metrics, and strategic recommendations to stakeholders."
-        },
-        {
-          "job_id": 3052946,
-          "company_slug": "amanotes",
-          "company_name": "Amanotes",
-          "external_id": "9c9416dd-bff1-4cf8-a4a7-b11150e37526",
-          "title": "[LiveOps Team] Product Lead (Based in HCMC)",
-          "url": "https://techjobs.vn/companies/amanotes/jobs/9c9416dd-bff1-4cf8-a4a7-b11150e37526",
-          "apply_url": "https://jobs.lever.co/amanotes/9c9416dd-bff1-4cf8-a4a7-b11150e37526",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-08",
-          "quote": "We focus on maximizing retention, engagement, and monetization across mature titles by making smart product decisions, running effective LiveOps, and building strong cross-functional teams."
+          "quote": "Proven client-facing experience with excellent stakeholder management and communication skills (mandatory)."
         }
       ]
     },
@@ -3684,45 +3637,46 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 74,
+        "jobs_must": 89,
         "jobs_nice": 0,
-        "jobs_any": 74,
-        "pct_must": 0.175,
-        "pct_any": 0.175,
+        "jobs_any": 89,
+        "pct_must": 0.157,
+        "pct_any": 0.157,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 6,
           "mid": 18,
-          "senior": 32,
-          "lead_plus": 14,
-          "unknown": 1
+          "senior": 35,
+          "lead_plus": 20,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 6,
           "mid": 18,
-          "senior": 32,
-          "lead_plus": 14,
-          "unknown": 1
+          "senior": 35,
+          "lead_plus": 20,
+          "unknown": 7
         },
         "by_role": {
-          "Product Manager": 74
+          "Product Manager": 89
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 45
+            "jobs": 48
           },
           {
             "city": "hanoi",
-            "jobs": 19
+            "jobs": 27
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 4
+            "city": "vietnam",
+            "jobs": 5
           }
         ]
       },
@@ -3734,7 +3688,7 @@
           "external_id": "product-manager-life-services",
           "title": "Product Manager, Life Services",
           "url": "https://techjobs.vn/companies/zalo/jobs/product-manager-life-services",
-          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-fv2VD3a4x2kjeKKi",
+          "apply_url": "https://zalo.careers/job/product-manager-life-services-n-zis5ItOo_5Upoayl",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-21",
@@ -3752,19 +3706,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-11",
           "quote": "Excellent communication and teamwork skills"
-        },
-        {
-          "job_id": 4100428,
-          "company_slug": "vietcombank",
-          "company_name": "Vietcombank",
-          "external_id": "62294944",
-          "title": "[CSKHBL 2026]_Chuyên viên Chính sách khách hàng bán lẻ",
-          "url": "https://techjobs.vn/companies/vietcombank/jobs/62294944",
-          "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-CSKHBL-2026_Chuy%C3%AAn-vi%C3%AAn-Ch%C3%ADnh-s%C3%A1ch-kh%C3%A1ch-h%C3%A0ng-b%C3%A1n-l%E1%BA%BB/62294944/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-11",
-          "quote": "Trình độ ngoại ngữ: Tiếng Anh chứng chỉ C (hoặc tương đương) trở lên, sử dụng tốt tiếng Anh, giao tiếp và đọc hiểu các tài liệu liên quan đến công việc phụ trách."
         },
         {
           "job_id": 4097495,
@@ -3832,6 +3773,19 @@
           "quote": "Outstanding written and verbal communication skills in English"
         },
         {
+          "job_id": 1712,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "94",
+          "title": "Card Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/94",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/card-product-sup-manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-18",
+          "quote": "Excellent communication skills in Vietnamese and English (written and verbal)."
+        },
+        {
           "job_id": 4046215,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -3851,7 +3805,7 @@
           "external_id": "45140",
           "title": "Senior IMC Product Marketing Specialist",
           "url": "https://techjobs.vn/companies/vikki/jobs/45140",
-          "apply_url": "https://vikkibank.vn/senior-imc-product-marketing-specialist/",
+          "apply_url": "https://vikkibank.vn/senior-imc-product-marketing-specialist",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-12",
@@ -3867,49 +3821,63 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 47,
-        "jobs_nice": 3,
-        "jobs_any": 50,
-        "pct_must": 0.111,
-        "pct_any": 0.118,
+        "jobs_must": 58,
+        "jobs_nice": 5,
+        "jobs_any": 63,
+        "pct_must": 0.102,
+        "pct_any": 0.111,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 3,
-          "senior": 15,
-          "lead_plus": 31,
-          "unknown": 0
+          "mid": 4,
+          "senior": 17,
+          "lead_plus": 40,
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 3,
-          "senior": 14,
-          "lead_plus": 29,
-          "unknown": 0
+          "mid": 4,
+          "senior": 16,
+          "lead_plus": 36,
+          "unknown": 1
         },
         "by_role": {
-          "Product Manager": 50
+          "Product Manager": 63
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 32
+            "jobs": 38
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 15
           },
           {
-            "city": "bac-ninh",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136458,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7588",
+          "title": "Senior Product Manager",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7588",
+          "apply_url": "https://mdpc.vn/jobs/senior-product-manager",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Tuyển dụng, coaching đội Product Owner, BA, UI/UX; phát triển người kế cận."
+        },
         {
           "job_id": 3937703,
           "company_slug": "loreal",
@@ -3943,7 +3911,7 @@
           "external_id": "associcate-product-manager-zalo-social",
           "title": "Associcate Product Manager, Zalo Social",
           "url": "https://techjobs.vn/companies/zalo/jobs/associcate-product-manager-zalo-social",
-          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-r7ZA0HRkq2pmfICR",
+          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-iwqYHgmMgGyjYB9_",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-17",
@@ -3961,19 +3929,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-17",
           "quote": "Minimum of 12 years of Banking experience, with at least 5 years in a senior Product Management or Cash Management Sales leadership capacity within a bank or financial institution"
-        },
-        {
-          "job_id": 4112975,
-          "company_slug": "prudential",
-          "company_name": "Prudential",
-          "external_id": "26120232",
-          "title": "Director, Lead Management Platform",
-          "url": "https://techjobs.vn/companies/prudential/jobs/26120232",
-          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/Director--Lead-Management-Platform_26120232",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-12-16",
-          "quote": "Build the business case, prioritise the backlog and investment by business value, customer impact and risk, and secure approvals from the Chief of Customer, Marketing & Product Officer and senior leadership."
         },
         {
           "job_id": 4097436,
@@ -4015,6 +3970,19 @@
           "quote": "Strong teamwork and team management skills."
         },
         {
+          "job_id": 1712,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "94",
+          "title": "Card Product Manager",
+          "url": "https://techjobs.vn/companies/cake/jobs/94",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/card-product-sup-manager",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-18",
+          "quote": "Strong leadership skills with the ability to build, motivate, and develop a high-performing team."
+        },
+        {
           "job_id": 4023965,
           "company_slug": "anduin",
           "company_name": "Anduin Transactions",
@@ -4026,19 +3994,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-11",
           "quote": "Say no often, and explain why in a way engineering, sales and leadership can act on."
-        },
-        {
-          "job_id": 3924901,
-          "company_slug": "elsa",
-          "company_name": "ELSA Speak",
-          "external_id": "8496009",
-          "title": "Principal Product Manager, B2C",
-          "url": "https://techjobs.vn/companies/elsa/jobs/8496009",
-          "apply_url": "https://elsa.teamtailor.com/jobs/8496009-principal-product-manager-b2c",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-05",
-          "quote": "ELSA combines AI-powered coaching, speech recognition, adaptive learning, and engaging product experiences to help users build consistent learning habits and make measurable progress."
         }
       ]
     },
@@ -4050,45 +4005,46 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 42,
+        "jobs_must": 51,
         "jobs_nice": 1,
-        "jobs_any": 43,
-        "pct_must": 0.1,
-        "pct_any": 0.102,
+        "jobs_any": 52,
+        "pct_must": 0.09,
+        "pct_any": 0.092,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 3,
           "mid": 12,
-          "senior": 18,
-          "lead_plus": 10,
-          "unknown": 0
+          "senior": 21,
+          "lead_plus": 12,
+          "unknown": 3
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 3,
           "mid": 12,
-          "senior": 17,
-          "lead_plus": 10,
-          "unknown": 0
+          "senior": 20,
+          "lead_plus": 12,
+          "unknown": 3
         },
         "by_role": {
-          "Product Manager": 43
+          "Product Manager": 52
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 26
           },
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 21
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -4100,7 +4056,7 @@
           "external_id": "associcate-product-manager-zalo-social",
           "title": "Associcate Product Manager, Zalo Social",
           "url": "https://techjobs.vn/companies/zalo/jobs/associcate-product-manager-zalo-social",
-          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-r7ZA0HRkq2pmfICR",
+          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-iwqYHgmMgGyjYB9_",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-17",
@@ -4204,7 +4160,7 @@
           "external_id": "45140",
           "title": "Senior IMC Product Marketing Specialist",
           "url": "https://techjobs.vn/companies/vikki/jobs/45140",
-          "apply_url": "https://vikkibank.vn/senior-imc-product-marketing-specialist/",
+          "apply_url": "https://vikkibank.vn/senior-imc-product-marketing-specialist",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-12",
@@ -4233,45 +4189,46 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 26,
+        "jobs_must": 31,
         "jobs_nice": 0,
-        "jobs_any": 26,
-        "pct_must": 0.062,
-        "pct_any": 0.062,
+        "jobs_any": 31,
+        "pct_must": 0.055,
+        "pct_any": 0.055,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 5,
           "senior": 14,
-          "lead_plus": 6,
-          "unknown": 0
+          "lead_plus": 10,
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 5,
           "senior": 14,
-          "lead_plus": 6,
-          "unknown": 0
+          "lead_plus": 10,
+          "unknown": 1
         },
         "by_role": {
-          "Product Manager": 26
+          "Product Manager": 31
         },
         "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 15
+          },
           {
             "city": "ho-chi-minh-city",
             "jobs": 14
           },
           {
-            "city": "hanoi",
-            "jobs": 11
-          },
-          {
             "city": "vietnam",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -4296,7 +4253,7 @@
           "external_id": "associcate-product-manager-zalo-social",
           "title": "Associcate Product Manager, Zalo Social",
           "url": "https://techjobs.vn/companies/zalo/jobs/associcate-product-manager-zalo-social",
-          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-r7ZA0HRkq2pmfICR",
+          "apply_url": "https://zalo.careers/job/associcate-product-manager-zalo-social-n-iwqYHgmMgGyjYB9_",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-17",
@@ -4329,19 +4286,6 @@
           "quote": "Kỹ năng đàm phán, thuyết phục; phối hợp và quản trị rủi ro tốt."
         },
         {
-          "job_id": 4100428,
-          "company_slug": "vietcombank",
-          "company_name": "Vietcombank",
-          "external_id": "62294944",
-          "title": "[CSKHBL 2026]_Chuyên viên Chính sách khách hàng bán lẻ",
-          "url": "https://techjobs.vn/companies/vietcombank/jobs/62294944",
-          "apply_url": "https://tuyendung.vietcombank.com.vn/job/H%C3%A0-N%E1%BB%99i-CSKHBL-2026_Chuy%C3%AAn-vi%C3%AAn-Ch%C3%ADnh-s%C3%A1ch-kh%C3%A1ch-h%C3%A0ng-b%C3%A1n-l%E1%BA%BB/62294944/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-11",
-          "quote": "Kỹ năng đàm phán"
-        },
-        {
           "job_id": 4023776,
           "company_slug": "maersk",
           "company_name": "Maersk",
@@ -4353,19 +4297,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-11",
           "quote": "Strong negotiation, influencing and relationship-building skills, able to gain buy-in from internal teams, customers and vendors without direct authority."
-        },
-        {
-          "job_id": 4011017,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "43471",
-          "title": "Chuyên viên Quản lý sản phẩm Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/43471",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/43471",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-06",
-          "quote": "Kỹ năng đàm phán, thuyết trình, đào tạo và ra quyết định."
         },
         {
           "job_id": 4003068,
@@ -4405,6 +4336,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-06",
           "quote": "Khả năng đàm phán, tư duy, logic, làm việc nhóm, khẳ năng làm việc dưới áp lực, khả năng giao tiếp tốt"
+        },
+        {
+          "job_id": 4003337,
+          "company_slug": "uob-vietnam",
+          "company_name": "UOB Vietnam",
+          "external_id": "JR99689",
+          "title": "Card Portfolio Senior Officer",
+          "url": "https://techjobs.vn/companies/uob-vietnam/jobs/JR99689",
+          "apply_url": "https://uobgroup.wd3.myworkdayjobs.com/en-US/UOBExternal/job/Ho-Chi-Minh-City-Area/Card-Portfolio-Senior-Officer_JR99689",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-03",
+          "quote": "Excellent negotiation and stakeholder management skills."
         }
       ]
     }

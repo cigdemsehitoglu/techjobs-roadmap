@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
   "roadmap": "database-administrator",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 49,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 62,
   "open_jobs": 15,
   "sample": "small",
-  "companies": 35,
+  "companies": 41,
   "jobs_by_seniority": {
     "intern_fresher": 1,
-    "junior": 4,
-    "mid": 17,
-    "senior": 18,
+    "junior": 5,
+    "mid": 18,
+    "senior": 24,
     "lead_plus": 2,
-    "unknown": 7
+    "unknown": 12
   },
   "ranked_levels": [],
   "jobs_by_role": {
-    "Database Administrator": 49
+    "Database Administrator": 62
   },
   "topics": {
     "sql": {
@@ -27,38 +27,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 26,
         "jobs_nice": 1,
-        "jobs_any": 21,
-        "pct_must": 0.408,
-        "pct_any": 0.429,
+        "jobs_any": 27,
+        "pct_must": 0.419,
+        "pct_any": 0.435,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 0,
-          "mid": 11,
-          "senior": 7,
+          "junior": 1,
+          "mid": 12,
+          "senior": 10,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 0,
-          "mid": 10,
-          "senior": 7,
+          "junior": 1,
+          "mid": 11,
+          "senior": 10,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Database Administrator": 21
+          "Database Administrator": 27
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 10
+            "city": "ho-chi-minh-city",
+            "jobs": 14
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 10
+            "city": "hanoi",
+            "jobs": 12
           },
           {
             "city": "district-10",
@@ -144,6 +144,19 @@
           "seniority": "senior",
           "seen_at": "2026-10-16",
           "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
+        },
+        {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Ưu tiên có chứng chỉ SQL Server, Oracle OCA/OCP, OCE (RAC, ASM, Data Guard)."
         }
       ]
     },
@@ -157,8 +170,8 @@
         "jobs_must": 7,
         "jobs_nice": 0,
         "jobs_any": 7,
-        "pct_must": 0.143,
-        "pct_any": 0.143,
+        "pct_must": 0.113,
+        "pct_any": 0.113,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -216,38 +229,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 26,
-        "jobs_nice": 1,
-        "jobs_any": 27,
-        "pct_must": 0.531,
-        "pct_any": 0.551,
+        "jobs_must": 30,
+        "jobs_nice": 2,
+        "jobs_any": 32,
+        "pct_must": 0.484,
+        "pct_any": 0.516,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 2,
+          "junior": 3,
           "mid": 11,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 2,
+          "junior": 3,
           "mid": 11,
-          "senior": 6,
+          "senior": 8,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 5
         },
         "by_role": {
-          "Database Administrator": 27
+          "Database Administrator": 32
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 16
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 14
           },
           {
             "city": "lao-cai",
@@ -320,6 +333,19 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
+        },
+        {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Ưu tiên có chứng chỉ SQL Server, Oracle OCA/OCP, OCE (RAC, ASM, Data Guard)."
         }
       ]
     },
@@ -330,38 +356,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 30,
+        "jobs_must": 41,
         "jobs_nice": 2,
-        "jobs_any": 32,
-        "pct_must": 0.612,
-        "pct_any": 0.653,
+        "jobs_any": 43,
+        "pct_must": 0.661,
+        "pct_any": 0.694,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 11,
-          "senior": 13,
+          "junior": 3,
+          "mid": 12,
+          "senior": 19,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 10,
-          "senior": 12,
+          "junior": 3,
+          "mid": 11,
+          "senior": 18,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 7
         },
         "by_role": {
-          "Database Administrator": 32
+          "Database Administrator": 43
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 17
+            "jobs": 22
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 18
           },
           {
             "city": "district-10",
@@ -370,6 +396,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kiến thức sâu về kiến trúc và kinh nghiệm vận hành các hệ thống RDBMS lớn (Oracle, PostgreSQL) và kinh nghiệm chuyển đổi/migrate dữ liệu."
+        },
         {
           "job_id": 4092115,
           "company_slug": "eurofins",
@@ -462,6 +501,19 @@
           "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
         },
         {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Có kinh nghiệm triển khai và vận hành các loại CSDL phổ biến: Oracle, MS SQL Server, PostgreSQL, MySQL, MongoDB, ElasticSearch) là lợi thế."
+        },
+        {
           "job_id": 4046292,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -473,19 +525,6 @@
           "seniority": "junior",
           "seen_at": "2025-04-18",
           "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
-        },
-        {
-          "job_id": 4046318,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202412267T00310",
-          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2024-10-12",
-          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
         }
       ]
     },
@@ -496,38 +535,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 2,
-        "jobs_any": 22,
-        "pct_must": 0.408,
-        "pct_any": 0.449,
+        "jobs_must": 24,
+        "jobs_nice": 3,
+        "jobs_any": 27,
+        "pct_must": 0.387,
+        "pct_any": 0.435,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 3,
           "mid": 7,
-          "senior": 10,
+          "senior": 13,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 3,
           "mid": 7,
-          "senior": 8,
+          "senior": 11,
           "lead_plus": 0,
           "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 22
+          "Database Administrator": 27
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 15
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 11
           },
           {
             "city": "lao-cai",
@@ -574,6 +613,19 @@
           "seniority": "senior",
           "seen_at": "2026-06-05",
           "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
+        },
+        {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Có kinh nghiệm triển khai và vận hành các loại CSDL phổ biến: Oracle, MS SQL Server, PostgreSQL, MySQL, MongoDB, ElasticSearch) là lợi thế."
         },
         {
           "job_id": 4046292,
@@ -623,38 +675,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 32,
+        "jobs_must": 39,
         "jobs_nice": 0,
-        "jobs_any": 32,
-        "pct_must": 0.653,
-        "pct_any": 0.653,
+        "jobs_any": 39,
+        "pct_must": 0.629,
+        "pct_any": 0.629,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 3,
           "mid": 10,
-          "senior": 15,
+          "senior": 19,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
+          "junior": 3,
           "mid": 10,
-          "senior": 15,
+          "senior": 19,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 5
         },
         "by_role": {
-          "Database Administrator": 32
+          "Database Administrator": 39
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 19
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 17
           },
           {
             "city": "district-10",
@@ -663,6 +715,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kiến thức sâu về kiến trúc và kinh nghiệm vận hành các hệ thống RDBMS lớn (Oracle, PostgreSQL) và kinh nghiệm chuyển đổi/migrate dữ liệu."
+        },
         {
           "job_id": 4118494,
           "company_slug": "gap-global",
@@ -768,30 +833,17 @@
           "quote": "Strong hands-on experience with one or more major database platforms such as SQL Server, PostgreSQL, MySQL, or Oracle"
         },
         {
-          "job_id": 4046292,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202504346T00401",
-          "title": "CV/CVC DBA - P.Quản lý hạ tầng CNTT",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504346T00401",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504346T00401",
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
           "kind": "must",
           "seniority": "junior",
-          "seen_at": "2025-04-18",
-          "quote": "Kinh nghiệm: Có kinh nghiệm tối thiểu 1 năm về quản trị CSDL Oracle, PostgreSQL, Mariadb, MongoDB, Datalake"
-        },
-        {
-          "job_id": 4046318,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202412267T00310",
-          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2024-10-12",
-          "quote": "Quản trị các hệ thống CSDL oracle, postgresql, mongodb, mariadb, sysbase, elasticsearch"
+          "seen_at": "2026-02-02",
+          "quote": "Ưu tiên có chứng chỉ SQL Server, Oracle OCA/OCP, OCE (RAC, ASM, Data Guard)."
         }
       ]
     },
@@ -802,38 +854,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 3,
-        "jobs_any": 16,
-        "pct_must": 0.265,
-        "pct_any": 0.327,
+        "jobs_must": 15,
+        "jobs_nice": 4,
+        "jobs_any": 19,
+        "pct_must": 0.242,
+        "pct_any": 0.306,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 7,
+          "senior": 9,
+          "lead_plus": 0,
+          "unknown": 1
+        },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 2,
+          "mid": 5,
           "senior": 8,
           "lead_plus": 0,
           "unknown": 0
         },
-        "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 1,
-          "mid": 5,
-          "senior": 7,
-          "lead_plus": 0,
-          "unknown": 0
-        },
         "by_role": {
-          "Database Administrator": 16
+          "Database Administrator": 19
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 13
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "thu-duc",
@@ -867,6 +919,19 @@
           "seniority": "senior",
           "seen_at": "2026-10-16",
           "quote": "Có kinh nghiệm vận hành, quản trị và hỗ trợ hệ quản trị cơ sở dữ liệu trong môi trường Production như Oracle, MySQL, PostgreSQL, SQL Server và/hoặc MongoDB/NoSQL."
+        },
+        {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Có kinh nghiệm triển khai và vận hành các loại CSDL phổ biến: Oracle, MS SQL Server, PostgreSQL, MySQL, MongoDB, ElasticSearch) là lợi thế."
         },
         {
           "job_id": 4046292,
@@ -904,38 +969,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 29,
+        "jobs_must": 36,
         "jobs_nice": 0,
-        "jobs_any": 29,
-        "pct_must": 0.592,
-        "pct_any": 0.592,
+        "jobs_any": 36,
+        "pct_must": 0.581,
+        "pct_any": 0.581,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 9,
-          "senior": 14,
+          "senior": 16,
           "lead_plus": 1,
-          "unknown": 2
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 4,
           "mid": 9,
-          "senior": 14,
+          "senior": 16,
           "lead_plus": 1,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Database Administrator": 29
+          "Database Administrator": 36
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 13
           },
           {
             "city": "district-10",
@@ -944,6 +1009,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Xây dựng các giải pháp High Availability (HA), Disaster Recovery (DR) và tự động hóa quy trình vận hành cơ sở dữ liệu."
+        },
         {
           "job_id": 4118494,
           "company_slug": "gap-global",
@@ -1049,17 +1127,17 @@
           "quote": "Support high availability and disaster recovery solutions including replication, failover clustering, Always On Availability Groups, and backup/recovery processes"
         },
         {
-          "job_id": 4046318,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202412267T00310",
-          "title": "CVC Quản trị cơ sở dữ liệu (DBA)",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00310",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00310",
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
           "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2024-10-12",
-          "quote": "Thực hiện backup/restore, quản lý vòng đời dữ liệu, tối ưu về lưu trữ dữ liệu và đảm bảo khai thác được dữ liệu hiệu quả nhất"
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Kiến thức vững về HA/DR, backup/restore, bảo mật CSDL."
         }
       ]
     },
@@ -1071,38 +1149,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 24,
+        "jobs_must": 31,
         "jobs_nice": 1,
-        "jobs_any": 25,
-        "pct_must": 0.49,
-        "pct_any": 0.51,
+        "jobs_any": 32,
+        "pct_must": 0.5,
+        "pct_any": 0.516,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
-          "senior": 14,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
-          "senior": 14,
+          "senior": 17,
           "lead_plus": 1,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Database Administrator": 25
+          "Database Administrator": 32
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 17
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 12
           },
           {
             "city": "district-10",
@@ -1111,6 +1189,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Xây dựng các giải pháp High Availability (HA), Disaster Recovery (DR) và tự động hóa quy trình vận hành cơ sở dữ liệu."
+        },
         {
           "job_id": 4092115,
           "company_slug": "eurofins",
@@ -1199,38 +1290,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 36,
+        "jobs_must": 41,
         "jobs_nice": 1,
-        "jobs_any": 37,
-        "pct_must": 0.735,
-        "pct_any": 0.755,
+        "jobs_any": 42,
+        "pct_must": 0.661,
+        "pct_any": 0.677,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 13,
-          "senior": 15,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 6
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 12,
-          "senior": 15,
+          "senior": 17,
           "lead_plus": 2,
-          "unknown": 6
+          "unknown": 9
         },
         "by_role": {
-          "Database Administrator": 37
+          "Database Administrator": 42
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 17
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 19
           },
           {
             "city": "district-10",
@@ -1339,18 +1430,18 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 9,
         "jobs_nice": 0,
-        "jobs_any": 8,
-        "pct_must": 0.163,
-        "pct_any": 0.163,
+        "jobs_any": 9,
+        "pct_must": 0.145,
+        "pct_any": 0.145,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 4,
           "senior": 3,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -1358,15 +1449,15 @@
           "mid": 4,
           "senior": 3,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Database Administrator": 8
+          "Database Administrator": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "ho-chi-minh-city",
@@ -1410,38 +1501,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 18,
+        "jobs_must": 22,
         "jobs_nice": 0,
-        "jobs_any": 18,
-        "pct_must": 0.367,
-        "pct_any": 0.367,
+        "jobs_any": 22,
+        "pct_must": 0.355,
+        "pct_any": 0.355,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 7,
-          "senior": 5,
+          "senior": 7,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 7,
-          "senior": 5,
+          "senior": 7,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 4
         },
         "by_role": {
-          "Database Administrator": 18
+          "Database Administrator": 22
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 9
+            "jobs": 11
           },
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 9
           },
           {
             "city": "district-10",
@@ -1485,38 +1576,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 14,
+        "jobs_must": 20,
         "jobs_nice": 0,
-        "jobs_any": 14,
-        "pct_must": 0.286,
-        "pct_any": 0.286,
+        "jobs_any": 20,
+        "pct_must": 0.323,
+        "pct_any": 0.323,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 7,
-          "senior": 4,
+          "mid": 8,
+          "senior": 7,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 7,
-          "senior": 4,
+          "mid": 8,
+          "senior": 7,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "by_role": {
-          "Database Administrator": 14
+          "Database Administrator": 20
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 8
+            "city": "ho-chi-minh-city",
+            "jobs": 11
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 6
+            "city": "hanoi",
+            "jobs": 9
           }
         ]
       },
@@ -1546,19 +1637,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-08",
           "quote": "Platforms: Windows, Linux"
-        },
-        {
-          "job_id": 3757584,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5038",
-          "title": "Kỹ sư quản trị cơ sở dữ liệu - DBA",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5038",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-co-so-du-lieu-dba-jid5038.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có khả năng làm việc được trên tất cả các hệ điều hành thông dụng hiện nay bao gồm Windows và Unix (AIX, Solaris, Redhat …)"
         }
       ]
     },
@@ -1569,38 +1647,38 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 14,
-        "jobs_nice": 4,
-        "jobs_any": 18,
-        "pct_must": 0.286,
-        "pct_any": 0.367,
+        "jobs_must": 18,
+        "jobs_nice": 8,
+        "jobs_any": 26,
+        "pct_must": 0.29,
+        "pct_any": 0.419,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 7,
-          "senior": 9,
+          "senior": 12,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 5,
-          "senior": 7,
+          "senior": 8,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 18
+          "Database Administrator": 26
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 15
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 10
           },
           {
             "city": "thu-duc",
@@ -1609,6 +1687,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có khả năng lập trình (Python, Bash) để tự động hóa các tác vụ quản trị."
+        },
         {
           "job_id": 4118494,
           "company_slug": "gap-global",
@@ -1647,6 +1738,19 @@
           "seniority": "mid",
           "seen_at": "2026-12-08",
           "quote": "Develop and maintain automation scripts using PowerShell, Bash, Python, or similar technologies to reduce operational effort and improve reliability."
+        },
+        {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Có kỹ năng OS scripting (Shell, Python, Ansible, PowerShell) để tự động hóa vận hành."
         },
         {
           "job_id": 923944,
@@ -1670,38 +1774,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 5,
-        "jobs_any": 17,
-        "pct_must": 0.245,
-        "pct_any": 0.347,
+        "jobs_must": 16,
+        "jobs_nice": 9,
+        "jobs_any": 25,
+        "pct_must": 0.258,
+        "pct_any": 0.403,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 8,
-          "senior": 8,
+          "senior": 11,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 5,
-          "senior": 6,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Database Administrator": 17
+          "Database Administrator": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 10
           },
           {
             "city": "thu-duc",
@@ -1710,6 +1814,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136456,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7583",
+          "title": "Senior/Expert Database Administrator",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7583",
+          "apply_url": "https://mdpc.vn/jobs/senior-expert-database-administrator",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có khả năng lập trình (Python, Bash) để tự động hóa các tác vụ quản trị."
+        },
         {
           "job_id": 4118494,
           "company_slug": "gap-global",
@@ -1750,6 +1867,19 @@
           "quote": "Develop and maintain automation scripts using PowerShell, Bash, Python, or similar technologies to reduce operational effort and improve reliability."
         },
         {
+          "job_id": 4131296,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-co-so-du-lieu-junior",
+          "title": "Quản Trị Cơ Sở Dữ Liệu - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-co-so-du-lieu-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-co-so-du-lieu-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Có kỹ năng OS scripting (Shell, Python, Ansible, PowerShell) để tự động hóa vận hành."
+        },
+        {
           "job_id": 923944,
           "company_slug": "customized-energy-solutions",
           "company_name": "Customized Energy Solutions",
@@ -1771,38 +1901,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 7,
-        "jobs_nice": 2,
-        "jobs_any": 9,
-        "pct_must": 0.143,
-        "pct_any": 0.184,
+        "jobs_must": 11,
+        "jobs_nice": 4,
+        "jobs_any": 15,
+        "pct_must": 0.177,
+        "pct_any": 0.242,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 3,
-          "senior": 6,
+          "mid": 4,
+          "senior": 10,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
-          "senior": 6,
+          "senior": 9,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Database Administrator": 9
+          "Database Administrator": 15
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 5
+            "city": "ho-chi-minh-city",
+            "jobs": 8
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 4
+            "city": "hanoi",
+            "jobs": 7
           }
         ]
       },

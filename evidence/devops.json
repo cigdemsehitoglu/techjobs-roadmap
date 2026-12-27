@@ -1,29 +1,31 @@
 {
   "schema_version": 2,
   "roadmap": "devops",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 373,
-  "open_jobs": 123,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 493,
+  "open_jobs": 125,
   "sample": "ok",
-  "companies": 180,
+  "companies": 216,
   "jobs_by_seniority": {
-    "intern_fresher": 18,
-    "junior": 42,
-    "mid": 126,
-    "senior": 132,
-    "lead_plus": 26,
-    "unknown": 29
+    "intern_fresher": 22,
+    "junior": 48,
+    "mid": 133,
+    "senior": 179,
+    "lead_plus": 35,
+    "unknown": 76
   },
   "ranked_levels": [
     "junior",
     "mid",
-    "senior"
+    "senior",
+    "lead_plus"
   ],
   "jobs_by_role": {
-    "DevOps Engineer": 290,
-    "Cloud Engineer": 68,
-    "SysOps Engineer": 15
+    "DevOps Engineer": 379,
+    "Cloud Engineer": 85,
+    "DevOps / SRE": 10,
+    "SysOps Engineer": 19
   },
   "topics": {
     "linux": {
@@ -34,51 +36,118 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 188,
-        "jobs_nice": 4,
-        "jobs_any": 192,
-        "pct_must": 0.504,
-        "pct_any": 0.515,
+        "jobs_must": 245,
+        "jobs_nice": 6,
+        "jobs_any": 251,
+        "pct_must": 0.497,
+        "pct_any": 0.509,
         "by_seniority": {
-          "intern_fresher": 10,
-          "junior": 35,
-          "mid": 71,
-          "senior": 62,
-          "lead_plus": 7,
-          "unknown": 7
+          "intern_fresher": 12,
+          "junior": 40,
+          "mid": 75,
+          "senior": 85,
+          "lead_plus": 8,
+          "unknown": 31
         },
         "must_by_seniority": {
-          "intern_fresher": 6,
-          "junior": 35,
-          "mid": 71,
-          "senior": 62,
-          "lead_plus": 7,
-          "unknown": 7
+          "intern_fresher": 8,
+          "junior": 40,
+          "mid": 75,
+          "senior": 84,
+          "lead_plus": 8,
+          "unknown": 30
         },
         "by_role": {
-          "DevOps Engineer": 159,
-          "Cloud Engineer": 26,
-          "SysOps Engineer": 7
+          "DevOps Engineer": 204,
+          "Cloud Engineer": 36,
+          "SysOps Engineer": 9,
+          "DevOps / SRE": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 89
+            "jobs": 117
           },
           {
             "city": "hanoi",
-            "jobs": 76
+            "jobs": 101
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 7
+            "city": "vietnam",
+            "jobs": 9
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Nắm vững nguyên lý hệ điều hành và sử dụng Linux nâng cao; hiểu chắc nguyên lý mạng và các giao thức phổ biến (TCP/UDP, TLS, HTTP…); vận dụng được trong vận hành/sự cố."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Strong Linux admin skills"
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Có kiến thức trong việc quản lý và vận hành hệ thống Linux và Windows Server."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience administering and hardening both Windows and Linux systems"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Operate and secure Linux-based infrastructure"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -97,9 +166,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -125,7 +194,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -143,71 +212,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-09",
           "quote": "Understanding of Windows or Linux environments, ITSM incident and change management, and accurate technical documentation."
-        },
-        {
-          "job_id": 4080984,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/devops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/devops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Have experience with Windows and Linux OS"
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có kiến thức quản trị Linux, mạng TCP/IP, DNS, Firewall, VPN; ưu tiên biết Windows Server và ảo hóa."
-        },
-        {
-          "job_id": 4075657,
-          "company_slug": "hd-securities",
-          "company_name": "HD Securities (HDS)",
-          "external_id": "35ac2157",
-          "title": "Chuyên viên DevOps",
-          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac2157",
-          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-devops.35ac2157.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-01",
-          "quote": "Triển khai, vận hành và cải tiến nền tảng ứng dụng sử dụng Linux, container, Kubernetes, web server và các dịch vụ hạ tầng on-premise hoặc cloud."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "hiểu biết vững về Linux, networking, cloud services (AWS/Azure) và scripting;"
-        },
-        {
-          "job_id": 4062163,
-          "company_slug": "vccorp",
-          "company_name": "VCCorp",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vccorp/jobs/devops-engineer",
-          "apply_url": "https://job.vccorp.vn/viec-lam/viec-lam-chi-tiet/devops-engineer.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Có từ 3 năm kinh nghiệm quản trị hệ thống Linux production."
         }
       ]
     },
@@ -223,51 +227,92 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 137,
+        "jobs_must": 179,
         "jobs_nice": 10,
-        "jobs_any": 147,
-        "pct_must": 0.367,
-        "pct_any": 0.394,
+        "jobs_any": 189,
+        "pct_must": 0.363,
+        "pct_any": 0.383,
         "by_seniority": {
-          "intern_fresher": 9,
-          "junior": 23,
-          "mid": 64,
-          "senior": 45,
-          "lead_plus": 4,
-          "unknown": 2
+          "intern_fresher": 10,
+          "junior": 24,
+          "mid": 68,
+          "senior": 65,
+          "lead_plus": 6,
+          "unknown": 16
         },
         "must_by_seniority": {
-          "intern_fresher": 5,
-          "junior": 22,
-          "mid": 62,
-          "senior": 42,
-          "lead_plus": 4,
-          "unknown": 2
+          "intern_fresher": 6,
+          "junior": 23,
+          "mid": 66,
+          "senior": 62,
+          "lead_plus": 6,
+          "unknown": 16
         },
         "by_role": {
-          "DevOps Engineer": 112,
-          "Cloud Engineer": 27,
-          "SysOps Engineer": 8
+          "Cloud Engineer": 37,
+          "DevOps Engineer": 139,
+          "SysOps Engineer": 10,
+          "DevOps / SRE": 3
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 65
-          },
-          {
             "city": "ho-chi-minh-city",
-            "jobs": 63
+            "jobs": 84
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 5
+            "city": "hanoi",
+            "jobs": 80
+          },
+          {
+            "city": "da-nang",
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Nắm vững nguyên lý hệ điều hành và sử dụng Linux nâng cao; hiểu chắc nguyên lý mạng và các giao thức phổ biến (TCP/UDP, TLS, HTTP…); vận dụng được trong vận hành/sự cố."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Networking, DNS, load balancing, TLS knowledge"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Familiarity with networking concepts (TCP/IP , DNS, firewalls, load balancers)"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -286,9 +331,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -327,7 +372,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -347,19 +392,6 @@
           "quote": "Solid understanding of networking concepts (VPC design, routing, security groups, NACLs, VPNs)"
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Xây dựng giải pháp High Availability, Network, Security và khả năng mở rộng hệ thống."
-        },
-        {
           "job_id": 4075657,
           "company_slug": "hd-securities",
           "company_name": "HD Securities (HDS)",
@@ -371,32 +403,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-01",
           "quote": "Có kinh nghiệm với một hoặc nhiều công nghệ dữ liệu và tích hợp như PostgreSQL, MongoDB, MySQL, Kafka, RabbitMQ, ActiveMQ, Redis, Kong Gateway, Nginx Ingress Controller, WSO2 hoặc Keycloak."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "hiểu biết vững về Linux, networking, cloud services (AWS/Azure) và scripting;"
-        },
-        {
-          "job_id": 4062163,
-          "company_slug": "vccorp",
-          "company_name": "VCCorp",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vccorp/jobs/devops-engineer",
-          "apply_url": "https://job.vccorp.vn/viec-lam/viec-lam-chi-tiet/devops-engineer.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Quản lý service, process, filesystem, network, storage và security."
         }
       ]
     },
@@ -408,51 +414,78 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 103,
-        "jobs_nice": 5,
-        "jobs_any": 108,
-        "pct_must": 0.276,
-        "pct_any": 0.29,
+        "jobs_must": 123,
+        "jobs_nice": 6,
+        "jobs_any": 129,
+        "pct_must": 0.249,
+        "pct_any": 0.262,
         "by_seniority": {
-          "intern_fresher": 8,
-          "junior": 18,
-          "mid": 40,
-          "senior": 30,
+          "intern_fresher": 9,
+          "junior": 20,
+          "mid": 43,
+          "senior": 35,
           "lead_plus": 8,
-          "unknown": 4
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 16,
-          "mid": 40,
-          "senior": 29,
+          "junior": 18,
+          "mid": 43,
+          "senior": 34,
           "lead_plus": 8,
-          "unknown": 4
+          "unknown": 14
         },
         "by_role": {
-          "DevOps Engineer": 97,
-          "Cloud Engineer": 10,
+          "DevOps Engineer": 115,
+          "Cloud Engineer": 13,
           "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 56
+            "jobs": 70
           },
           {
             "city": "hanoi",
-            "jobs": 37
+            "jobs": 43
           },
           {
             "city": "vietnam",
-            "jobs": 5
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Build CI/CD pipelines with GitLab CI (preferred) or GitHub Actions"
+        },
+        {
+          "job_id": 4131908,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46155",
+          "title": "DevOps Engineer Consultant | Windows & Azure | On-site",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46155",
+          "apply_url": "https://careers.amaris.com/jobs/46155",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-23",
+          "quote": "Practical DevOps experience using GitHub and structured deployment practices."
+        },
         {
           "job_id": 4112522,
           "company_slug": "qode",
@@ -519,19 +552,6 @@
           "quote": "Experience with reusable Terraform modules, Git pull requests and controlled deployments; GitHub and HCP Terraform familiarity is highly desirable."
         },
         {
-          "job_id": 4078724,
-          "company_slug": "epam",
-          "company_name": "EPAM",
-          "external_id": "bltkbgotqa6w7s7gjyc",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/epam/jobs/bltkbgotqa6w7s7gjyc",
-          "apply_url": "https://careers.epam.com/en/vacancy/devops-engineer-bltkbgotqa6w7s7gjyc_en",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "You will automate deployments with GitHub Actions, strengthen identity controls with Microsoft Entra ID and Azure RBAC and improve operational reliability through production support."
-        },
-        {
           "job_id": 4075657,
           "company_slug": "hd-securities",
           "company_name": "HD Securities (HDS)",
@@ -569,19 +589,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-26",
           "quote": "Jenkins pipeline (Groovy, shared library), Git/GitLab, Docker."
-        },
-        {
-          "job_id": 4049177,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5426",
-          "title": "Senior Devops Platform Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5426",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-devops-platform-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Strong understanding of Git and branching models."
         }
       ]
     },
@@ -593,59 +600,126 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 167,
-        "jobs_nice": 13,
-        "jobs_any": 180,
-        "pct_must": 0.448,
-        "pct_any": 0.483,
+        "jobs_must": 217,
+        "jobs_nice": 19,
+        "jobs_any": 236,
+        "pct_must": 0.44,
+        "pct_any": 0.479,
         "by_seniority": {
-          "intern_fresher": 10,
-          "junior": 23,
-          "mid": 60,
-          "senior": 68,
-          "lead_plus": 9,
-          "unknown": 10
+          "intern_fresher": 13,
+          "junior": 27,
+          "mid": 65,
+          "senior": 91,
+          "lead_plus": 12,
+          "unknown": 28
         },
         "must_by_seniority": {
-          "intern_fresher": 6,
-          "junior": 20,
-          "mid": 60,
-          "senior": 64,
-          "lead_plus": 8,
-          "unknown": 9
+          "intern_fresher": 8,
+          "junior": 23,
+          "mid": 64,
+          "senior": 85,
+          "lead_plus": 11,
+          "unknown": 26
         },
         "by_role": {
-          "DevOps Engineer": 158,
-          "Cloud Engineer": 20,
+          "DevOps Engineer": 205,
+          "Cloud Engineer": 26,
+          "DevOps / SRE": 3,
           "SysOps Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 95
+            "jobs": 129
           },
           {
             "city": "hanoi",
-            "jobs": 64
+            "jobs": 80
           },
           {
             "city": "da-nang",
-            "jobs": 7
+            "jobs": 11
           }
         ]
       },
       "citations": [
         {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Strong scripting (Python, Bash)"
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Proficiency in scripting and automation using Python, Bash , or similar languages."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm với ít nhất một ngôn ngữ lập trình hoặc scripting (Python/ Bash/ Go/ PHP/...)"
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Scripting skills in PowerShell, Python, or Bash"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with following languages: powershell script, bash script"
+        },
+        {
           "job_id": 4118504,
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -697,76 +771,11 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
           "quote": "Build automation tools (Bash, Python, Go); follow SDLC/SRE practices: change management, monitoring/alerting, incident handling, and postmortems."
-        },
-        {
-          "job_id": 4094850,
-          "company_slug": "hansen-technologies",
-          "company_name": "Hansen Technologies",
-          "external_id": "5484",
-          "title": "Cloud Engineer (AWS)",
-          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5484",
-          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5484",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-09",
-          "quote": "Experience supporting AWS migrations, cutovers, troubleshooting and operational handovers, with scripting skills in AWS CLI, Bash, PowerShell or Python."
-        },
-        {
-          "job_id": 4089557,
-          "company_slug": "elsa",
-          "company_name": "ELSA Speak",
-          "external_id": "8845725",
-          "title": "Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/elsa/jobs/8845725",
-          "apply_url": "https://elsa.teamtailor.com/jobs/8845725-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Scripting: Strong abilities in Bash or Python for automation."
-        },
-        {
-          "job_id": 4078724,
-          "company_slug": "epam",
-          "company_name": "EPAM",
-          "external_id": "bltkbgotqa6w7s7gjyc",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/epam/jobs/bltkbgotqa6w7s7gjyc",
-          "apply_url": "https://careers.epam.com/en/vacancy/devops-engineer-bltkbgotqa6w7s7gjyc_en",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Scripting capability in Python plus Bash/Shell scripting for automation and tooling"
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có khả năng sử dụng Bash hoặc Python để tự động hóa tác vụ vận hành."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kỹ năng: CI/CD pipeline implementation (Jenkins/GitLab CI/Azure DevOps); Container orchestration (Kubernetes); Infrastructure as Code (Terraform); Monitoring & troubleshooting; Scripting (Bash/Python); Incident response & RCA."
         }
       ]
     },
@@ -778,51 +787,117 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 197,
-        "jobs_nice": 17,
-        "jobs_any": 214,
-        "pct_must": 0.528,
-        "pct_any": 0.574,
+        "jobs_must": 248,
+        "jobs_nice": 23,
+        "jobs_any": 271,
+        "pct_must": 0.503,
+        "pct_any": 0.55,
         "by_seniority": {
-          "intern_fresher": 11,
-          "junior": 23,
-          "mid": 74,
-          "senior": 80,
-          "lead_plus": 15,
-          "unknown": 11
+          "intern_fresher": 14,
+          "junior": 26,
+          "mid": 77,
+          "senior": 97,
+          "lead_plus": 19,
+          "unknown": 38
         },
         "must_by_seniority": {
-          "intern_fresher": 8,
-          "junior": 18,
-          "mid": 72,
-          "senior": 76,
-          "lead_plus": 14,
-          "unknown": 9
+          "intern_fresher": 9,
+          "junior": 21,
+          "mid": 74,
+          "senior": 92,
+          "lead_plus": 18,
+          "unknown": 34
         },
         "by_role": {
-          "DevOps Engineer": 179,
-          "Cloud Engineer": 33,
-          "SysOps Engineer": 2
+          "DevOps Engineer": 231,
+          "Cloud Engineer": 37,
+          "SysOps Engineer": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 111
+            "jobs": 146
           },
           {
             "city": "hanoi",
-            "jobs": 68
+            "jobs": 85
           },
           {
             "city": "vietnam",
-            "jobs": 11
+            "jobs": 13
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Lập trình ở mức triển khai công cụ/automation: thành thạo Python hoặc Go; biết TypeScript/Rust là lợi thế nhưng không bắt buộc."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Strong scripting (Python, Bash)"
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Proficiency in scripting and automation using Python, Bash , or similar languages."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm với ít nhất một ngôn ngữ lập trình hoặc scripting (Python/ Bash/ Go/ PHP/...)"
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Scripting skills in PowerShell, Python, or Bash"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -841,9 +916,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -887,71 +962,6 @@
           "seniority": "unknown",
           "seen_at": "2026-12-11",
           "quote": "Nghiên cứu, xây dựng các kịch bản tự động hóa (Automation) hệ thống bằng Bash, Python, Ansible."
-        },
-        {
-          "job_id": 4097433,
-          "company_slug": "vulcan-labs",
-          "company_name": "Vulcan Labs",
-          "external_id": "middle-senior-devops-engineer",
-          "title": "Middle/ Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vulcan-labs/jobs/middle-senior-devops-engineer",
-          "apply_url": "https://vulcanlabs.co/careers/middle-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Strong scripting abilities in Python, Bash, and Go."
-        },
-        {
-          "job_id": 4098057,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
-          "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-10",
-          "quote": "Build automation tools (Bash, Python, Go); follow SDLC/SRE practices: change management, monitoring/alerting, incident handling, and postmortems."
-        },
-        {
-          "job_id": 4094850,
-          "company_slug": "hansen-technologies",
-          "company_name": "Hansen Technologies",
-          "external_id": "5484",
-          "title": "Cloud Engineer (AWS)",
-          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5484",
-          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5484",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-09",
-          "quote": "Experience supporting AWS migrations, cutovers, troubleshooting and operational handovers, with scripting skills in AWS CLI, Bash, PowerShell or Python."
-        },
-        {
-          "job_id": 4089557,
-          "company_slug": "elsa",
-          "company_name": "ELSA Speak",
-          "external_id": "8845725",
-          "title": "Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/elsa/jobs/8845725",
-          "apply_url": "https://elsa.teamtailor.com/jobs/8845725-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Scripting: Strong abilities in Bash or Python for automation."
-        },
-        {
-          "job_id": 4080805,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000164987409",
-          "title": "DevOps Engineer Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000164987409",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987409",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-12-03",
-          "quote": "Strong in scripting language (Python, Perl…) is a plus."
         }
       ]
     },
@@ -963,43 +973,44 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 50,
-        "jobs_nice": 10,
-        "jobs_any": 60,
-        "pct_must": 0.134,
-        "pct_any": 0.161,
+        "jobs_must": 65,
+        "jobs_nice": 14,
+        "jobs_any": 79,
+        "pct_must": 0.132,
+        "pct_any": 0.16,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
           "mid": 19,
-          "senior": 30,
-          "lead_plus": 5,
-          "unknown": 1
+          "senior": 37,
+          "lead_plus": 10,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
           "mid": 12,
-          "senior": 29,
-          "lead_plus": 4,
-          "unknown": 0
+          "senior": 35,
+          "lead_plus": 6,
+          "unknown": 7
         },
         "by_role": {
-          "Cloud Engineer": 8,
-          "SysOps Engineer": 1,
-          "DevOps Engineer": 51
+          "Cloud Engineer": 9,
+          "DevOps Engineer": 69,
+          "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 40
           },
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 27
           },
           {
             "city": "remote-worldwide",
@@ -1008,6 +1019,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Lập trình ở mức triển khai công cụ/automation: thành thạo Python hoặc Go; biết TypeScript/Rust là lợi thế nhưng không bắt buộc."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm với ít nhất một ngôn ngữ lập trình hoặc scripting (Python/ Bash/ Go/ PHP/...)"
+        },
         {
           "job_id": 4097433,
           "company_slug": "vulcan-labs",
@@ -1028,7 +1065,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -1087,19 +1124,6 @@
           "quote": "Có kinh nghiệm lập trình ứng dụng các ngôn ngữ Java, .NET, C#, Golang, JS"
         },
         {
-          "job_id": 4011028,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "42895",
-          "title": "Giải pháp Cloud - Kỹ sư Giải pháp Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/42895",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/42895",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Có 2+ năm kinh nghiệm phát triển phần mềm với các ngôn ngữ như Python, Golang, C/C++, v.v."
-        },
-        {
           "job_id": 2761416,
           "company_slug": "eunobase",
           "company_name": "Eunobase",
@@ -1124,19 +1148,6 @@
           "seniority": "mid",
           "seen_at": "2026-09-10",
           "quote": "Linux , and automation written as code in at least one language (e.g. Bash, Python, Go), with source control and code review."
-        },
-        {
-          "job_id": 77514,
-          "company_slug": "motorola-solutions",
-          "company_name": "Motorola Solutions",
-          "external_id": "R65717",
-          "title": "Senior System Development Engineer",
-          "url": "https://techjobs.vn/companies/motorola-solutions/jobs/R65717",
-          "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Ho-Chi-Minh-Vietnam/Senior-System-Development-Engineer_R65717",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-28",
-          "quote": "Strong proficiency in object-oriented and scripting programming languages (e.g., Python, Go, C++, Bash)."
         }
       ]
     },
@@ -1148,59 +1159,139 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 187,
-        "jobs_nice": 21,
-        "jobs_any": 208,
-        "pct_must": 0.501,
-        "pct_any": 0.558,
+        "jobs_must": 248,
+        "jobs_nice": 31,
+        "jobs_any": 279,
+        "pct_must": 0.503,
+        "pct_any": 0.566,
         "by_seniority": {
           "intern_fresher": 11,
-          "junior": 30,
-          "mid": 85,
-          "senior": 57,
-          "lead_plus": 13,
-          "unknown": 12
+          "junior": 33,
+          "mid": 91,
+          "senior": 87,
+          "lead_plus": 18,
+          "unknown": 39
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 26,
-          "mid": 79,
-          "senior": 52,
-          "lead_plus": 12,
-          "unknown": 12
+          "junior": 28,
+          "mid": 85,
+          "senior": 79,
+          "lead_plus": 17,
+          "unknown": 33
         },
         "by_role": {
-          "DevOps Engineer": 186,
-          "Cloud Engineer": 20,
-          "SysOps Engineer": 2
+          "DevOps Engineer": 245,
+          "Cloud Engineer": 28,
+          "SysOps Engineer": 3,
+          "DevOps / SRE": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 108
+            "jobs": 147
           },
           {
             "city": "hanoi",
-            "jobs": 74
+            "jobs": 99
           },
           {
             "city": "vietnam",
-            "jobs": 10
+            "jobs": 11
           }
         ]
       },
       "citations": [
         {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on Kubernetes and Docker in production (Rancher is a plus)"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Chủ trì triển khai và quản lý container orchestration (Docker, Kubernetes, Helm) với khả năng autoscaling, self-healing."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Hands-on experience with Docker, Kubernetes , and container orchestration in cloud environments."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm với Docker; hiểu biết về Kubernetes/ECS/EKS là lợi thế."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid experience with Infrastructure as Code, CI/CD (e.g., Azure DevOps, GitHub Actions), and containers"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with Docker, Kubernetes or another container based system"
+        },
+        {
           "job_id": 4118504,
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -1244,84 +1335,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-10",
           "quote": "Experienced with containerization and orchestration using Docker and Kubernetes."
-        },
-        {
-          "job_id": 4098057,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
-          "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-10",
-          "quote": "Proficient in Docker/Podman and GitLab CI; able to build lean, secure images."
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Hiểu Docker, Kubernetes và quy trình triển khai ứng dụng."
-        },
-        {
-          "job_id": 4075657,
-          "company_slug": "hd-securities",
-          "company_name": "HD Securities (HDS)",
-          "external_id": "35ac2157",
-          "title": "Chuyên viên DevOps",
-          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac2157",
-          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-devops.35ac2157.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-01",
-          "quote": "Triển khai, vận hành và cải tiến nền tảng ứng dụng sử dụng Linux, container, Kubernetes, web server và các dịch vụ hạ tầng on-premise hoặc cloud."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kiến thức/ Chuyên môn: Thành thạo CI/CD pipeline design, container orchestration (Kubernetes/Docker), IaC (Terraform/Ansible), monitoring/observability (Prometheus/Grafana/ELK);"
-        },
-        {
-          "job_id": 4062110,
-          "company_slug": "fpt-is",
-          "company_name": "FPT IS",
-          "external_id": "01000000-5da8-128b-6dd0-08df4b64c242",
-          "title": "DevOps Engineer (CI/CD & Release)",
-          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-5da8-128b-6dd0-08df4b64c242",
-          "apply_url": "https://careers.fptis.com/vi/jobs/PmEa4P",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Jenkins pipeline (Groovy, shared library), Git/GitLab, Docker."
-        },
-        {
-          "job_id": 4059609,
-          "company_slug": "gem-corp",
-          "company_name": "GEM Corporation",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer (System & Cloud Engineering)",
-          "url": "https://techjobs.vn/companies/gem-corp/jobs/devops-engineer",
-          "apply_url": "https://gem-corp.tech/careers/devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-25",
-          "quote": "Strong skills with Kubernetes, Docker, Terraform, Ansible, Jenkins/GitLab CI"
         }
       ]
     },
@@ -1333,51 +1346,131 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 229,
-        "jobs_nice": 30,
-        "jobs_any": 259,
-        "pct_must": 0.614,
-        "pct_any": 0.694,
+        "jobs_must": 296,
+        "jobs_nice": 44,
+        "jobs_any": 340,
+        "pct_must": 0.6,
+        "pct_any": 0.69,
         "by_seniority": {
           "intern_fresher": 7,
-          "junior": 30,
-          "mid": 99,
-          "senior": 91,
-          "lead_plus": 20,
-          "unknown": 12
+          "junior": 35,
+          "mid": 105,
+          "senior": 127,
+          "lead_plus": 27,
+          "unknown": 39
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 26,
-          "mid": 87,
-          "senior": 79,
-          "lead_plus": 19,
-          "unknown": 12
+          "junior": 27,
+          "mid": 92,
+          "senior": 111,
+          "lead_plus": 26,
+          "unknown": 34
         },
         "by_role": {
-          "DevOps Engineer": 218,
-          "Cloud Engineer": 39,
-          "SysOps Engineer": 2
+          "Cloud Engineer": 50,
+          "DevOps Engineer": 283,
+          "SysOps Engineer": 3,
+          "DevOps / SRE": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 121
+            "jobs": 168
           },
           {
             "city": "hanoi",
-            "jobs": 101
+            "jobs": 128
           },
           {
             "city": "da-nang",
-            "jobs": 10
+            "jobs": 13
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm vận hành Kubernetes và microservices: triển khai, scale, rolling update, health check, service discovery; xử lý sự cố phổ biến (pod crash, OOM, image pull, network policy…)."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on Kubernetes and Docker in production (Rancher is a plus)"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Hiểu biết sâu sắc về vận hành Kubernetes ở quy mô lớn, triển khai ứng dụng với Helm, có kinh nghiệm với mô hình multi-tenant architecture."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Hands-on experience with Docker, Kubernetes , and container orchestration in cloud environments."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "(Docker, Kubernetes/AKS/EKS)"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with Docker, Kubernetes or another container based system"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -1396,9 +1489,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -1429,84 +1522,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-14",
           "quote": "Knowledge in DevOps practices (CI/CD, Docker, Kubernetes)"
-        },
-        {
-          "job_id": 4097433,
-          "company_slug": "vulcan-labs",
-          "company_name": "Vulcan Labs",
-          "external_id": "middle-senior-devops-engineer",
-          "title": "Middle/ Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vulcan-labs/jobs/middle-senior-devops-engineer",
-          "apply_url": "https://vulcanlabs.co/careers/middle-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Experienced with containerization and orchestration using Docker and Kubernetes."
-        },
-        {
-          "job_id": 4090194,
-          "company_slug": "gft",
-          "company_name": "GFT",
-          "external_id": "1463811533",
-          "title": "Senior DevOps Engineer (Ho Chi Minh City, VN, 700000)",
-          "url": "https://techjobs.vn/companies/gft/jobs/1463811533",
-          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-DevOps-Engineer-700000/1463811533/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Strong Terraform, AWS, Kubernetes"
-        },
-        {
-          "job_id": 4089334,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-devops-database",
-          "title": "IT DevOps Database",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-devops-database",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.122c11c4cce23412faf180fab3ba94bfc7ab521c326cfea4210dd3432ae29a483a4a14bfb700d840",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-06",
-          "quote": "Relational databases such as Oracle (RAC and Data Guard), PostgreSQL (including CloudNativePG on Kubernetes) and SQL Server."
-        },
-        {
-          "job_id": 4090198,
-          "company_slug": "axon-active",
-          "company_name": "Axon Active",
-          "external_id": "cloud-devops-engineer-for-genai",
-          "title": "Cloud DevOps Engineer for GenAI",
-          "url": "https://techjobs.vn/companies/axon-active/jobs/cloud-devops-engineer-for-genai",
-          "apply_url": "https://www.careers.axonactive.com/post/cloud-devops-engineer-for-genai",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-06",
-          "quote": "Strong experience with container technologies such as Podman and Kubernetes"
-        },
-        {
-          "job_id": 4080984,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/devops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/devops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Experience in Kubernetes is a plus point."
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Xây dựng, triển khai và vận hành nền tảng Kubernetes và các dịch vụ tích hợp."
         }
       ]
     },
@@ -1518,50 +1533,91 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 60,
-        "jobs_nice": 10,
-        "jobs_any": 70,
-        "pct_must": 0.161,
-        "pct_any": 0.188,
+        "jobs_must": 81,
+        "jobs_nice": 12,
+        "jobs_any": 93,
+        "pct_must": 0.164,
+        "pct_any": 0.189,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 6,
-          "mid": 31,
-          "senior": 27,
-          "lead_plus": 3,
-          "unknown": 2
+          "mid": 34,
+          "senior": 39,
+          "lead_plus": 5,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
-          "mid": 27,
-          "senior": 22,
-          "lead_plus": 3,
-          "unknown": 2
+          "mid": 29,
+          "senior": 33,
+          "lead_plus": 5,
+          "unknown": 8
         },
         "by_role": {
-          "DevOps Engineer": 67,
-          "Cloud Engineer": 3
+          "Cloud Engineer": 5,
+          "DevOps Engineer": 86,
+          "DevOps / SRE": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 42
+            "jobs": 57
           },
           {
             "city": "hanoi",
-            "jobs": 21
+            "jobs": 25
           },
           {
             "city": "da-nang",
-            "jobs": 4
+            "jobs": 7
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Manage containerized workloads with Docker , Kubernetes and Helm"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Hiểu biết sâu sắc về vận hành Kubernetes ở quy mô lớn, triển khai ứng dụng với Helm, có kinh nghiệm với mô hình multi-tenant architecture."
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Design and manage Kubernetes Helm charts and CI/CD pipelines for secure, scalable rollouts."
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -1652,45 +1708,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-26",
           "quote": "kubectl, Helm hoặc Kustomize."
-        },
-        {
-          "job_id": 4049159,
-          "company_slug": "code-leap",
-          "company_name": "Code Leap",
-          "external_id": "182",
-          "title": "Senior Software Engineer (Managed Services/DevOps) - DC13",
-          "url": "https://techjobs.vn/companies/code-leap/jobs/182",
-          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/182",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Experience with Terraform, Helm and Kubernetes is mandatory. Experience with GitOps platforms like Argo CD"
-        },
-        {
-          "job_id": 4049177,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5426",
-          "title": "Senior Devops Platform Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5426",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-devops-platform-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Hands-on experience with Docker, Kubernetes, RKE, Helm, and Ansible."
-        },
-        {
-          "job_id": 4023979,
-          "company_slug": "vinova",
-          "company_name": "Vinova",
-          "external_id": "4df6af8c-b496-4dfc-9f11-b8cd53c1508a",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vinova/jobs/4df6af8c-b496-4dfc-9f11-b8cd53c1508a",
-          "apply_url": "https://vinova.careers-page.com/jobs/4df6af8c-b496-4dfc-9f11-b8cd53c1508a",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-11",
-          "quote": "Experience writing and maintaining infrastructure or deployment code, such as Terraform configurations, Helm charts, or CI/CD pipeline configurations ."
         }
       ]
     },
@@ -1702,51 +1719,105 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 210,
-        "jobs_nice": 11,
-        "jobs_any": 221,
-        "pct_must": 0.563,
-        "pct_any": 0.592,
+        "jobs_must": 265,
+        "jobs_nice": 16,
+        "jobs_any": 281,
+        "pct_must": 0.538,
+        "pct_any": 0.57,
         "by_seniority": {
-          "intern_fresher": 11,
-          "junior": 20,
-          "mid": 71,
-          "senior": 86,
-          "lead_plus": 17,
-          "unknown": 16
+          "intern_fresher": 14,
+          "junior": 24,
+          "mid": 75,
+          "senior": 112,
+          "lead_plus": 23,
+          "unknown": 33
         },
         "must_by_seniority": {
-          "intern_fresher": 6,
-          "junior": 19,
-          "mid": 69,
-          "senior": 83,
-          "lead_plus": 17,
-          "unknown": 16
+          "intern_fresher": 8,
+          "junior": 21,
+          "mid": 73,
+          "senior": 107,
+          "lead_plus": 23,
+          "unknown": 33
         },
         "by_role": {
-          "DevOps Engineer": 197,
-          "Cloud Engineer": 22,
-          "SysOps Engineer": 2
+          "Cloud Engineer": 31,
+          "DevOps Engineer": 244,
+          "DevOps / SRE": 3,
+          "SysOps Engineer": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 112
+            "jobs": 149
           },
           {
             "city": "hanoi",
-            "jobs": 84
+            "jobs": 101
           },
           {
             "city": "vietnam",
-            "jobs": 11
+            "jobs": 13
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid understanding of CI/CD practices and tools such as Jenkins, GitHub Actions, or similar technologies."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Ưu tiên ứng viên có hiểu biết hoặc kinh nghiệm với CI/CD pipelines, infrastructure as code (Terraform, CloudFormation) và monitoring tools (Prometheus, Grafana, CloudWatch)."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid experience with Infrastructure as Code, CI/CD (e.g., Azure DevOps, GitHub Actions), and containers"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Design and manage Kubernetes Helm charts and CI/CD pipelines for secure, scalable rollouts."
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -1765,9 +1836,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -1824,58 +1895,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-12-14",
           "quote": "Good Python skills and practical experience with Jenkins and CI/CD."
-        },
-        {
-          "job_id": 4098057,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
-          "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-10",
-          "quote": "Build standard CI/CD pipelines on GitLab CI + ASTool, integrate Vault for secret management, and add image vulnerability scanning to the pipeline;"
-        },
-        {
-          "job_id": 4090194,
-          "company_slug": "gft",
-          "company_name": "GFT",
-          "external_id": "1463811533",
-          "title": "Senior DevOps Engineer (Ho Chi Minh City, VN, 700000)",
-          "url": "https://techjobs.vn/companies/gft/jobs/1463811533",
-          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-DevOps-Engineer-700000/1463811533/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Run CI/CD, Feature Flags, the Harness Artifact Registry (HAR), and the delegates on Amazon EKS. Keep all configuration in code (Terraform and Git Experience). Manage the vendor relationship."
-        },
-        {
-          "job_id": 4090198,
-          "company_slug": "axon-active",
-          "company_name": "Axon Active",
-          "external_id": "cloud-devops-engineer-for-genai",
-          "title": "Cloud DevOps Engineer for GenAI",
-          "url": "https://techjobs.vn/companies/axon-active/jobs/cloud-devops-engineer-for-genai",
-          "apply_url": "https://www.careers.axonactive.com/post/cloud-devops-engineer-for-genai",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-06",
-          "quote": "Experience with CI/CD automation tooling (GitHub Actions, Argo CD)"
-        },
-        {
-          "job_id": 4080805,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000164987409",
-          "title": "DevOps Engineer Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000164987409",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987409",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-12-03",
-          "quote": "Basic knowledge of Software, CI/CD is a plus."
         }
       ]
     },
@@ -1887,58 +1906,100 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 131,
-        "jobs_nice": 14,
-        "jobs_any": 145,
-        "pct_must": 0.351,
-        "pct_any": 0.389,
+        "jobs_must": 167,
+        "jobs_nice": 17,
+        "jobs_any": 184,
+        "pct_must": 0.339,
+        "pct_any": 0.373,
         "by_seniority": {
-          "intern_fresher": 7,
-          "junior": 18,
-          "mid": 57,
-          "senior": 45,
+          "intern_fresher": 8,
+          "junior": 19,
+          "mid": 59,
+          "senior": 68,
           "lead_plus": 11,
-          "unknown": 7
+          "unknown": 19
         },
         "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 14,
-          "mid": 54,
-          "senior": 39,
+          "mid": 56,
+          "senior": 61,
           "lead_plus": 11,
-          "unknown": 7
+          "unknown": 19
         },
         "by_role": {
-          "DevOps Engineer": 132,
-          "Cloud Engineer": 13
+          "DevOps Engineer": 165,
+          "Cloud Engineer": 16,
+          "DevOps / SRE": 2,
+          "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 69
+            "jobs": 91
           },
           {
             "city": "hanoi",
-            "jobs": 64
+            "jobs": 75
           },
           {
             "city": "da-nang",
-            "jobs": 3
+            "jobs": 6
           }
         ]
       },
       "citations": [
         {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm thiết kế CI/CD với Jenkins: xây dựng shared libraries, sử dụng JCasC, tích hợp với các công cụ kiểm thử tự động."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid understanding of CI/CD practices and tools such as Jenkins, GitHub Actions, or similar technologies."
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with Jenkins or similar tools"
+        },
+        {
           "job_id": 4118504,
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -2010,19 +2071,6 @@
           "quote": "Sử dụng tốt Linux và Git; có kinh nghiệm thực tế với ít nhất một nền tảng CI/CD như GitLab CI/CD, Jenkins, Azure DevOps hoặc Argo CD."
         },
         {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kỹ năng: CI/CD pipeline implementation (Jenkins/GitLab CI/Azure DevOps); Container orchestration (Kubernetes); Infrastructure as Code (Terraform); Monitoring & troubleshooting; Scripting (Bash/Python); Incident response & RCA."
-        },
-        {
           "job_id": 4062110,
           "company_slug": "fpt-is",
           "company_name": "FPT IS",
@@ -2034,32 +2082,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-26",
           "quote": "Vận hành khoảng 170 job Jenkins (shared library), registry Harbor, triển khai sandbox → production."
-        },
-        {
-          "job_id": 4059609,
-          "company_slug": "gem-corp",
-          "company_name": "GEM Corporation",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer (System & Cloud Engineering)",
-          "url": "https://techjobs.vn/companies/gem-corp/jobs/devops-engineer",
-          "apply_url": "https://gem-corp.tech/careers/devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-25",
-          "quote": "Strong skills with Kubernetes, Docker, Terraform, Ansible, Jenkins/GitLab CI"
-        },
-        {
-          "job_id": 4049159,
-          "company_slug": "code-leap",
-          "company_name": "Code Leap",
-          "external_id": "182",
-          "title": "Senior Software Engineer (Managed Services/DevOps) - DC13",
-          "url": "https://techjobs.vn/companies/code-leap/jobs/182",
-          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/182",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Experience with CI/CD systems such as GitHub Actions, Azure DevOps, TeamCity, Jenkins, CircleCI, GitLab CI"
         }
       ]
     },
@@ -2071,59 +2093,86 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 109,
-        "jobs_nice": 17,
-        "jobs_any": 126,
-        "pct_must": 0.292,
-        "pct_any": 0.338,
+        "jobs_must": 133,
+        "jobs_nice": 20,
+        "jobs_any": 153,
+        "pct_must": 0.27,
+        "pct_any": 0.31,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 18,
-          "mid": 46,
-          "senior": 47,
-          "lead_plus": 6,
-          "unknown": 5
+          "junior": 19,
+          "mid": 48,
+          "senior": 58,
+          "lead_plus": 8,
+          "unknown": 16
         },
         "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 14,
-          "mid": 42,
-          "senior": 39,
-          "lead_plus": 6,
-          "unknown": 5
+          "mid": 44,
+          "senior": 49,
+          "lead_plus": 8,
+          "unknown": 15
         },
         "by_role": {
-          "DevOps Engineer": 114,
-          "SysOps Engineer": 1,
-          "Cloud Engineer": 11
+          "DevOps Engineer": 138,
+          "Cloud Engineer": 14,
+          "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 60
+            "jobs": 74
           },
           {
             "city": "hanoi",
-            "jobs": 54
+            "jobs": 65
           },
           {
             "city": "vietnam",
-            "jobs": 6
+            "jobs": 7
           }
         ]
       },
       "citations": [
         {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Build CI/CD pipelines with GitLab CI (preferred) or GitHub Actions"
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Xây dựng CI/CD Pipeline (Bamboo, AWS CodeBuild, Gitlab CI, Jenkin...)."
+        },
+        {
           "job_id": 4118504,
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -2136,7 +2185,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -2182,19 +2231,6 @@
           "quote": "Sử dụng tốt Linux và Git; có kinh nghiệm thực tế với ít nhất một nền tảng CI/CD như GitLab CI/CD, Jenkins, Azure DevOps hoặc Argo CD."
         },
         {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kỹ năng: CI/CD pipeline implementation (Jenkins/GitLab CI/Azure DevOps); Container orchestration (Kubernetes); Infrastructure as Code (Terraform); Monitoring & troubleshooting; Scripting (Bash/Python); Incident response & RCA."
-        },
-        {
           "job_id": 4062110,
           "company_slug": "fpt-is",
           "company_name": "FPT IS",
@@ -2225,26 +2261,13 @@
           "company_slug": "code-leap",
           "company_name": "Code Leap",
           "external_id": "182",
-          "title": "Senior Software Engineer (Managed Services/DevOps) - DC13",
+          "title": "Senior DevOps Engineer (Managed Services) - DC13",
           "url": "https://techjobs.vn/companies/code-leap/jobs/182",
           "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/182",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-11-21",
           "quote": "Experience with CI/CD systems such as GitHub Actions, Azure DevOps, TeamCity, Jenkins, CircleCI, GitLab CI"
-        },
-        {
-          "job_id": 4049192,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5515",
-          "title": "CVCC Devops CI/CD Automation",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5515",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/cvcc-devops-cicd-automation",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Thành thạo CI/CD và có kinh nghiệm xây dựng pipeline, pipeline template, deployment workflow với GitLab CI, ArgoCD, Rancher, Azure DevOps hoặc công cụ tương đương."
         }
       ]
     },
@@ -2256,43 +2279,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 75,
-        "jobs_nice": 12,
-        "jobs_any": 87,
-        "pct_must": 0.201,
-        "pct_any": 0.233,
+        "jobs_must": 97,
+        "jobs_nice": 17,
+        "jobs_any": 114,
+        "pct_must": 0.197,
+        "pct_any": 0.231,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 6,
-          "mid": 33,
-          "senior": 39,
-          "lead_plus": 4,
-          "unknown": 2
+          "junior": 8,
+          "mid": 34,
+          "senior": 52,
+          "lead_plus": 7,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 5,
-          "mid": 30,
-          "senior": 33,
+          "mid": 31,
+          "senior": 46,
           "lead_plus": 4,
-          "unknown": 1
+          "unknown": 9
         },
         "by_role": {
-          "DevOps Engineer": 78,
-          "Cloud Engineer": 8,
+          "DevOps Engineer": 100,
+          "Cloud Engineer": 12,
+          "DevOps / SRE": 1,
           "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 42
+            "jobs": 63
           },
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 38
           },
           {
             "city": "da-nang",
@@ -2301,6 +2326,45 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Build CI/CD pipelines with GitLab CI (preferred) or GitHub Actions"
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid understanding of CI/CD practices and tools such as Jenkins, GitHub Actions, or similar technologies."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid experience with Infrastructure as Code, CI/CD (e.g., Azure DevOps, GitHub Actions), and containers"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -2339,32 +2403,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-06",
           "quote": "Experience with CI/CD automation tooling (GitHub Actions, Argo CD)"
-        },
-        {
-          "job_id": 4078724,
-          "company_slug": "epam",
-          "company_name": "EPAM",
-          "external_id": "bltkbgotqa6w7s7gjyc",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/epam/jobs/bltkbgotqa6w7s7gjyc",
-          "apply_url": "https://careers.epam.com/en/vacancy/devops-engineer-bltkbgotqa6w7s7gjyc_en",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "You will automate deployments with GitHub Actions, strengthen identity controls with Microsoft Entra ID and Azure RBAC and improve operational reliability through production support."
-        },
-        {
-          "job_id": 4049159,
-          "company_slug": "code-leap",
-          "company_name": "Code Leap",
-          "external_id": "182",
-          "title": "Senior Software Engineer (Managed Services/DevOps) - DC13",
-          "url": "https://techjobs.vn/companies/code-leap/jobs/182",
-          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/182",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Experience with CI/CD systems such as GitHub Actions, Azure DevOps, TeamCity, Jenkins, CircleCI, GitLab CI"
         },
         {
           "job_id": 4008110,
@@ -2406,19 +2444,6 @@
           "quote": "Experienced with GitHub Actions for building and maintaining CI/CD pipelines, automating testing, builds, and deployments to accelerate delivery."
         },
         {
-          "job_id": 2539961,
-          "company_slug": "tyme",
-          "company_name": "Tyme / GoTymeX",
-          "external_id": "42DE59D9FB",
-          "title": "DevOps Engineer (Databricks-based Data as a Product Platform)",
-          "url": "https://techjobs.vn/companies/tyme/jobs/42DE59D9FB",
-          "apply_url": "https://apply.workable.com/j/42DE59D9FB",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-10",
-          "quote": "CI/CD (core focus): Strong, proven experience building and operating CI/CD pipelines with GitHub Actions, GitLab CI, CodePipeline/CodeBuild, or similar, including GitOps branching strategies"
-        },
-        {
           "job_id": 3782782,
           "company_slug": "ekotek",
           "company_name": "Ekotek",
@@ -2441,43 +2466,45 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 59,
-        "jobs_nice": 22,
-        "jobs_any": 81,
-        "pct_must": 0.158,
-        "pct_any": 0.217,
+        "jobs_must": 77,
+        "jobs_nice": 25,
+        "jobs_any": 102,
+        "pct_must": 0.156,
+        "pct_any": 0.207,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 28,
-          "senior": 36,
-          "lead_plus": 11,
-          "unknown": 2
+          "mid": 30,
+          "senior": 44,
+          "lead_plus": 15,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 19,
-          "senior": 29,
-          "lead_plus": 9,
-          "unknown": 0
+          "mid": 20,
+          "senior": 36,
+          "lead_plus": 12,
+          "unknown": 7
         },
         "by_role": {
-          "Cloud Engineer": 7,
-          "DevOps Engineer": 73,
+          "Cloud Engineer": 11,
+          "DevOps Engineer": 89,
+          "DevOps / SRE": 1,
           "SysOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 36
+            "jobs": 52
           },
           {
             "city": "hanoi",
-            "jobs": 34
+            "jobs": 38
           },
           {
             "city": "da-nang",
@@ -2486,6 +2513,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Nắm vững khái niệm và công cụ Infrastructure as Code, GitOps workflow, automation pipelines."
+        },
         {
           "job_id": 4089557,
           "company_slug": "elsa",
@@ -2602,19 +2642,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-26",
           "quote": "Triển khai GitOps (Argo CD/Flux hoặc tương đương), quản lý cấu hình khai báo theo Git, kiểm soát drift, review, approval, traceability và rollback."
-        },
-        {
-          "job_id": 3936574,
-          "company_slug": "vpbank",
-          "company_name": "VPBank",
-          "external_id": "1368559266",
-          "title": "Cloud Operator - CVCC Vận hành hệ thống CNTT (Cloud)_TA165 (Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/vpbank/jobs/1368559266",
-          "apply_url": "https://tuyendung.vpbank.com.vn/job/H%C3%A0-N%E1%BB%99i-Cloud-Operator-CVCC-V%E1%BA%ADn-h%C3%A0nh-h%E1%BB%87-th%E1%BB%91ng-CNTT-%28Cloud%29_TA165/1368559266/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-08",
-          "quote": "Hiểu biết về quy trình CI/CD cho triển khai hạ tầng sử dụng GitLab CI, GitHub Actions và mô hình GitOps ."
         }
       ]
     },
@@ -2626,51 +2653,144 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 217,
-        "jobs_nice": 19,
-        "jobs_any": 236,
-        "pct_must": 0.582,
-        "pct_any": 0.633,
+        "jobs_must": 284,
+        "jobs_nice": 34,
+        "jobs_any": 318,
+        "pct_must": 0.576,
+        "pct_any": 0.645,
         "by_seniority": {
-          "intern_fresher": 6,
-          "junior": 17,
-          "mid": 85,
-          "senior": 97,
-          "lead_plus": 15,
-          "unknown": 16
+          "intern_fresher": 7,
+          "junior": 21,
+          "mid": 91,
+          "senior": 134,
+          "lead_plus": 21,
+          "unknown": 44
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 13,
-          "mid": 80,
-          "senior": 92,
-          "lead_plus": 15,
-          "unknown": 14
+          "junior": 14,
+          "mid": 85,
+          "senior": 128,
+          "lead_plus": 21,
+          "unknown": 33
         },
         "by_role": {
-          "DevOps Engineer": 189,
-          "Cloud Engineer": 46,
-          "SysOps Engineer": 1
+          "DevOps Engineer": 253,
+          "Cloud Engineer": 59,
+          "DevOps / SRE": 4,
+          "SysOps Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 123
+            "jobs": 174
           },
           {
             "city": "hanoi",
-            "jobs": 84
+            "jobs": 105
           },
           {
             "city": "vietnam",
-            "jobs": 8
+            "jobs": 12
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm multi-cloud, IaC, DevSecOps ở mức triển khai/vận hành."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Terraform/ OpenTofu IaC experience"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Thành thạo sử dụng các dịch vụ AWS: EKS, EC2, S3, IAM, VPC, ALB/NLB, CloudWatch, và công cụ IaC như Terraform (bắt buộc)."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Infrastructure as Code (IaC) tools such as Terraform, AWS CloudFormation, or equivalent."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Ưu tiên ứng viên có hiểu biết hoặc kinh nghiệm với CI/CD pipelines, infrastructure as code (Terraform, CloudFormation) và monitoring tools (Prometheus, Grafana, CloudWatch)."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Solid experience with Infrastructure as Code, CI/CD (e.g., Azure DevOps, GitHub Actions), and containers"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with IaC tools: Terraform"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -2689,9 +2809,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -2709,97 +2829,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-16",
           "quote": "Strong proficiency in Kubernetes, Docker, Terraform (or equivalent IaC tools), and CI/CD."
-        },
-        {
-          "job_id": 4097433,
-          "company_slug": "vulcan-labs",
-          "company_name": "Vulcan Labs",
-          "external_id": "middle-senior-devops-engineer",
-          "title": "Middle/ Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/vulcan-labs/jobs/middle-senior-devops-engineer",
-          "apply_url": "https://vulcanlabs.co/careers/middle-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "Proficient in Infrastructure as Code (IaC) tools, including Terraform and Helm."
-        },
-        {
-          "job_id": 4094850,
-          "company_slug": "hansen-technologies",
-          "company_name": "Hansen Technologies",
-          "external_id": "5484",
-          "title": "Cloud Engineer (AWS)",
-          "url": "https://techjobs.vn/companies/hansen-technologies/jobs/5484",
-          "apply_url": "https://eoja.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5484",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-09",
-          "quote": "2+ years of hands-on AWS engineering or support experience and 2+ years working with Terraform and Infrastructure as Code."
-        },
-        {
-          "job_id": 4089557,
-          "company_slug": "elsa",
-          "company_name": "ELSA Speak",
-          "external_id": "8845725",
-          "title": "Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/elsa/jobs/8845725",
-          "apply_url": "https://elsa.teamtailor.com/jobs/8845725-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Cloud & IaC: Proficiency in AWS services and Terraform."
-        },
-        {
-          "job_id": 4090194,
-          "company_slug": "gft",
-          "company_name": "GFT",
-          "external_id": "1463811533",
-          "title": "Senior DevOps Engineer (Ho Chi Minh City, VN, 700000)",
-          "url": "https://techjobs.vn/companies/gft/jobs/1463811533",
-          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-DevOps-Engineer-700000/1463811533/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Run CI/CD, Feature Flags, the Harness Artifact Registry (HAR), and the delegates on Amazon EKS. Keep all configuration in code (Terraform and Git Experience). Manage the vendor relationship."
-        },
-        {
-          "job_id": 4089334,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-devops-database",
-          "title": "IT DevOps Database",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-devops-database",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.122c11c4cce23412faf180fab3ba94bfc7ab521c326cfea4210dd3432ae29a483a4a14bfb700d840",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-06",
-          "quote": "Platform and automation tools such as Kubernetes, Ansible, Terraform, GitLab CI, Argo CD and Airflow."
-        },
-        {
-          "job_id": 4090198,
-          "company_slug": "axon-active",
-          "company_name": "Axon Active",
-          "external_id": "cloud-devops-engineer-for-genai",
-          "title": "Cloud DevOps Engineer for GenAI",
-          "url": "https://techjobs.vn/companies/axon-active/jobs/cloud-devops-engineer-for-genai",
-          "apply_url": "https://www.careers.axonactive.com/post/cloud-devops-engineer-for-genai",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-06",
-          "quote": "Solid understanding of Infrastructure as Code (IaC)"
-        },
-        {
-          "job_id": 4080983,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "cloudops-engineer",
-          "title": "CloudOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/cloudops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/cloudops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Hands-on experience with Terraform for Infrastructure as Code"
         }
       ]
     },
@@ -2811,51 +2840,66 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 112,
-        "jobs_nice": 23,
-        "jobs_any": 135,
-        "pct_must": 0.3,
-        "pct_any": 0.362,
+        "jobs_must": 145,
+        "jobs_nice": 32,
+        "jobs_any": 177,
+        "pct_must": 0.294,
+        "pct_any": 0.359,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 18,
-          "mid": 46,
-          "senior": 48,
-          "lead_plus": 11,
-          "unknown": 9
+          "mid": 50,
+          "senior": 67,
+          "lead_plus": 14,
+          "unknown": 25
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 12,
-          "mid": 33,
-          "senior": 46,
-          "lead_plus": 11,
-          "unknown": 8
+          "mid": 34,
+          "senior": 64,
+          "lead_plus": 14,
+          "unknown": 19
         },
         "by_role": {
-          "DevOps Engineer": 109,
-          "Cloud Engineer": 23,
-          "SysOps Engineer": 3
+          "DevOps Engineer": 145,
+          "Cloud Engineer": 27,
+          "SysOps Engineer": 3,
+          "DevOps / SRE": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 69
+            "jobs": 94
           },
           {
             "city": "hanoi",
-            "jobs": 56
+            "jobs": 67
           },
           {
             "city": "da-nang",
-            "jobs": 3
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Sử dụng thành thạo IaC (Terraform, Ansible) để triển khai/cấu hình theo module/template có sẵn; biết tùy biến ở mức vừa phải."
+        },
         {
           "job_id": 4100667,
           "company_slug": "fpt-telecom",
@@ -2883,19 +2927,6 @@
           "quote": "Platform and automation tools such as Kubernetes, Ansible, Terraform, GitLab CI, Argo CD and Airflow."
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có kiến thức về IaC; ưu tiên đã sử dụng Terraform, CloudFormation hoặc Ansible."
-        },
-        {
           "job_id": 4075657,
           "company_slug": "hd-securities",
           "company_name": "HD Securities (HDS)",
@@ -2907,19 +2938,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-01",
           "quote": "Có kinh nghiệm với Terraform, Ansible, Kubespray hoặc công cụ tự động hóa hạ tầng tương đương."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kiến thức/ Chuyên môn: Thành thạo CI/CD pipeline design, container orchestration (Kubernetes/Docker), IaC (Terraform/Ansible), monitoring/observability (Prometheus/Grafana/ELK);"
         },
         {
           "job_id": 4059609,
@@ -2985,6 +3003,19 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Kinh nghiệm automation với Terraform hoặc Ansible."
+        },
+        {
+          "job_id": 4028682,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "345",
+          "title": "Nhân viên Vận hành ứng dụng (DevOps)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/345",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/nhan-vien-van-hanh-ung-dung.html",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-13",
+          "quote": "Sử dụng thành thạo các phần mềm như Ansible, Terraform, Jenkins, ArgoCD …"
         }
       ]
     },
@@ -2996,51 +3027,131 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 179,
-        "jobs_nice": 36,
-        "jobs_any": 215,
-        "pct_must": 0.48,
-        "pct_any": 0.576,
+        "jobs_must": 238,
+        "jobs_nice": 44,
+        "jobs_any": 282,
+        "pct_must": 0.483,
+        "pct_any": 0.572,
         "by_seniority": {
-          "intern_fresher": 10,
-          "junior": 18,
-          "mid": 72,
-          "senior": 81,
-          "lead_plus": 18,
-          "unknown": 16
+          "intern_fresher": 11,
+          "junior": 21,
+          "mid": 76,
+          "senior": 108,
+          "lead_plus": 24,
+          "unknown": 42
         },
         "must_by_seniority": {
-          "intern_fresher": 8,
-          "junior": 12,
-          "mid": 63,
-          "senior": 64,
-          "lead_plus": 17,
-          "unknown": 15
+          "intern_fresher": 9,
+          "junior": 14,
+          "mid": 66,
+          "senior": 89,
+          "lead_plus": 23,
+          "unknown": 37
         },
         "by_role": {
-          "DevOps Engineer": 167,
-          "Cloud Engineer": 45,
-          "SysOps Engineer": 3
+          "DevOps Engineer": 219,
+          "Cloud Engineer": 57,
+          "SysOps Engineer": 5,
+          "DevOps / SRE": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 105
+            "jobs": 147
           },
           {
             "city": "hanoi",
-            "jobs": 81
+            "jobs": 99
           },
           {
             "city": "vietnam",
-            "jobs": 9
+            "jobs": 12
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm làm việc với môi trường multi-cloud ở mức vận hành; thành thạo ít nhất một public cloud (GCP/AWS/Azure) trong các dịch vụ nền tảng thông dụng (compute, storage, networking, IAM)."
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Thành thạo sử dụng các dịch vụ AWS: EKS, EC2, S3, IAM, VPC, ALB/NLB, CloudWatch, và công cụ IaC như Terraform (bắt buộc)."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Strong hands-on experience with AWS cloud services , including infrastructure provisioning, deployment, monitoring, and operational support."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Research và áp dụng các AWS Solutions vào dự án. Tập trung vào AWS Cloud tuy nhiên vẫn có yêu cầu làm việc thêm với Cloud provider khác (Azure, GCP)."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Deep hands-on experience with Azure or AWS, and good working knowledge of the other"
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with public cloud platforms: AWS"
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -3059,9 +3170,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -3092,84 +3203,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-09",
           "quote": "2+ years of hands-on AWS engineering or support experience and 2+ years working with Terraform and Infrastructure as Code."
-        },
-        {
-          "job_id": 4089557,
-          "company_slug": "elsa",
-          "company_name": "ELSA Speak",
-          "external_id": "8845725",
-          "title": "Senior DevOps Engineer",
-          "url": "https://techjobs.vn/companies/elsa/jobs/8845725",
-          "apply_url": "https://elsa.teamtailor.com/jobs/8845725-senior-devops-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Cloud & IaC: Proficiency in AWS services and Terraform."
-        },
-        {
-          "job_id": 4090194,
-          "company_slug": "gft",
-          "company_name": "GFT",
-          "external_id": "1463811533",
-          "title": "Senior DevOps Engineer (Ho Chi Minh City, VN, 700000)",
-          "url": "https://techjobs.vn/companies/gft/jobs/1463811533",
-          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Senior-DevOps-Engineer-700000/1463811533/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Strong Terraform, AWS, Kubernetes"
-        },
-        {
-          "job_id": 4090198,
-          "company_slug": "axon-active",
-          "company_name": "Axon Active",
-          "external_id": "cloud-devops-engineer-for-genai",
-          "title": "Cloud DevOps Engineer for GenAI",
-          "url": "https://techjobs.vn/companies/axon-active/jobs/cloud-devops-engineer-for-genai",
-          "apply_url": "https://www.careers.axonactive.com/post/cloud-devops-engineer-for-genai",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-06",
-          "quote": "Experience with cloud platforms (AWS and / or Azure)"
-        },
-        {
-          "job_id": 4080983,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "cloudops-engineer",
-          "title": "CloudOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/cloudops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/cloudops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "We are looking for a CloudOps Engineer with strong expertise in AWS cloud operations, cloud security, and infrastructure automation."
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Ưu tiên chứng chỉ AWS, Azure, Google Cloud, RHCSA, CKA, Terraform Associate hoặc ITIL Foundation."
-        },
-        {
-          "job_id": 4075986,
-          "company_slug": "gbst",
-          "company_name": "GBST",
-          "external_id": "8816683",
-          "title": "Cloud DevOps Engineer",
-          "url": "https://techjobs.vn/companies/gbst/jobs/8816683",
-          "apply_url": "https://gbst.teamtailor.com/jobs/8816683-cloud-devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-01",
-          "quote": "Practical experience with AWS services, including EKS, RDS, DMS, API Gateway, Lambda, IAM, AWS Backup and networking tools such as PrivateLink and Transit Gateway"
         }
       ]
     },
@@ -3181,51 +3214,92 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 87,
-        "jobs_nice": 5,
-        "jobs_any": 92,
-        "pct_must": 0.233,
-        "pct_any": 0.247,
+        "jobs_must": 117,
+        "jobs_nice": 8,
+        "jobs_any": 125,
+        "pct_must": 0.237,
+        "pct_any": 0.254,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 4,
-          "mid": 31,
-          "senior": 40,
-          "lead_plus": 8,
-          "unknown": 7
+          "junior": 5,
+          "mid": 32,
+          "senior": 60,
+          "lead_plus": 9,
+          "unknown": 17
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 4,
-          "mid": 28,
-          "senior": 38,
+          "junior": 5,
+          "mid": 29,
+          "senior": 57,
           "lead_plus": 8,
-          "unknown": 7
+          "unknown": 16
         },
         "by_role": {
-          "DevOps Engineer": 70,
-          "Cloud Engineer": 21,
+          "DevOps Engineer": 94,
+          "Cloud Engineer": 28,
+          "DevOps / SRE": 2,
           "SysOps Engineer": 1
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 41
-          },
-          {
             "city": "ho-chi-minh-city",
-            "jobs": 40
+            "jobs": 60
           },
           {
-            "city": "vietnam",
+            "city": "hanoi",
+            "jobs": 50
+          },
+          {
+            "city": "da-nang",
             "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience with Infrastructure as Code (IaC) tools such as Terraform, AWS CloudFormation, or equivalent."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Triển khai monitoring với các dự án: Sử dụng Cloudwatch, Prometheus & Grafana."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Monitor, AWS CloudWatch, and GuardDuty"
+        },
         {
           "job_id": 4089557,
           "company_slug": "elsa",
@@ -3251,19 +3325,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-02",
           "quote": "Solid understanding of networking concepts (VPC design, routing, security groups, NACLs, VPNs)"
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có kiến thức và kinh nghiệm sử dụng ít nhất một nền tảng Cloud (AWS, Azure, GCP), các dịch vụ VPC, IAM, Load Balancer, Auto Scaling, Database Service."
         },
         {
           "job_id": 4075986,
@@ -3329,32 +3390,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "GCP : Strong hands-on production experience with GCP(GKE, VPC, IAM, CloudSQL, etc) including deployments, ingress, autoscaling, and troubleshooting."
-        },
-        {
-          "job_id": 4049307,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/devops-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/devops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Tích hợp và tự động hóa quy trình triển khai bằng cách sử dụng các công cụ như Terraform, CloudFormation, hoặc Ansible."
-        },
-        {
-          "job_id": 4038708,
-          "company_slug": "ntt-limited",
-          "company_name": "NTT Ltd",
-          "external_id": "R-152417-1",
-          "title": "Cloud Infrastructure & AI Security Engineer",
-          "url": "https://techjobs.vn/companies/ntt-limited/jobs/R-152417-1",
-          "apply_url": "https://nttlimited.wd3.myworkdayjobs.com/en-US/NTT_Careers/job/Hanoi-Vietnam/Cloud-Infrastructure---AI-Security-Engineer_R-152417-1",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-17",
-          "quote": "Kubernetes/AKS/EKS/GKE and container registry security."
         }
       ]
     },
@@ -3366,43 +3401,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 101,
-        "jobs_nice": 28,
-        "jobs_any": 129,
-        "pct_must": 0.271,
-        "pct_any": 0.346,
+        "jobs_must": 134,
+        "jobs_nice": 36,
+        "jobs_any": 170,
+        "pct_must": 0.272,
+        "pct_any": 0.345,
         "by_seniority": {
-          "intern_fresher": 7,
-          "junior": 14,
-          "mid": 48,
-          "senior": 42,
-          "lead_plus": 8,
-          "unknown": 10
+          "intern_fresher": 8,
+          "junior": 15,
+          "mid": 51,
+          "senior": 57,
+          "lead_plus": 13,
+          "unknown": 26
         },
         "must_by_seniority": {
-          "intern_fresher": 5,
-          "junior": 9,
-          "mid": 37,
-          "senior": 34,
-          "lead_plus": 6,
-          "unknown": 10
+          "intern_fresher": 6,
+          "junior": 10,
+          "mid": 38,
+          "senior": 47,
+          "lead_plus": 11,
+          "unknown": 22
         },
         "by_role": {
-          "Cloud Engineer": 29,
-          "DevOps Engineer": 99,
-          "SysOps Engineer": 1
+          "Cloud Engineer": 40,
+          "DevOps Engineer": 126,
+          "SysOps Engineer": 3,
+          "DevOps / SRE": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 69
+            "jobs": 95
           },
           {
             "city": "hanoi",
-            "jobs": 44
+            "jobs": 55
           },
           {
             "city": "da-nang",
@@ -3411,6 +3448,45 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm làm việc với môi trường multi-cloud ở mức vận hành; thành thạo ít nhất một public cloud (GCP/AWS/Azure) trong các dịch vụ nền tảng thông dụng (compute, storage, networking, IAM)."
+        },
+        {
+          "job_id": 4131269,
+          "company_slug": "code-leap",
+          "company_name": "Code Leap",
+          "external_id": "210",
+          "title": "(Advanced to Senior) DevOps Engineer (Cybersecurity + Azure/AWS) - ID210",
+          "url": "https://techjobs.vn/companies/code-leap/jobs/210",
+          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/210",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Deep hands-on experience with Azure or AWS, and good working knowledge of the other"
+        },
+        {
+          "job_id": 4131908,
+          "company_slug": "amaris",
+          "company_name": "Amaris Consulting",
+          "external_id": "46155",
+          "title": "DevOps Engineer Consultant | Windows & Azure | On-site",
+          "url": "https://techjobs.vn/companies/amaris/jobs/46155",
+          "apply_url": "https://careers.amaris.com/jobs/46155",
+          "kind": "must",
+          "seniority": "unknown",
+          "seen_at": "2026-12-23",
+          "quote": "You bring hands-on experience across Windows Server, IIS, Azure and DevOps practices."
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -3464,32 +3540,6 @@
           "quote": "Familiar with Cloud services (AWS, Microsoft Azure, GCP, AliCloud, etc.)."
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Ưu tiên chứng chỉ AWS, Azure, Google Cloud, RHCSA, CKA, Terraform Associate hoặc ITIL Foundation."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kỹ năng: CI/CD pipeline implementation (Jenkins/GitLab CI/Azure DevOps); Container orchestration (Kubernetes); Infrastructure as Code (Terraform); Monitoring & troubleshooting; Scripting (Bash/Python); Incident response & RCA."
-        },
-        {
           "job_id": 4067818,
           "company_slug": "hdwebsoft",
           "company_name": "HDWEBSOFT",
@@ -3516,19 +3566,6 @@
           "quote": "Hands-on experience with AWS, Azure, or GCP"
         },
         {
-          "job_id": 4049159,
-          "company_slug": "code-leap",
-          "company_name": "Code Leap",
-          "external_id": "182",
-          "title": "Senior Software Engineer (Managed Services/DevOps) - DC13",
-          "url": "https://techjobs.vn/companies/code-leap/jobs/182",
-          "apply_url": "https://codeleapag.orangehrmlive.com/recruitmentApply/applyVacancyAdvanced/id/182",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Experience with CI/CD systems such as GitHub Actions, Azure DevOps, TeamCity, Jenkins, CircleCI, GitLab CI"
-        },
-        {
           "job_id": 4049262,
           "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
           "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
@@ -3551,51 +3588,65 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 73,
-        "jobs_nice": 26,
-        "jobs_any": 99,
-        "pct_must": 0.196,
-        "pct_any": 0.265,
+        "jobs_must": 94,
+        "jobs_nice": 41,
+        "jobs_any": 135,
+        "pct_must": 0.191,
+        "pct_any": 0.274,
         "by_seniority": {
-          "intern_fresher": 4,
-          "junior": 11,
-          "mid": 33,
-          "senior": 35,
-          "lead_plus": 7,
-          "unknown": 9
+          "intern_fresher": 5,
+          "junior": 12,
+          "mid": 38,
+          "senior": 45,
+          "lead_plus": 9,
+          "unknown": 26
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 7,
-          "mid": 27,
-          "senior": 23,
-          "lead_plus": 5,
-          "unknown": 9
+          "mid": 28,
+          "senior": 30,
+          "lead_plus": 6,
+          "unknown": 20
         },
         "by_role": {
-          "DevOps Engineer": 73,
-          "Cloud Engineer": 25,
-          "SysOps Engineer": 1
+          "DevOps Engineer": 100,
+          "Cloud Engineer": 33,
+          "SysOps Engineer": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 44
+            "jobs": 64
           },
           {
             "city": "hanoi",
-            "jobs": 41
+            "jobs": 53
           },
           {
-            "city": "da-nang",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm làm việc với môi trường multi-cloud ở mức vận hành; thành thạo ít nhất một public cloud (GCP/AWS/Azure) trong các dịch vụ nền tảng thông dụng (compute, storage, networking, IAM)."
+        },
         {
           "job_id": 4097433,
           "company_slug": "vulcan-labs",
@@ -3621,19 +3672,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-02",
           "quote": "Familiar with Cloud services (AWS, Microsoft Azure, GCP, AliCloud, etc.)."
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Ưu tiên chứng chỉ AWS, Azure, Google Cloud, RHCSA, CKA, Terraform Associate hoặc ITIL Foundation."
         },
         {
           "job_id": 4067818,
@@ -3714,17 +3752,17 @@
           "quote": "Hands-on AWS, Azure or GCP. Strong Linux, networking, compute, storage, IAM, secrets, monitoring and backup knowledge."
         },
         {
-          "job_id": 4011028,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "42895",
-          "title": "Giải pháp Cloud - Kỹ sư Giải pháp Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/42895",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/42895",
+          "job_id": 3969877,
+          "company_slug": "rmit",
+          "company_name": "RMIT University",
+          "external_id": "JR51491",
+          "title": "Cloud Platform Engineer",
+          "url": "https://techjobs.vn/companies/rmit/jobs/JR51491",
+          "apply_url": "https://rmit.wd3.myworkdayjobs.com/en-US/RMIT_Careers/job/Ho-Chi-Minh-City/Cloud-Platform-Engineer_JR51491",
           "kind": "must",
           "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Tối thiểu 2 năm kinh nghiệm thực tiễn trong thiết kế, phát triển, triển khai và quản trị các hệ thống Cloud (OpenStack, AWS, Azure, Google Cloud hoặc tương đương)."
+          "seen_at": "2026-10-20",
+          "quote": "Design, implement and maintain cloud infrastructure services (IaaS, PaaS, SaaS) on AWS/Azure/GCP, including compute, storage, networking and platform services, in collaboration with the Solution Architect team, and support integration…"
         }
       ]
     },
@@ -3737,51 +3775,118 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 177,
-        "jobs_nice": 30,
-        "jobs_any": 207,
-        "pct_must": 0.475,
-        "pct_any": 0.555,
+        "jobs_must": 223,
+        "jobs_nice": 34,
+        "jobs_any": 257,
+        "pct_must": 0.452,
+        "pct_any": 0.521,
         "by_seniority": {
           "intern_fresher": 10,
-          "junior": 19,
-          "mid": 73,
-          "senior": 87,
-          "lead_plus": 9,
-          "unknown": 9
+          "junior": 20,
+          "mid": 78,
+          "senior": 109,
+          "lead_plus": 11,
+          "unknown": 29
         },
         "must_by_seniority": {
           "intern_fresher": 5,
-          "junior": 13,
-          "mid": 64,
-          "senior": 79,
-          "lead_plus": 9,
-          "unknown": 7
+          "junior": 14,
+          "mid": 68,
+          "senior": 100,
+          "lead_plus": 10,
+          "unknown": 26
         },
         "by_role": {
-          "DevOps Engineer": 175,
-          "SysOps Engineer": 12,
-          "Cloud Engineer": 20
+          "DevOps Engineer": 217,
+          "Cloud Engineer": 25,
+          "SysOps Engineer": 14,
+          "DevOps / SRE": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 98
+            "jobs": 129
           },
           {
             "city": "hanoi",
-            "jobs": 90
+            "jobs": 106
           },
           {
-            "city": "da-nang",
-            "jobs": 6
+            "city": "vietnam",
+            "jobs": 7
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm triển khai/sử dụng công cụ observability (logs/metrics/traces) như Prometheus/Grafana, ELK/OpenSearch, Datadog, Splunk, OpenTelemetry, New Relic… ở mức cấu hình, giám sát và tối ưu cơ bản."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Configure monitoring with Rancher Monitoring (Prometheus, Grafana)"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Kinh nghiệm triển khai và vận hành hệ thống monitoring, logging, tracing theo chuẩn observability."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Establish monitoring, logging, alerting, and observability capabilities to ensure platform stability, performance, and availability."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Triển khai monitoring với các dự án: Sử dụng Cloudwatch, Prometheus & Grafana."
+        },
         {
           "job_id": 4118259,
           "company_slug": "opswat",
@@ -3800,9 +3905,9 @@
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -3828,7 +3933,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -3846,71 +3951,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-07",
           "quote": "Observability & Performance : Implement and manage monitoring, logging, and APM solutions to trace transactions, identify bottlenecks, and ensure system health."
-        },
-        {
-          "job_id": 4089334,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-devops-database",
-          "title": "IT DevOps Database",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-devops-database",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.122c11c4cce23412faf180fab3ba94bfc7ab521c326cfea4210dd3432ae29a483a4a14bfb700d840",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-06",
-          "quote": "Observability tools such as Prometheus and Grafana."
-        },
-        {
-          "job_id": 4080983,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "cloudops-engineer",
-          "title": "CloudOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/cloudops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/cloudops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Experience implementing monitoring, logging, and alerting solutions"
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Giám sát tài nguyên, hiệu năng và tối ưu chi phí sử dụng dịch vụ Cloud."
-        },
-        {
-          "job_id": 4075657,
-          "company_slug": "hd-securities",
-          "company_name": "HD Securities (HDS)",
-          "external_id": "35ac2157",
-          "title": "Chuyên viên DevOps",
-          "url": "https://techjobs.vn/companies/hd-securities/jobs/35ac2157",
-          "apply_url": "https://tuyendung.hdbs.vn/viec-lam/chuyen-vien-devops.35ac2157.html",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-01",
-          "quote": "Có kinh nghiệm thiết lập hoặc sử dụng công cụ giám sát, cảnh báo và phân tích log để phát hiện, xử lý sự cố."
-        },
-        {
-          "job_id": 4075986,
-          "company_slug": "gbst",
-          "company_name": "GBST",
-          "external_id": "8816683",
-          "title": "Cloud DevOps Engineer",
-          "url": "https://techjobs.vn/companies/gbst/jobs/8816683",
-          "apply_url": "https://gbst.teamtailor.com/jobs/8816683-cloud-devops-engineer",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-01",
-          "quote": "Manage patching, certificates, monitoring and observability tools"
         }
       ]
     },
@@ -3922,59 +3962,113 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 87,
-        "jobs_nice": 21,
-        "jobs_any": 108,
-        "pct_must": 0.233,
-        "pct_any": 0.29,
+        "jobs_must": 109,
+        "jobs_nice": 26,
+        "jobs_any": 135,
+        "pct_must": 0.221,
+        "pct_any": 0.274,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 10,
-          "mid": 45,
-          "senior": 42,
+          "junior": 11,
+          "mid": 50,
+          "senior": 54,
           "lead_plus": 3,
-          "unknown": 4
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 7,
-          "mid": 38,
-          "senior": 34,
+          "mid": 42,
+          "senior": 46,
           "lead_plus": 3,
-          "unknown": 3
+          "unknown": 9
         },
         "by_role": {
-          "DevOps Engineer": 90,
+          "DevOps Engineer": 115,
           "Cloud Engineer": 12,
-          "SysOps Engineer": 6
+          "SysOps Engineer": 7,
+          "DevOps / SRE": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 55
+            "jobs": 65
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 44
+            "jobs": 60
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm triển khai/sử dụng công cụ observability (logs/metrics/traces) như Prometheus/Grafana, ELK/OpenSearch, Datadog, Splunk, OpenTelemetry, New Relic… ở mức cấu hình, giám sát và tối ưu cơ bản."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Implement logging and dashboards with Kibana (ELK)"
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Triển khai Logging với các dự án (lựa chọn công nghệ theo từng nhu cầu dự án, ví dụ: CloudWatch Logs, Grafana Loki, ELK, Graylog)."
+        },
+        {
+          "job_id": 4128844,
+          "company_slug": "saigon-technology",
+          "company_name": "Saigon Technology",
+          "external_id": "980",
+          "title": "Middle DevOps Engineer",
+          "url": "https://techjobs.vn/companies/saigon-technology/jobs/980",
+          "apply_url": "https://careers.saigontechnology.com/job-detail/middle-devops-engineer",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-22",
+          "quote": "Experience with logging system Kibana"
+        },
+        {
           "job_id": 4118504,
           "company_slug": "techx",
           "company_name": "TechX Corp",
           "external_id": "8910165",
-          "title": "Cloud/DevOps Engineer - HN",
+          "title": "CloudOps/DevOps Engineer - HN",
           "url": "https://techjobs.vn/companies/techx/jobs/8910165",
-          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloud-devops-engineer-hn",
+          "apply_url": "https://careers.techxcorp.com/jobs/8910165-cloudops-devops-engineer-hn",
           "kind": "must",
           "seniority": "mid",
           "seen_at": "2026-12-18",
@@ -3994,19 +4088,6 @@
           "quote": "Familiar with observability stacks including ELK and Coralogix for monitoring and alerting."
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có khả năng phân tích log, troubleshooting và cập nhật tài liệu kỹ thuật, SOP, Runbook."
-        },
-        {
           "job_id": 4075657,
           "company_slug": "hd-securities",
           "company_name": "HD Securities (HDS)",
@@ -4018,19 +4099,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-01",
           "quote": "Có kinh nghiệm thiết lập hoặc sử dụng công cụ giám sát, cảnh báo và phân tích log để phát hiện, xử lý sự cố."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kiến thức/ Chuyên môn: Thành thạo CI/CD pipeline design, container orchestration (Kubernetes/Docker), IaC (Terraform/Ansible), monitoring/observability (Prometheus/Grafana/ELK);"
         },
         {
           "job_id": 4062163,
@@ -4070,32 +4138,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Có kinh nghiệm với các hệ thống monitoring, logging, tracing (Splunk, Elastic Stack)"
-        },
-        {
-          "job_id": 4049395,
-          "company_slug": "sunteco",
-          "company_name": "Sunteco",
-          "external_id": "18317",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/sunteco/jobs/18317",
-          "apply_url": "https://sunteco.vn/jobs/devops-engineer-2/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Monitoring: Prometheus, Grafana, ELK / Loki"
-        },
-        {
-          "job_id": 4038708,
-          "company_slug": "ntt-limited",
-          "company_name": "NTT Ltd",
-          "external_id": "R-152417-1",
-          "title": "Cloud Infrastructure & AI Security Engineer",
-          "url": "https://techjobs.vn/companies/ntt-limited/jobs/R-152417-1",
-          "apply_url": "https://nttlimited.wd3.myworkdayjobs.com/en-US/NTT_Careers/job/Hanoi-Vietnam/Cloud-Infrastructure---AI-Security-Engineer_R-152417-1",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-17",
-          "quote": "Defender for Cloud, Security Hub, NDR/XDR, GuardDuty, Sentinel, Splunk or equivalent."
         }
       ]
     },
@@ -4107,51 +4149,91 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 108,
-        "jobs_nice": 17,
-        "jobs_any": 125,
-        "pct_must": 0.29,
-        "pct_any": 0.335,
+        "jobs_must": 132,
+        "jobs_nice": 20,
+        "jobs_any": 152,
+        "pct_must": 0.268,
+        "pct_any": 0.308,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 13,
-          "mid": 37,
-          "senior": 60,
-          "lead_plus": 7,
-          "unknown": 5
+          "junior": 14,
+          "mid": 39,
+          "senior": 68,
+          "lead_plus": 11,
+          "unknown": 17
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 10,
-          "mid": 32,
-          "senior": 53,
-          "lead_plus": 6,
-          "unknown": 5
+          "mid": 34,
+          "senior": 61,
+          "lead_plus": 10,
+          "unknown": 15
         },
         "by_role": {
-          "DevOps Engineer": 108,
-          "Cloud Engineer": 14,
-          "SysOps Engineer": 3
+          "DevOps Engineer": 130,
+          "Cloud Engineer": 18,
+          "SysOps Engineer": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 72
+            "jobs": 92
           },
           {
             "city": "hanoi",
-            "jobs": 43
+            "jobs": 48
           },
           {
-            "city": "da-nang",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Triển khai observability end-to-end theo chuẩn có sẵn: cấu hình metrics/logs/traces, tối ưu cơ bản về hiệu suất/lưu trữ/chi phí, đề xuất cải tiến."
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Kinh nghiệm triển khai và vận hành hệ thống monitoring, logging, tracing theo chuẩn observability."
+        },
+        {
+          "job_id": 3943539,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "409",
+          "title": "Infra/ DevOps Engineer",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/409",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/infra-devops-engineer-ha-noi",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Triển khai Logging với các dự án (lựa chọn công nghệ theo từng nhu cầu dự án, ví dụ: CloudWatch Logs, Grafana Loki, ELK, Graylog)."
+        },
         {
           "job_id": 4118505,
           "company_slug": "techx",
@@ -4231,19 +4313,6 @@
           "quote": "Experience implementing monitoring, logging, and alerting solutions"
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Giám sát hệ thống bằng New Relic, Grafana, Zabbix, Nagios và các công cụ tương đương."
-        },
-        {
           "job_id": 4059609,
           "company_slug": "gem-corp",
           "company_name": "GEM Corporation",
@@ -4255,32 +4324,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-25",
           "quote": "Familiarity with logging, monitoring, and security best practices"
-        },
-        {
-          "job_id": 4049177,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5426",
-          "title": "Senior Devops Platform Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5426",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-devops-platform-engineer",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Lead or co-own the new design and implementation of a platform enhancement project (e.g., observability stack redesign, OpenShift upgrade, or security hardening initiative)."
-        },
-        {
-          "job_id": 4049288,
-          "company_slug": "one-tech-stop-vietnam-company-ltd",
-          "company_name": "One Tech Stop Vietnam Company Ltd",
-          "external_id": "1nxa7bpkni8qmd9",
-          "title": "DevOps / SRE Engineer",
-          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/1nxa7bpkni8qmd9",
-          "apply_url": "https://ots.one-line.com/en/careers/devops-sre-engineer-1nxa7bpkni8qmd9",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Observability & Alerting : Build and maintain monitoring, logging, and tracing (Datadog) so issues are caught before customers are impacted, and drive MTTR down over time."
         }
       ]
     },
@@ -4293,43 +4336,45 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 57,
+        "jobs_must": 62,
         "jobs_nice": 0,
-        "jobs_any": 57,
-        "pct_must": 0.153,
-        "pct_any": 0.153,
+        "jobs_any": 62,
+        "pct_must": 0.126,
+        "pct_any": 0.126,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 22,
-          "senior": 26,
+          "senior": 30,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 22,
-          "senior": 26,
+          "senior": 30,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 5
         },
         "by_role": {
-          "DevOps Engineer": 40,
-          "Cloud Engineer": 13,
+          "DevOps Engineer": 43,
+          "Cloud Engineer": 14,
+          "DevOps / SRE": 1,
           "SysOps Engineer": 4
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 28
+            "city": "hanoi",
+            "jobs": 29
           },
           {
-            "city": "hanoi",
-            "jobs": 25
+            "city": "ho-chi-minh-city",
+            "jobs": 29
           },
           {
             "city": "da-nang",
@@ -4338,6 +4383,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience supporting production environments, including incident management, troubleshooting, performance optimisation, and root cause analysis."
+        },
         {
           "job_id": 4118505,
           "company_slug": "techx",
@@ -4371,7 +4429,7 @@
           "external_id": "senior-system-engineer-zalo-containerization-infrastructure-operations",
           "title": "Senior System Engineer , Zalo (Containerization & Infrastructure Operations)",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo-containerization-infrastructure-operations",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-dJuMDXuKMYgm7tWa",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-containerization-infrastructure-operations-n-JQTh2rquBHWZgd8h",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-12-10",
@@ -4404,45 +4462,6 @@
           "quote": "Experience handling platform operations, support tickets or incidents, root-cause analysis, and clear technical documentation."
         },
         {
-          "job_id": 4078724,
-          "company_slug": "epam",
-          "company_name": "EPAM",
-          "external_id": "bltkbgotqa6w7s7gjyc",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/epam/jobs/bltkbgotqa6w7s7gjyc",
-          "apply_url": "https://careers.epam.com/en/vacancy/devops-engineer-bltkbgotqa6w7s7gjyc_en",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Troubleshoot production issues, drive root cause analysis and improve platform reliability"
-        },
-        {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Thực hiện báo cáo vận hành, phân tích nguyên nhân gốc rễ (RCA), đề xuất biện pháp phòng ngừa và cải tiến chất lượng dịch vụ."
-        },
-        {
-          "job_id": 4073862,
-          "company_slug": "acb",
-          "company_name": "ACB",
-          "external_id": "56371",
-          "title": "TMO - Hỗ trợ ứng dụng (GDCN)",
-          "url": "https://techjobs.vn/companies/acb/jobs/56371",
-          "apply_url": "https://www.acbjobs.com.vn/job/tmo-ho-tro-ung-dung-gdcn-56371",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-30",
-          "quote": "Kỹ năng: CI/CD pipeline implementation (Jenkins/GitLab CI/Azure DevOps); Container orchestration (Kubernetes); Infrastructure as Code (Terraform); Monitoring & troubleshooting; Scripting (Bash/Python); Incident response & RCA."
-        },
-        {
           "job_id": 4049266,
           "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
           "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
@@ -4467,6 +4486,32 @@
           "seniority": "senior",
           "seen_at": "2026-11-17",
           "quote": "…& Reliability: Act as the \"Engineer’s Engineer.\" You provide support for complex distributed systems failures, performing deep-dive root cause analysis (RCA) and writing code to ensure the same failure mode never happens twice."
+        },
+        {
+          "job_id": 4008110,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R8420",
+          "title": "Software Engineer (DevOps, Platform)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R8420",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-11-05",
+          "quote": "Strong troubleshooting and root-cause analysis skills."
+        },
+        {
+          "job_id": 4006545,
+          "company_slug": "hex-trust",
+          "company_name": "Hex Trust",
+          "external_id": "E431E702D2",
+          "title": "Senior / DevOps Engineer",
+          "url": "https://techjobs.vn/companies/hex-trust/jobs/E431E702D2",
+          "apply_url": "https://apply.workable.com/j/E431E702D2",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-04",
+          "quote": "In this role, you will champion an AI-first paradigm—integrating AI tooling into root-cause analysis, proactive observability, automated incident response, and continuous deployment workflows."
         }
       ]
     },
@@ -4480,43 +4525,44 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 101,
-        "jobs_nice": 15,
-        "jobs_any": 116,
-        "pct_must": 0.271,
-        "pct_any": 0.311,
+        "jobs_must": 121,
+        "jobs_nice": 17,
+        "jobs_any": 138,
+        "pct_must": 0.245,
+        "pct_any": 0.28,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 5,
-          "mid": 41,
-          "senior": 52,
-          "lead_plus": 8,
-          "unknown": 8
+          "mid": 43,
+          "senior": 63,
+          "lead_plus": 11,
+          "unknown": 13
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 5,
-          "mid": 34,
-          "senior": 47,
-          "lead_plus": 6,
-          "unknown": 7
+          "mid": 35,
+          "senior": 58,
+          "lead_plus": 8,
+          "unknown": 12
         },
         "by_role": {
-          "DevOps Engineer": 84,
-          "Cloud Engineer": 31,
+          "DevOps Engineer": 99,
+          "Cloud Engineer": 38,
           "SysOps Engineer": 1
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 54
+            "city": "ho-chi-minh-city",
+            "jobs": 63
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 49
+            "city": "hanoi",
+            "jobs": 62
           },
           {
             "city": "vietnam",
@@ -4525,6 +4571,58 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Ưu tiên ứng viên có kinh nghiệm multi-cloud, IaC, DevSecOps ở mức triển khai/vận hành."
+        },
+        {
+          "job_id": 4133445,
+          "company_slug": "oivan",
+          "company_name": "Oivan",
+          "external_id": "2929425",
+          "title": "DevOps Engineer",
+          "url": "https://techjobs.vn/companies/oivan/jobs/2929425",
+          "apply_url": "https://oivan-group-oy.jobs.personio.com/job/2929425?display=en",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Follow access control and RBAC rules"
+        },
+        {
+          "job_id": 4133667,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "senior-devops-engineer",
+          "title": "Senior Devops Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/senior-devops-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Senior%20Devops%20Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Thành thạo sử dụng các dịch vụ AWS: EKS, EC2, S3, IAM, VPC, ALB/NLB, CloudWatch, và công cụ IaC như Terraform (bắt buộc)."
+        },
+        {
+          "job_id": 3858797,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122006",
+          "title": "Senior AI Ops Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122006",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-AI-Ops-Engineer---AI-Platforms_JR122006",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Strong understanding of cloud networking, security, IAM, and infrastructure best practices."
+        },
         {
           "job_id": 4113222,
           "company_slug": "fpt-ai",
@@ -4565,19 +4663,6 @@
           "quote": "We are looking for a CloudOps Engineer with strong expertise in AWS cloud operations, cloud security, and infrastructure automation."
         },
         {
-          "job_id": 4075507,
-          "company_slug": "gmo-z-com-runsystem",
-          "company_name": "GMO-Z.com RUNSYSTEM",
-          "external_id": "hn-cloud-engineer",
-          "title": "[HN] CLOUD ENGINEER",
-          "url": "https://techjobs.vn/companies/gmo-z-com-runsystem/jobs/hn-cloud-engineer",
-          "apply_url": "https://runsystem.net/vi/tuyen-dung/hn-cloud-engineer",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-01",
-          "quote": "Có kiến thức và kinh nghiệm sử dụng ít nhất một nền tảng Cloud (AWS, Azure, GCP), các dịch vụ VPC, IAM, Load Balancer, Auto Scaling, Database Service."
-        },
-        {
           "job_id": 4075986,
           "company_slug": "gbst",
           "company_name": "GBST",
@@ -4615,45 +4700,6 @@
           "seniority": "unknown",
           "seen_at": "2026-11-21",
           "quote": "Ensure security best practices are implemented across the cloud environment (IAM, security groups, WAF, etc.)."
-        },
-        {
-          "job_id": 4049266,
-          "company_slug": "ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank",
-          "company_name": "Ngan Hang Thuong Mai Tnhh Mtv Ky Nguyen Thinh Vuong Gpbank",
-          "external_id": "14316",
-          "title": "Cloud Support L2 (Data Project)",
-          "url": "https://techjobs.vn/companies/ngan-hang-thuong-mai-tnhh-mtv-ky-nguyen-thinh-vuong-gpbank/jobs/14316",
-          "apply_url": "https://tuyendung.gpbank.com.vn/job/cloud-support-l2-data-project-14316",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Strong understanding of AWS (Landingzone, Multi-account, EC2, RDS, S3, Lambda, IAM, VPC, CloudWatch, AMIs, AWS Backup etc.). Familiarity with Azure, GCP (optional but beneficial for multi-cloud environments)"
-        },
-        {
-          "job_id": 4049288,
-          "company_slug": "one-tech-stop-vietnam-company-ltd",
-          "company_name": "One Tech Stop Vietnam Company Ltd",
-          "external_id": "1nxa7bpkni8qmd9",
-          "title": "DevOps / SRE Engineer",
-          "url": "https://techjobs.vn/companies/one-tech-stop-vietnam-company-ltd/jobs/1nxa7bpkni8qmd9",
-          "apply_url": "https://ots.one-line.com/en/careers/devops-sre-engineer-1nxa7bpkni8qmd9",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "GCP : Strong hands-on production experience with GCP(GKE, VPC, IAM, CloudSQL, etc) including deployments, ingress, autoscaling, and troubleshooting."
-        },
-        {
-          "job_id": 4049307,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "devops-engineer",
-          "title": "DevOps Engineer",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/devops-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/devops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-21",
-          "quote": "Kinh nghiệm làm việc với AWS và các dịch vụ như EC2, EKS, S3, RDS, Lambda, VPC, IAM, v.v."
         }
       ]
     },
@@ -4665,51 +4711,65 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 41,
-        "jobs_nice": 10,
-        "jobs_any": 51,
-        "pct_must": 0.11,
-        "pct_any": 0.137,
+        "jobs_must": 55,
+        "jobs_nice": 16,
+        "jobs_any": 71,
+        "pct_must": 0.112,
+        "pct_any": 0.144,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 8,
-          "mid": 20,
-          "senior": 15,
-          "lead_plus": 6,
-          "unknown": 2
+          "mid": 21,
+          "senior": 24,
+          "lead_plus": 9,
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
-          "mid": 15,
-          "senior": 14,
-          "lead_plus": 5,
-          "unknown": 1
+          "mid": 16,
+          "senior": 20,
+          "lead_plus": 8,
+          "unknown": 5
         },
         "by_role": {
-          "DevOps Engineer": 41,
-          "Cloud Engineer": 8,
+          "Cloud Engineer": 11,
+          "DevOps Engineer": 58,
           "SysOps Engineer": 2
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 24
+            "city": "ho-chi-minh-city",
+            "jobs": 37
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 24
+            "city": "hanoi",
+            "jobs": 29
           },
           {
             "city": "da-nang",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3935903,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1138",
+          "title": "Senior System Platform Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1138",
+          "apply_url": "https://careers.onemount.com/jobs/1138",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm vận hành Kubernetes và microservices: triển khai, scale, rolling update, health check, service discovery; xử lý sự cố phổ biến (pod crash, OOM, image pull, network policy…)."
+        },
         {
           "job_id": 4092534,
           "company_slug": "endava",
@@ -4800,19 +4860,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-11",
           "quote": "Hiểu cơ bản về microservice - Kinh nghiệm CI/CD (Jenkins, GitLab CI…)"
-        },
-        {
-          "job_id": 4011028,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "42895",
-          "title": "Giải pháp Cloud - Kỹ sư Giải pháp Cloud",
-          "url": "https://techjobs.vn/companies/viettel/jobs/42895",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/42895",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Có 2+ năm kinh nghiệm thực tiễn triển khai các giải pháp cloud, cloud-native: compute, network, storage, microservices, containerization (Docker/Kubernetes), serverless."
         },
         {
           "job_id": 4008112,

@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
   "roadmap": "erp-crm-developer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 146,
-  "open_jobs": 61,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 178,
+  "open_jobs": 66,
   "sample": "ok",
-  "companies": 57,
+  "companies": 66,
   "jobs_by_seniority": {
-    "intern_fresher": 8,
-    "junior": 13,
-    "mid": 42,
-    "senior": 67,
-    "lead_plus": 7,
-    "unknown": 9
+    "intern_fresher": 11,
+    "junior": 15,
+    "mid": 43,
+    "senior": 76,
+    "lead_plus": 9,
+    "unknown": 24
   },
   "ranked_levels": [
     "mid",
     "senior"
   ],
   "jobs_by_role": {
-    "Enterprise Application Developer (CRM)": 66,
-    "ERP Consultant": 80
+    "Enterprise Application Developer (CRM)": 82,
+    "ERP Consultant": 96
   },
   "topics": {
     "erp": {
@@ -34,39 +34,39 @@
         "senior": "optional"
       },
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 13,
         "jobs_nice": 6,
-        "jobs_any": 14,
-        "pct_must": 0.055,
-        "pct_any": 0.096,
+        "jobs_any": 19,
+        "pct_must": 0.073,
+        "pct_any": 0.107,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 1,
           "mid": 8,
-          "senior": 0,
-          "lead_plus": 0,
-          "unknown": 3
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 1,
           "mid": 3,
-          "senior": 0,
-          "lead_plus": 0,
-          "unknown": 3
+          "senior": 1,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "by_role": {
-          "ERP Consultant": 9,
-          "Enterprise Application Developer (CRM)": 5
+          "ERP Consultant": 13,
+          "Enterprise Application Developer (CRM)": 6
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 9
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
             "city": "tokyo",
@@ -75,19 +75,6 @@
         ]
       },
       "citations": [
-        {
-          "job_id": 4097487,
-          "company_slug": "misa",
-          "company_name": "MISA",
-          "external_id": "6127",
-          "title": "Business Consultant",
-          "url": "https://techjobs.vn/companies/misa/jobs/6127",
-          "apply_url": "https://www.misa.vn/tuyen-dung/6127/business-consultant",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-10",
-          "quote": "Có kinh nghiệm từ 2 năm thực tế triển khai thành công các hệ thống ERP: SAP, Oracle, Odoo, Microsoft Dynamics 365, Infor, Epicor, NetSuite hoặc tương đương."
-        },
         {
           "job_id": 4089155,
           "company_slug": "hblab",
@@ -102,16 +89,16 @@
           "quote": "Tiếp nhận, phân tích và làm rõ yêu cầu nghiệp vụ ERP từ khách hàng."
         },
         {
-          "job_id": 4089811,
+          "job_id": 4136678,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000165703330",
+          "external_id": "744000168971859",
           "title": "[SX/EIT-MM] SAP Consultant Intern",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000165703330",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165703330",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168971859",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168971859",
           "kind": "nice",
           "seniority": "intern_fresher",
-          "seen_at": "2026-12-07",
+          "seen_at": "2026-12-25",
           "quote": "Skills: Basic knowledge of business processes (e.g., Supply Chain, Finance, Warehouse Management,...) and experience with ERP systems is a plus."
         },
         {
@@ -155,8 +142,8 @@
         "jobs_must": 10,
         "jobs_nice": 0,
         "jobs_any": 10,
-        "pct_must": 0.068,
-        "pct_any": 0.068,
+        "pct_must": 0.056,
+        "pct_any": 0.056,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -270,55 +257,55 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 12,
+        "jobs_must": 14,
         "jobs_nice": 0,
-        "jobs_any": 12,
-        "pct_must": 0.082,
-        "pct_any": 0.082,
+        "jobs_any": 14,
+        "pct_must": 0.079,
+        "pct_any": 0.079,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 2,
+          "junior": 3,
+          "mid": 3,
           "senior": 8,
           "lead_plus": 0,
           "unknown": 0
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 2,
-          "mid": 2,
+          "junior": 3,
+          "mid": 3,
           "senior": 8,
           "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
           "Enterprise Application Developer (CRM)": 2,
-          "ERP Consultant": 10
+          "ERP Consultant": 12
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 7
+            "jobs": 8
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4115846,
+          "job_id": 4133449,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000167635345",
-          "title": "[BD] SAP O2C ",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167635345",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167635345",
+          "external_id": "744000168851469",
+          "title": "[EIT] SAP SD/FICO/EWM Consultant (2+ years of experience)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168851469",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168851469",
           "kind": "must",
           "seniority": "mid",
-          "seen_at": "2026-12-17",
-          "quote": "Support data migration, user role assignment, end-user training, and documentation."
+          "seen_at": "2026-12-24",
+          "quote": "Create functional specification and work with technical team for change requests."
         },
         {
           "job_id": 4097559,
@@ -334,17 +321,17 @@
           "quote": "Có khả năng giao tiếp, thuyết trình, biên soạn tài liệu"
         },
         {
-          "job_id": 4089159,
+          "job_id": 4115846,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000165623914",
-          "title": "[SX/BSV-VN] SAP FICO Consultant ",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000165623914",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165623914",
+          "external_id": "744000167635345",
+          "title": "[BD] SAP O2C ",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000167635345",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167635345",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Create functional specification and work with technical team for change requests."
+          "seniority": "mid",
+          "seen_at": "2026-12-17",
+          "quote": "Support data migration, user role assignment, end-user training, and documentation."
         },
         {
           "job_id": 4036267,
@@ -373,39 +360,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 60,
-        "jobs_nice": 5,
-        "jobs_any": 65,
-        "pct_must": 0.411,
-        "pct_any": 0.445,
+        "jobs_must": 68,
+        "jobs_nice": 6,
+        "jobs_any": 74,
+        "pct_must": 0.382,
+        "pct_any": 0.416,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 5,
-          "mid": 16,
-          "senior": 35,
+          "intern_fresher": 4,
+          "junior": 6,
+          "mid": 17,
+          "senior": 37,
           "lead_plus": 3,
-          "unknown": 3
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 5,
-          "mid": 16,
-          "senior": 34,
+          "junior": 6,
+          "mid": 17,
+          "senior": 36,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "ERP Consultant": 57,
+          "ERP Consultant": 66,
           "Enterprise Application Developer (CRM)": 8
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 47
+            "jobs": 52
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 18
           },
           {
             "city": "da-nang-ha-noi-ho-chi-minh",
@@ -414,6 +401,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133449,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000168851469",
+          "title": "[EIT] SAP SD/FICO/EWM Consultant (2+ years of experience)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168851469",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168851469",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "2+ years of experience working in implementation/rollout full life cycle SAP projects as SD/FICO consultant."
+        },
         {
           "job_id": 4117800,
           "company_slug": "deloitte-vietnam",
@@ -426,19 +426,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-18",
           "quote": "Consultant will require a minimum of 3-6 years of experience in SAP BTP as a team member , preferably with 2-3 end to end full life cycle implementations."
-        },
-        {
-          "job_id": 4117807,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000167802354",
-          "title": "[SX] SAP PP Senior Consultant",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167802354",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802354",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-18",
-          "quote": "Hands-on experience with Fiori apps , Manage Your Solution , and cloud extensibility tools."
         },
         {
           "job_id": 4107992,
@@ -519,30 +506,30 @@
           "quote": "As a SAP FI/CO Consultant , you will play a key role in delivering expert financial solutions using either SAP ECC or SAP S/4HANA , supporting both local and international clients."
         },
         {
-          "job_id": 4115846,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000167635345",
-          "title": "[BD] SAP O2C ",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167635345",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167635345",
+          "job_id": 3868970,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "R0144449",
+          "title": "SAP FICO Senior Consultant",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/R0144449",
+          "apply_url": "https://careers.hitachi.com/jobs/sap-fico-senior-consultant/job/R0144449",
           "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-17",
-          "quote": "We are looking for an experienced SAP O2C Expert to support end-to-end SAP S/4HANA rollout projects."
+          "seniority": "senior",
+          "seen_at": "2026-09-17",
+          "quote": "Provide expert-level support for existing SAP FICO landscapes, troubleshooting issues, identifying root causes, and implementing timely resolutions."
         },
         {
-          "job_id": 4115847,
+          "job_id": 4117807,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000167636279",
-          "title": "[BD] SAP I2D (EWM) Expert",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167636279",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167636279",
+          "external_id": "744000167802354",
+          "title": "[SX] SAP PP Senior Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000167802354",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802354",
           "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-17",
-          "quote": "We are looking for an experienced SAP EWM Expert to support end-to-end SAP S/4HANA rollout projects within the designated business area."
+          "seniority": "senior",
+          "seen_at": "2026-12-18",
+          "quote": "Hands-on experience with Fiori apps , Manage Your Solution , and cloud extensibility tools."
         }
       ]
     },
@@ -556,39 +543,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 46,
+        "jobs_must": 52,
         "jobs_nice": 0,
-        "jobs_any": 46,
-        "pct_must": 0.315,
-        "pct_any": 0.315,
+        "jobs_any": 52,
+        "pct_must": 0.292,
+        "pct_any": 0.292,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
-          "mid": 9,
-          "senior": 29,
+          "junior": 4,
+          "mid": 10,
+          "senior": 31,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
-          "mid": 9,
-          "senior": 29,
+          "junior": 4,
+          "mid": 10,
+          "senior": 31,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 4
         },
         "by_role": {
-          "ERP Consultant": 41,
+          "ERP Consultant": 47,
           "Enterprise Application Developer (CRM)": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 34
+            "jobs": 38
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 12
           },
           {
             "city": "da-nang-ha-noi-ho-chi-minh",
@@ -598,17 +585,17 @@
       },
       "citations": [
         {
-          "job_id": 4117807,
+          "job_id": 4133449,
           "company_slug": "bosch",
           "company_name": "Bosch",
-          "external_id": "744000167802354",
-          "title": "[SX] SAP PP Senior Consultant",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167802354",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802354",
+          "external_id": "744000168851469",
+          "title": "[EIT] SAP SD/FICO/EWM Consultant (2+ years of experience)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168851469",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168851469",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-18",
-          "quote": "SAP PP or S/4HANA Manufacturing Public Cloud Certification is a plus."
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "2+ years of experience working in implementation/rollout full life cycle SAP projects as SD/FICO consultant."
         },
         {
           "job_id": 4107992,
@@ -689,6 +676,32 @@
           "quote": "As a SAP FI/CO Consultant , you will play a key role in delivering expert financial solutions using either SAP ECC or SAP S/4HANA , supporting both local and international clients."
         },
         {
+          "job_id": 3868970,
+          "company_slug": "hitachi-vantara-vn",
+          "company_name": "Hitachi Vantara Vietnam",
+          "external_id": "R0144449",
+          "title": "SAP FICO Senior Consultant",
+          "url": "https://techjobs.vn/companies/hitachi-vantara-vn/jobs/R0144449",
+          "apply_url": "https://careers.hitachi.com/jobs/sap-fico-senior-consultant/job/R0144449",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-09-17",
+          "quote": "Provide expert-level support for existing SAP FICO landscapes, troubleshooting issues, identifying root causes, and implementing timely resolutions."
+        },
+        {
+          "job_id": 4117807,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000167802354",
+          "title": "[SX] SAP PP Senior Consultant",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000167802354",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167802354",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-18",
+          "quote": "SAP PP or S/4HANA Manufacturing Public Cloud Certification is a plus."
+        },
+        {
           "job_id": 4115846,
           "company_slug": "bosch",
           "company_name": "Bosch",
@@ -700,32 +713,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-17",
           "quote": "Ensure seamless integration between SAP O2C and other modules, including MM, FI, and WM/EWM."
-        },
-        {
-          "job_id": 4115847,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000167636279",
-          "title": "[BD] SAP I2D (EWM) Expert",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000167636279",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167636279",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-17",
-          "quote": "We are looking for an experienced SAP EWM Expert to support end-to-end SAP S/4HANA rollout projects within the designated business area."
-        },
-        {
-          "job_id": 4089159,
-          "company_slug": "bosch",
-          "company_name": "Bosch",
-          "external_id": "744000165623914",
-          "title": "[SX/BSV-VN] SAP FICO Consultant ",
-          "url": "https://techjobs.vn/companies/bosch/jobs/744000165623914",
-          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000165623914",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-07",
-          "quote": "Experience in business printing, preparing functional documents, preparing testing scenarios and configuring SAP FI/CO."
         }
       ]
     },
@@ -739,18 +726,18 @@
         "senior": "optional"
       },
       "demand": {
-        "jobs_must": 14,
+        "jobs_must": 16,
         "jobs_nice": 3,
-        "jobs_any": 17,
-        "pct_must": 0.096,
-        "pct_any": 0.116,
+        "jobs_any": 19,
+        "pct_must": 0.09,
+        "pct_any": 0.107,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 9,
           "senior": 7,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -758,16 +745,16 @@
           "mid": 8,
           "senior": 5,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "by_role": {
-          "ERP Consultant": 16,
+          "ERP Consultant": 18,
           "Enterprise Application Developer (CRM)": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 17
           },
           {
             "city": "hanoi",
@@ -879,38 +866,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 14,
+        "jobs_must": 19,
         "jobs_nice": 1,
-        "jobs_any": 15,
-        "pct_must": 0.096,
-        "pct_any": 0.103,
+        "jobs_any": 20,
+        "pct_must": 0.107,
+        "pct_any": 0.112,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 4,
-          "senior": 8,
+          "senior": 10,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 3,
-          "senior": 8,
+          "senior": 10,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 3
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 15
+          "ERP Consultant": 1,
+          "Enterprise Application Developer (CRM)": 19
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 10
           },
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 6
           },
           {
             "city": "da-nang",
@@ -996,35 +984,35 @@
         "senior": "optional"
       },
       "demand": {
-        "jobs_must": 11,
-        "jobs_nice": 2,
-        "jobs_any": 13,
-        "pct_must": 0.075,
-        "pct_any": 0.089,
+        "jobs_must": 14,
+        "jobs_nice": 3,
+        "jobs_any": 17,
+        "pct_must": 0.079,
+        "pct_any": 0.096,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 4,
           "junior": 1,
           "mid": 6,
-          "senior": 4,
+          "senior": 6,
           "lead_plus": 0,
           "unknown": 0
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 1,
           "mid": 4,
-          "senior": 4,
+          "senior": 6,
           "lead_plus": 0,
           "unknown": 0
         },
         "by_role": {
           "ERP Consultant": 1,
-          "Enterprise Application Developer (CRM)": 12
+          "Enterprise Application Developer (CRM)": 16
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 12
           },
           {
             "city": "hanoi",
@@ -1034,30 +1022,30 @@
       },
       "citations": [
         {
-          "job_id": 4092081,
+          "job_id": 4130588,
           "company_slug": "dxc-technology",
           "company_name": "DXC Technology",
-          "external_id": "51596119",
+          "external_id": "51597062",
+          "title": "ServiceNow Developer (TPRM / Integration)",
+          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51597062",
+          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer--TPRM---Integration-_51597062",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "We are looking for an experienced ServiceNow Developer to join our team at DXC."
+        },
+        {
+          "job_id": 4092287,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "24295877",
           "title": "ServiceNow Fresher",
-          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51596119",
-          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Fresher_51596119",
+          "url": "https://techjobs.vn/companies/dxc/jobs/24295877",
+          "apply_url": "https://careers.dxc.com/job/24295877/servicenow-fresher-tan-binh-vn/",
           "kind": "must",
           "seniority": "intern_fresher",
           "seen_at": "2026-12-08",
           "quote": "DXC Vietnam is seeking passionate and talented graduates to join our ServiceNow team as part of the DXC Early Career Professional (DECP) Program ."
-        },
-        {
-          "job_id": 3994266,
-          "company_slug": "dxc",
-          "company_name": "DXC Technology Vietnam",
-          "external_id": "24088159",
-          "title": "ServiceNow Developer",
-          "url": "https://techjobs.vn/companies/dxc/jobs/24088159",
-          "apply_url": "https://careers.dxc.com/job/24088159/servicenow-developer-tan-binh-vn/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-30",
-          "quote": "DXC Technology is seeking a talented and experienced ServiceNow Developer to join our team."
         },
         {
           "job_id": 3940251,
@@ -1084,6 +1072,19 @@
           "seniority": "mid",
           "seen_at": "2026-10-31",
           "quote": "We are seeking a talented and experienced ServiceNow Developer to join our team."
+        },
+        {
+          "job_id": 3994266,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "24088159",
+          "title": "ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc/jobs/24088159",
+          "apply_url": "https://careers.dxc.com/job/24088159/servicenow-developer-tan-binh-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-30",
+          "quote": "DXC Technology is seeking a talented and experienced ServiceNow Developer to join our team."
         },
         {
           "job_id": 1511803,
@@ -1113,8 +1114,8 @@
         "jobs_must": 11,
         "jobs_nice": 0,
         "jobs_any": 11,
-        "pct_must": 0.075,
-        "pct_any": 0.075,
+        "pct_must": 0.062,
+        "pct_any": 0.062,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
@@ -1198,35 +1199,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 18,
+        "jobs_must": 23,
         "jobs_nice": 1,
-        "jobs_any": 19,
-        "pct_must": 0.123,
-        "pct_any": 0.13,
+        "jobs_any": 24,
+        "pct_must": 0.129,
+        "pct_any": 0.135,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 4,
           "junior": 3,
           "mid": 5,
-          "senior": 8,
+          "senior": 11,
           "lead_plus": 1,
           "unknown": 0
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 4,
           "junior": 2,
           "mid": 5,
-          "senior": 8,
+          "senior": 11,
           "lead_plus": 1,
           "unknown": 0
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 18,
+          "Enterprise Application Developer (CRM)": 23,
           "ERP Consultant": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 18
           },
           {
             "city": "hanoi",
@@ -1240,13 +1241,26 @@
       },
       "citations": [
         {
-          "job_id": 4092081,
+          "job_id": 4130588,
           "company_slug": "dxc-technology",
           "company_name": "DXC Technology",
-          "external_id": "51596119",
+          "external_id": "51597062",
+          "title": "ServiceNow Developer (TPRM / Integration)",
+          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51597062",
+          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer--TPRM---Integration-_51597062",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Strong JavaScript scripting skills."
+        },
+        {
+          "job_id": 4092287,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "24295877",
           "title": "ServiceNow Fresher",
-          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51596119",
-          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Fresher_51596119",
+          "url": "https://techjobs.vn/companies/dxc/jobs/24295877",
+          "apply_url": "https://careers.dxc.com/job/24295877/servicenow-fresher-tan-binh-vn/",
           "kind": "must",
           "seniority": "intern_fresher",
           "seen_at": "2026-12-08",
@@ -1264,19 +1278,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-27",
           "quote": "You must demonstrate proficiency in Java, Python, C#, JavaScript, AJAX, JSON, HTML5, or CSS."
-        },
-        {
-          "job_id": 3994266,
-          "company_slug": "dxc",
-          "company_name": "DXC Technology Vietnam",
-          "external_id": "24088159",
-          "title": "ServiceNow Developer",
-          "url": "https://techjobs.vn/companies/dxc/jobs/24088159",
-          "apply_url": "https://careers.dxc.com/job/24088159/servicenow-developer-tan-binh-vn/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-30",
-          "quote": "Proficient in ServiceNow development, including scripting (JavaScript, Glide Record, ACLs), workflow design, and application development."
         },
         {
           "job_id": 3940251,
@@ -1318,6 +1319,19 @@
           "quote": "Proficient in MYSQL, Apex, JavaScript, Native, and VisualForce."
         },
         {
+          "job_id": 4010490,
+          "company_slug": "dxc-technology",
+          "company_name": "DXC Technology",
+          "external_id": "51586653",
+          "title": "ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51586653",
+          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer_51586653",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-31",
+          "quote": "Proficient in ServiceNow development, including scripting (JavaScript, Glide Record, ACLs), workflow design, and application development."
+        },
+        {
           "job_id": 1511803,
           "company_slug": "gem-corp",
           "company_name": "GEM Corporation",
@@ -1355,18 +1369,18 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 12,
+        "jobs_must": 13,
         "jobs_nice": 3,
-        "jobs_any": 15,
-        "pct_must": 0.082,
-        "pct_any": 0.103,
+        "jobs_any": 16,
+        "pct_must": 0.073,
+        "pct_any": 0.09,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 8,
           "senior": 6,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -1374,11 +1388,11 @@
           "mid": 6,
           "senior": 6,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 11,
-          "ERP Consultant": 4
+          "ERP Consultant": 5,
+          "Enterprise Application Developer (CRM)": 11
         },
         "top_cities": [
           {
@@ -1387,7 +1401,7 @@
           },
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "india",
@@ -1462,35 +1476,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 35,
         "jobs_nice": 4,
-        "jobs_any": 29,
-        "pct_must": 0.171,
-        "pct_any": 0.199,
+        "jobs_any": 39,
+        "pct_must": 0.197,
+        "pct_any": 0.219,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 2,
           "junior": 2,
           "mid": 12,
-          "senior": 14,
+          "senior": 20,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 2,
           "junior": 2,
           "mid": 9,
-          "senior": 13,
+          "senior": 19,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 26,
+          "Enterprise Application Developer (CRM)": 36,
           "ERP Consultant": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 19
+            "jobs": 29
           },
           {
             "city": "hanoi",
@@ -1503,6 +1517,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130588,
+          "company_slug": "dxc-technology",
+          "company_name": "DXC Technology",
+          "external_id": "51597062",
+          "title": "ServiceNow Developer (TPRM / Integration)",
+          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51597062",
+          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer--TPRM---Integration-_51597062",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Hands-on experience with REST/SOAP APIs and ServiceNow integrations."
+        },
         {
           "job_id": 4065538,
           "company_slug": "sharesource",
@@ -1543,19 +1570,6 @@
           "quote": "Solve Technical Challenges: Identify and address challenges related to system architecture, performance optimization, data processing, integration and system reliability."
         },
         {
-          "job_id": 4010490,
-          "company_slug": "dxc-technology",
-          "company_name": "DXC Technology",
-          "external_id": "51586653",
-          "title": "ServiceNow Developer",
-          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51586653",
-          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer_51586653",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-31",
-          "quote": "Testing and Deployment: Perform thorough testing, including unit testing, integration testing, and user acceptance testing, to ensure the quality and reliability of developed solutions. Coordinate and execute deployment activities."
-        },
-        {
           "job_id": 3994266,
           "company_slug": "dxc",
           "company_name": "DXC Technology Vietnam",
@@ -1580,6 +1594,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-23",
           "quote": "Testing and Deployment : Perform thorough testing, including unit testing, integration testing, and user acceptance testing, to ensure the quality and reliability of developed solutions. Coordinate and execute deployment activities."
+        },
+        {
+          "job_id": 4010490,
+          "company_slug": "dxc-technology",
+          "company_name": "DXC Technology",
+          "external_id": "51586653",
+          "title": "ServiceNow Developer",
+          "url": "https://techjobs.vn/companies/dxc-technology/jobs/51586653",
+          "apply_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/VNM---HO-CHI-MINH-CITY/ServiceNow-Developer_51586653",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-31",
+          "quote": "Testing and Deployment: Perform thorough testing, including unit testing, integration testing, and user acceptance testing, to ensure the quality and reliability of developed solutions. Coordinate and execute deployment activities."
         }
       ]
     },
@@ -1593,39 +1620,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 17,
+        "jobs_must": 19,
         "jobs_nice": 0,
-        "jobs_any": 17,
-        "pct_must": 0.116,
-        "pct_any": 0.116,
+        "jobs_any": 19,
+        "pct_must": 0.107,
+        "pct_any": 0.107,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 7,
           "senior": 9,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 7,
           "senior": 9,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "ERP Consultant": 16,
+          "ERP Consultant": 18,
           "Enterprise Application Developer (CRM)": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 13
           },
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "tokyo",
@@ -1727,8 +1754,8 @@
         "jobs_must": 10,
         "jobs_nice": 0,
         "jobs_any": 10,
-        "pct_must": 0.068,
-        "pct_any": 0.068,
+        "pct_must": 0.056,
+        "pct_any": 0.056,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
@@ -1843,35 +1870,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 5,
-        "jobs_any": 18,
-        "pct_must": 0.089,
-        "pct_any": 0.123,
+        "jobs_must": 16,
+        "jobs_nice": 11,
+        "jobs_any": 27,
+        "pct_must": 0.09,
+        "pct_any": 0.152,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 2,
           "junior": 2,
           "mid": 5,
-          "senior": 10,
+          "senior": 15,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 3,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 13,
+          "Enterprise Application Developer (CRM)": 22,
           "ERP Consultant": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 23
           },
           {
             "city": "hanoi",
@@ -1880,6 +1907,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4128849,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR123414",
+          "title": "Chuyên viên công nghệ, Mảng Kinh doanh và Tiếp thị Khối Ngân hàng doanh nghiệp",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR123414",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Ho-Chi-Minh-City-Vietnam/Chuyn-vin-cng-ngh--Mng-Kinh-doanh-v-Tip-th-Khi-Ngn-hng-doanh-nghip_JR123414",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-22",
+          "quote": "Am hiểu phương pháp phát triển và quản lý phần mềm Agile; có khả năng làm việc hiệu quả trong môi trường nhịp độ cao."
+        },
         {
           "job_id": 4010490,
           "company_slug": "dxc-technology",
@@ -1918,6 +1958,19 @@
           "seniority": "mid",
           "seen_at": "2026-06-22",
           "quote": "Hiểu biết về phương pháp Agile, chủ động/độc lập vận dụng các phương pháp, kỹ thuật Agile vào việc tối ưu hóa quy trình làm việc, giải quyết các vấn đề phát sinh hàng ngày giữa các thành viên trong team"
+        },
+        {
+          "job_id": 4130806,
+          "company_slug": "dxc",
+          "company_name": "DXC Technology Vietnam",
+          "external_id": "24343007",
+          "title": "ServiceNow Developer (TPRM / Integration)",
+          "url": "https://techjobs.vn/companies/dxc/jobs/24343007",
+          "apply_url": "https://careers.dxc.com/job/24343007/servicenow-developer-tprm-integration-tan-binh-vn/",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2026-12-23",
+          "quote": "Experience working in Agile/Scrum environments."
         },
         {
           "job_id": 4099563,
@@ -1970,35 +2023,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 11,
-        "jobs_nice": 2,
-        "jobs_any": 13,
-        "pct_must": 0.075,
-        "pct_any": 0.089,
+        "jobs_must": 14,
+        "jobs_nice": 3,
+        "jobs_any": 17,
+        "pct_must": 0.079,
+        "pct_any": 0.096,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 2,
-          "senior": 9,
+          "senior": 12,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 2,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 12,
+          "Enterprise Application Developer (CRM)": 16,
           "ERP Consultant": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 14
           },
           {
             "city": "hanoi",
@@ -2036,35 +2089,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 14,
-        "jobs_nice": 1,
-        "jobs_any": 15,
-        "pct_must": 0.096,
-        "pct_any": 0.103,
+        "jobs_must": 18,
+        "jobs_nice": 2,
+        "jobs_any": 20,
+        "pct_must": 0.101,
+        "pct_any": 0.112,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 4,
-          "senior": 9,
+          "senior": 12,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 4,
-          "senior": 8,
+          "senior": 10,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "by_role": {
-          "Enterprise Application Developer (CRM)": 14,
+          "Enterprise Application Developer (CRM)": 19,
           "ERP Consultant": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 9
+            "jobs": 14
           },
           {
             "city": "hanoi",

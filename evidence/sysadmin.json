@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
   "roadmap": "sysadmin",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 236,
-  "open_jobs": 103,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 303,
+  "open_jobs": 101,
   "sample": "ok",
-  "companies": 108,
+  "companies": 128,
   "jobs_by_seniority": {
-    "intern_fresher": 14,
-    "junior": 45,
-    "mid": 79,
-    "senior": 57,
-    "lead_plus": 5,
-    "unknown": 36
+    "intern_fresher": 20,
+    "junior": 49,
+    "mid": 83,
+    "senior": 67,
+    "lead_plus": 18,
+    "unknown": 66
   },
   "ranked_levels": [
     "junior",
@@ -21,8 +21,8 @@
     "senior"
   ],
   "jobs_by_role": {
-    "Systems Engineer / Administrator": 193,
-    "IT Administrator": 43
+    "Systems Engineer / Administrator": 244,
+    "IT Administrator": 59
   },
   "topics": {
     "linux": {
@@ -36,39 +36,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 86,
+        "jobs_must": 106,
         "jobs_nice": 7,
-        "jobs_any": 93,
-        "pct_must": 0.364,
-        "pct_any": 0.394,
+        "jobs_any": 113,
+        "pct_must": 0.35,
+        "pct_any": 0.373,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 20,
-          "mid": 41,
-          "senior": 20,
-          "lead_plus": 0,
-          "unknown": 9
+          "intern_fresher": 4,
+          "junior": 22,
+          "mid": 43,
+          "senior": 23,
+          "lead_plus": 1,
+          "unknown": 20
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
-          "junior": 18,
-          "mid": 39,
-          "senior": 19,
-          "lead_plus": 0,
-          "unknown": 7
+          "intern_fresher": 4,
+          "junior": 21,
+          "mid": 41,
+          "senior": 22,
+          "lead_plus": 1,
+          "unknown": 17
         },
         "by_role": {
-          "Systems Engineer / Administrator": 90,
-          "IT Administrator": 3
+          "Systems Engineer / Administrator": 106,
+          "IT Administrator": 7
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 43
+            "jobs": 56
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 35
+            "jobs": 42
           },
           {
             "city": "remote-worldwide",
@@ -77,6 +77,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131261,
+          "company_slug": "innotech-vietnam-corporation",
+          "company_name": "Innotech Vietnam Corporation",
+          "external_id": "junior-mid-server-engineer",
+          "title": "[ONSITE] Server Engineer (Windows & Linux)",
+          "url": "https://techjobs.vn/companies/innotech-vietnam-corporation/jobs/junior-mid-server-engineer",
+          "apply_url": "https://innotech-vn.com/career/junior-mid-server-engineer/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Working knowledge of Linux server administration."
+        },
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Operating System: Quản trị tốt Windows Server và Linux (Ubuntu, Oracle Linux, CentOS…); có khả năng phân tích log và xử lý sự cố hệ điều hành."
+        },
         {
           "job_id": 4117955,
           "company_slug": "geocomply",
@@ -143,19 +169,6 @@
           "quote": "Support Linux-based systems and associated web platforms where required."
         },
         {
-          "job_id": 4094319,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6486",
-          "title": "Kỹ sư Quản Trị Hệ Thống",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6486",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-he-thong-jid6486.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-09",
-          "quote": "Nắm vững kiến thức về mạng (routing & switching) và hệ thống (Linux, các dịch vụ trên nền tảng mã nguồn mở…), một phần Windows"
-        },
-        {
           "job_id": 4078714,
           "company_slug": "cmcts",
           "company_name": "CMC TS",
@@ -193,19 +206,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Kinh nghiệm tối thiểu 2 năm quản trị hệ điều hành Linux (tương đương LPIC-2 hoặc LPIC-3)"
-        },
-        {
-          "job_id": 4046121,
-          "company_slug": "phu-hung-securities-phs",
-          "company_name": "Phu Hung Securities (PHS)",
-          "external_id": "10851",
-          "title": "Network & System Administrator",
-          "url": "https://techjobs.vn/companies/phu-hung-securities-phs/jobs/10851",
-          "apply_url": "https://talent.phs.vn/job/network-system-administrator-10851",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "Experience with Windows Server, Linux, and network monitoring tools (e.g., Wireshark, Nagios, SolarWinds)."
         }
       ]
     },
@@ -215,52 +215,78 @@
       ],
       "tier": "core",
       "tier_by_level": {
-        "junior": "recommended",
+        "junior": "core",
         "mid": "core",
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 68,
-        "jobs_nice": 3,
-        "jobs_any": 71,
-        "pct_must": 0.288,
-        "pct_any": 0.301,
+        "jobs_must": 89,
+        "jobs_nice": 2,
+        "jobs_any": 91,
+        "pct_must": 0.294,
+        "pct_any": 0.3,
         "by_seniority": {
-          "intern_fresher": 4,
-          "junior": 12,
-          "mid": 30,
-          "senior": 17,
-          "lead_plus": 1,
-          "unknown": 7
+          "intern_fresher": 5,
+          "junior": 15,
+          "mid": 32,
+          "senior": 20,
+          "lead_plus": 2,
+          "unknown": 17
         },
         "must_by_seniority": {
-          "intern_fresher": 4,
-          "junior": 11,
-          "mid": 29,
-          "senior": 17,
-          "lead_plus": 1,
-          "unknown": 6
+          "intern_fresher": 5,
+          "junior": 15,
+          "mid": 31,
+          "senior": 20,
+          "lead_plus": 2,
+          "unknown": 16
         },
         "by_role": {
-          "Systems Engineer / Administrator": 58,
-          "IT Administrator": 13
+          "Systems Engineer / Administrator": 74,
+          "IT Administrator": 17
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 33
+            "jobs": 42
           },
           {
             "city": "hanoi",
-            "jobs": 29
+            "jobs": 41
           },
           {
             "city": "da-nang",
-            "jobs": 4
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131261,
+          "company_slug": "innotech-vietnam-corporation",
+          "company_name": "Innotech Vietnam Corporation",
+          "external_id": "junior-mid-server-engineer",
+          "title": "[ONSITE] Server Engineer (Windows & Linux)",
+          "url": "https://techjobs.vn/companies/innotech-vietnam-corporation/jobs/junior-mid-server-engineer",
+          "apply_url": "https://innotech-vn.com/career/junior-mid-server-engineer/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Basic to good knowledge of Windows Server administration."
+        },
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Operating System: Quản trị tốt Windows Server và Linux (Ubuntu, Oracle Linux, CentOS…); có khả năng phân tích log và xử lý sự cố hệ điều hành."
+        },
         {
           "job_id": 4117955,
           "company_slug": "geocomply",
@@ -299,19 +325,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-11",
           "quote": "Strong knowledge of Windows Server (2016, 2019, 2022)."
-        },
-        {
-          "job_id": 4094319,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6486",
-          "title": "Kỹ sư Quản Trị Hệ Thống",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6486",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-he-thong-jid6486.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-09",
-          "quote": "Nắm vững kiến thức về mạng (routing & switching) và hệ thống (Linux, các dịch vụ trên nền tảng mã nguồn mở…), một phần Windows"
         },
         {
           "job_id": 4092718,
@@ -366,19 +379,6 @@
           "quote": "Operating Systems: Working experience with Red Hat, Linux, and Windows."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Windows Server: Experience administering Windows Server 2016 or later."
-        },
-        {
           "job_id": 4046121,
           "company_slug": "phu-hung-securities-phs",
           "company_name": "Phu Hung Securities (PHS)",
@@ -401,45 +401,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "core"
       },
       "demand": {
-        "jobs_must": 37,
+        "jobs_must": 50,
         "jobs_nice": 4,
-        "jobs_any": 41,
-        "pct_must": 0.157,
-        "pct_any": 0.174,
+        "jobs_any": 54,
+        "pct_must": 0.165,
+        "pct_any": 0.178,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
+          "junior": 9,
           "mid": 16,
-          "senior": 15,
+          "senior": 20,
           "lead_plus": 0,
-          "unknown": 3
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
+          "junior": 9,
           "mid": 14,
-          "senior": 14,
+          "senior": 19,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 7
         },
         "by_role": {
-          "Systems Engineer / Administrator": 36,
-          "IT Administrator": 5
+          "Systems Engineer / Administrator": 48,
+          "IT Administrator": 6
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 19
-          },
-          {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 27
           },
           {
-            "city": "da-nang",
+            "city": "ho-chi-minh-city",
+            "jobs": 21
+          },
+          {
+            "city": "cu-chi",
             "jobs": 2
           }
         ]
@@ -543,7 +543,7 @@
           "external_id": "senior-system-engineer-zalo",
           "title": "Senior System Engineer , Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-fL6T4r4KHs_7T-98",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-tHDPMTP-l1CuNzr-",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-09-25",
@@ -588,39 +588,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 26,
+        "jobs_must": 33,
         "jobs_nice": 5,
-        "jobs_any": 31,
-        "pct_must": 0.11,
-        "pct_any": 0.131,
+        "jobs_any": 38,
+        "pct_must": 0.109,
+        "pct_any": 0.125,
         "by_seniority": {
           "intern_fresher": 4,
           "junior": 5,
           "mid": 8,
-          "senior": 11,
+          "senior": 13,
           "lead_plus": 1,
-          "unknown": 2
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 4,
           "junior": 5,
           "mid": 5,
-          "senior": 10,
+          "senior": 12,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 6
         },
         "by_role": {
-          "Systems Engineer / Administrator": 18,
-          "IT Administrator": 13
+          "Systems Engineer / Administrator": 24,
+          "IT Administrator": 14
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 19
+            "jobs": 22
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 14
           },
           {
             "city": "da-nang",
@@ -695,32 +695,6 @@
           "quote": "Quản lý License Microsoft 365 (E3/E5), tối ưu hiệu quả sử dụng và chi phí."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "About the Role We’re looking for an experienced System Administrator to manage, secure, and improve our IT infrastructure, contribute to cloud migrations and Microsoft 365 integrations and support IT modernization projects."
-        },
-        {
-          "job_id": 4006096,
-          "company_slug": "hello-clever",
-          "company_name": "Hello Clever",
-          "external_id": "ebcbdb0c-e7df-4872-a407-8b76edf1b207",
-          "title": "IT Operations Engineer ",
-          "url": "https://techjobs.vn/companies/hello-clever/jobs/ebcbdb0c-e7df-4872-a407-8b76edf1b207",
-          "apply_url": "https://employmenthero.com/jobs/position/hello-clever-it-operations-engineer-h9pdy",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-04",
-          "quote": "Microsoft 365: Outlook, SharePoint, and everyday productivity tools."
-        },
-        {
           "job_id": 2476283,
           "company_slug": "larion",
           "company_name": "LARION",
@@ -760,39 +734,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 56,
+        "jobs_must": 66,
         "jobs_nice": 4,
-        "jobs_any": 60,
-        "pct_must": 0.237,
-        "pct_any": 0.254,
+        "jobs_any": 70,
+        "pct_must": 0.218,
+        "pct_any": 0.231,
         "by_seniority": {
           "intern_fresher": 6,
-          "junior": 15,
+          "junior": 16,
           "mid": 18,
-          "senior": 12,
+          "senior": 14,
           "lead_plus": 3,
-          "unknown": 6
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 15,
+          "junior": 16,
           "mid": 16,
-          "senior": 11,
+          "senior": 13,
           "lead_plus": 3,
-          "unknown": 5
+          "unknown": 12
         },
         "by_role": {
-          "Systems Engineer / Administrator": 53,
-          "IT Administrator": 7
+          "Systems Engineer / Administrator": 60,
+          "IT Administrator": 10
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 27
+            "city": "hanoi",
+            "jobs": 32
           },
           {
-            "city": "hanoi",
-            "jobs": 26
+            "city": "ho-chi-minh-city",
+            "jobs": 30
           },
           {
             "city": "remote-worldwide",
@@ -801,6 +775,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Tốt nghiệp Đại học chuyên ngành Công nghệ thông tin, Mạng máy tính hoặc các chuyên ngành liên quan."
+        },
         {
           "job_id": 4113437,
           "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
@@ -841,19 +828,6 @@
           "quote": "Strong understanding of infrastructure, networking, and operational support concepts."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Networking & Security: Knowledge of networking, VPNs, and firewalls, preferred Fortinet."
-        },
-        {
           "job_id": 4046121,
           "company_slug": "phu-hung-securities-phs",
           "company_name": "Phu Hung Securities (PHS)",
@@ -880,26 +854,13 @@
           "quote": "Good understanding of enterprise IT environments, hardware, software, networking, and security fundamentals."
         },
         {
-          "job_id": 4011097,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "32296",
-          "title": "Kỹ sư Vận hành khai thác",
-          "url": "https://techjobs.vn/companies/viettel/jobs/32296",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/32296",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Có từ 01 năm kinh nghiệm về Linux, Windows, Network, Database hoặc vận hành hệ thống."
-        },
-        {
           "job_id": 3545532,
           "company_slug": "zalo",
           "company_name": "Zalo",
           "external_id": "senior-system-engineer-zalo",
           "title": "Senior System Engineer , Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-fL6T4r4KHs_7T-98",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-tHDPMTP-l1CuNzr-",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-09-25",
@@ -930,6 +891,19 @@
           "seniority": "mid",
           "seen_at": "2025-04-18",
           "quote": "Có tư duy logic tốt, có kiến thức nền tảng về CNTT như về Hệ điều hành, networking, security, Cloud, Endpoint Management"
+        },
+        {
+          "job_id": 920206,
+          "company_slug": "canonical",
+          "company_name": "Canonical",
+          "external_id": "5172247",
+          "title": "Containerization & Virtualisation Engineer",
+          "url": "https://techjobs.vn/companies/canonical/jobs/5172247",
+          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/5172247",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2023-09-24",
+          "quote": "Work in Rust and bring your expert knowledge of VMM and related kernel networking and storage capabilities."
         }
       ]
     },
@@ -944,39 +918,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 37,
+        "jobs_must": 46,
         "jobs_nice": 3,
-        "jobs_any": 40,
-        "pct_must": 0.157,
-        "pct_any": 0.169,
+        "jobs_any": 49,
+        "pct_must": 0.152,
+        "pct_any": 0.162,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 9,
+          "junior": 12,
           "mid": 12,
-          "senior": 9,
+          "senior": 11,
           "lead_plus": 2,
-          "unknown": 4
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 4,
-          "junior": 9,
+          "junior": 12,
           "mid": 12,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 7
         },
         "by_role": {
-          "Systems Engineer / Administrator": 33,
-          "IT Administrator": 7
+          "Systems Engineer / Administrator": 41,
+          "IT Administrator": 8
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 19
+            "city": "hanoi",
+            "jobs": 23
           },
           {
-            "city": "hanoi",
-            "jobs": 16
+            "city": "ho-chi-minh-city",
+            "jobs": 21
           },
           {
             "city": "remote-worldwide",
@@ -1077,6 +1051,19 @@
           "quote": "Demonstrated expertise in Active Directory administration, including Group Policy, DNS, DHCP, and directory services in a multi-domain enterprise environment."
         },
         {
+          "job_id": 4131292,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "chuyen-vien-quan-tri-he-thong-noi-bo",
+          "title": "Chuyên Viên Quản Trị Hệ Thống - Nội Bộ",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+          "apply_url": "https://etc.vn/jobs/chuyen-vien-quan-tri-he-thong-noi-bo",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-06-19",
+          "quote": "Có kinh nghiệm Windows Server, Linux Server, AD, DNS, DHCP, File Server."
+        },
+        {
           "job_id": 4046291,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -1101,19 +1088,6 @@
           "seniority": "unknown",
           "seen_at": "2025-11-28",
           "quote": "Networking protocols and technologies (TCP/IP, DHCP, HTTP/REST)"
-        },
-        {
-          "job_id": 920254,
-          "company_slug": "canonical",
-          "company_name": "Canonical",
-          "external_id": "6062471",
-          "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
-          "url": "https://techjobs.vn/companies/canonical/jobs/6062471",
-          "apply_url": "https://job-boards.greenhouse.io/canonical/jobs/6062471",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2024-06-23",
-          "quote": "Good understanding of networking - TCP/IP, DHCP, HTTP/REST"
         }
       ]
     },
@@ -1128,39 +1102,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 43,
+        "jobs_must": 54,
         "jobs_nice": 2,
-        "jobs_any": 45,
-        "pct_must": 0.182,
-        "pct_any": 0.191,
+        "jobs_any": 56,
+        "pct_must": 0.178,
+        "pct_any": 0.185,
         "by_seniority": {
           "intern_fresher": 4,
           "junior": 11,
           "mid": 13,
-          "senior": 10,
-          "lead_plus": 3,
-          "unknown": 4
+          "senior": 13,
+          "lead_plus": 4,
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 4,
           "junior": 11,
           "mid": 13,
-          "senior": 8,
-          "lead_plus": 3,
-          "unknown": 4
+          "senior": 11,
+          "lead_plus": 4,
+          "unknown": 11
         },
         "by_role": {
-          "Systems Engineer / Administrator": 37,
-          "IT Administrator": 8
+          "Systems Engineer / Administrator": 46,
+          "IT Administrator": 10
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 31
           },
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 20
           },
           {
             "city": "central-vietnam",
@@ -1222,19 +1196,6 @@
           "quote": "Thành thạo quản trị hệ thống mạng, Firewall, VPN, Active Directory, DNS, lưu trữ NAS/SAN và Backup/DR."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Networking & Security: Knowledge of networking, VPNs, and firewalls, preferred Fortinet."
-        },
-        {
           "job_id": 4046121,
           "company_slug": "phu-hung-securities-phs",
           "company_name": "Phu Hung Securities (PHS)",
@@ -1274,19 +1235,6 @@
           "quote": "Hands-on sysadmin exposure in at least one of: firewall, WiFi, VPN, servers, backups. You can tell the story of a problem you fixed yourself."
         },
         {
-          "job_id": 4011072,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "40678",
-          "title": "Kỹ sư Triển khai hạ tầng",
-          "url": "https://techjobs.vn/companies/viettel/jobs/40678",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/40678",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Có kiến thức nền tảng về hệ thống mạng (LAN/WAN, Routing, Switching, Firewall)."
-        },
-        {
           "job_id": 3988762,
           "company_slug": "elcom",
           "company_name": "ELCOM Corporation",
@@ -1298,6 +1246,32 @@
           "seniority": "mid",
           "seen_at": "2026-10-28",
           "quote": "Triển khai cài đặt, cấu hình phần cứng máy chủ ứng dụng, máy chủ lưu trữ, máy chủ sao lưu dự phòng, Firewall, Loadbalacing, …"
+        },
+        {
+          "job_id": 286672,
+          "company_slug": "vnpay",
+          "company_name": "VNPAY",
+          "external_id": "636",
+          "title": "System Engineer (Linux/Automation)",
+          "url": "https://techjobs.vn/companies/vnpay/jobs/636",
+          "apply_url": "https://tuyendung.vnpay.vn/tuyen-dung/system-engineer-linuxautomation.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-05",
+          "quote": "Hiểu biết về các thành phần hệ thống: DNS, NTP, VPN, Local Repository"
+        },
+        {
+          "job_id": 2473556,
+          "company_slug": "amigo",
+          "company_name": "Amigo",
+          "external_id": "7418",
+          "title": "Software Engineer (APM Solution)",
+          "url": "https://techjobs.vn/companies/amigo/jobs/7418",
+          "apply_url": "https://amigo.vn/tuyen-dung/devops-engineer-dynatrace/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2025-08-27",
+          "quote": "Hiểu biết về máy chủ (Linux/UNIX/Window), Web server, hệ thống mạng (TCP/IP, Router, Switch, Firewall, …)"
         }
       ]
     },
@@ -1312,39 +1286,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 62,
-        "jobs_nice": 7,
-        "jobs_any": 69,
-        "pct_must": 0.263,
-        "pct_any": 0.292,
+        "jobs_must": 81,
+        "jobs_nice": 8,
+        "jobs_any": 89,
+        "pct_must": 0.267,
+        "pct_any": 0.294,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 14,
+          "junior": 18,
           "mid": 26,
-          "senior": 16,
-          "lead_plus": 2,
-          "unknown": 8
+          "senior": 19,
+          "lead_plus": 3,
+          "unknown": 20
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 13,
+          "junior": 17,
           "mid": 26,
-          "senior": 15,
-          "lead_plus": 1,
-          "unknown": 6
+          "senior": 17,
+          "lead_plus": 2,
+          "unknown": 18
         },
         "by_role": {
-          "Systems Engineer / Administrator": 66,
-          "IT Administrator": 3
+          "Systems Engineer / Administrator": 85,
+          "IT Administrator": 4
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 35
+            "jobs": 47
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 30
           },
           {
             "city": "remote-worldwide",
@@ -1353,6 +1327,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Trực tiếp quản trị, cấu hình và vận hành hạ tầng máy chủ vật lý, nền tảng ảo hóa VMware vSphere/ESXi, Windows Server và Linux (Ubuntu, Oracle Linux, CentOS…)."
+        },
         {
           "job_id": 4110574,
           "company_slug": "fpt-is",
@@ -1365,19 +1352,6 @@
           "seniority": "junior",
           "seen_at": "2026-12-15",
           "quote": "Có kiến thức về ảo hóa (VMware, vCloud, Hyper-V), quản lý storage và backup máy ảo."
-        },
-        {
-          "job_id": 4094319,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6486",
-          "title": "Kỹ sư Quản Trị Hệ Thống",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6486",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-he-thong-jid6486.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-09",
-          "quote": "Có kinh nghiệm làm việc với các hệ thống ảo hóa VMWare/Wifi/Linux"
         },
         {
           "job_id": 4078714,
@@ -1458,19 +1432,6 @@
           "quote": "Ưu tiên các ứng viên có chứng chỉ chuyên môn về Vmware, Redhat,...."
         },
         {
-          "job_id": 4011097,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "32296",
-          "title": "Kỹ sư Vận hành khai thác",
-          "url": "https://techjobs.vn/companies/viettel/jobs/32296",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/32296",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Có kiến thức cơ bản về Linux/Windows Server, TCP/IP, Database và ảo hóa/Cloud."
-        },
-        {
           "job_id": 3988762,
           "company_slug": "elcom",
           "company_name": "ELCOM Corporation",
@@ -1482,6 +1443,19 @@
           "seniority": "mid",
           "seen_at": "2026-10-28",
           "quote": "Có kiến thức về các SP giải pháp ảo hóa (VMware, openstack, KVM, máy chủ, lưu trữ, sao lưu..)"
+        },
+        {
+          "job_id": 3943570,
+          "company_slug": "vti",
+          "company_name": "VTI Group",
+          "external_id": "2726",
+          "title": "Middle IT System",
+          "url": "https://techjobs.vn/companies/vti/jobs/2726",
+          "apply_url": "https://tuyendung.vti.com.vn/vi-VN/Career/JobDetail/2726",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-10",
+          "quote": "Có kinh nghiệm cài đặt, cấu hình và triển khai các thiết bị CNTT của nhiều hãng công nghệ khác nhau trên thế giới như: Symantec, Bidefender, IBM, HP, Dell, AMP, Microsoft, AWS, VMware ..."
         }
       ]
     },
@@ -1496,35 +1470,35 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 26,
         "jobs_nice": 16,
-        "jobs_any": 41,
-        "pct_must": 0.106,
-        "pct_any": 0.174,
+        "jobs_any": 42,
+        "pct_must": 0.086,
+        "pct_any": 0.139,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 9,
+          "junior": 8,
           "mid": 15,
-          "senior": 10,
+          "senior": 11,
           "lead_plus": 1,
-          "unknown": 4
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
           "mid": 10,
-          "senior": 7,
+          "senior": 8,
           "lead_plus": 1,
           "unknown": 2
         },
         "by_role": {
-          "Systems Engineer / Administrator": 40,
+          "Systems Engineer / Administrator": 41,
           "IT Administrator": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 19
+            "jobs": 21
           },
           {
             "city": "ho-chi-minh-city",
@@ -1596,7 +1570,7 @@
           "external_id": "senior-system-engineer-zalo",
           "title": "Senior System Engineer , Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-fL6T4r4KHs_7T-98",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-zalo-n-tHDPMTP-l1CuNzr-",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-09-25",
@@ -1642,30 +1616,30 @@
           "quote": "…and applications, covering all layers of the stack, including bare metal, virtualization (KVM) and containerization (Docker and LXC/LXD), storage (Ceph and Linux filesystems), networking (OVS, OVN and Core networking), up to…"
         },
         {
-          "job_id": 4095004,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "168",
-          "title": "Production Support - AMS",
-          "url": "https://techjobs.vn/companies/techvify/jobs/168",
-          "apply_url": "https://careers.techvify.com/jobs/production-support-ams",
+          "job_id": 3988762,
+          "company_slug": "elcom",
+          "company_name": "ELCOM Corporation",
+          "external_id": "system-engineer-lam-viec-tai-elcom-tphcm-48552",
+          "title": "System Engineer - Làm việc tại ELCOM TP.HCM",
+          "url": "https://techjobs.vn/companies/elcom/jobs/system-engineer-lam-viec-tai-elcom-tphcm-48552",
+          "apply_url": "https://www.elcom.com.vn/tuyen-dung/system-engineer-lam-viec-tai-elcom-tphcm-48552",
           "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-12-09",
-          "quote": "Basic container knowledge (Docker); exposure to Kubernetes is a plus"
+          "seniority": "mid",
+          "seen_at": "2026-10-28",
+          "quote": "Ưu tiên có kinh nghiệm và kiến thức cơ bản về mạng (CCNA), docker, docker-compose, container, kafka, redis, … Có kinh nghiệm tối ưu cấu hình hệ thống máy chủ ứng dụng, database."
         },
         {
-          "job_id": 4011097,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "32296",
-          "title": "Kỹ sư Vận hành khai thác",
-          "url": "https://techjobs.vn/companies/viettel/jobs/32296",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/32296",
-          "kind": "nice",
+          "job_id": 4098050,
+          "company_slug": "endava",
+          "company_name": "Endava",
+          "external_id": "744000166414201",
+          "title": "Junior Infrastructure Engineer",
+          "url": "https://techjobs.vn/companies/endava/jobs/744000166414201",
+          "apply_url": "https://jobs.smartrecruiters.com/Endava/744000166414201",
+          "kind": "must",
           "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Ưu tiên có kiến thức về VMware, OpenStack, Docker/Kubernetes, Microservice hoặc công cụ giám sát."
+          "seen_at": "2026-12-10",
+          "quote": "Basic knowledge or interest in DevOps practices (CI/CD, Docker, Kubernetes)"
         }
       ]
     },
@@ -1680,39 +1654,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 31,
-        "jobs_nice": 12,
-        "jobs_any": 43,
-        "pct_must": 0.131,
-        "pct_any": 0.182,
+        "jobs_must": 36,
+        "jobs_nice": 11,
+        "jobs_any": 47,
+        "pct_must": 0.119,
+        "pct_any": 0.155,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 8,
-          "mid": 17,
-          "senior": 12,
-          "lead_plus": 1,
-          "unknown": 5
+          "junior": 7,
+          "mid": 18,
+          "senior": 13,
+          "lead_plus": 2,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
-          "mid": 14,
-          "senior": 9,
-          "lead_plus": 1,
-          "unknown": 1
+          "mid": 15,
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Systems Engineer / Administrator": 42,
+          "Systems Engineer / Administrator": 46,
           "IT Administrator": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 21
+            "jobs": 25
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 15
           },
           {
             "city": "remote-worldwide",
@@ -1721,6 +1695,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4131038,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-a9a5-420e-824f-08df60b031b5",
+          "title": "Chuyên viên cao cấp Vận hành Ứng dụng - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-a9a5-420e-824f-08df60b031b5",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yEvvDP",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Có kinh nghiệm vận hành các hệ thống trên nền tảng tomcat, websphere, các hệ thống triển khai trên nền tảng container (okd, openshift) các công cụ hỗ trợ hận hành ELK stack"
+        },
         {
           "job_id": 4113437,
           "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
@@ -1806,24 +1793,11 @@
           "external_id": "senior-system-engineer",
           "title": "Senior System Engineer",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-fFoc8kTAQrjmXVjC",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-q_o97fhWepLwBnmU",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-16",
           "quote": "Administer and optimize compute platforms, including Kubernetes and Hadoop YARN."
-        },
-        {
-          "job_id": 3757582,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5042",
-          "title": "Kỹ sư quản trị hạ tầng",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5042",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-ha-tang-jid5042.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "1. Quản trị và vận hành các hạ tầng ảo hoá, K8s, Storage"
         },
         {
           "job_id": 3928067,
@@ -1864,42 +1838,42 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 39,
-        "jobs_nice": 19,
-        "jobs_any": 58,
-        "pct_must": 0.165,
-        "pct_any": 0.246,
+        "jobs_must": 42,
+        "jobs_nice": 22,
+        "jobs_any": 64,
+        "pct_must": 0.139,
+        "pct_any": 0.211,
         "by_seniority": {
           "intern_fresher": 7,
           "junior": 13,
           "mid": 16,
-          "senior": 14,
+          "senior": 16,
           "lead_plus": 2,
-          "unknown": 6
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 4,
           "junior": 7,
           "mid": 13,
-          "senior": 11,
+          "senior": 12,
           "lead_plus": 1,
-          "unknown": 3
+          "unknown": 5
         },
         "by_role": {
-          "Systems Engineer / Administrator": 52,
-          "IT Administrator": 6
+          "Systems Engineer / Administrator": 56,
+          "IT Administrator": 8
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 34
+            "jobs": 39
           },
           {
             "city": "hanoi",
-            "jobs": 20
+            "jobs": 22
           },
           {
-            "city": "da-nang",
+            "city": "hanoi;ho-chi-minh-city",
             "jobs": 1
           }
         ]
@@ -2003,7 +1977,7 @@
           "external_id": "senior-system-engineer",
           "title": "Senior System Engineer",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-fFoc8kTAQrjmXVjC",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-q_o97fhWepLwBnmU",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-16",
@@ -2048,39 +2022,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 27,
-        "jobs_nice": 14,
-        "jobs_any": 41,
-        "pct_must": 0.114,
-        "pct_any": 0.174,
+        "jobs_must": 30,
+        "jobs_nice": 18,
+        "jobs_any": 48,
+        "pct_must": 0.099,
+        "pct_any": 0.158,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 5,
-          "mid": 12,
-          "senior": 17,
+          "junior": 6,
+          "mid": 13,
+          "senior": 20,
           "lead_plus": 1,
-          "unknown": 3
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 9,
-          "senior": 14,
+          "senior": 16,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Systems Engineer / Administrator": 34,
-          "IT Administrator": 7
+          "Systems Engineer / Administrator": 39,
+          "IT Administrator": 9
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 32
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "da-nang",
@@ -2168,19 +2142,6 @@
           "quote": "Thành thạo Microsoft 365 Admin Center ; có kinh nghiệm sử dụng PowerShell để quản trị và tự động hóa là lợi thế."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "PowerShell: Experience with scripting and automation."
-        },
-        {
           "job_id": 4043904,
           "company_slug": "katalon",
           "company_name": "Katalon",
@@ -2218,6 +2179,19 @@
           "seniority": "mid",
           "seen_at": "2026-10-26",
           "quote": "Experience with PowerShell, Microsoft 365 or unified communications certifications is a plus"
+        },
+        {
+          "job_id": 923941,
+          "company_slug": "customized-energy-solutions",
+          "company_name": "Customized Energy Solutions",
+          "external_id": "744000140478789",
+          "title": "Windows Server Administrator",
+          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000140478789",
+          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000140478789",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-29",
+          "quote": "Proficiency in remote management tools and protocols, including PowerShell remoting, Windows Admin Center, Remote Desktop Services, and RSAT."
         }
       ]
     },
@@ -2232,39 +2206,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 44,
-        "jobs_nice": 23,
-        "jobs_any": 67,
-        "pct_must": 0.186,
-        "pct_any": 0.284,
+        "jobs_must": 49,
+        "jobs_nice": 25,
+        "jobs_any": 74,
+        "pct_must": 0.162,
+        "pct_any": 0.244,
         "by_seniority": {
           "intern_fresher": 7,
           "junior": 13,
-          "mid": 20,
-          "senior": 18,
-          "lead_plus": 1,
-          "unknown": 8
+          "mid": 21,
+          "senior": 19,
+          "lead_plus": 2,
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 3,
           "junior": 6,
           "mid": 14,
-          "senior": 16,
-          "lead_plus": 0,
-          "unknown": 5
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 8
         },
         "by_role": {
-          "Systems Engineer / Administrator": 58,
-          "IT Administrator": 9
+          "Systems Engineer / Administrator": 63,
+          "IT Administrator": 11
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 35
+            "jobs": 39
           },
           {
             "city": "hanoi",
-            "jobs": 19
+            "jobs": 23
           },
           {
             "city": "remote-worldwide",
@@ -2384,7 +2358,7 @@
           "external_id": "senior-system-engineer",
           "title": "Senior System Engineer",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-fFoc8kTAQrjmXVjC",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-q_o97fhWepLwBnmU",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-16",
@@ -2416,39 +2390,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 22,
-        "jobs_nice": 10,
-        "jobs_any": 32,
-        "pct_must": 0.093,
-        "pct_any": 0.136,
+        "jobs_must": 24,
+        "jobs_nice": 12,
+        "jobs_any": 36,
+        "pct_must": 0.079,
+        "pct_any": 0.119,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 18,
-          "senior": 7,
-          "lead_plus": 0,
-          "unknown": 4
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 11,
           "senior": 6,
-          "lead_plus": 0,
-          "unknown": 3
+          "lead_plus": 1,
+          "unknown": 4
         },
         "by_role": {
-          "Systems Engineer / Administrator": 31,
+          "Systems Engineer / Administrator": 35,
           "IT Administrator": 1
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 15
+            "city": "hanoi",
+            "jobs": 16
           },
           {
-            "city": "hanoi",
-            "jobs": 14
+            "city": "ho-chi-minh-city",
+            "jobs": 16
           },
           {
             "city": "abu-dhabi",
@@ -2542,7 +2516,7 @@
           "external_id": "senior-system-engineer",
           "title": "Senior System Engineer",
           "url": "https://techjobs.vn/companies/zalo/jobs/senior-system-engineer",
-          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-fFoc8kTAQrjmXVjC",
+          "apply_url": "https://zalo.careers/job/senior-system-engineer-n-q_o97fhWepLwBnmU",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-10-16",
@@ -2600,38 +2574,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 15,
+        "jobs_must": 20,
         "jobs_nice": 17,
-        "jobs_any": 32,
-        "pct_must": 0.064,
-        "pct_any": 0.136,
+        "jobs_any": 37,
+        "pct_must": 0.066,
+        "pct_any": 0.122,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 13,
-          "senior": 16,
-          "lead_plus": 0,
-          "unknown": 2
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 8,
-          "senior": 7,
-          "lead_plus": 0,
-          "unknown": 0
+          "senior": 8,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
-          "Systems Engineer / Administrator": 32
+          "Systems Engineer / Administrator": 37
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 20
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "kobe",
@@ -2732,19 +2706,6 @@
           "quote": "Workflow automation tools; AWS basics."
         },
         {
-          "job_id": 4011072,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "40678",
-          "title": "Kỹ sư Triển khai hạ tầng",
-          "url": "https://techjobs.vn/companies/viettel/jobs/40678",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/40678",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Hiểu biết về hệ điều hành (Linux, Windows Server), cơ sở dữ liệu (MySQL, Oracle, SQL Server) và các dịch vụ cloud (AWS, Azure, Viettel Cloud là lợi thế)."
-        },
-        {
           "job_id": 2814490,
           "company_slug": "vpbank",
           "company_name": "VPBank",
@@ -2769,6 +2730,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-31",
           "quote": "Experience with AWS, Azure, or GCP."
+        },
+        {
+          "job_id": 1510752,
+          "company_slug": "vinova",
+          "company_name": "Vinova",
+          "external_id": "399a7f24-7630-4cfc-991b-a102f19e4f1c",
+          "title": "DevSecOps Engineer",
+          "url": "https://techjobs.vn/companies/vinova/jobs/399a7f24-7630-4cfc-991b-a102f19e4f1c",
+          "apply_url": "https://vinova.careers-page.com/jobs/399a7f24-7630-4cfc-991b-a102f19e4f1c",
+          "kind": "nice",
+          "seniority": "unknown",
+          "seen_at": "2026-08-23",
+          "quote": "Certification in AWS Cloud Practitioner (added advantage)"
         }
       ]
     },
@@ -2783,39 +2757,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 25,
         "jobs_nice": 13,
-        "jobs_any": 33,
-        "pct_must": 0.085,
-        "pct_any": 0.14,
+        "jobs_any": 38,
+        "pct_must": 0.083,
+        "pct_any": 0.125,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 13,
-          "senior": 16,
-          "lead_plus": 0,
-          "unknown": 1
+          "senior": 17,
+          "lead_plus": 1,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 8,
-          "senior": 10,
-          "lead_plus": 0,
-          "unknown": 0
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
-          "Systems Engineer / Administrator": 31,
+          "Systems Engineer / Administrator": 36,
           "IT Administrator": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 21
+            "jobs": 23
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 12
           },
           {
             "city": "da-nang",
@@ -2864,32 +2838,6 @@
           "quote": "Có kinh nghiệm thiết kế, triển khai và vận hành hạ tầng ảo hóa (VMware/Proxmox), Microsoft Azure, Windows Server và Linux."
         },
         {
-          "job_id": 4049344,
-          "company_slug": "topicus-vietnam",
-          "company_name": "Topicus Vietnam",
-          "external_id": "94045000002431116",
-          "title": "Senior System Administrator (Onboard after Tet, English)",
-          "url": "https://techjobs.vn/companies/topicus-vietnam/jobs/94045000002431116",
-          "apply_url": "https://careers.topicus.vn/jobs/Careers/94045000002431116",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Must have Microsoft Azure: Experience in Azure administration and/or migrations."
-        },
-        {
-          "job_id": 4006096,
-          "company_slug": "hello-clever",
-          "company_name": "Hello Clever",
-          "external_id": "ebcbdb0c-e7df-4872-a407-8b76edf1b207",
-          "title": "IT Operations Engineer ",
-          "url": "https://techjobs.vn/companies/hello-clever/jobs/ebcbdb0c-e7df-4872-a407-8b76edf1b207",
-          "apply_url": "https://employmenthero.com/jobs/position/hello-clever-it-operations-engineer-h9pdy",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-04",
-          "quote": "Microsoft Azure: Cloud infrastructure and services."
-        },
-        {
           "job_id": 923941,
           "company_slug": "customized-energy-solutions",
           "company_name": "Customized Energy Solutions",
@@ -2929,19 +2877,6 @@
           "quote": "Familiarity with virtualization (VMware) and Hybrid Cloud (AWS/Azure) is a plus."
         },
         {
-          "job_id": 4011072,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "40678",
-          "title": "Kỹ sư Triển khai hạ tầng",
-          "url": "https://techjobs.vn/companies/viettel/jobs/40678",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/40678",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-11-06",
-          "quote": "Hiểu biết về hệ điều hành (Linux, Windows Server), cơ sở dữ liệu (MySQL, Oracle, SQL Server) và các dịch vụ cloud (AWS, Azure, Viettel Cloud là lợi thế)."
-        },
-        {
           "job_id": 2476283,
           "company_slug": "larion",
           "company_name": "LARION",
@@ -2953,6 +2888,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-31",
           "quote": "Experience with AWS, Azure, or GCP."
+        },
+        {
+          "job_id": 4113438,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "FGOQ2S",
+          "title": "Senior Application Operations (Vận hành ứng dụng)",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/FGOQ2S",
+          "apply_url": "https://mdpc.vn/jobs/senior-application-operations-van-hanh-ung-dung",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-16",
+          "quote": "Có kinh nghiệm làm việc với môi trường Cloud (AWS/GCP/Azure)."
         }
       ]
     },
@@ -2967,47 +2915,73 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 48,
-        "jobs_nice": 5,
-        "jobs_any": 53,
-        "pct_must": 0.203,
-        "pct_any": 0.225,
+        "jobs_must": 57,
+        "jobs_nice": 4,
+        "jobs_any": 61,
+        "pct_must": 0.188,
+        "pct_any": 0.201,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 11,
-          "mid": 18,
+          "junior": 13,
+          "mid": 19,
           "senior": 17,
-          "lead_plus": 2,
-          "unknown": 4
+          "lead_plus": 3,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 8,
-          "mid": 17,
+          "junior": 11,
+          "mid": 18,
           "senior": 17,
-          "lead_plus": 2,
-          "unknown": 4
+          "lead_plus": 3,
+          "unknown": 8
         },
         "by_role": {
-          "Systems Engineer / Administrator": 52,
+          "Systems Engineer / Administrator": 60,
           "IT Administrator": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 38
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 20
+            "jobs": 22
           },
           {
-            "city": "da-nang",
+            "city": "vietnam",
             "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131038,
+          "company_slug": "tpbank",
+          "company_name": "TPBank - Ngân hàng TMCP Tiên Phong",
+          "external_id": "01000000-a9a5-420e-824f-08df60b031b5",
+          "title": "Chuyên viên cao cấp Vận hành Ứng dụng - Khối Công nghệ Thông tin",
+          "url": "https://techjobs.vn/companies/tpbank/jobs/01000000-a9a5-420e-824f-08df60b031b5",
+          "apply_url": "https://tuyendung.tpb.vn/vi/jobs/yEvvDP",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Giám sát các hệ thống máy chủ ứng dụng và hoạt động của các ứng dụng để phát hiện ra các vấn đề bất thường để từ đó đưa ra các giải pháp và thực hiện nhằm đảm bảo các phần mềm ứng dụng hoạt động liên tục;"
+        },
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Monitoring & Logging: Có kinh nghiệm với các công cụ như PRTG, LibreNMS, Prometheus, Grafana, ELK hoặc tương đương."
+        },
         {
           "job_id": 4113438,
           "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
@@ -3033,19 +3007,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-11",
           "quote": "Experience with monitoring tools such as:"
-        },
-        {
-          "job_id": 4094319,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6486",
-          "title": "Kỹ sư Quản Trị Hệ Thống",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6486",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-tri-he-thong-jid6486.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-09",
-          "quote": "Giám sát hoạt động của các hệ thống"
         },
         {
           "job_id": 4092718,
@@ -3124,19 +3085,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Experience with Windows Server, Linux, and network monitoring tools (e.g., Wireshark, Nagios, SolarWinds)."
-        },
-        {
-          "job_id": 4036541,
-          "company_slug": "uob-vietnam",
-          "company_name": "UOB Vietnam",
-          "external_id": "JR100665",
-          "title": "Incident & Problem Management Engineer",
-          "url": "https://techjobs.vn/companies/uob-vietnam/jobs/JR100665",
-          "apply_url": "https://uobgroup.wd3.myworkdayjobs.com/en-US/UOBExternal/job/Ho-Chi-Minh-City-Area/Incident---Problem-Management-Engineer_JR100665",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-16",
-          "quote": "Ensure application stability and availability through proactive monitoring, incident tracking, and continuous improvement of support processes."
         }
       ]
     },
@@ -3152,47 +3100,60 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 33,
-        "jobs_nice": 2,
-        "jobs_any": 35,
-        "pct_must": 0.14,
-        "pct_any": 0.148,
+        "jobs_must": 43,
+        "jobs_nice": 1,
+        "jobs_any": 44,
+        "pct_must": 0.142,
+        "pct_any": 0.145,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 8,
-          "mid": 12,
-          "senior": 8,
+          "junior": 10,
+          "mid": 13,
+          "senior": 10,
           "lead_plus": 1,
-          "unknown": 5
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 7,
-          "mid": 12,
-          "senior": 8,
+          "junior": 10,
+          "mid": 13,
+          "senior": 10,
           "lead_plus": 1,
-          "unknown": 4
+          "unknown": 8
         },
         "by_role": {
-          "Systems Engineer / Administrator": 33,
+          "Systems Engineer / Administrator": 42,
           "IT Administrator": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 30
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 11
           },
           {
             "city": "da-nang",
-            "jobs": 2
+            "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4131326,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "system-engineer",
+          "title": "System Engineer / Nhân viên Quản Trị Hệ Thống",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/system-engineer",
+          "apply_url": "https://softdreams.vn/tuyen-dung/system-engineer/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Storage & Backup: Có kinh nghiệm với các giải pháp Veeam Backup & Replication, NAS, Object Storage; cấu hình Backup Job và thực hiện Restore."
+        },
         {
           "job_id": 4075538,
           "company_slug": "techcombank",
@@ -3272,6 +3233,19 @@
           "quote": "Solid understanding of backup and restore solutions (such as Veeam, Commvault, or Backup Exec) and disaster recovery methodologies."
         },
         {
+          "job_id": 4131297,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "quan-tri-he-thong-junior",
+          "title": "Quản Trị Hệ Thống - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/quan-tri-he-thong-junior",
+          "apply_url": "https://etc.vn/jobs/quan-tri-he-thong-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-02-02",
+          "quote": "Thực hiện restore dữ liệu mức cơ bản theo yêu cầu và quy trình"
+        },
+        {
           "job_id": 4046256,
           "company_slug": "vietinbank",
           "company_name": "Vietinbank",
@@ -3296,32 +3270,6 @@
           "seniority": "junior",
           "seen_at": "2024-08-30",
           "quote": "4. Experience with cloud operations and modern infrastructure management (Windows Servers, Entra ID, M365, Virtualization, Backup, etc.)"
-        },
-        {
-          "job_id": 4046291,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202504347T00402",
-          "title": "CV/CVC Quản trị hệ thống máy chủ Windows, Linux",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202504347T00402",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202504347T00402",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2025-04-18",
-          "quote": "Cài đặt, cấu hình các dịch vụ hệ thống như: AD, DNS, DHCP, File Server, Web Server, Mail Server, Backup, v.v."
-        },
-        {
-          "job_id": 4046319,
-          "company_slug": "vietinbank",
-          "company_name": "Vietinbank",
-          "external_id": "TSC202412267T00308",
-          "title": "CVC Quản trị hệ thống – Office365",
-          "url": "https://techjobs.vn/companies/vietinbank/jobs/TSC202412267T00308",
-          "apply_url": "https://tuyendung.vietinbank.vn/thong-tin-tuyen-dung/TSC202412267T00308",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2024-10-12",
-          "quote": "Thực hiện backup/restore, quản lý vòng đời dữ liệu, tối ưu về lưu trữ dữ liệu và đảm bảo khai thác được dữ liệu hiệu quả nhất"
         }
       ]
     },
@@ -3336,39 +3284,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 21,
+        "jobs_must": 28,
         "jobs_nice": 4,
-        "jobs_any": 25,
-        "pct_must": 0.089,
+        "jobs_any": 32,
+        "pct_must": 0.092,
         "pct_any": 0.106,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 8,
-          "senior": 14,
-          "lead_plus": 0,
-          "unknown": 2
+          "mid": 10,
+          "senior": 15,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 6,
-          "senior": 12,
-          "lead_plus": 0,
-          "unknown": 2
+          "mid": 8,
+          "senior": 13,
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
-          "Systems Engineer / Administrator": 22,
-          "IT Administrator": 3
+          "Systems Engineer / Administrator": 27,
+          "IT Administrator": 5
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 11
+            "city": "ho-chi-minh-city",
+            "jobs": 15
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 11
+            "city": "hanoi",
+            "jobs": 13
           },
           {
             "city": "hanoi,ho-chi-minh-city",
@@ -3497,8 +3445,8 @@
         "jobs_must": 12,
         "jobs_nice": 4,
         "jobs_any": 16,
-        "pct_must": 0.051,
-        "pct_any": 0.068,
+        "pct_must": 0.04,
+        "pct_any": 0.053,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,

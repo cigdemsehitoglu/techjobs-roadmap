@@ -1,31 +1,32 @@
 {
   "schema_version": 2,
   "roadmap": "security-engineer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 314,
-  "open_jobs": 149,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 373,
+  "open_jobs": 150,
   "sample": "ok",
-  "companies": 124,
+  "companies": 137,
   "jobs_by_seniority": {
-    "intern_fresher": 14,
-    "junior": 42,
-    "mid": 98,
-    "senior": 107,
-    "lead_plus": 26,
-    "unknown": 27
+    "intern_fresher": 20,
+    "junior": 44,
+    "mid": 105,
+    "senior": 122,
+    "lead_plus": 32,
+    "unknown": 50
   },
   "ranked_levels": [
     "junior",
     "mid",
-    "senior"
+    "senior",
+    "lead_plus"
   ],
   "jobs_by_role": {
-    "Security Engineer": 199,
-    "Security Consultant": 16,
-    "Application Security Engineer": 23,
-    "Security Tester / Penetration Tester": 52,
-    "DevSecOps Engineer": 24
+    "Security Engineer": 234,
+    "Application Security Engineer": 31,
+    "Security Consultant": 17,
+    "DevSecOps Engineer": 32,
+    "Security Tester / Penetration Tester": 59
   },
   "topics": {
     "networking": {
@@ -39,53 +40,67 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 62,
+        "jobs_must": 76,
         "jobs_nice": 5,
-        "jobs_any": 67,
-        "pct_must": 0.197,
-        "pct_any": 0.213,
+        "jobs_any": 81,
+        "pct_must": 0.204,
+        "pct_any": 0.217,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 12,
-          "mid": 16,
-          "senior": 25,
-          "lead_plus": 5,
-          "unknown": 6
+          "intern_fresher": 4,
+          "junior": 13,
+          "mid": 17,
+          "senior": 29,
+          "lead_plus": 6,
+          "unknown": 12
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
-          "junior": 11,
-          "mid": 16,
-          "senior": 22,
-          "lead_plus": 5,
-          "unknown": 5
+          "intern_fresher": 4,
+          "junior": 12,
+          "mid": 17,
+          "senior": 26,
+          "lead_plus": 6,
+          "unknown": 11
         },
         "by_role": {
           "Security Consultant": 4,
-          "Security Tester / Penetration Tester": 9,
-          "Security Engineer": 50,
-          "Application Security Engineer": 2,
-          "DevSecOps Engineer": 2
+          "Security Tester / Penetration Tester": 10,
+          "Security Engineer": 62,
+          "DevSecOps Engineer": 3,
+          "Application Security Engineer": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 41
+            "jobs": 47
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 21
+            "jobs": 27
           },
           {
-            "city": "bac-ninh",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133719,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "danh-gia-an-toan-thong-tin-junior",
+          "title": "Đánh Giá An Toàn thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kiến thức tốt về mạng máy tính (LAN, WAN, ...), có kinh nghiệm làm việc trên các hệ điều hành Windows Server, Linux/Unix (Ubuntu, Centos, RedHat,....)"
+        },
         {
           "job_id": 1133724,
           "company_slug": "sungroup",
@@ -119,7 +134,7 @@
           "external_id": "security-collaborator-zalo",
           "title": "Security Collaborator, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/security-collaborator-zalo",
-          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-RNGRE_U1z2QfmDei",
+          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-uoNCCEhVdLWwpsHP",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-12-14",
@@ -202,19 +217,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-04",
           "quote": "Understanding of Kubernetes security: RBAC, service accounts, pod security, network policy."
-        },
-        {
-          "job_id": 3971991,
-          "company_slug": "crossian",
-          "company_name": "Crossian",
-          "external_id": "22501a78-fc62-4ee8-8aa6-584ea741b947",
-          "title": "(HN/ HCM) (Intermediate/ Senior) DevSecOps Engineer",
-          "url": "https://techjobs.vn/companies/crossian/jobs/22501a78-fc62-4ee8-8aa6-584ea741b947",
-          "apply_url": "https://talent.cake.hr/jobs/22501a78-fc62-4ee8-8aa6-584ea741b947",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-21",
-          "quote": "Hands-on experience with AWS (EKS, IAM, networking) or a similar cloud."
         }
       ]
     },
@@ -226,53 +228,80 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 65,
+        "jobs_must": 76,
         "jobs_nice": 2,
-        "jobs_any": 67,
-        "pct_must": 0.207,
-        "pct_any": 0.213,
+        "jobs_any": 78,
+        "pct_must": 0.204,
+        "pct_any": 0.209,
         "by_seniority": {
-          "intern_fresher": 2,
-          "junior": 16,
-          "mid": 23,
-          "senior": 18,
+          "intern_fresher": 4,
+          "junior": 18,
+          "mid": 26,
+          "senior": 19,
           "lead_plus": 2,
-          "unknown": 6
+          "unknown": 9
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
-          "junior": 16,
-          "mid": 22,
-          "senior": 17,
+          "intern_fresher": 4,
+          "junior": 18,
+          "mid": 25,
+          "senior": 18,
           "lead_plus": 2,
-          "unknown": 6
+          "unknown": 9
         },
         "by_role": {
-          "Security Tester / Penetration Tester": 8,
-          "Security Engineer": 54,
-          "DevSecOps Engineer": 3,
+          "Security Tester / Penetration Tester": 10,
+          "Security Engineer": 61,
+          "DevSecOps Engineer": 5,
           "Security Consultant": 1,
           "Application Security Engineer": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 36
+            "jobs": 40
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 25
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong understanding of network protocols, operating systems (Linux/Windows), Active Directory, and common attack techniques."
+        },
+        {
+          "job_id": 4133718,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "title": "Giám Sát Và Vận Hành An Toàn Thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm làm việc với các hệ thống Windows, Linux ."
+        },
         {
           "job_id": 4115588,
           "company_slug": "techcombank",
@@ -300,19 +329,6 @@
           "quote": "Có hiểu biết về Linux (RHEL/CentOS) và kiến thức bảo mật container: Docker, Kubernetes/OpenShift, RBAC, network policy, image lifecycle, runtime security;"
         },
         {
-          "job_id": 4109858,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6492",
-          "title": "Kỹ sư An ninh thông tin",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6492",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-an-ninh-thong-tin-jid6492.html",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-15",
-          "quote": "Nghiên cứu và quản trị hệ thống giám sát mạng, bảo mật, sửa lỗi cho tất cả các ứng dụng đang hoạt động trên nền Windows, Linux,…"
-        },
-        {
           "job_id": 2944558,
           "company_slug": "qualgo",
           "company_name": "Qualgo",
@@ -337,6 +353,19 @@
           "seniority": "junior",
           "seen_at": "2026-12-03",
           "quote": "Thành thạo Linux, có kiến thức về mạng, máy chủ, ảo hóa và vận hành ứng dụng."
+        },
+        {
+          "job_id": 4078425,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6476",
+          "title": "KỸ SƯ AN TOÀN THÔNG TIN",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6476",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-an-toan-thong-tin-jid6476.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức về mạng máy tính, hệ điều hành Windows/Linux, tường lửa, IDS/IPS, SIEM."
         },
         {
           "job_id": 4073618,
@@ -376,32 +405,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "Có kinh nghiệm làm việc với các hệ thống: Linux, Windows Server, Network infrastructure, Cloud platforms (AWS, Azure, GCP) là lợi thế."
-        },
-        {
-          "job_id": 4046738,
-          "company_slug": "fpt-is",
-          "company_name": "FPT IS",
-          "external_id": "01000000-8222-46db-09ef-08df46bc0fe9",
-          "title": "Security Engineer",
-          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-8222-46db-09ef-08df46bc0fe9",
-          "apply_url": "https://careers.fptis.com/vi/jobs/q25NNR",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "Linux, mạng TCP/IP, TLS; kiến thức bảo mật Kubernetes và container ở mức vận hành."
-        },
-        {
-          "job_id": 4041104,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "lead-security-engineer-zalo",
-          "title": "Lead Security Engineer, Zalo",
-          "url": "https://techjobs.vn/companies/zalo/jobs/lead-security-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-security-engineer-zalo-n-5pjf02CF328705CL",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-18",
-          "quote": "Experience handling incidents on Linux systems."
         }
       ]
     },
@@ -413,51 +416,79 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 45,
+        "jobs_must": 54,
         "jobs_nice": 1,
-        "jobs_any": 46,
-        "pct_must": 0.143,
-        "pct_any": 0.146,
+        "jobs_any": 55,
+        "pct_must": 0.145,
+        "pct_any": 0.147,
         "by_seniority": {
-          "intern_fresher": 2,
-          "junior": 11,
-          "mid": 18,
-          "senior": 10,
+          "intern_fresher": 3,
+          "junior": 13,
+          "mid": 19,
+          "senior": 11,
           "lead_plus": 1,
-          "unknown": 4
+          "unknown": 8
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
-          "junior": 11,
-          "mid": 17,
-          "senior": 10,
+          "intern_fresher": 3,
+          "junior": 13,
+          "mid": 18,
+          "senior": 11,
           "lead_plus": 1,
-          "unknown": 4
+          "unknown": 8
         },
         "by_role": {
-          "Security Tester / Penetration Tester": 7,
-          "Security Engineer": 38,
+          "DevSecOps Engineer": 2,
+          "Security Tester / Penetration Tester": 8,
+          "Security Engineer": 44,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 26
+            "jobs": 31
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 15
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong understanding of network protocols, operating systems (Linux/Windows), Active Directory, and common attack techniques."
+        },
+        {
+          "job_id": 4133718,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "title": "Giám Sát Và Vận Hành An Toàn Thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm làm việc với các hệ thống Windows, Linux ."
+        },
         {
           "job_id": 4115588,
           "company_slug": "techcombank",
@@ -472,19 +503,6 @@
           "quote": "Tham gia đánh giá, tư vấn và phát triển các yêu cầu kiểm soát ANTT trên các nền tảng Windows, Linux, Active Directory (AD), Microsoft Entra ID (Azure AD) và Cloud (AWS)."
         },
         {
-          "job_id": 4109858,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "6492",
-          "title": "Kỹ sư An ninh thông tin",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/6492",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-an-ninh-thong-tin-jid6492.html",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-15",
-          "quote": "Nghiên cứu và quản trị hệ thống giám sát mạng, bảo mật, sửa lỗi cho tất cả các ứng dụng đang hoạt động trên nền Windows, Linux,…"
-        },
-        {
           "job_id": 2944558,
           "company_slug": "qualgo",
           "company_name": "Qualgo",
@@ -496,6 +514,19 @@
           "seniority": "mid",
           "seen_at": "2026-12-08",
           "quote": "Understanding of network protocols, Windows, Linux, and cloud environments such as AWS, Azure, or GCP."
+        },
+        {
+          "job_id": 4078425,
+          "company_slug": "vnpt",
+          "company_name": "VNPT",
+          "external_id": "6476",
+          "title": "KỸ SƯ AN TOÀN THÔNG TIN",
+          "url": "https://techjobs.vn/companies/vnpt/jobs/6476",
+          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-an-toan-thong-tin-jid6476.html",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-02",
+          "quote": "Có kiến thức về mạng máy tính, hệ điều hành Windows/Linux, tường lửa, IDS/IPS, SIEM."
         },
         {
           "job_id": 4073618,
@@ -561,32 +592,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-10",
           "quote": "Support endpoint security and troubleshooting across Windows and macOS environments."
-        },
-        {
-          "job_id": 3925027,
-          "company_slug": "ominext",
-          "company_name": "Ominext",
-          "external_id": "system-and-security-engineer",
-          "title": "System & Security Engineer",
-          "url": "https://techjobs.vn/companies/ominext/jobs/system-and-security-engineer",
-          "apply_url": "https://tuyendung.omigroup.vn/r/system-and-security-engineer.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-10-05",
-          "quote": "Vận hành và quản trị hệ thống Windows/Linux, VMware, Active Directory, DNS, DHCP, Radius, GPO, LDAP."
-        },
-        {
-          "job_id": 3906577,
-          "company_slug": "customized-energy-solutions",
-          "company_name": "Customized Energy Solutions",
-          "external_id": "744000152824779",
-          "title": "Information Security Analyst",
-          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000152824779",
-          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000152824779",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-01",
-          "quote": "Leverage vulnerability scanning tools to perform regular assessments across a substantial server fleet running mixed Windows and Linux workloads."
         }
       ]
     },
@@ -598,45 +603,46 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 104,
-        "jobs_nice": 18,
-        "jobs_any": 122,
-        "pct_must": 0.331,
-        "pct_any": 0.389,
+        "jobs_must": 125,
+        "jobs_nice": 19,
+        "jobs_any": 144,
+        "pct_must": 0.335,
+        "pct_any": 0.386,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 20,
-          "mid": 42,
-          "senior": 38,
-          "lead_plus": 10,
-          "unknown": 9
+          "intern_fresher": 4,
+          "junior": 21,
+          "mid": 46,
+          "senior": 45,
+          "lead_plus": 11,
+          "unknown": 17
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
-          "junior": 16,
-          "mid": 33,
-          "senior": 34,
-          "lead_plus": 9,
-          "unknown": 9
+          "intern_fresher": 4,
+          "junior": 17,
+          "mid": 37,
+          "senior": 41,
+          "lead_plus": 10,
+          "unknown": 16
         },
         "by_role": {
-          "Security Engineer": 68,
-          "Application Security Engineer": 9,
-          "Security Tester / Penetration Tester": 34,
-          "DevSecOps Engineer": 10,
+          "Security Engineer": 77,
+          "DevSecOps Engineer": 16,
+          "Application Security Engineer": 12,
+          "Security Tester / Penetration Tester": 38,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 58
+            "jobs": 69
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 52
+            "jobs": 59
           },
           {
             "city": "remote-worldwide",
@@ -645,6 +651,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Proficiency in scripting (e.g., Python, Go, Bash, or PowerShell) for exploit development, automation, and tool development."
+        },
+        {
+          "job_id": 4133719,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "danh-gia-an-toan-thong-tin-junior",
+          "title": "Đánh Giá An Toàn thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Thông thạo ít nhất 1 ngôn ngữ lập trình: Java, Python, Javascripts. …"
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -748,32 +780,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-27",
           "quote": "Đọc hiểu và review được source code trong ít nhất một ngôn ngữ (ưu tiên C/C++, Python, Java, JavaScript)."
-        },
-        {
-          "job_id": 4065798,
-          "company_slug": "one-mount",
-          "company_name": "One Mount",
-          "external_id": "1179",
-          "title": "Chuyên viên Vận hành An ninh (SOC/SecOps)",
-          "url": "https://techjobs.vn/companies/one-mount/jobs/1179",
-          "apply_url": "https://careers.onemount.com/jobs/1179",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-27",
-          "quote": "Có khả năng viết script cơ bản (Python, Bash) để tự động hóa các tác vụ lặp lại."
-        },
-        {
-          "job_id": 4049176,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5409",
-          "title": "Senior Pentest/Application Security Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5409",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-pentestappsec",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Có khả năng đọc hiểu mã nguồn (Java, C#, NodeJS, Python...) để review code hiệu quả."
         }
       ]
     },
@@ -785,53 +791,67 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 59,
+        "jobs_must": 77,
         "jobs_nice": 12,
-        "jobs_any": 71,
-        "pct_must": 0.188,
-        "pct_any": 0.226,
+        "jobs_any": 89,
+        "pct_must": 0.206,
+        "pct_any": 0.239,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 12,
-          "mid": 25,
-          "senior": 29,
-          "lead_plus": 2,
-          "unknown": 3
+          "mid": 29,
+          "senior": 35,
+          "lead_plus": 4,
+          "unknown": 8
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 9,
-          "mid": 19,
-          "senior": 26,
-          "lead_plus": 2,
-          "unknown": 3
+          "mid": 23,
+          "senior": 32,
+          "lead_plus": 4,
+          "unknown": 8
         },
         "by_role": {
-          "Security Engineer": 41,
-          "Security Tester / Penetration Tester": 16,
-          "DevSecOps Engineer": 10,
+          "DevSecOps Engineer": 16,
+          "Security Engineer": 52,
+          "Security Tester / Penetration Tester": 17,
           "Application Security Engineer": 3,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 38
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 31
+            "jobs": 38
           },
           {
-            "city": "hanoi,ho-chi-minh-city",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Proficiency in scripting (e.g., Python, Go, Bash, or PowerShell) for exploit development, automation, and tool development."
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -865,7 +885,7 @@
           "external_id": "security-collaborator-zalo",
           "title": "Security Collaborator, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/security-collaborator-zalo",
-          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-RNGRE_U1z2QfmDei",
+          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-uoNCCEhVdLWwpsHP",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-12-14",
@@ -948,19 +968,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-17",
           "quote": "Scripting or automation skills (Python, Bash or similar)"
-        },
-        {
-          "job_id": 4006536,
-          "company_slug": "base",
-          "company_name": "Base.vn",
-          "external_id": "56249",
-          "title": "[HN/HCM] Senior Security Engineer (SecOps Cloud Security) &#124; Flexible Onboarding",
-          "url": "https://techjobs.vn/companies/base/jobs/56249",
-          "apply_url": "https://careers.base.vn/job/hnhcm-senior-security-engineer-secops-cloud-security-flexible-onboarding-56249",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-04",
-          "quote": "Strong Linux administration; scripting in Python or Bash to automate investigation and response."
         }
       ]
     },
@@ -972,51 +979,65 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 27,
+        "jobs_must": 36,
         "jobs_nice": 11,
-        "jobs_any": 38,
-        "pct_must": 0.086,
-        "pct_any": 0.121,
+        "jobs_any": 47,
+        "pct_must": 0.097,
+        "pct_any": 0.126,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
-          "mid": 13,
-          "senior": 17,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 16,
+          "senior": 20,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 8,
-          "senior": 14,
-          "lead_plus": 2,
-          "unknown": 1
+          "mid": 11,
+          "senior": 17,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
-          "Security Engineer": 29,
+          "Security Engineer": 36,
           "Security Tester / Penetration Tester": 6,
-          "DevSecOps Engineer": 3
+          "DevSecOps Engineer": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 20
+            "jobs": 25
           },
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 15
           },
           {
-            "city": "hanoi,ho-chi-minh-city",
-            "jobs": 1
+            "city": "da-nang",
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Proficiency in scripting (e.g., Python, Go, Bash, or PowerShell) for exploit development, automation, and tool development."
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -1070,6 +1091,19 @@
           "quote": "Automate security activities using PowerShell, Python, REST APIs, n8n, SOAR, or similar technologies."
         },
         {
+          "job_id": 3988901,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ae19c3e157668a0282fdf5c",
+          "title": "Middle/Senior Cyber Security Engineer",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ae19c3e157668a0282fdf5c",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ae19c3e157668a0282fdf5c",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-28",
+          "quote": "Ability to script or automate tasks (Python, Bash or PowerShell; JavaScript/TypeScript is a plus)."
+        },
+        {
           "job_id": 344738,
           "company_slug": "galaxy-holdings",
           "company_name": "Galaxy Holdings",
@@ -1096,19 +1130,6 @@
           "quote": "Có khả năng lập trình script (Python, PowerShell, Bash, hoặc Go) để tự động hóa quá trình thu thập và phân tích dữ liệu log số lượng lớn."
         },
         {
-          "job_id": 76837,
-          "company_slug": "timo",
-          "company_name": "Timo Digital Bank",
-          "external_id": "114641",
-          "title": "Senior Offensive Security Engineer",
-          "url": "https://techjobs.vn/companies/timo/jobs/114641",
-          "apply_url": "https://timo.vn/career/senior-offensive-security-engineer/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-06-26",
-          "quote": "Proficient in scripting: Python, PowerShell, Bash, or similar."
-        },
-        {
           "job_id": 1133724,
           "company_slug": "sungroup",
           "company_name": "Sun Group",
@@ -1133,19 +1154,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-18",
           "quote": "Scripting skills in Python, Bash, or PowerShell for automation."
-        },
-        {
-          "job_id": 4041340,
-          "company_slug": "amaris",
-          "company_name": "Amaris Consulting",
-          "external_id": "45825",
-          "title": "SOC Tier 2 Engineer (Security Operations Center)",
-          "url": "https://techjobs.vn/companies/amaris/jobs/45825",
-          "apply_url": "https://careers.amaris.com/jobs/45825",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-11-18",
-          "quote": "Experience with Python or PowerShell scripting, SOAR platforms, and security automation."
         }
       ]
     },
@@ -1157,53 +1165,80 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 97,
-        "jobs_nice": 14,
-        "jobs_any": 111,
-        "pct_must": 0.309,
-        "pct_any": 0.354,
+        "jobs_must": 112,
+        "jobs_nice": 16,
+        "jobs_any": 128,
+        "pct_must": 0.3,
+        "pct_any": 0.343,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 23,
-          "mid": 36,
-          "senior": 41,
-          "lead_plus": 5,
-          "unknown": 5
+          "intern_fresher": 2,
+          "junior": 24,
+          "mid": 38,
+          "senior": 45,
+          "lead_plus": 6,
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 22,
-          "mid": 30,
-          "senior": 35,
-          "lead_plus": 5,
-          "unknown": 5
+          "junior": 23,
+          "mid": 32,
+          "senior": 39,
+          "lead_plus": 6,
+          "unknown": 12
         },
         "by_role": {
-          "Security Engineer": 100,
+          "Security Engineer": 115,
           "Security Consultant": 4,
+          "DevSecOps Engineer": 4,
           "Security Tester / Penetration Tester": 3,
-          "DevSecOps Engineer": 2,
           "Application Security Engineer": 2
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 54
+            "jobs": 61
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 46
+            "jobs": 52
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3994492,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "214",
+          "title": "Senior Security Engineer (SOC)",
+          "url": "https://techjobs.vn/companies/cake/jobs/214",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "3+ years of experience in SOC, Incident Response, Threat Hunting, or Security Operations."
+        },
+        {
+          "job_id": 4133718,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "title": "Giám Sát Và Vận Hành An Toàn Thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Có hiểu biết và tham gia vận hành hệ thống an ninh bảo mật như: IPS/IDS , WAF, SIEM , AV/EDR, Threat Intelligent."
+        },
         {
           "job_id": 4126404,
           "company_slug": "fpt-telecom",
@@ -1307,32 +1342,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-02",
           "quote": "Join our DevSecOps team as the L1 security desk: ticket triage, IAM and user access, SIEM alert monitoring and vulnerability reviews."
-        },
-        {
-          "job_id": 4073618,
-          "company_slug": "zalopay",
-          "company_name": "Zalopay",
-          "external_id": "6984",
-          "title": "Security Engineer, Zalopay",
-          "url": "https://techjobs.vn/companies/zalopay/jobs/6984",
-          "apply_url": "https://career.vng.com.vn/en/job-search/detail/6984-security-engineer-zalopay",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-30",
-          "quote": "SOC or incident response experience is also welcome."
-        },
-        {
-          "job_id": 4049305,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "chuyen-gia-an-toan-thong-tin-security-engineer",
-          "title": "Chuyên gia An toàn thông tin (Security Engineer)",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/chuyen-gia-an-toan-thong-tin-security-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/chuyen-gia-an-toan-thong-tin-security-engineer/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-21",
-          "quote": "Triển khai, vận hành và quản lý các hệ thống bảo mật: SIEM, SOAR, EDR/XDR, IPS/IDS, PAM/PIM, WAF, Antivirus, Vulnerability Management."
         }
       ]
     },
@@ -1344,53 +1353,80 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 127,
-        "jobs_nice": 3,
-        "jobs_any": 130,
-        "pct_must": 0.404,
-        "pct_any": 0.414,
+        "jobs_must": 141,
+        "jobs_nice": 5,
+        "jobs_any": 146,
+        "pct_must": 0.378,
+        "pct_any": 0.391,
         "by_seniority": {
-          "intern_fresher": 5,
-          "junior": 19,
+          "intern_fresher": 7,
+          "junior": 20,
           "mid": 48,
-          "senior": 40,
-          "lead_plus": 10,
-          "unknown": 8
+          "senior": 45,
+          "lead_plus": 13,
+          "unknown": 13
         },
         "must_by_seniority": {
-          "intern_fresher": 5,
-          "junior": 18,
+          "intern_fresher": 6,
+          "junior": 19,
           "mid": 48,
-          "senior": 39,
-          "lead_plus": 10,
-          "unknown": 7
+          "senior": 43,
+          "lead_plus": 13,
+          "unknown": 12
         },
         "by_role": {
-          "Security Engineer": 104,
+          "Security Engineer": 118,
           "Security Consultant": 3,
-          "Application Security Engineer": 5,
+          "Application Security Engineer": 7,
           "DevSecOps Engineer": 9,
           "Security Tester / Penetration Tester": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 68
+            "jobs": 75
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 49
+            "jobs": 57
           },
           {
-            "city": "da-nang",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "4. Lead the cyber security incident response activities in local."
+        },
+        {
+          "job_id": 3994492,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "214",
+          "title": "Senior Security Engineer (SOC)",
+          "url": "https://techjobs.vn/companies/cake/jobs/214",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "3+ years of experience in SOC, Incident Response, Threat Hunting, or Security Operations."
+        },
         {
           "job_id": 4118720,
           "company_slug": "gft",
@@ -1429,6 +1465,19 @@
           "seniority": "senior",
           "seen_at": "2026-12-09",
           "quote": "Strong technical foundation in incident response, log analysis/SIEM, and offensive testing methodologies (penetration testing / vulnerability exploitation), plus hands-on curiosity for using AI tools to automate security engineering…"
+        },
+        {
+          "job_id": 3971651,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1153",
+          "title": "Senior Network Security (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1153",
+          "apply_url": "https://careers.onemount.com/jobs/1153",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-07",
+          "quote": "Network Security thuộc đội ngũ Incident Response vận hành 24/7, chịu trách nhiệm giám sát, vận hành, xử lý sự cố và đảm bảo an toàn cho lớp hạ tầng mạng và an ninh thông tin của hệ thống Data Center và Hybrid Cloud."
         },
         {
           "job_id": 4080985,
@@ -1470,19 +1519,6 @@
           "quote": "Incident Response & Improvement"
         },
         {
-          "job_id": 4065798,
-          "company_slug": "one-mount",
-          "company_name": "One Mount",
-          "external_id": "1179",
-          "title": "Chuyên viên Vận hành An ninh (SOC/SecOps)",
-          "url": "https://techjobs.vn/companies/one-mount/jobs/1179",
-          "apply_url": "https://careers.onemount.com/jobs/1179",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-27",
-          "quote": "Kinh nghiệm làm việc trong lĩnh vực An ninh mạng, đặc biệt là các mảng SecOps, SOC, DFIR, Threat Intelligence, Threat Hunting hoặc Vulnerability Management."
-        },
-        {
           "job_id": 4049305,
           "company_slug": "techcom-securities",
           "company_name": "Techcom Securities",
@@ -1494,32 +1530,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-21",
           "quote": "Tham gia điều tra, phân tích nguyên nhân sự cố bảo mật (Digital Forensics & Incident Response) và đề xuất giải pháp khắc phục."
-        },
-        {
-          "job_id": 4046193,
-          "company_slug": "trung-tam-cong-nghe-thong-tin-mobifone",
-          "company_name": "Trung Tam Cong Nghe Thong Tin Mobifone",
-          "external_id": "1239901",
-          "title": "Chuyên gia an ninh mạng",
-          "url": "https://techjobs.vn/companies/trung-tam-cong-nghe-thong-tin-mobifone/jobs/1239901",
-          "apply_url": "https://it.mobifone.vn/tuyen_dung/cybersecurity-specialist",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "4. Phân tích và xử lý sự cố an ninh: Thực hiện điều tra và xử lý các sự cố an ninh mạng (Incident Response), bao gồm: phân tích log hệ thống, phân tích malware, điều tra tấn công APT, khôi phục hệ thống sau sự cố."
-        },
-        {
-          "job_id": 4041104,
-          "company_slug": "zalo",
-          "company_name": "Zalo",
-          "external_id": "lead-security-engineer-zalo",
-          "title": "Lead Security Engineer, Zalo",
-          "url": "https://techjobs.vn/companies/zalo/jobs/lead-security-engineer-zalo",
-          "apply_url": "https://zalo.careers/job/lead-security-engineer-zalo-n-5pjf02CF328705CL",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-18",
-          "quote": "Experience with DFIR, threat hunting, or threat intelligence."
         }
       ]
     },
@@ -1531,51 +1541,79 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 76,
-        "jobs_nice": 7,
-        "jobs_any": 83,
-        "pct_must": 0.242,
-        "pct_any": 0.264,
+        "jobs_must": 88,
+        "jobs_nice": 9,
+        "jobs_any": 97,
+        "pct_must": 0.236,
+        "pct_any": 0.26,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 20,
-          "mid": 28,
-          "senior": 25,
-          "lead_plus": 3,
-          "unknown": 5
+          "mid": 30,
+          "senior": 26,
+          "lead_plus": 5,
+          "unknown": 13
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 18,
-          "mid": 27,
-          "senior": 23,
-          "lead_plus": 3,
-          "unknown": 4
+          "mid": 29,
+          "senior": 24,
+          "lead_plus": 5,
+          "unknown": 11
         },
         "by_role": {
           "Security Consultant": 7,
-          "Security Engineer": 69,
-          "Security Tester / Penetration Tester": 7
+          "Security Engineer": 82,
+          "Security Tester / Penetration Tester": 7,
+          "DevSecOps Engineer": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 50
+            "jobs": 56
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 27
+            "jobs": 32
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "c. Broad knowledge of security domains, trends, and technologies (such as threat and vulnerability management, network security, endpoint security, web application security, data loss prevention, encryption, security hardening)."
+        },
+        {
+          "job_id": 3994492,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "214",
+          "title": "Senior Security Engineer (SOC)",
+          "url": "https://techjobs.vn/companies/cake/jobs/214",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong understanding of network security, operating systems, endpoint security, and common cyberattack techniques."
+        },
         {
           "job_id": 4126404,
           "company_slug": "fpt-telecom",
@@ -1679,32 +1717,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-17",
           "quote": "Hands-on experience with at least two or three security solutions, such as Firewall, WAF, EDR/XDR, API Security, Database Security, or DLP."
-        },
-        {
-          "job_id": 4023523,
-          "company_slug": "home-credit",
-          "company_name": "Home Credit Vietnam",
-          "external_id": "it-information-security-engineer",
-          "title": "IT Information Security Engineer",
-          "url": "https://techjobs.vn/companies/home-credit/jobs/it-information-security-engineer",
-          "apply_url": "https://recruitment.homecredit.vn/landing-site?token=ad.415214571d74101284a4a000519a4d225a7ff02479ba9248be383a8365c29699a4af8716755275f0",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-10",
-          "quote": "Operate and improve security platforms such as SIEM, EDR/XDR, PAM, IAM, Vulnerability Management, DLP, and most of Cloud Security solutions."
-        },
-        {
-          "job_id": 4005865,
-          "company_slug": "fpt-is",
-          "company_name": "FPT IS",
-          "external_id": "01000000-8222-46db-2616-08df3a2397bf",
-          "title": "Senior Network & Security Engineer",
-          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-8222-46db-2616-08df3a2397bf",
-          "apply_url": "https://careers.fptis.com/vi/jobs/y1N6lP",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-04",
-          "quote": "Có kiến thức về các sản phẩm và công nghệ: Firewall, IPS, IDS, Endpoint Security,"
         }
       ]
     },
@@ -1716,51 +1728,65 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 56,
-        "jobs_nice": 3,
-        "jobs_any": 59,
-        "pct_must": 0.178,
-        "pct_any": 0.188,
+        "jobs_must": 64,
+        "jobs_nice": 5,
+        "jobs_any": 69,
+        "pct_must": 0.172,
+        "pct_any": 0.185,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 9,
+          "intern_fresher": 2,
+          "junior": 10,
           "mid": 19,
-          "senior": 18,
-          "lead_plus": 9,
-          "unknown": 3
+          "senior": 21,
+          "lead_plus": 10,
+          "unknown": 7
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 9,
+          "intern_fresher": 2,
+          "junior": 10,
           "mid": 18,
-          "senior": 17,
-          "lead_plus": 8,
-          "unknown": 3
+          "senior": 19,
+          "lead_plus": 9,
+          "unknown": 6
         },
         "by_role": {
           "Security Consultant": 2,
-          "Security Engineer": 52,
-          "Security Tester / Penetration Tester": 5
+          "Security Engineer": 61,
+          "Security Tester / Penetration Tester": 6
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 36
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 26
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3994492,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "214",
+          "title": "Senior Security Engineer (SOC)",
+          "url": "https://techjobs.vn/companies/cake/jobs/214",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "3+ years of experience in SOC, Incident Response, Threat Hunting, or Security Operations."
+        },
         {
           "job_id": 3994927,
           "company_slug": "tpbank",
@@ -1877,19 +1903,6 @@
           "seniority": "mid",
           "seen_at": "2026-10-10",
           "quote": "3+ years of hands-on experience in Security Operations/SOC, Incident Response, Threat Detection, Threat Hunting, or Security Engineering."
-        },
-        {
-          "job_id": 3906577,
-          "company_slug": "customized-energy-solutions",
-          "company_name": "Customized Energy Solutions",
-          "external_id": "744000152824779",
-          "title": "Information Security Analyst",
-          "url": "https://techjobs.vn/companies/customized-energy-solutions/jobs/744000152824779",
-          "apply_url": "https://jobs.smartrecruiters.com/CustomizedEnergySolutions/744000152824779",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-10-01",
-          "quote": "Monitor threat intelligence advisories and convert emerging risks into actionable recommendations to help the team proactively reduce security vulnerabilities and protect operations."
         }
       ]
     },
@@ -1901,43 +1914,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 37,
-        "jobs_nice": 4,
-        "jobs_any": 41,
-        "pct_must": 0.118,
-        "pct_any": 0.131,
+        "jobs_must": 42,
+        "jobs_nice": 6,
+        "jobs_any": 48,
+        "pct_must": 0.113,
+        "pct_any": 0.129,
         "by_seniority": {
           "intern_fresher": 3,
           "junior": 10,
-          "mid": 11,
-          "senior": 11,
-          "lead_plus": 1,
-          "unknown": 5
+          "mid": 13,
+          "senior": 12,
+          "lead_plus": 2,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 10,
           "mid": 10,
-          "senior": 9,
-          "lead_plus": 1,
-          "unknown": 5
+          "senior": 10,
+          "lead_plus": 2,
+          "unknown": 8
         },
         "by_role": {
-          "Security Engineer": 29,
+          "Application Security Engineer": 1,
+          "Security Engineer": 35,
           "Security Tester / Penetration Tester": 11,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 30
+            "jobs": 35
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 12
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2086,53 +2101,80 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 83,
-        "jobs_nice": 8,
-        "jobs_any": 91,
-        "pct_must": 0.264,
-        "pct_any": 0.29,
+        "jobs_must": 99,
+        "jobs_nice": 12,
+        "jobs_any": 111,
+        "pct_must": 0.265,
+        "pct_any": 0.298,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 12,
-          "mid": 23,
-          "senior": 39,
-          "lead_plus": 9,
-          "unknown": 7
+          "intern_fresher": 3,
+          "junior": 13,
+          "mid": 25,
+          "senior": 45,
+          "lead_plus": 11,
+          "unknown": 14
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 11,
-          "mid": 21,
-          "senior": 35,
-          "lead_plus": 9,
-          "unknown": 6
+          "intern_fresher": 3,
+          "junior": 12,
+          "mid": 23,
+          "senior": 38,
+          "lead_plus": 11,
+          "unknown": 12
         },
         "by_role": {
           "Security Consultant": 4,
-          "Security Engineer": 32,
-          "Security Tester / Penetration Tester": 38,
-          "Application Security Engineer": 12,
-          "DevSecOps Engineer": 5
+          "Security Engineer": 40,
+          "Application Security Engineer": 15,
+          "Security Tester / Penetration Tester": 45,
+          "DevSecOps Engineer": 7
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 44
+            "jobs": 53
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 35
+            "jobs": 40
           },
           {
             "city": "vietnam",
-            "jobs": 4
+            "jobs": 8
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "3+ years of experience in penetration testing, red teaming, application security, or a related offensive security role."
+        },
+        {
+          "job_id": 4133719,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "danh-gia-an-toan-thong-tin-junior",
+          "title": "Đánh Giá An Toàn thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Sử dụng thành thạo các tools hỗ trợ pentest phổ biến như: Postman, Burp suite, Kali linux, Metasploit, Nmap,…"
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -2236,32 +2278,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-30",
           "quote": "We especially welcome people with red team or pentest experience who want to move to defense."
-        },
-        {
-          "job_id": 4049176,
-          "company_slug": "cong-ty-co-phan-chung-khoan-vps",
-          "company_name": "Cong Ty Co Phan Chung Khoan Vps",
-          "external_id": "5409",
-          "title": "Senior Pentest/Application Security Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-co-phan-chung-khoan-vps/jobs/5409",
-          "apply_url": "https://www.vps.com.vn/gia-nhap-vps/co-hoi-nghe-nghiep/chi-tiet-cong-viec/senior-pentestappsec",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-21",
-          "quote": "Tối thiểu 3 năm kinh nghiệm đối với các lĩnh vực Pentest"
-        },
-        {
-          "job_id": 4049305,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "chuyen-gia-an-toan-thong-tin-security-engineer",
-          "title": "Chuyên gia An toàn thông tin (Security Engineer)",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/chuyen-gia-an-toan-thong-tin-security-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/chuyen-gia-an-toan-thong-tin-security-engineer/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-21",
-          "quote": "Kinh nghiệm thực tế với ít nhất một trong các nhóm công việc sau: Đánh giá & kiểm thử bảo mật (Audit/Pentest): OWASP, Burp Suite, Metasploit, Kali Linux;"
         }
       ]
     },
@@ -2273,53 +2289,80 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 71,
-        "jobs_nice": 5,
-        "jobs_any": 76,
-        "pct_must": 0.226,
-        "pct_any": 0.242,
+        "jobs_must": 91,
+        "jobs_nice": 6,
+        "jobs_any": 97,
+        "pct_must": 0.244,
+        "pct_any": 0.26,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 11,
-          "mid": 22,
-          "senior": 30,
-          "lead_plus": 5,
-          "unknown": 5
+          "intern_fresher": 5,
+          "junior": 12,
+          "mid": 28,
+          "senior": 34,
+          "lead_plus": 6,
+          "unknown": 12
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
-          "junior": 10,
-          "mid": 21,
-          "senior": 29,
-          "lead_plus": 4,
-          "unknown": 4
+          "intern_fresher": 5,
+          "junior": 11,
+          "mid": 26,
+          "senior": 33,
+          "lead_plus": 5,
+          "unknown": 11
         },
         "by_role": {
-          "Security Engineer": 30,
-          "Security Tester / Penetration Tester": 23,
-          "DevSecOps Engineer": 8,
-          "Application Security Engineer": 14,
+          "Security Engineer": 37,
+          "Application Security Engineer": 19,
+          "Security Tester / Penetration Tester": 30,
+          "DevSecOps Engineer": 10,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 45
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 33
+            "jobs": 39
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Hands-on experience testing web applications, APIs, and mobile applications, with a strong understanding of OWASP Top 10 / OWASP API Security Top 10 / OWASP MASVS."
+        },
+        {
+          "job_id": 4133719,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "danh-gia-an-toan-thong-tin-junior",
+          "title": "Đánh Giá An Toàn thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Am hiểu về các lỗ hổng bảo mật ứng dụng (OWASP, CWE..), các biện pháp phòng/chống, khắc phục lỗ hổng bảo mật hệ thống và ứng dụng."
+        },
         {
           "job_id": 4113439,
           "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
@@ -2423,32 +2466,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-21",
           "quote": "Thành thạo các công cụ đánh giá (Burp Suite, OWASP ZAP, Postman) và công cụ SAST/DAST."
-        },
-        {
-          "job_id": 4049305,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "chuyen-gia-an-toan-thong-tin-security-engineer",
-          "title": "Chuyên gia An toàn thông tin (Security Engineer)",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/chuyen-gia-an-toan-thong-tin-security-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/chuyen-gia-an-toan-thong-tin-security-engineer/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-21",
-          "quote": "Kinh nghiệm thực tế với ít nhất một trong các nhóm công việc sau: Đánh giá & kiểm thử bảo mật (Audit/Pentest): OWASP, Burp Suite, Metasploit, Kali Linux;"
-        },
-        {
-          "job_id": 4046738,
-          "company_slug": "fpt-is",
-          "company_name": "FPT IS",
-          "external_id": "01000000-8222-46db-09ef-08df46bc0fe9",
-          "title": "Security Engineer",
-          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-8222-46db-09ef-08df46bc0fe9",
-          "apply_url": "https://careers.fptis.com/vi/jobs/q25NNR",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-20",
-          "quote": "Thành thạo Burp Suite, nắm vững OWASP Top 10, OWASP API Security Top 10, OWASP ASVS."
         }
       ]
     },
@@ -2460,45 +2477,46 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 98,
-        "jobs_nice": 5,
-        "jobs_any": 103,
-        "pct_must": 0.312,
-        "pct_any": 0.328,
+        "jobs_must": 113,
+        "jobs_nice": 6,
+        "jobs_any": 119,
+        "pct_must": 0.303,
+        "pct_any": 0.319,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 17,
-          "mid": 36,
-          "senior": 38,
-          "lead_plus": 5,
-          "unknown": 5
+          "junior": 18,
+          "mid": 38,
+          "senior": 41,
+          "lead_plus": 6,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 16,
-          "mid": 34,
-          "senior": 37,
-          "lead_plus": 5,
-          "unknown": 4
+          "junior": 17,
+          "mid": 36,
+          "senior": 39,
+          "lead_plus": 6,
+          "unknown": 13
         },
         "by_role": {
-          "Security Engineer": 59,
+          "Security Engineer": 68,
           "Security Consultant": 5,
-          "Application Security Engineer": 9,
-          "Security Tester / Penetration Tester": 19,
+          "Application Security Engineer": 13,
+          "Security Tester / Penetration Tester": 22,
           "DevSecOps Engineer": 11
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 49
+            "jobs": 52
           },
           {
             "city": "hanoi",
-            "jobs": 40
+            "jobs": 50
           },
           {
             "city": "singapore",
@@ -2508,13 +2526,26 @@
       },
       "citations": [
         {
+          "job_id": 4131338,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-security-engineer-sds",
+          "title": "Product Security Engineer (Application Security / Platform Security)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-security-engineer-sds",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-security-engineer-sds/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Hiểu về Secure SDLC và vulnerability management."
+        },
+        {
           "job_id": 4112502,
           "company_slug": "zalo",
           "company_name": "Zalo",
           "external_id": "security-collaborator-zalo",
           "title": "Security Collaborator, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/security-collaborator-zalo",
-          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-RNGRE_U1z2QfmDei",
+          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-uoNCCEhVdLWwpsHP",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-12-14",
@@ -2623,19 +2654,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-17",
           "quote": "Run vulnerability management end to end, from scanning and prioritization to remediation"
-        },
-        {
-          "job_id": 4035952,
-          "company_slug": "covergo",
-          "company_name": "CoverGo",
-          "external_id": "23BB9B824D",
-          "title": "Application Security Engineer - Fully Remote",
-          "url": "https://techjobs.vn/companies/covergo/jobs/23BB9B824D",
-          "apply_url": "https://apply.workable.com/j/23BB9B824D",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-16",
-          "quote": "Build self-service tools, guardrails and guidance that help engineering teams prevent common vulnerability classes."
         }
       ]
     },
@@ -2647,53 +2665,93 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 97,
-        "jobs_nice": 5,
-        "jobs_any": 102,
-        "pct_must": 0.309,
-        "pct_any": 0.325,
+        "jobs_must": 117,
+        "jobs_nice": 6,
+        "jobs_any": 123,
+        "pct_must": 0.314,
+        "pct_any": 0.33,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 15,
-          "mid": 33,
-          "senior": 38,
-          "lead_plus": 7,
-          "unknown": 7
+          "mid": 38,
+          "senior": 43,
+          "lead_plus": 9,
+          "unknown": 15
         },
         "must_by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 15,
-          "mid": 31,
-          "senior": 37,
-          "lead_plus": 5,
-          "unknown": 7
+          "mid": 35,
+          "senior": 42,
+          "lead_plus": 7,
+          "unknown": 15
         },
         "by_role": {
-          "Application Security Engineer": 18,
-          "Security Engineer": 39,
-          "Security Tester / Penetration Tester": 29,
-          "DevSecOps Engineer": 14,
+          "Application Security Engineer": 23,
+          "Security Engineer": 48,
+          "Security Tester / Penetration Tester": 32,
+          "DevSecOps Engineer": 18,
           "Security Consultant": 2
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 47
+            "city": "hanoi",
+            "jobs": 55
           },
           {
-            "city": "hanoi",
-            "jobs": 46
+            "city": "ho-chi-minh-city",
+            "jobs": 55
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 5
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "c. Broad knowledge of security domains, trends, and technologies (such as threat and vulnerability management, network security, endpoint security, web application security, data loss prevention, encryption, security hardening)."
+        },
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "3+ years of experience in penetration testing, red teaming, application security, or a related offensive security role."
+        },
+        {
+          "job_id": 4131338,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "product-security-engineer-sds",
+          "title": "Product Security Engineer (Application Security / Platform Security)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/product-security-engineer-sds",
+          "apply_url": "https://softdreams.vn/tuyen-dung/product-security-engineer-sds/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Tối thiểu 2 năm kinh nghiệm ở một trong các mảng: AppSec, Security Engineering, Product Security, Security Consultant, DevSecOps hoặc IT Security."
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -2784,45 +2842,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-02",
           "quote": "Knowledge on Infra and Application Security is an added advantage"
-        },
-        {
-          "job_id": 4073141,
-          "company_slug": "trusting-social",
-          "company_name": "Trusting Social",
-          "external_id": "713296",
-          "title": "AI Security Engineer",
-          "url": "https://techjobs.vn/companies/trusting-social/jobs/713296",
-          "apply_url": "https://www.trustingsocial.com/careers/openings/ai-security-engineer-713296",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-30",
-          "quote": "4+ years of experience in application security, security engineering or penetration testing."
-        },
-        {
-          "job_id": 4064868,
-          "company_slug": "mbbank",
-          "company_name": "MB Bank",
-          "external_id": "6b08f2ff3df223de6901d537",
-          "title": "Chuyên viên Pentest (Penetration Tester) - Trung tâm An toàn thông tin - Khối Công nghệ thông tin",
-          "url": "https://techjobs.vn/companies/mbbank/jobs/6b08f2ff3df223de6901d537",
-          "apply_url": "https://careers.mbbank.com.vn/vi/list-of-posts/detail-list-of-posts?id=6b08f2ff3df223de6901d537&workGroupId=11267",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-27",
-          "quote": "Pentest/IoT/Embedded/Reverse Engineering/AppSec; có thể linh hoạt nếu bài test thực tế tốt."
-        },
-        {
-          "job_id": 4062878,
-          "company_slug": "savis",
-          "company_name": "SAVIS",
-          "external_id": "3534",
-          "title": "DEVSECOPS ENGINEER (MIDDLE/SENIOR)",
-          "url": "https://techjobs.vn/companies/savis/jobs/3534",
-          "apply_url": "https://career.savis.vn/devsecops-engineer-middle-senior/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Có kiến thức về Secure SDLC, phân tích bảo mật tĩnh và động, các công cụ SAST/DAST."
         }
       ]
     },
@@ -2834,44 +2853,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 45,
-        "jobs_nice": 1,
-        "jobs_any": 46,
-        "pct_must": 0.143,
-        "pct_any": 0.146,
+        "jobs_must": 51,
+        "jobs_nice": 2,
+        "jobs_any": 53,
+        "pct_must": 0.137,
+        "pct_any": 0.142,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 5,
-          "mid": 11,
-          "senior": 21,
+          "mid": 10,
+          "senior": 25,
           "lead_plus": 6,
-          "unknown": 2
+          "unknown": 5
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 5,
-          "mid": 11,
-          "senior": 21,
+          "mid": 10,
+          "senior": 24,
           "lead_plus": 6,
-          "unknown": 1
+          "unknown": 4
         },
         "by_role": {
-          "Security Engineer": 17,
-          "Security Tester / Penetration Tester": 11,
-          "DevSecOps Engineer": 6,
-          "Application Security Engineer": 12
+          "Security Engineer": 20,
+          "Application Security Engineer": 14,
+          "Security Tester / Penetration Tester": 12,
+          "DevSecOps Engineer": 7
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 29
           },
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 19
           },
           {
             "city": "remote-worldwide",
@@ -3020,41 +3040,42 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 28,
-        "jobs_nice": 5,
-        "jobs_any": 33,
-        "pct_must": 0.089,
-        "pct_any": 0.105,
+        "jobs_must": 32,
+        "jobs_nice": 6,
+        "jobs_any": 38,
+        "pct_must": 0.086,
+        "pct_any": 0.102,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 11,
-          "senior": 12,
+          "mid": 12,
+          "senior": 14,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
           "mid": 8,
-          "senior": 11,
+          "senior": 13,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
+          "Application Security Engineer": 6,
           "Security Tester / Penetration Tester": 3,
-          "DevSecOps Engineer": 6,
-          "Security Engineer": 18,
-          "Application Security Engineer": 5,
-          "Security Consultant": 1
+          "Security Engineer": 20,
+          "DevSecOps Engineer": 7,
+          "Security Consultant": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 19
           },
           {
             "city": "hanoi",
@@ -3207,44 +3228,46 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 39,
-        "jobs_nice": 1,
-        "jobs_any": 40,
-        "pct_must": 0.124,
-        "pct_any": 0.127,
+        "jobs_must": 45,
+        "jobs_nice": 2,
+        "jobs_any": 47,
+        "pct_must": 0.121,
+        "pct_any": 0.126,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
-          "mid": 11,
-          "senior": 17,
-          "lead_plus": 3,
-          "unknown": 3
+          "mid": 12,
+          "senior": 19,
+          "lead_plus": 4,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
-          "mid": 10,
-          "senior": 17,
-          "lead_plus": 3,
-          "unknown": 3
+          "mid": 11,
+          "senior": 19,
+          "lead_plus": 4,
+          "unknown": 5
         },
         "by_role": {
-          "Security Engineer": 26,
+          "Application Security Engineer": 6,
+          "Security Engineer": 31,
           "Security Tester / Penetration Tester": 8,
-          "Application Security Engineer": 5,
+          "DevSecOps Engineer": 1,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 21
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 18
           },
           {
             "city": "bac-ninh",
@@ -3253,6 +3276,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "c. Broad knowledge of security domains, trends, and technologies (such as threat and vulnerability management, network security, endpoint security, web application security, data loss prevention, encryption, security hardening)."
+        },
         {
           "job_id": 4095298,
           "company_slug": "one-mount",
@@ -3369,19 +3405,6 @@
           "seniority": "intern_fresher",
           "seen_at": "2026-08-19",
           "quote": "Security Concepts: Basic understanding of cybersecurity principles, threat modeling, or cryptography."
-        },
-        {
-          "job_id": 952108,
-          "company_slug": "viseo",
-          "company_name": "VISEO",
-          "external_id": "cdIX2Fucuc",
-          "title": "Cybersecurity Specialist (Blockchain experience)",
-          "url": "https://techjobs.vn/companies/viseo/jobs/cdIX2Fucuc",
-          "apply_url": "https://viseo.applytojob.com/apply/cdIX2Fucuc/Cybersecurity-Specialist-Blockchain-Experience",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-13",
-          "quote": "Strong knowledge of cryptography, PKI, HSM, MPC wallets, and key management."
         }
       ]
     },
@@ -3393,53 +3416,67 @@
       "tier_by_level": {
         "junior": "core",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 87,
-        "jobs_nice": 6,
-        "jobs_any": 93,
-        "pct_must": 0.277,
-        "pct_any": 0.296,
+        "jobs_must": 104,
+        "jobs_nice": 8,
+        "jobs_any": 112,
+        "pct_must": 0.279,
+        "pct_any": 0.3,
         "by_seniority": {
-          "intern_fresher": 3,
-          "junior": 18,
-          "mid": 28,
-          "senior": 32,
+          "intern_fresher": 4,
+          "junior": 20,
+          "mid": 29,
+          "senior": 35,
           "lead_plus": 6,
-          "unknown": 6
+          "unknown": 18
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 17,
-          "mid": 25,
-          "senior": 31,
+          "junior": 18,
+          "mid": 26,
+          "senior": 34,
           "lead_plus": 6,
-          "unknown": 5
+          "unknown": 17
         },
         "by_role": {
           "Security Consultant": 5,
-          "Security Engineer": 78,
-          "Security Tester / Penetration Tester": 6,
-          "Application Security Engineer": 3,
-          "DevSecOps Engineer": 1
+          "Security Engineer": 94,
+          "DevSecOps Engineer": 3,
+          "Security Tester / Penetration Tester": 7,
+          "Application Security Engineer": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 53
+            "jobs": 64
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 30
+            "jobs": 34
           },
           {
-            "city": "bac-ninh",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133718,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "title": "Giám Sát Và Vận Hành An Toàn Thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/giam-sat-va-van-hanh-an-toan-thong-tin-junior",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Có hiểu biết và tham gia vận hành hệ thống an ninh bảo mật như: IPS/IDS , WAF, SIEM , AV/EDR, Threat Intelligent."
+        },
         {
           "job_id": 4126404,
           "company_slug": "fpt-telecom",
@@ -3556,19 +3593,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Ưu tiên ứng viên có chứng chỉ của một trong các hãng sau: Checkpoint, Palo Alto, Microsoft, Forescout, Trellix… hoặc tương đương."
-        },
-        {
-          "job_id": 4049305,
-          "company_slug": "techcom-securities",
-          "company_name": "Techcom Securities",
-          "external_id": "chuyen-gia-an-toan-thong-tin-security-engineer",
-          "title": "Chuyên gia An toàn thông tin (Security Engineer)",
-          "url": "https://techjobs.vn/companies/techcom-securities/jobs/chuyen-gia-an-toan-thong-tin-security-engineer",
-          "apply_url": "https://www.tcbs.com.vn/ve-chung-toi-cate/tuyen-dung/chuyen-gia-an-toan-thong-tin-security-engineer/",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-11-21",
-          "quote": "Triển khai, vận hành và quản lý các hệ thống bảo mật: SIEM, SOAR, EDR/XDR, IPS/IDS, PAM/PIM, WAF, Antivirus, Vulnerability Management."
         }
       ]
     },
@@ -3580,53 +3604,80 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 58,
-        "jobs_nice": 3,
-        "jobs_any": 61,
-        "pct_must": 0.185,
-        "pct_any": 0.194,
+        "jobs_must": 68,
+        "jobs_nice": 4,
+        "jobs_any": 72,
+        "pct_must": 0.182,
+        "pct_any": 0.193,
         "by_seniority": {
           "intern_fresher": 6,
           "junior": 8,
-          "mid": 21,
+          "mid": 24,
           "senior": 21,
-          "lead_plus": 4,
-          "unknown": 1
+          "lead_plus": 6,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 6,
           "junior": 8,
-          "mid": 20,
+          "mid": 22,
           "senior": 20,
-          "lead_plus": 3,
-          "unknown": 1
+          "lead_plus": 5,
+          "unknown": 7
         },
         "by_role": {
-          "Security Engineer": 47,
+          "Security Engineer": 57,
           "Security Tester / Penetration Tester": 6,
+          "DevSecOps Engineer": 3,
           "Security Consultant": 5,
-          "Application Security Engineer": 1,
-          "DevSecOps Engineer": 2
+          "Application Security Engineer": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 33
           },
           {
             "city": "hanoi",
-            "jobs": 26
+            "jobs": 29
           },
           {
             "city": "da-nang",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "c. Broad knowledge of security domains, trends, and technologies (such as threat and vulnerability management, network security, endpoint security, web application security, data loss prevention, encryption, security hardening)."
+        },
+        {
+          "job_id": 3994492,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "214",
+          "title": "Senior Security Engineer (SOC)",
+          "url": "https://techjobs.vn/companies/cake/jobs/214",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/SOC-Security-Engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-12-24",
+          "quote": "Strong understanding of network security, operating systems, endpoint security, and common cyberattack techniques."
+        },
         {
           "job_id": 1133724,
           "company_slug": "sungroup",
@@ -3667,17 +3718,17 @@
           "quote": "Proven experience in IT security management or cybersecurity role such as ISP internal Audit, IT Operations, Compliance, IT Security​, Network Security, Cloud Security"
         },
         {
-          "job_id": 2892212,
+          "job_id": 3971651,
           "company_slug": "one-mount",
           "company_name": "One Mount",
-          "external_id": "1121",
-          "title": "Manager/Senior Manager Cyber Security Engineer",
-          "url": "https://techjobs.vn/companies/one-mount/jobs/1121",
-          "apply_url": "https://careers.onemount.com/jobs/1121",
+          "external_id": "1153",
+          "title": "Senior Network Security (24/7 Team)",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1153",
+          "apply_url": "https://careers.onemount.com/jobs/1153",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-11-30",
-          "quote": "Kinh nghiệm chuyên sâu về bảo mật hạ tầng cloud GCP và/hoặc AWS (IAM, VPC/network security, KMS, security center/security hub, logging, workload protection...)."
+          "seniority": "senior",
+          "seen_at": "2026-12-07",
+          "quote": "Tối thiểu 3 năm kinh nghiệm chuyên sâu về Network Security trong môi trường Enterprise hoặc Data Center."
         },
         {
           "job_id": 4046193,
@@ -3717,6 +3768,19 @@
           "seniority": "junior",
           "seen_at": "2025-12-30",
           "quote": "Participate in network security maintenance, including incident analysis and investigation."
+        },
+        {
+          "job_id": 2892212,
+          "company_slug": "one-mount",
+          "company_name": "One Mount",
+          "external_id": "1121",
+          "title": "Manager/Senior Manager Cyber Security Engineer",
+          "url": "https://techjobs.vn/companies/one-mount/jobs/1121",
+          "apply_url": "https://careers.onemount.com/jobs/1121",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-11-30",
+          "quote": "Kinh nghiệm chuyên sâu về bảo mật hạ tầng cloud GCP và/hoặc AWS (IAM, VPC/network security, KMS, security center/security hub, logging, workload protection...)."
         }
       ]
     },
@@ -3728,45 +3792,46 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 85,
-        "jobs_nice": 3,
-        "jobs_any": 88,
-        "pct_must": 0.271,
-        "pct_any": 0.28,
+        "jobs_must": 99,
+        "jobs_nice": 4,
+        "jobs_any": 103,
+        "pct_must": 0.265,
+        "pct_any": 0.276,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 7,
-          "mid": 30,
-          "senior": 39,
-          "lead_plus": 8,
-          "unknown": 3
+          "mid": 34,
+          "senior": 44,
+          "lead_plus": 9,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 6,
-          "mid": 29,
-          "senior": 39,
-          "lead_plus": 8,
-          "unknown": 2
+          "mid": 33,
+          "senior": 44,
+          "lead_plus": 9,
+          "unknown": 6
         },
         "by_role": {
-          "Security Engineer": 59,
-          "Security Consultant": 6,
-          "Security Tester / Penetration Tester": 6,
-          "DevSecOps Engineer": 9,
-          "Application Security Engineer": 8
+          "Security Engineer": 67,
+          "Security Consultant": 7,
+          "Security Tester / Penetration Tester": 5,
+          "DevSecOps Engineer": 15,
+          "Application Security Engineer": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 43
+            "jobs": 49
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 36
+            "jobs": 42
           },
           {
             "city": "bac-ninh",
@@ -3775,6 +3840,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4138759,
+          "company_slug": "hcltech",
+          "company_name": "HCLTech",
+          "external_id": "1360823755",
+          "title": "Technical Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1360823755",
+          "apply_url": "https://careers.hcltech.com/job/Technical-Lead/1360823755/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-26",
+          "quote": "Deep expertise in CIEM (IAM risks, excessive permissions, entitlement governance across AWS/Azure/GCP)"
+        },
         {
           "job_id": 1133724,
           "company_slug": "sungroup",
@@ -3847,7 +3925,7 @@
           "external_id": "security-collaborator-zalo",
           "title": "Security Collaborator, Zalo",
           "url": "https://techjobs.vn/companies/zalo/jobs/security-collaborator-zalo",
-          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-RNGRE_U1z2QfmDei",
+          "apply_url": "https://zalo.careers/job/security-collaborator-zalo-n-uoNCCEhVdLWwpsHP",
           "kind": "must",
           "seniority": "junior",
           "seen_at": "2026-12-14",
@@ -3891,19 +3969,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-09",
           "quote": "Có kinh nghiệm bảo mật cloud (AWS/Azure/GCP): IAM, cloud networking, CSPM, mã hóa, logging/monitoring và hardening workload; hiểu shared responsibility model."
-        },
-        {
-          "job_id": 4080985,
-          "company_slug": "cong-ty-tnhh-nextedge",
-          "company_name": "Cong Ty Tnhh Nextedge",
-          "external_id": "secops-engineer",
-          "title": "SecOps Engineer",
-          "url": "https://techjobs.vn/companies/cong-ty-tnhh-nextedge/jobs/secops-engineer",
-          "apply_url": "https://beyondedge.co/job-hiring/secops-engineer/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-02",
-          "quote": "Join our DevSecOps team as the L1 security desk: ticket triage, IAM and user access, SIEM alert monitoring and vulnerability reviews."
         }
       ]
     },
@@ -3915,53 +3980,67 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "core",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 81,
-        "jobs_nice": 14,
-        "jobs_any": 95,
-        "pct_must": 0.258,
-        "pct_any": 0.303,
+        "jobs_must": 93,
+        "jobs_nice": 18,
+        "jobs_any": 111,
+        "pct_must": 0.249,
+        "pct_any": 0.298,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 4,
           "junior": 9,
-          "mid": 33,
-          "senior": 43,
-          "lead_plus": 6,
-          "unknown": 2
+          "mid": 36,
+          "senior": 47,
+          "lead_plus": 8,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 7,
-          "mid": 30,
-          "senior": 36,
-          "lead_plus": 4,
-          "unknown": 2
+          "mid": 32,
+          "senior": 39,
+          "lead_plus": 6,
+          "unknown": 7
         },
         "by_role": {
-          "Security Engineer": 56,
-          "Application Security Engineer": 13,
-          "Security Tester / Penetration Tester": 15,
-          "DevSecOps Engineer": 7,
+          "Security Engineer": 66,
+          "Application Security Engineer": 15,
+          "Security Tester / Penetration Tester": 17,
+          "DevSecOps Engineer": 9,
           "Security Consultant": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 51
+            "jobs": 56
           },
           {
             "city": "hanoi",
-            "jobs": 33
+            "jobs": 39
           },
           {
-            "city": "bac-ninh",
-            "jobs": 3
+            "city": "vietnam",
+            "jobs": 4
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136028,
+          "company_slug": "prudential",
+          "company_name": "Prudential",
+          "external_id": "26120427",
+          "title": "IT Security Senior Manager (Quản lý Cấp cao An toàn Thông tin)",
+          "url": "https://techjobs.vn/companies/prudential/jobs/26120427",
+          "apply_url": "https://prudential.wd3.myworkdayjobs.com/en-US/prudential/job/Thnh-ph-H-Ch-Minh/IT-Security-Senior-Manager--Qun-l-Cp-cao-An-ton-Thng-tin-_26120427",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "A minimum of 7 years relevant experience in Information Security (Technical) with 2 years-experience in Cloud Security implantation is preferred."
+        },
         {
           "job_id": 4123782,
           "company_slug": "hcltech",
@@ -4078,19 +4157,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-20",
           "quote": "…Security), bảo mật hệ thống (System Security), bảo mật ứng dụng (Application Security), bảo mật đám mây (Cloud Security) và thành thạo các công cụ bảo mật phổ biến như: SIEM/SOAR, vulnerability scanner, network monitoring tools,…"
-        },
-        {
-          "job_id": 4039413,
-          "company_slug": "momos",
-          "company_name": "Momos",
-          "external_id": "BEE01EC404",
-          "title": "Senior Security Engineer",
-          "url": "https://techjobs.vn/companies/momos/jobs/BEE01EC404",
-          "apply_url": "https://apply.workable.com/j/BEE01EC404",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-17",
-          "quote": "5+ years of hands-on experience in security engineering, cloud security or DevSecOps, ideally at a fast-growing tech, SaaS or AI company"
         }
       ]
     },
@@ -4102,65 +4168,66 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "core"
+        "senior": "core",
+        "lead_plus": "core"
       },
       "demand": {
-        "jobs_must": 65,
-        "jobs_nice": 14,
-        "jobs_any": 79,
-        "pct_must": 0.207,
-        "pct_any": 0.252,
+        "jobs_must": 85,
+        "jobs_nice": 18,
+        "jobs_any": 103,
+        "pct_must": 0.228,
+        "pct_any": 0.276,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 2,
           "junior": 4,
-          "mid": 27,
-          "senior": 34,
-          "lead_plus": 10,
-          "unknown": 4
+          "mid": 31,
+          "senior": 41,
+          "lead_plus": 12,
+          "unknown": 13
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 4,
-          "mid": 24,
-          "senior": 27,
-          "lead_plus": 7,
-          "unknown": 3
+          "mid": 28,
+          "senior": 33,
+          "lead_plus": 9,
+          "unknown": 10
         },
         "by_role": {
-          "Security Engineer": 42,
+          "Security Engineer": 53,
           "Security Consultant": 5,
-          "Application Security Engineer": 7,
-          "Security Tester / Penetration Tester": 11,
-          "DevSecOps Engineer": 14
+          "DevSecOps Engineer": 22,
+          "Application Security Engineer": 8,
+          "Security Tester / Penetration Tester": 15
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 34
+            "jobs": 43
           },
           {
             "city": "hanoi",
-            "jobs": 31
+            "jobs": 39
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 7
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4123782,
+          "job_id": 4138759,
           "company_slug": "hcltech",
           "company_name": "HCLTech",
-          "external_id": "1381679955",
-          "title": "Test Specialist (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1381679955",
-          "apply_url": "https://careers.hcltech.com/job/Test-Specialist/1381679955/",
+          "external_id": "1360823755",
+          "title": "Technical Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1360823755",
+          "apply_url": "https://careers.hcltech.com/job/Technical-Lead/1360823755/",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-20",
-          "quote": "Conduct security assessments across Azure, AWS, or GCP environments."
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-26",
+          "quote": "Deep expertise in CIEM (IAM risks, excessive permissions, entitlement governance across AWS/Azure/GCP)"
         },
         {
           "job_id": 1133724,
@@ -4289,65 +4356,66 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 43,
-        "jobs_nice": 17,
-        "jobs_any": 60,
-        "pct_must": 0.137,
-        "pct_any": 0.191,
+        "jobs_must": 53,
+        "jobs_nice": 21,
+        "jobs_any": 74,
+        "pct_must": 0.142,
+        "pct_any": 0.198,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 5,
-          "mid": 19,
-          "senior": 27,
-          "lead_plus": 6,
-          "unknown": 3
+          "mid": 21,
+          "senior": 32,
+          "lead_plus": 7,
+          "unknown": 8
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 14,
-          "senior": 20,
-          "lead_plus": 3,
-          "unknown": 2
+          "mid": 16,
+          "senior": 23,
+          "lead_plus": 4,
+          "unknown": 6
         },
         "by_role": {
           "Security Consultant": 5,
+          "DevSecOps Engineer": 15,
           "Application Security Engineer": 5,
-          "Security Engineer": 31,
-          "Security Tester / Penetration Tester": 9,
-          "DevSecOps Engineer": 10
+          "Security Engineer": 38,
+          "Security Tester / Penetration Tester": 11
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 26
+            "city": "hanoi",
+            "jobs": 30
           },
           {
-            "city": "hanoi",
-            "jobs": 24
+            "city": "ho-chi-minh-city",
+            "jobs": 30
           },
           {
             "city": "vietnam",
-            "jobs": 3
+            "jobs": 6
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4123782,
+          "job_id": 4138759,
           "company_slug": "hcltech",
           "company_name": "HCLTech",
-          "external_id": "1381679955",
-          "title": "Test Specialist (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1381679955",
-          "apply_url": "https://careers.hcltech.com/job/Test-Specialist/1381679955/",
+          "external_id": "1360823755",
+          "title": "Technical Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1360823755",
+          "apply_url": "https://careers.hcltech.com/job/Technical-Lead/1360823755/",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-20",
-          "quote": "Conduct security assessments across Azure, AWS, or GCP environments."
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-26",
+          "quote": "Deep expertise in CIEM (IAM risks, excessive permissions, entitlement governance across AWS/Azure/GCP)"
         },
         {
           "job_id": 1133724,
@@ -4454,17 +4522,17 @@
           "quote": "Relevant cloud security certifications (AWS Security Specialty, Azure Security Engineer, GCP Security Engineer, CISSP, CCSP) are advantageous."
         },
         {
-          "job_id": 3971989,
-          "company_slug": "crossian",
-          "company_name": "Crossian",
-          "external_id": "c91dd47b-5cc1-4df4-9b05-57e5306474ec",
-          "title": "Senior Application Security Engineer",
-          "url": "https://techjobs.vn/companies/crossian/jobs/c91dd47b-5cc1-4df4-9b05-57e5306474ec",
-          "apply_url": "https://talent.cake.hr/jobs/c91dd47b-5cc1-4df4-9b05-57e5306474ec",
+          "job_id": 3988901,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ae19c3e157668a0282fdf5c",
+          "title": "Middle/Senior Cyber Security Engineer",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ae19c3e157668a0282fdf5c",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ae19c3e157668a0282fdf5c",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-10-21",
-          "quote": "Assess and implement security controls for application workloads on cloud platforms such as AWS, Azure, or GCP."
+          "seniority": "mid",
+          "seen_at": "2026-10-28",
+          "quote": "Working knowledge of at least one cloud platform (AWS, Azure or GCP) and its security services."
         }
       ]
     },
@@ -4476,65 +4544,79 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 42,
-        "jobs_nice": 11,
-        "jobs_any": 53,
-        "pct_must": 0.134,
-        "pct_any": 0.169,
+        "jobs_must": 51,
+        "jobs_nice": 18,
+        "jobs_any": 69,
+        "pct_must": 0.137,
+        "pct_any": 0.185,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 3,
-          "mid": 11,
-          "senior": 28,
-          "lead_plus": 8,
-          "unknown": 3
+          "mid": 15,
+          "senior": 34,
+          "lead_plus": 9,
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 9,
-          "senior": 23,
-          "lead_plus": 5,
-          "unknown": 2
+          "mid": 12,
+          "senior": 25,
+          "lead_plus": 6,
+          "unknown": 5
         },
         "by_role": {
-          "Security Engineer": 27,
+          "Security Engineer": 36,
           "Security Consultant": 4,
-          "Security Tester / Penetration Tester": 9,
-          "Application Security Engineer": 5,
-          "DevSecOps Engineer": 8
+          "Security Tester / Penetration Tester": 10,
+          "DevSecOps Engineer": 14,
+          "Application Security Engineer": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 29
           },
           {
             "city": "hanoi",
-            "jobs": 20
+            "jobs": 26
           },
           {
             "city": "vietnam",
-            "jobs": 2
+            "jobs": 5
           }
         ]
       },
       "citations": [
         {
-          "job_id": 4123782,
+          "job_id": 4138759,
           "company_slug": "hcltech",
           "company_name": "HCLTech",
-          "external_id": "1381679955",
-          "title": "Test Specialist (VN)",
-          "url": "https://techjobs.vn/companies/hcltech/jobs/1381679955",
-          "apply_url": "https://careers.hcltech.com/job/Test-Specialist/1381679955/",
+          "external_id": "1360823755",
+          "title": "Technical Lead (VN)",
+          "url": "https://techjobs.vn/companies/hcltech/jobs/1360823755",
+          "apply_url": "https://careers.hcltech.com/job/Technical-Lead/1360823755/",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-26",
+          "quote": "Deep expertise in CIEM (IAM risks, excessive permissions, entitlement governance across AWS/Azure/GCP)"
+        },
+        {
+          "job_id": 3971883,
+          "company_slug": "cake",
+          "company_name": "Cake",
+          "external_id": "208",
+          "title": "Senior Security Engineer (Pentest)",
+          "url": "https://techjobs.vn/companies/cake/jobs/208",
+          "apply_url": "https://cake.vn/tuyen-dung/jobs/Offensive-Security-Engineer",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-12-20",
-          "quote": "Conduct security assessments across Azure, AWS, or GCP environments."
+          "seen_at": "2026-12-24",
+          "quote": "Familiar with GCP (must-have requirement); experience attacking cloud environments, Kubernetes, and identity platforms is a strong plus."
         },
         {
           "job_id": 1133724,
@@ -4639,19 +4721,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-18",
           "quote": "Knowledge of cloud security principles across AWS, Azure, or GCP."
-        },
-        {
-          "job_id": 4039413,
-          "company_slug": "momos",
-          "company_name": "Momos",
-          "external_id": "BEE01EC404",
-          "title": "Senior Security Engineer",
-          "url": "https://techjobs.vn/companies/momos/jobs/BEE01EC404",
-          "apply_url": "https://apply.workable.com/j/BEE01EC404",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-17",
-          "quote": "Strong cloud security experience on at least one major cloud platform (AWS, GCP or Azure), including IAM, secrets management and security monitoring"
         }
       ]
     },
@@ -4663,44 +4732,45 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 36,
-        "jobs_nice": 11,
-        "jobs_any": 47,
-        "pct_must": 0.115,
-        "pct_any": 0.15,
+        "jobs_must": 46,
+        "jobs_nice": 17,
+        "jobs_any": 63,
+        "pct_must": 0.123,
+        "pct_any": 0.169,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 7,
-          "mid": 11,
-          "senior": 22,
-          "lead_plus": 4,
-          "unknown": 2
+          "mid": 15,
+          "senior": 28,
+          "lead_plus": 5,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 5,
-          "mid": 9,
-          "senior": 15,
+          "mid": 11,
+          "senior": 19,
           "lead_plus": 4,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Security Engineer": 18,
-          "Security Tester / Penetration Tester": 6,
-          "DevSecOps Engineer": 17,
-          "Application Security Engineer": 6
+          "Security Engineer": 25,
+          "Application Security Engineer": 8,
+          "Security Tester / Penetration Tester": 8,
+          "DevSecOps Engineer": 22
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 21
+            "jobs": 28
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 20
+            "jobs": 28
           },
           {
             "city": "bac-ninh",
@@ -4849,21 +4919,22 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "optional",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "optional"
       },
       "demand": {
-        "jobs_must": 23,
-        "jobs_nice": 3,
-        "jobs_any": 26,
-        "pct_must": 0.073,
-        "pct_any": 0.083,
+        "jobs_must": 25,
+        "jobs_nice": 4,
+        "jobs_any": 29,
+        "pct_must": 0.067,
+        "pct_any": 0.078,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 8,
           "senior": 12,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -4871,20 +4942,20 @@
           "mid": 5,
           "senior": 12,
           "lead_plus": 2,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Security Engineer": 25,
+          "Security Engineer": 28,
           "Security Consultant": 1
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 13
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 13
           },
           {
             "city": "hanoi/ho-chi-minh-city",
@@ -5033,49 +5104,50 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 50,
-        "jobs_nice": 20,
-        "jobs_any": 70,
-        "pct_must": 0.159,
-        "pct_any": 0.223,
+        "jobs_must": 57,
+        "jobs_nice": 25,
+        "jobs_any": 82,
+        "pct_must": 0.153,
+        "pct_any": 0.22,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
-          "mid": 21,
-          "senior": 30,
+          "junior": 7,
+          "mid": 24,
+          "senior": 33,
           "lead_plus": 7,
-          "unknown": 4
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
-          "mid": 14,
-          "senior": 22,
+          "mid": 15,
+          "senior": 23,
           "lead_plus": 6,
-          "unknown": 3
+          "unknown": 8
         },
         "by_role": {
-          "Security Engineer": 49,
-          "Security Tester / Penetration Tester": 6,
+          "Security Engineer": 55,
+          "Security Tester / Penetration Tester": 8,
           "Security Consultant": 4,
-          "Application Security Engineer": 5,
-          "DevSecOps Engineer": 6
+          "DevSecOps Engineer": 9,
+          "Application Security Engineer": 6
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 36
+            "jobs": 42
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 23
+            "jobs": 26
           },
           {
-            "city": "remote-worldwide",
-            "jobs": 2
+            "city": "vietnam",
+            "jobs": 3
           }
         ]
       },
@@ -5220,49 +5292,50 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 33,
-        "jobs_nice": 12,
-        "jobs_any": 45,
-        "pct_must": 0.105,
-        "pct_any": 0.143,
+        "jobs_must": 42,
+        "jobs_nice": 14,
+        "jobs_any": 56,
+        "pct_must": 0.113,
+        "pct_any": 0.15,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
-          "mid": 14,
-          "senior": 18,
+          "junior": 4,
+          "mid": 16,
+          "senior": 21,
           "lead_plus": 6,
-          "unknown": 4
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 9,
-          "senior": 14,
+          "mid": 11,
+          "senior": 16,
           "lead_plus": 5,
-          "unknown": 3
+          "unknown": 8
         },
         "by_role": {
-          "Security Engineer": 29,
-          "Security Tester / Penetration Tester": 5,
-          "Application Security Engineer": 5,
-          "Security Consultant": 2,
-          "DevSecOps Engineer": 4
+          "Security Engineer": 34,
+          "Security Tester / Penetration Tester": 6,
+          "Security Consultant": 3,
+          "DevSecOps Engineer": 6,
+          "Application Security Engineer": 7
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 25
+            "jobs": 31
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 14
+            "jobs": 17
           },
           {
             "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -5346,6 +5419,19 @@
           "quote": "Có kiến thức về bảo mật thông tin và các tiêu chuẩn bảo mật như ISO 27001, PCI DSS…."
         },
         {
+          "job_id": 3988901,
+          "company_slug": "orient-software",
+          "company_name": "Orient Software",
+          "external_id": "6ae19c3e157668a0282fdf5c",
+          "title": "Middle/Senior Cyber Security Engineer",
+          "url": "https://techjobs.vn/companies/orient-software/jobs/6ae19c3e157668a0282fdf5c",
+          "apply_url": "https://www.orientsoftware.com/company/careers/6ae19c3e157668a0282fdf5c",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-28",
+          "quote": "Support compliance and audits (e.g. ISO 27001, SOC 2, PCI DSS) by keeping controls and evidence current."
+        },
+        {
           "job_id": 3556186,
           "company_slug": "vndirect",
           "company_name": "VNDIRECT",
@@ -5357,19 +5443,6 @@
           "seniority": "mid",
           "seen_at": "2026-09-25",
           "quote": "Ưu tiên ứng viên có hiểu biết về các tiêu chuẩn bảo mật quốc tế: ISO27001, PCI DSS..."
-        },
-        {
-          "job_id": 3494235,
-          "company_slug": "galaxy-holdings",
-          "company_name": "Galaxy Holdings",
-          "external_id": "16170",
-          "title": "Lead Penetration Tester – Web, API & AI Applications",
-          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/16170",
-          "apply_url": "https://galaxyholdings.co/en/job/lead-penetration-tester-web-api-ai-applications/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-09-24",
-          "quote": "Standardize methodologies (OWASP WSTG/ASVS, PTES, NIST SP 800-115), processes, and ensure compliance with ISO/IEC 27001:2022, PCI DSS 4.x, Cybersecurity Law, and Personal Data Protection Law No. 91/2025/QH15."
         },
         {
           "job_id": 350099,
@@ -5385,17 +5458,17 @@
           "quote": "Develop and maintain information security policies, standards, and procedures in accordance with frameworks such as ISO/IEC 27001, NIST, and PCI DSS."
         },
         {
-          "job_id": 4041316,
-          "company_slug": "gft",
-          "company_name": "GFT",
-          "external_id": "1458253933",
-          "title": "Penetration Tester | Open Relocation to Vietnam (Ho Chi Minh City, VN, 700000)",
-          "url": "https://techjobs.vn/companies/gft/jobs/1458253933",
-          "apply_url": "https://jobs.gft.com/Vietnam/job/Ho-Chi-Minh-City-Penetration-Tester-Open-Relocation-to-Vietnam-700000/1458253933/",
+          "job_id": 4133719,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "danh-gia-an-toan-thong-tin-junior",
+          "title": "Đánh Giá An Toàn thông Tin - Junior",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/danh-gia-an-toan-thong-tin-junior",
+          "apply_url": "https://etc.vn/jobs/danh-gia-an-toan-thong-tin-junior",
           "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-11-18",
-          "quote": "Knowledge of PCI DSS, ISO 27001, SOC 2, SWIFT CSCF, and other banking security standards."
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Hỗ trợ duy trì tuân thủ các tiêu chuẩn như PCI-DSS, ISO 27001 (theo yêu cầu dự án)"
         }
       ]
     },
@@ -5407,32 +5480,33 @@
       "tier_by_level": {
         "junior": "recommended",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 28,
+        "jobs_must": 31,
         "jobs_nice": 11,
-        "jobs_any": 39,
-        "pct_must": 0.089,
-        "pct_any": 0.124,
+        "jobs_any": 42,
+        "pct_must": 0.083,
+        "pct_any": 0.113,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 5,
           "mid": 12,
-          "senior": 14,
-          "lead_plus": 3,
-          "unknown": 3
+          "senior": 15,
+          "lead_plus": 4,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 4,
           "mid": 8,
-          "senior": 11,
-          "lead_plus": 2,
-          "unknown": 2
+          "senior": 12,
+          "lead_plus": 3,
+          "unknown": 3
         },
         "by_role": {
-          "Security Engineer": 28,
+          "Security Engineer": 31,
           "Security Consultant": 4,
           "Application Security Engineer": 4,
           "Security Tester / Penetration Tester": 2,
@@ -5445,7 +5519,7 @@
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 11
+            "jobs": 13
           },
           {
             "city": "vietnam",
@@ -5546,19 +5620,6 @@
           "quote": "Hiểu các nguyên tắc Security by Design, Secure SDLC và các tiêu chuẩn như OWASP, ISO 27001, NIST."
         },
         {
-          "job_id": 4011094,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "33787",
-          "title": "Kỹ sư Chính sách An toàn thông tin",
-          "url": "https://techjobs.vn/companies/viettel/jobs/33787",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/33787",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Hỗ trợ cho lãnh đạo trong việc Xây dựng các mục tiêu, chính sách, tiêu chuẩn về đảm bảo An toàn thông tin theo các tiêu chuẩn quốc tế (ISO, NIST,...), các quy định của pháp luật Việt Nam về lĩnh vực ATTT, ANM;"
-        },
-        {
           "job_id": 3906577,
           "company_slug": "customized-energy-solutions",
           "company_name": "Customized Energy Solutions",
@@ -5583,6 +5644,19 @@
           "seniority": "senior",
           "seen_at": "2026-08-17",
           "quote": "Hiểu biết về các tiêu chuẩn và nền tảng bảo mật: ISO27001, PCIDSS, CIS, NIST."
+        },
+        {
+          "job_id": 952108,
+          "company_slug": "viseo",
+          "company_name": "VISEO",
+          "external_id": "cdIX2Fucuc",
+          "title": "Cybersecurity Specialist (Blockchain experience)",
+          "url": "https://techjobs.vn/companies/viseo/jobs/cdIX2Fucuc",
+          "apply_url": "https://viseo.applytojob.com/apply/cdIX2Fucuc/Cybersecurity-Specialist-Blockchain-Experience",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-13",
+          "quote": "Hands-on experience with security frameworks such as NIST, ISO 27001, or CIS Controls."
         }
       ]
     },
@@ -5594,33 +5668,34 @@
       "tier_by_level": {
         "junior": "optional",
         "mid": "recommended",
-        "senior": "recommended"
+        "senior": "recommended",
+        "lead_plus": "recommended"
       },
       "demand": {
-        "jobs_must": 36,
-        "jobs_nice": 7,
-        "jobs_any": 43,
-        "pct_must": 0.115,
-        "pct_any": 0.137,
+        "jobs_must": 40,
+        "jobs_nice": 9,
+        "jobs_any": 49,
+        "pct_must": 0.107,
+        "pct_any": 0.131,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 2,
           "mid": 12,
-          "senior": 20,
-          "lead_plus": 6,
-          "unknown": 2
+          "senior": 23,
+          "lead_plus": 7,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 8,
-          "senior": 19,
-          "lead_plus": 5,
+          "senior": 22,
+          "lead_plus": 6,
           "unknown": 2
         },
         "by_role": {
-          "Security Consultant": 5,
-          "Security Engineer": 31,
+          "Security Consultant": 6,
+          "Security Engineer": 36,
           "Security Tester / Penetration Tester": 3,
           "Application Security Engineer": 2,
           "DevSecOps Engineer": 2
@@ -5628,11 +5703,11 @@
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 26
+            "jobs": 29
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 14
           },
           {
             "city": "remote-worldwide",
@@ -5707,19 +5782,6 @@
           "quote": "Có kinh nghiệm xây dựng các mô hình bảo mật như: Zero Trust Architecture, Secure DevOps (DevSecOps) là lợi thế."
         },
         {
-          "job_id": 3494235,
-          "company_slug": "galaxy-holdings",
-          "company_name": "Galaxy Holdings",
-          "external_id": "16170",
-          "title": "Lead Penetration Tester – Web, API & AI Applications",
-          "url": "https://techjobs.vn/companies/galaxy-holdings/jobs/16170",
-          "apply_url": "https://galaxyholdings.co/en/job/lead-penetration-tester-web-api-ai-applications/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-09-24",
-          "quote": "Advise on application defense architecture: WAF/WAAP, API Gateway, bot and API abuse protection, and Zero Trust principles."
-        },
-        {
           "job_id": 1418382,
           "company_slug": "gft",
           "company_name": "GFT",
@@ -5770,6 +5832,19 @@
           "seniority": "lead_plus",
           "seen_at": "2024-12-18",
           "quote": "Knowledge of security architecture and market-leading security tools"
+        },
+        {
+          "job_id": 1133724,
+          "company_slug": "sungroup",
+          "company_name": "Sun Group",
+          "external_id": "9192",
+          "title": "Network Security Engineer",
+          "url": "https://techjobs.vn/companies/sungroup/jobs/9192",
+          "apply_url": "https://sungroup.talent.vn/job/network-security-engineer-9192",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-12-18",
+          "quote": "Tham gia nâng cao Security Posture , triển khai Security by Design, Zero Trust và các yêu cầu theo NIST/ISO 27001 ."
         }
       ]
     }

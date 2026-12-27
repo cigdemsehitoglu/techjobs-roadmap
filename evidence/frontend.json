@@ -1,27 +1,27 @@
 {
   "schema_version": 2,
   "roadmap": "frontend",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 145,
-  "open_jobs": 49,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 215,
+  "open_jobs": 43,
   "sample": "ok",
-  "companies": 84,
+  "companies": 125,
   "jobs_by_seniority": {
-    "intern_fresher": 8,
-    "junior": 19,
-    "mid": 52,
-    "senior": 49,
-    "lead_plus": 7,
-    "unknown": 10
+    "intern_fresher": 11,
+    "junior": 23,
+    "mid": 58,
+    "senior": 78,
+    "lead_plus": 11,
+    "unknown": 34
   },
   "ranked_levels": [
     "mid",
     "senior"
   ],
   "jobs_by_role": {
-    "Frontend Developer": 144,
-    "Frontend": 1
+    "Frontend Developer": 199,
+    "Frontend": 16
   },
   "topics": {
     "html": {
@@ -34,43 +34,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 91,
-        "jobs_nice": 0,
-        "jobs_any": 91,
-        "pct_must": 0.628,
-        "pct_any": 0.628,
+        "jobs_must": 128,
+        "jobs_nice": 1,
+        "jobs_any": 129,
+        "pct_must": 0.595,
+        "pct_any": 0.6,
         "by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 36,
-          "senior": 26,
+          "junior": 15,
+          "mid": 40,
+          "senior": 42,
           "lead_plus": 5,
-          "unknown": 5
+          "unknown": 21
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 36,
-          "senior": 26,
+          "junior": 15,
+          "mid": 40,
+          "senior": 42,
           "lead_plus": 5,
-          "unknown": 5
+          "unknown": 20
         },
         "by_role": {
-          "Frontend Developer": 90,
-          "Frontend": 1
+          "Frontend Developer": 124,
+          "Frontend": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 43
+            "jobs": 63
           },
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 44
           },
           {
-            "city": "singapore",
-            "jobs": 3
+            "city": "da-nang",
+            "jobs": 6
           }
         ]
       },
@@ -167,32 +167,6 @@
           "quote": "Strong knowledge of JavaScript, HTML5, CSS, and Single Page Application development."
         },
         {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức hoặc kinh nghiệm sử dụng các công nghệ phát triển Web như HTML, CSS, JavaScript/TypeScript và một trong các framework/library như React, Vue.js, Angular là một lợi thế."
-        },
-        {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "Strong experience with ES6, TypeScript, React, HTML, CSS."
-        },
-        {
           "job_id": 3991376,
           "company_slug": "gap-global",
           "company_name": "GAP GLOBAL",
@@ -204,6 +178,32 @@
           "seniority": "mid",
           "seen_at": "2026-10-29",
           "quote": "JavaScript (ES6+), HTML5, CSS3"
+        },
+        {
+          "job_id": 3974435,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "senior-frontend-engineer",
+          "title": "Senior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/senior-frontend-engineer",
+          "apply_url": "https://vinrobotics.net/career/senior-frontend-engineer",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-10-23",
+          "quote": "Strong proficiency in HTML, CSS, JavaScript/TypeScript, and modern frameworks such as React, Vue.js, or Angular."
+        },
+        {
+          "job_id": 3943616,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "3320",
+          "title": "Frontend Developer (Angular)",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3320",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/frontend-developer/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-10",
+          "quote": "At least 3 years of Frontend development experience with Angular 6+, HTML, JavaScript, TypeScript, CSS, and ReactJS."
         }
       ]
     },
@@ -217,43 +217,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 92,
-        "jobs_nice": 0,
-        "jobs_any": 92,
-        "pct_must": 0.634,
-        "pct_any": 0.634,
+        "jobs_must": 129,
+        "jobs_nice": 1,
+        "jobs_any": 130,
+        "pct_must": 0.6,
+        "pct_any": 0.605,
         "by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 36,
-          "senior": 27,
+          "junior": 15,
+          "mid": 40,
+          "senior": 43,
           "lead_plus": 5,
-          "unknown": 5
+          "unknown": 21
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 36,
-          "senior": 27,
+          "junior": 15,
+          "mid": 40,
+          "senior": 43,
           "lead_plus": 5,
-          "unknown": 5
+          "unknown": 20
         },
         "by_role": {
-          "Frontend Developer": 91,
-          "Frontend": 1
+          "Frontend Developer": 125,
+          "Frontend": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 43
+            "jobs": 63
           },
           {
             "city": "hanoi",
-            "jobs": 32
+            "jobs": 44
           },
           {
-            "city": "singapore",
-            "jobs": 3
+            "city": "da-nang",
+            "jobs": 6
           }
         ]
       },
@@ -363,30 +363,30 @@
           "quote": "Strong knowledge of JavaScript, HTML5, CSS, and Single Page Application development."
         },
         {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
+          "job_id": 3991376,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "71",
+          "title": "Frontend Developer",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/71",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/frontend-developer-71",
           "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức hoặc kinh nghiệm sử dụng các công nghệ phát triển Web như HTML, CSS, JavaScript/TypeScript và một trong các framework/library như React, Vue.js, Angular là một lợi thế."
+          "seniority": "mid",
+          "seen_at": "2026-10-29",
+          "quote": "JavaScript (ES6+), HTML5, CSS3"
         },
         {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
+          "job_id": 3974435,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "senior-frontend-engineer",
+          "title": "Senior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/senior-frontend-engineer",
+          "apply_url": "https://vinrobotics.net/career/senior-frontend-engineer",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "You will have good experience of building sleek user interfaces on top of RESTful web APIs, using React, JavaScript, CSS."
+          "seen_at": "2026-10-23",
+          "quote": "Strong proficiency in HTML, CSS, JavaScript/TypeScript, and modern frameworks such as React, Vue.js, or Angular."
         }
       ]
     },
@@ -400,43 +400,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 96,
-        "jobs_nice": 0,
-        "jobs_any": 96,
-        "pct_must": 0.662,
-        "pct_any": 0.662,
+        "jobs_must": 140,
+        "jobs_nice": 1,
+        "jobs_any": 141,
+        "pct_must": 0.651,
+        "pct_any": 0.656,
         "by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 38,
-          "senior": 31,
-          "lead_plus": 3,
-          "unknown": 5
+          "junior": 16,
+          "mid": 42,
+          "senior": 50,
+          "lead_plus": 5,
+          "unknown": 22
         },
         "must_by_seniority": {
           "intern_fresher": 6,
-          "junior": 13,
-          "mid": 38,
-          "senior": 31,
-          "lead_plus": 3,
-          "unknown": 5
+          "junior": 16,
+          "mid": 42,
+          "senior": 50,
+          "lead_plus": 5,
+          "unknown": 21
         },
         "by_role": {
-          "Frontend Developer": 95,
-          "Frontend": 1
+          "Frontend Developer": 135,
+          "Frontend": 6
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 48
+            "jobs": 76
           },
           {
             "city": "hanoi",
-            "jobs": 28
+            "jobs": 40
           },
           {
             "city": "da-nang",
-            "jobs": 3
+            "jobs": 7
           }
         ]
       },
@@ -507,19 +507,6 @@
           "quote": "At least 1 year of JavaScript framework experience required."
         },
         {
-          "job_id": 4062845,
-          "company_slug": "workday-inc",
-          "company_name": "Workday",
-          "external_id": "JR-0111564",
-          "title": "Software Development Engineer (Front-end) - Da Nang",
-          "url": "https://techjobs.vn/companies/workday-inc/jobs/JR-0111564",
-          "apply_url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/VietnamDa-Nang/Software-Development-Engineer--Front-end----Da-Nang_JR-0111564",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "You will work with a global team, use modern JavaScript frameworks (with a strong focus on VueJS), and have opportunities to contribute to AI-powered features."
-        },
-        {
           "job_id": 4049155,
           "company_slug": "code-leap",
           "company_name": "Code Leap",
@@ -570,6 +557,19 @@
           "seniority": "mid",
           "seen_at": "2026-11-16",
           "quote": "Strong knowledge of JavaScript, HTML5, CSS, and Single Page Application development."
+        },
+        {
+          "job_id": 3991376,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "71",
+          "title": "Frontend Developer",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/71",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/frontend-developer-71",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-29",
+          "quote": "JavaScript (ES6+), HTML5, CSS3"
         }
       ]
     },
@@ -583,42 +583,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 61,
-        "jobs_nice": 2,
-        "jobs_any": 63,
-        "pct_must": 0.421,
-        "pct_any": 0.434,
+        "jobs_must": 86,
+        "jobs_nice": 5,
+        "jobs_any": 91,
+        "pct_must": 0.4,
+        "pct_any": 0.423,
         "by_seniority": {
-          "intern_fresher": 6,
-          "junior": 10,
-          "mid": 25,
-          "senior": 14,
-          "lead_plus": 4,
-          "unknown": 4
+          "intern_fresher": 7,
+          "junior": 12,
+          "mid": 28,
+          "senior": 25,
+          "lead_plus": 5,
+          "unknown": 14
         },
         "must_by_seniority": {
-          "intern_fresher": 6,
-          "junior": 10,
-          "mid": 24,
-          "senior": 13,
-          "lead_plus": 4,
-          "unknown": 4
+          "intern_fresher": 7,
+          "junior": 12,
+          "mid": 27,
+          "senior": 23,
+          "lead_plus": 5,
+          "unknown": 12
         },
         "by_role": {
-          "Frontend Developer": 63
+          "Frontend Developer": 87,
+          "Frontend": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 28
+            "jobs": 42
           },
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 32
           },
           {
-            "city": "can-tho",
-            "jobs": 2
+            "city": "da-nang",
+            "jobs": 5
           }
         ]
       },
@@ -663,19 +664,6 @@
           "quote": "Deep familiarity with Git and collaborative workflows (GitHub or GitLab)."
         },
         {
-          "job_id": 4062845,
-          "company_slug": "workday-inc",
-          "company_name": "Workday",
-          "external_id": "JR-0111564",
-          "title": "Software Development Engineer (Front-end) - Da Nang",
-          "url": "https://techjobs.vn/companies/workday-inc/jobs/JR-0111564",
-          "apply_url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/VietnamDa-Nang/Software-Development-Engineer--Front-end----Da-Nang_JR-0111564",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Hands-on experience with source control management tools (e.g., Git), including branching, pull request workflows, and resolving merge conflicts in a collaborative codebase."
-        },
-        {
           "job_id": 4049296,
           "company_slug": "persol-career-tech-studio-vietnam",
           "company_name": "Persol Career Tech Studio Vietnam",
@@ -700,19 +688,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-17",
           "quote": "- Biết sử dụng Git, Maven, công cụ quản lý lỗi và một trong các công cụ lập trình IntelliJ, Visual Studio Code, Atom."
-        },
-        {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức sử dụng Git/GitHub/GitLab và quy trình quản lý source code."
         },
         {
           "job_id": 3974435,
@@ -752,6 +727,32 @@
           "seniority": "lead_plus",
           "seen_at": "2026-09-22",
           "quote": "Build & Deployment: Proficiency with Git-based workflows, and CI/CD (GitHub Actions/GitLab CI/Jenkins) with quality gates."
+        },
+        {
+          "job_id": 3790,
+          "company_slug": "techcombank",
+          "company_name": "Techcombank",
+          "external_id": "57895044",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/57895044",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/57895044/",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-07-30",
+          "quote": "Experience working in a source control environment such as GIT or TFVC"
+        },
+        {
+          "job_id": 3912575,
+          "company_slug": "akkuro",
+          "company_name": "Akkuro",
+          "external_id": "front-end-developer-1",
+          "title": "Front-end Developer",
+          "url": "https://techjobs.vn/companies/akkuro/jobs/front-end-developer-1",
+          "apply_url": "https://akkuro.com/company/careers/front-end-developer-1",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2025-11-03",
+          "quote": "Familiarity with version control systems such as Git"
         }
       ]
     },
@@ -765,39 +766,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 87,
+        "jobs_must": 124,
         "jobs_nice": 5,
-        "jobs_any": 92,
-        "pct_must": 0.6,
-        "pct_any": 0.634,
+        "jobs_any": 129,
+        "pct_must": 0.577,
+        "pct_any": 0.6,
         "by_seniority": {
           "intern_fresher": 3,
-          "junior": 11,
-          "mid": 34,
-          "senior": 33,
-          "lead_plus": 6,
-          "unknown": 5
+          "junior": 14,
+          "mid": 36,
+          "senior": 48,
+          "lead_plus": 10,
+          "unknown": 18
         },
         "must_by_seniority": {
           "intern_fresher": 2,
-          "junior": 10,
-          "mid": 34,
-          "senior": 32,
-          "lead_plus": 6,
-          "unknown": 3
+          "junior": 13,
+          "mid": 36,
+          "senior": 47,
+          "lead_plus": 10,
+          "unknown": 16
         },
         "by_role": {
-          "Frontend Developer": 91,
-          "Frontend": 1
+          "Frontend Developer": 125,
+          "Frontend": 4
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 52
+            "jobs": 76
           },
           {
             "city": "hanoi",
-            "jobs": 25
+            "jobs": 33
           },
           {
             "city": "singapore",
@@ -898,32 +899,6 @@
           "quote": "3+ years of software development experience, with strong focus on frontend development using Angular and TypeScript."
         },
         {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
-          "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức hoặc kinh nghiệm sử dụng các công nghệ phát triển Web như HTML, CSS, JavaScript/TypeScript và một trong các framework/library như React, Vue.js, Angular là một lợi thế."
-        },
-        {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "Strong experience with ES6, TypeScript, React, HTML, CSS."
-        },
-        {
           "job_id": 3974435,
           "company_slug": "vinrobotics",
           "company_name": "VinRobotics",
@@ -935,6 +910,32 @@
           "seniority": "senior",
           "seen_at": "2026-10-23",
           "quote": "Strong proficiency in HTML, CSS, JavaScript/TypeScript, and modern frameworks such as React, Vue.js, or Angular."
+        },
+        {
+          "job_id": 3974673,
+          "company_slug": "qts-smart-software",
+          "company_name": "QTS Smart Software",
+          "external_id": "middle-senior-frontend-developer-job-description",
+          "title": "Middle Senior Frontend Developer",
+          "url": "https://techjobs.vn/companies/qts-smart-software/jobs/middle-senior-frontend-developer-job-description",
+          "apply_url": "https://qts-smartsoftware.vn/2024/09/23/middle-senior-frontend-developer-job-description/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-23",
+          "quote": "Experience working with Typescript."
+        },
+        {
+          "job_id": 3943616,
+          "company_slug": "viettel-cyber-security",
+          "company_name": "Viettel Cyber Security",
+          "external_id": "3320",
+          "title": "Frontend Developer (Angular)",
+          "url": "https://techjobs.vn/companies/viettel-cyber-security/jobs/3320",
+          "apply_url": "https://tuyendung.viettelsecurity.com/job/frontend-developer/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-10",
+          "quote": "At least 3 years of Frontend development experience with Angular 6+, HTML, JavaScript, TypeScript, CSS, and ReactJS."
         }
       ]
     },
@@ -948,42 +949,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 98,
-        "jobs_nice": 5,
-        "jobs_any": 103,
-        "pct_must": 0.676,
-        "pct_any": 0.71,
+        "jobs_must": 139,
+        "jobs_nice": 10,
+        "jobs_any": 149,
+        "pct_must": 0.647,
+        "pct_any": 0.693,
         "by_seniority": {
-          "intern_fresher": 4,
-          "junior": 14,
-          "mid": 40,
-          "senior": 34,
-          "lead_plus": 6,
-          "unknown": 5
+          "intern_fresher": 5,
+          "junior": 17,
+          "mid": 45,
+          "senior": 51,
+          "lead_plus": 10,
+          "unknown": 21
         },
         "must_by_seniority": {
-          "intern_fresher": 3,
-          "junior": 14,
-          "mid": 37,
-          "senior": 34,
-          "lead_plus": 5,
-          "unknown": 5
+          "intern_fresher": 4,
+          "junior": 17,
+          "mid": 42,
+          "senior": 49,
+          "lead_plus": 7,
+          "unknown": 20
         },
         "by_role": {
-          "Frontend Developer": 103
+          "Frontend Developer": 144,
+          "Frontend": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 57
+            "jobs": 83
           },
           {
             "city": "hanoi",
-            "jobs": 29
+            "jobs": 44
           },
           {
-            "city": "singapore",
-            "jobs": 4
+            "city": "da-nang",
+            "jobs": 5
           }
         ]
       },
@@ -1080,19 +1082,6 @@
           "quote": "- Thành thạo React.js và Vue.js - có thể linh hoạt chuyển đổi giữa hai framework."
         },
         {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "You will have good experience of building sleek user interfaces on top of RESTful web APIs, using React, JavaScript, CSS."
-        },
-        {
           "job_id": 3991376,
           "company_slug": "gap-global",
           "company_name": "GAP GLOBAL",
@@ -1117,6 +1106,19 @@
           "seniority": "senior",
           "seen_at": "2026-10-23",
           "quote": "Strong proficiency in HTML, CSS, JavaScript/TypeScript, and modern frameworks such as React, Vue.js, or Angular."
+        },
+        {
+          "job_id": 3974673,
+          "company_slug": "qts-smart-software",
+          "company_name": "QTS Smart Software",
+          "external_id": "middle-senior-frontend-developer-job-description",
+          "title": "Middle Senior Frontend Developer",
+          "url": "https://techjobs.vn/companies/qts-smart-software/jobs/middle-senior-frontend-developer-job-description",
+          "apply_url": "https://qts-smartsoftware.vn/2024/09/23/middle-senior-frontend-developer-job-description/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-23",
+          "quote": "Experience working with ReactJS."
         }
       ]
     },
@@ -1130,42 +1132,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 51,
-        "jobs_nice": 8,
-        "jobs_any": 59,
-        "pct_must": 0.352,
-        "pct_any": 0.407,
+        "jobs_must": 66,
+        "jobs_nice": 14,
+        "jobs_any": 80,
+        "pct_must": 0.307,
+        "pct_any": 0.372,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 6,
-          "mid": 22,
-          "senior": 22,
-          "lead_plus": 3,
-          "unknown": 4
+          "junior": 7,
+          "mid": 24,
+          "senior": 29,
+          "lead_plus": 4,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 6,
-          "mid": 19,
-          "senior": 20,
+          "junior": 7,
+          "mid": 21,
+          "senior": 26,
           "lead_plus": 2,
-          "unknown": 3
+          "unknown": 9
         },
         "by_role": {
-          "Frontend Developer": 59
+          "Frontend Developer": 75,
+          "Frontend": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 29
+            "jobs": 40
           },
           {
             "city": "hanoi",
-            "jobs": 18
+            "jobs": 24
           },
           {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 3
+            "city": "da-nang",
+            "jobs": 4
           }
         ]
       },
@@ -1275,17 +1278,17 @@
           "quote": "Frameworks: Extensive experience with React, Angular, or Vue.js, including state management (e.g., Redux, MobX). React proficiency building reusable, stateful components and hooks; strong command of state management."
         },
         {
-          "job_id": 3787,
+          "job_id": 3790,
           "company_slug": "techcombank",
           "company_name": "Techcombank",
-          "external_id": "4373344",
-          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
+          "external_id": "57895044",
+          "title": "Senior Officer, Software Engineering (40001157) (TP. Ha Noi, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/57895044",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Officer%2C-Software-Engineering-%2840001157%29/57895044/",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-07-30",
-          "quote": "6 to 8 years Experience with AngularJS"
+          "quote": "Experience working with popular JavaScript frameworks and libraries (AngularJS, Vue, jQuery)"
         },
         {
           "job_id": 2994934,
@@ -1312,39 +1315,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 31,
-        "jobs_nice": 9,
-        "jobs_any": 40,
-        "pct_must": 0.214,
-        "pct_any": 0.276,
+        "jobs_must": 43,
+        "jobs_nice": 14,
+        "jobs_any": 57,
+        "pct_must": 0.2,
+        "pct_any": 0.265,
         "by_seniority": {
           "intern_fresher": 4,
-          "junior": 7,
+          "junior": 8,
           "mid": 11,
-          "senior": 12,
-          "lead_plus": 4,
-          "unknown": 2
+          "senior": 16,
+          "lead_plus": 6,
+          "unknown": 12
         },
         "must_by_seniority": {
           "intern_fresher": 3,
-          "junior": 6,
+          "junior": 7,
           "mid": 8,
-          "senior": 10,
-          "lead_plus": 3,
-          "unknown": 1
+          "senior": 14,
+          "lead_plus": 4,
+          "unknown": 7
         },
         "by_role": {
-          "Frontend Developer": 39,
-          "Frontend": 1
+          "Frontend Developer": 54,
+          "Frontend": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 26
           },
           {
             "city": "hanoi",
-            "jobs": 14
+            "jobs": 21
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -1365,19 +1368,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-28",
           "quote": "Experience with at least one JavaScript framework (Angular, React, Vue, jQuery, etc.);"
-        },
-        {
-          "job_id": 4062845,
-          "company_slug": "workday-inc",
-          "company_name": "Workday",
-          "external_id": "JR-0111564",
-          "title": "Software Development Engineer (Front-end) - Da Nang",
-          "url": "https://techjobs.vn/companies/workday-inc/jobs/JR-0111564",
-          "apply_url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/VietnamDa-Nang/Software-Development-Engineer--Front-end----Da-Nang_JR-0111564",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "You will work with a global team, use modern JavaScript frameworks (with a strong focus on VueJS), and have opportunities to contribute to AI-powered features."
         },
         {
           "job_id": 4039820,
@@ -1458,19 +1448,6 @@
           "quote": "Proficiency in front-end frameworks (React, Vue, TypeScript) and development models (MVC, MVVM), with an understanding of virtual DOM principles."
         },
         {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
-          "kind": "nice",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức hoặc kinh nghiệm sử dụng các công nghệ phát triển Web như HTML, CSS, JavaScript/TypeScript và một trong các framework/library như React, Vue.js, Angular là một lợi thế."
-        },
-        {
           "job_id": 3974673,
           "company_slug": "qts-smart-software",
           "company_name": "QTS Smart Software",
@@ -1482,6 +1459,32 @@
           "seniority": "mid",
           "seen_at": "2026-10-23",
           "quote": "Experience working with VueJS is a plus."
+        },
+        {
+          "job_id": 2127980,
+          "company_slug": "symbotic",
+          "company_name": "Symbotic",
+          "external_id": "R7894",
+          "title": "3D Web Engineer (Three.js, WebGL, WebGPU)",
+          "url": "https://techjobs.vn/companies/symbotic/jobs/R7894",
+          "apply_url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/VNM-Ho-Chi-Minh/XMLNAME-3D-Web-Engineer--Threejs--WebGL--WebGPU-_R7894",
+          "kind": "nice",
+          "seniority": "mid",
+          "seen_at": "2026-09-03",
+          "quote": "Having experience with modern frontend frameworks such as React, Vue.js, Angular, or similar technologies is a plus."
+        },
+        {
+          "job_id": 1186152,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-senior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Senior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-senior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-senior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-08-17",
+          "quote": "Expert-level proficiency in JavaScript/TypeScript and modern frameworks (React, Vue.js, or Angular)"
         }
       ]
     },
@@ -1495,38 +1498,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 0,
-        "jobs_any": 12,
-        "pct_must": 0.083,
-        "pct_any": 0.083,
+        "jobs_must": 15,
+        "jobs_nice": 1,
+        "jobs_any": 16,
+        "pct_must": 0.07,
+        "pct_any": 0.074,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 4,
-          "senior": 5,
+          "senior": 8,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 4,
-          "senior": 5,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Frontend Developer": 12
+          "Frontend Developer": 14,
+          "Frontend": 2
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 5
+            "city": "ho-chi-minh-city",
+            "jobs": 8
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 5
+            "city": "hanoi",
+            "jobs": 6
           },
           {
             "city": "da-nang",
@@ -1547,19 +1551,6 @@
           "seniority": "junior",
           "seen_at": "2026-11-28",
           "quote": "Experience with at least one JavaScript framework (Angular, React, Vue, jQuery, etc.);"
-        },
-        {
-          "job_id": 3787,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "4373344",
-          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "Expert in any one of the modern JavaScript MV-VM/MVC frameworks (AngularJS, JQuery, NodeJS, GruntJS)"
         },
         {
           "job_id": 3790,
@@ -1599,38 +1590,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 21,
-        "jobs_nice": 11,
-        "jobs_any": 32,
-        "pct_must": 0.145,
-        "pct_any": 0.221,
+        "jobs_must": 29,
+        "jobs_nice": 13,
+        "jobs_any": 42,
+        "pct_must": 0.135,
+        "pct_any": 0.195,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 6,
-          "mid": 13,
-          "senior": 9,
-          "lead_plus": 0,
-          "unknown": 3
+          "mid": 14,
+          "senior": 14,
+          "lead_plus": 1,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
-          "mid": 8,
-          "senior": 6,
-          "lead_plus": 0,
-          "unknown": 2
+          "mid": 9,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
-          "Frontend Developer": 32
+          "Frontend Developer": 40,
+          "Frontend": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 20
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 15
           },
           {
             "city": "can-tho",
@@ -1703,19 +1695,6 @@
           "seniority": "mid",
           "seen_at": "2026-11-21",
           "quote": "Experience with Next.js"
-        },
-        {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "Knowledge of Next.js, Google Maps or Leaflet, GIS systems, AWS, Kubernetes, or similar systems."
         }
       ]
     },
@@ -1729,38 +1708,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 41,
-        "jobs_nice": 8,
-        "jobs_any": 49,
-        "pct_must": 0.283,
-        "pct_any": 0.338,
+        "jobs_must": 56,
+        "jobs_nice": 11,
+        "jobs_any": 67,
+        "pct_must": 0.26,
+        "pct_any": 0.312,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 3,
-          "mid": 20,
-          "senior": 19,
-          "lead_plus": 3,
-          "unknown": 3
+          "junior": 5,
+          "mid": 23,
+          "senior": 24,
+          "lead_plus": 4,
+          "unknown": 10
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 3,
-          "mid": 15,
-          "senior": 17,
-          "lead_plus": 3,
-          "unknown": 2
+          "junior": 5,
+          "mid": 17,
+          "senior": 21,
+          "lead_plus": 4,
+          "unknown": 8
         },
         "by_role": {
-          "Frontend Developer": 49
+          "Frontend Developer": 66,
+          "Frontend": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 30
+            "jobs": 42
           },
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 16
           },
           {
             "city": "can-tho",
@@ -1911,39 +1891,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 23,
-        "jobs_nice": 5,
-        "jobs_any": 28,
-        "pct_must": 0.159,
-        "pct_any": 0.193,
+        "jobs_must": 28,
+        "jobs_nice": 8,
+        "jobs_any": 36,
+        "pct_must": 0.13,
+        "pct_any": 0.167,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 6,
-          "senior": 19,
-          "lead_plus": 0,
-          "unknown": 2
+          "senior": 22,
+          "lead_plus": 1,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
+          "junior": 2,
           "mid": 5,
-          "senior": 16,
-          "lead_plus": 0,
-          "unknown": 1
+          "senior": 18,
+          "lead_plus": 1,
+          "unknown": 2
         },
         "by_role": {
-          "Frontend Developer": 27,
+          "Frontend Developer": 35,
           "Frontend": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 15
+            "jobs": 17
           },
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 15
           },
           {
             "city": "singapore",
@@ -1979,17 +1959,17 @@
           "quote": "Build Infrastructure (Senior Only): Customize and optimize the build pipeline (Vite, Webpack). Manage bundle efficiency, environment configurations, and the transpilation layer (e.g., Babel)."
         },
         {
-          "job_id": 3787,
+          "job_id": 3791,
           "company_slug": "techcombank",
           "company_name": "Techcombank",
-          "external_id": "4373344",
-          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
+          "external_id": "57895144",
+          "title": "Chuyên viên Cao cấp Phát triển Phần mềm (40001157) (TP. Hà Nội, VN)",
+          "url": "https://techjobs.vn/companies/techcombank/jobs/57895144",
+          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-Cao-c%E1%BA%A5p-Ph%C3%A1t-tri%E1%BB%83n-Ph%E1%BA%A7n-m%E1%BB%81m-%2840001157%29/57895144/",
           "kind": "must",
           "seniority": "senior",
           "seen_at": "2026-07-30",
-          "quote": "Experience in JavaScript build tools like grunt or gulp"
+          "quote": "Có kinh nghiệm về các công cụ xây dựng JavaScript như grunt hoặc gulp"
         },
         {
           "job_id": 2994918,
@@ -2016,19 +1996,6 @@
           "seniority": "senior",
           "seen_at": "2023-02-27",
           "quote": "Experience with a preprocessor(gulp, grunt and others)"
-        },
-        {
-          "job_id": 3791,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "57895144",
-          "title": "Chuyên viên Cao cấp Phát triển Phần mềm (40001157) (TP. Hà Nội, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/57895144",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-H%C3%A0-N%E1%BB%99i-Chuy%C3%AAn-vi%C3%AAn-Cao-c%E1%BA%A5p-Ph%C3%A1t-tri%E1%BB%83n-Ph%E1%BA%A7n-m%E1%BB%81m-%2840001157%29/57895144/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "Có kinh nghiệm về các công cụ xây dựng JavaScript như grunt hoặc gulp"
         }
       ]
     },
@@ -2043,39 +2010,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 77,
-        "jobs_nice": 5,
-        "jobs_any": 82,
-        "pct_must": 0.531,
-        "pct_any": 0.566,
+        "jobs_must": 106,
+        "jobs_nice": 7,
+        "jobs_any": 113,
+        "pct_must": 0.493,
+        "pct_any": 0.526,
         "by_seniority": {
-          "intern_fresher": 4,
-          "junior": 10,
-          "mid": 33,
-          "senior": 30,
-          "lead_plus": 1,
-          "unknown": 4
+          "intern_fresher": 5,
+          "junior": 12,
+          "mid": 34,
+          "senior": 46,
+          "lead_plus": 2,
+          "unknown": 14
         },
         "must_by_seniority": {
-          "intern_fresher": 4,
-          "junior": 10,
-          "mid": 31,
-          "senior": 27,
-          "lead_plus": 1,
-          "unknown": 4
+          "intern_fresher": 5,
+          "junior": 12,
+          "mid": 32,
+          "senior": 42,
+          "lead_plus": 2,
+          "unknown": 13
         },
         "by_role": {
-          "Frontend Developer": 81,
-          "Frontend": 1
+          "Frontend Developer": 106,
+          "Frontend": 7
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 40
+            "jobs": 61
           },
           {
             "city": "hanoi",
-            "jobs": 29
+            "jobs": 38
           },
           {
             "city": "can-tho",
@@ -2122,19 +2089,6 @@
           "seniority": "junior",
           "seen_at": "2026-12-07",
           "quote": "Basic understanding of RESTful APIs and frontend-backend integration."
-        },
-        {
-          "job_id": 4062845,
-          "company_slug": "workday-inc",
-          "company_name": "Workday",
-          "external_id": "JR-0111564",
-          "title": "Software Development Engineer (Front-end) - Da Nang",
-          "url": "https://techjobs.vn/companies/workday-inc/jobs/JR-0111564",
-          "apply_url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/VietnamDa-Nang/Software-Development-Engineer--Front-end----Da-Nang_JR-0111564",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Integrate backend and optional AI-related APIs into intuitive, reliable front-end experiences."
         },
         {
           "job_id": 4049155,
@@ -2189,30 +2143,43 @@
           "quote": "- Làm qua các công nghệ: XML, SOAP, JSON, Rest."
         },
         {
-          "job_id": 4021238,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "181",
-          "title": "Intern Web Developer",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/181",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/intern-web-developer-ha-noi",
+          "job_id": 3991376,
+          "company_slug": "gap-global",
+          "company_name": "GAP GLOBAL",
+          "external_id": "71",
+          "title": "Frontend Developer",
+          "url": "https://techjobs.vn/companies/gap-global/jobs/71",
+          "apply_url": "https://hrm.gapsoftware.asia/gap/job/frontend-developer-71",
           "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-11-10",
-          "quote": "Có kiến thức cơ bản về REST API, JSON, HTTP và cách Frontend giao tiếp với Backend."
+          "seniority": "mid",
+          "seen_at": "2026-10-29",
+          "quote": "Có kinh nghiệm làm việc với RESTful API."
         },
         {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
+          "job_id": 3974435,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "senior-frontend-engineer",
+          "title": "Senior Frontend Engineer",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/senior-frontend-engineer",
+          "apply_url": "https://vinrobotics.net/career/senior-frontend-engineer",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "You will have good experience of building sleek user interfaces on top of RESTful web APIs, using React, JavaScript, CSS."
+          "seen_at": "2026-10-23",
+          "quote": "Solid experience with state management, API integration (REST/WebSocket), and frontend testing."
+        },
+        {
+          "job_id": 3974673,
+          "company_slug": "qts-smart-software",
+          "company_name": "QTS Smart Software",
+          "external_id": "middle-senior-frontend-developer-job-description",
+          "title": "Middle Senior Frontend Developer",
+          "url": "https://techjobs.vn/companies/qts-smart-software/jobs/middle-senior-frontend-developer-job-description",
+          "apply_url": "https://qts-smartsoftware.vn/2024/09/23/middle-senior-frontend-developer-job-description/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-10-23",
+          "quote": "Experience working with Restful APIs."
         }
       ]
     },
@@ -2226,43 +2193,43 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 15,
-        "jobs_nice": 6,
-        "jobs_any": 21,
-        "pct_must": 0.103,
-        "pct_any": 0.145,
+        "jobs_must": 19,
+        "jobs_nice": 10,
+        "jobs_any": 29,
+        "pct_must": 0.088,
+        "pct_any": 0.135,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
-          "mid": 8,
-          "senior": 10,
+          "junior": 3,
+          "mid": 9,
+          "senior": 15,
           "lead_plus": 0,
           "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 3,
           "mid": 6,
-          "senior": 6,
+          "senior": 8,
           "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
-          "Frontend Developer": 20,
-          "Frontend": 1
+          "Frontend Developer": 27,
+          "Frontend": 2
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 9
+            "city": "ho-chi-minh-city",
+            "jobs": 14
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 9
+            "city": "hanoi",
+            "jobs": 11
           },
           {
             "city": "da-nang",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -2305,38 +2272,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 47,
-        "jobs_nice": 2,
-        "jobs_any": 49,
-        "pct_must": 0.324,
-        "pct_any": 0.338,
+        "jobs_must": 60,
+        "jobs_nice": 3,
+        "jobs_any": 63,
+        "pct_must": 0.279,
+        "pct_any": 0.293,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 7,
+          "intern_fresher": 2,
+          "junior": 8,
           "mid": 19,
-          "senior": 15,
-          "lead_plus": 2,
-          "unknown": 5
+          "senior": 20,
+          "lead_plus": 1,
+          "unknown": 13
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 7,
+          "intern_fresher": 2,
+          "junior": 8,
           "mid": 18,
-          "senior": 15,
-          "lead_plus": 2,
-          "unknown": 4
+          "senior": 19,
+          "lead_plus": 1,
+          "unknown": 12
         },
         "by_role": {
-          "Frontend Developer": 49
+          "Frontend Developer": 62,
+          "Frontend": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 22
+            "jobs": 28
           },
           {
             "city": "hanoi",
-            "jobs": 17
+            "jobs": 23
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2370,19 +2338,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-08",
           "quote": "Extend the Digital Banking platform to support new products (loans, savings, investments) with responsive and accessible UI components."
-        },
-        {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "Solid track record of building responsive sites for desktop, tablet and mobile."
         },
         {
           "job_id": 3943616,
@@ -2424,19 +2379,6 @@
           "quote": "Strong understanding of responsive design principles and techniques"
         },
         {
-          "job_id": 3787,
-          "company_slug": "techcombank",
-          "company_name": "Techcombank",
-          "external_id": "4373344",
-          "title": "Senior Engineer, Back End Development 1 1 (TP. Ha Noi, VN)",
-          "url": "https://techjobs.vn/companies/techcombank/jobs/4373344",
-          "apply_url": "https://www.techcombankjobs.com/job/TP_-Ha-Noi-Senior-Engineer%2C-Back-End-Development-1-1/4373344/",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-30",
-          "quote": "Strong expertise with HTML, CSS, and writing cross-browser compatible code."
-        },
-        {
           "job_id": 3912575,
           "company_slug": "akkuro",
           "company_name": "Akkuro",
@@ -2474,6 +2416,32 @@
           "seniority": "unknown",
           "seen_at": "2025-01-15",
           "quote": "Understanding of responsive web design and web accessibility"
+        },
+        {
+          "job_id": 1513049,
+          "company_slug": "colonial-surety",
+          "company_name": "Colonial Surety Company",
+          "external_id": "breezy-050e6666bbc8",
+          "title": "Frontend Angular Developer - VN",
+          "url": "https://techjobs.vn/companies/colonial-surety/jobs/breezy-050e6666bbc8",
+          "apply_url": "https://colonial-surety-company.breezy.hr/p/050e6666bbc8-frontend-angular-developer-vn",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2023-02-27",
+          "quote": "Minimum 2+ years of front-end focused web development including mobile-first development and familiarity with cross-browser compatibility"
+        },
+        {
+          "job_id": 1186157,
+          "company_slug": "vinrobotics",
+          "company_name": "VinRobotics",
+          "external_id": "fasd-junior-frontend-engineer-robotics-platform",
+          "title": "[FASD] Junior Frontend Engineer - Robotics Platform",
+          "url": "https://techjobs.vn/companies/vinrobotics/jobs/fasd-junior-frontend-engineer-robotics-platform",
+          "apply_url": "https://vinrobotics.net/career/fasd-junior-frontend-engineer-robotics-platform",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-08-17",
+          "quote": "Experience with HTML5, CSS3, and responsive design principles"
         }
       ]
     },
@@ -2487,38 +2455,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 26,
-        "jobs_nice": 5,
-        "jobs_any": 31,
-        "pct_must": 0.179,
-        "pct_any": 0.214,
+        "jobs_must": 30,
+        "jobs_nice": 7,
+        "jobs_any": 37,
+        "pct_must": 0.14,
+        "pct_any": 0.172,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
           "mid": 9,
-          "senior": 14,
-          "lead_plus": 3,
-          "unknown": 1
+          "senior": 17,
+          "lead_plus": 5,
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
           "mid": 6,
-          "senior": 12,
+          "senior": 15,
           "lead_plus": 3,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Frontend Developer": 31
+          "Frontend Developer": 37
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 16
+            "jobs": 19
           },
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 13
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2644,38 +2612,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 29,
-        "jobs_nice": 14,
-        "jobs_any": 43,
-        "pct_must": 0.2,
-        "pct_any": 0.297,
+        "jobs_must": 36,
+        "jobs_nice": 18,
+        "jobs_any": 54,
+        "pct_must": 0.167,
+        "pct_any": 0.251,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 5,
           "mid": 19,
-          "senior": 14,
-          "lead_plus": 4,
-          "unknown": 3
+          "senior": 17,
+          "lead_plus": 7,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 3,
+          "junior": 5,
           "mid": 12,
-          "senior": 8,
-          "lead_plus": 4,
-          "unknown": 2
+          "senior": 9,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "by_role": {
-          "Frontend Developer": 43
+          "Frontend Developer": 53,
+          "Frontend": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 31
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 16
           },
           {
             "city": "singapore",
@@ -2801,38 +2770,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 34,
-        "jobs_nice": 6,
-        "jobs_any": 40,
-        "pct_must": 0.234,
-        "pct_any": 0.276,
+        "jobs_must": 45,
+        "jobs_nice": 9,
+        "jobs_any": 54,
+        "pct_must": 0.209,
+        "pct_any": 0.251,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 4,
+          "intern_fresher": 2,
+          "junior": 6,
           "mid": 11,
-          "senior": 15,
-          "lead_plus": 5,
-          "unknown": 4
+          "senior": 21,
+          "lead_plus": 7,
+          "unknown": 7
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 4,
+          "intern_fresher": 2,
+          "junior": 5,
           "mid": 8,
-          "senior": 14,
-          "lead_plus": 3,
-          "unknown": 4
+          "senior": 19,
+          "lead_plus": 4,
+          "unknown": 7
         },
         "by_role": {
-          "Frontend Developer": 40
+          "Frontend Developer": 53,
+          "Frontend": 1
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 24
+            "jobs": 37
           },
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -2983,38 +2953,38 @@
         "senior": "optional"
       },
       "demand": {
-        "jobs_must": 10,
-        "jobs_nice": 0,
-        "jobs_any": 10,
-        "pct_must": 0.069,
-        "pct_any": 0.069,
+        "jobs_must": 12,
+        "jobs_nice": 1,
+        "jobs_any": 13,
+        "pct_must": 0.056,
+        "pct_any": 0.06,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 2,
-          "senior": 2,
-          "lead_plus": 3,
-          "unknown": 0
+          "senior": 3,
+          "lead_plus": 4,
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 2,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Frontend Developer": 10
+          "Frontend Developer": 13
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 7
           },
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 5
           },
           {
             "city": "remote-emea",
@@ -3062,42 +3032,43 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 43,
-        "jobs_nice": 7,
-        "jobs_any": 50,
-        "pct_must": 0.297,
-        "pct_any": 0.345,
+        "jobs_must": 60,
+        "jobs_nice": 10,
+        "jobs_any": 70,
+        "pct_must": 0.279,
+        "pct_any": 0.326,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 5,
-          "mid": 18,
-          "senior": 19,
-          "lead_plus": 4,
-          "unknown": 4
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 19,
+          "senior": 27,
+          "lead_plus": 7,
+          "unknown": 8
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 5,
-          "mid": 16,
-          "senior": 15,
-          "lead_plus": 3,
-          "unknown": 4
+          "intern_fresher": 2,
+          "junior": 7,
+          "mid": 17,
+          "senior": 20,
+          "lead_plus": 7,
+          "unknown": 7
         },
         "by_role": {
-          "Frontend Developer": 50
+          "Frontend Developer": 67,
+          "Frontend": 3
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 29
+            "jobs": 42
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 19
           },
           {
             "city": "da-nang",
-            "jobs": 2
+            "jobs": 3
           }
         ]
       },
@@ -3206,38 +3177,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 16,
+        "jobs_must": 25,
         "jobs_nice": 8,
-        "jobs_any": 24,
-        "pct_must": 0.11,
-        "pct_any": 0.166,
+        "jobs_any": 33,
+        "pct_must": 0.116,
+        "pct_any": 0.153,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 9,
-          "senior": 11,
-          "lead_plus": 3,
-          "unknown": 1
+          "mid": 10,
+          "senior": 14,
+          "lead_plus": 6,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 3,
-          "senior": 10,
-          "lead_plus": 3,
-          "unknown": 0
+          "mid": 4,
+          "senior": 13,
+          "lead_plus": 6,
+          "unknown": 2
         },
         "by_role": {
-          "Frontend Developer": 24
+          "Frontend Developer": 33
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 17
+            "jobs": 25
           },
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "hanoi,ho-chi-minh-city",
@@ -3310,38 +3281,38 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 15,
+        "jobs_must": 20,
         "jobs_nice": 4,
-        "jobs_any": 19,
-        "pct_must": 0.103,
-        "pct_any": 0.131,
+        "jobs_any": 24,
+        "pct_must": 0.093,
+        "pct_any": 0.112,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
+          "junior": 6,
           "mid": 5,
-          "senior": 7,
+          "senior": 9,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
+          "junior": 6,
           "mid": 3,
-          "senior": 5,
+          "senior": 7,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Frontend Developer": 19
+          "Frontend Developer": 24
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 17
           },
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 7
           }
         ]
       },
@@ -3371,38 +3342,39 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 28,
-        "jobs_nice": 18,
-        "jobs_any": 46,
-        "pct_must": 0.193,
-        "pct_any": 0.317,
+        "jobs_must": 40,
+        "jobs_nice": 25,
+        "jobs_any": 65,
+        "pct_must": 0.186,
+        "pct_any": 0.302,
         "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 4,
+          "intern_fresher": 2,
+          "junior": 5,
           "mid": 16,
-          "senior": 18,
-          "lead_plus": 5,
-          "unknown": 3
+          "senior": 26,
+          "lead_plus": 7,
+          "unknown": 9
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 2,
+          "intern_fresher": 2,
+          "junior": 3,
           "mid": 6,
-          "senior": 14,
-          "lead_plus": 4,
-          "unknown": 2
+          "senior": 19,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "by_role": {
-          "Frontend Developer": 46
+          "Frontend Developer": 60,
+          "Frontend": 5
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 23
+            "jobs": 33
           },
           {
             "city": "hanoi",
-            "jobs": 15
+            "jobs": 23
           },
           {
             "city": "singapore",
@@ -3411,19 +3383,6 @@
         ]
       },
       "citations": [
-        {
-          "job_id": 4062845,
-          "company_slug": "workday-inc",
-          "company_name": "Workday",
-          "external_id": "JR-0111564",
-          "title": "Software Development Engineer (Front-end) - Da Nang",
-          "url": "https://techjobs.vn/companies/workday-inc/jobs/JR-0111564",
-          "apply_url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/VietnamDa-Nang/Software-Development-Engineer--Front-end----Da-Nang_JR-0111564",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Familiarity with AWS or other cloud platforms, and basic DevOps concepts (CI/CD pipelines, monitoring, logging)."
-        },
         {
           "job_id": 3313656,
           "company_slug": "bosch",
@@ -3502,42 +3461,43 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 24,
-        "jobs_nice": 9,
-        "jobs_any": 33,
-        "pct_must": 0.166,
-        "pct_any": 0.228,
+        "jobs_must": 40,
+        "jobs_nice": 11,
+        "jobs_any": 51,
+        "pct_must": 0.186,
+        "pct_any": 0.237,
         "by_seniority": {
-          "intern_fresher": 1,
-          "junior": 6,
-          "mid": 15,
-          "senior": 10,
-          "lead_plus": 0,
-          "unknown": 1
+          "intern_fresher": 3,
+          "junior": 7,
+          "mid": 17,
+          "senior": 20,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
-          "junior": 4,
-          "mid": 11,
-          "senior": 7,
-          "lead_plus": 0,
-          "unknown": 1
+          "intern_fresher": 3,
+          "junior": 5,
+          "mid": 13,
+          "senior": 15,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "by_role": {
-          "Frontend Developer": 33
+          "Frontend Developer": 45,
+          "Frontend": 6
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 18
+            "jobs": 27
           },
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 19
           },
           {
             "city": "da-nang",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -3621,19 +3581,6 @@
           "quote": "Experience working in cross-functional Agile teams, including code reviews, testing, and continuous improvement."
         },
         {
-          "job_id": 4003745,
-          "company_slug": "what3words",
-          "company_name": "What3Words",
-          "external_id": "214220e1-becb-41f7-ba92-da0bc621a290",
-          "title": "Senior Engineer - Front End ",
-          "url": "https://techjobs.vn/companies/what3words/jobs/214220e1-becb-41f7-ba92-da0bc621a290",
-          "apply_url": "https://jobs.ashbyhq.com/what3words/214220e1-becb-41f7-ba92-da0bc621a290",
-          "kind": "nice",
-          "seniority": "senior",
-          "seen_at": "2026-11-03",
-          "quote": "Experience of Agile working environments."
-        },
-        {
           "job_id": 3943616,
           "company_slug": "viettel-cyber-security",
           "company_name": "Viettel Cyber Security",
@@ -3671,38 +3618,39 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 9,
-        "jobs_nice": 7,
-        "jobs_any": 16,
-        "pct_must": 0.062,
-        "pct_any": 0.11,
+        "jobs_must": 12,
+        "jobs_nice": 13,
+        "jobs_any": 25,
+        "pct_must": 0.056,
+        "pct_any": 0.116,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 7,
-          "senior": 8,
-          "lead_plus": 0,
-          "unknown": 0
+          "junior": 2,
+          "mid": 8,
+          "senior": 11,
+          "lead_plus": 1,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 3,
-          "senior": 6,
+          "senior": 7,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Frontend Developer": 16
+          "Frontend Developer": 23,
+          "Frontend": 2
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 12
+            "jobs": 19
           },
           {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 4
           },
           {
             "city": "singapore",

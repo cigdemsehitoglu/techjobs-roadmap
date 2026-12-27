@@ -5,7 +5,7 @@ import { hostname } from "node:os";
 import type { DatabaseSync } from "node:sqlite";
 import { buildBundle, serializeBundle } from "./bundle.ts";
 import { findRole, loadAbroad, loadEvidence, loadRoadmap, loadTaxonomy, writtenRoadmaps } from "./content.ts";
-import { loadRoadmapJobs, snapshotDate } from "./db.ts";
+import { coveredDays, loadRoadmapJobs, snapshotDate } from "./db.ts";
 import { KEEP_LAST_GOOD_DAYS, MAX_DAILY_DROP, MIN_OPEN_FOR_DROP } from "./config.ts";
 import { previousTiers, roadmapEvidence } from "./evidence.ts";
 import { SCHEMA_VERSION, type Bundle, type RoadmapEvidence, type RoadmapFile } from "./types.ts";
@@ -72,7 +72,7 @@ function suddenDrop(before: RoadmapEvidence, now: RoadmapEvidence): string | nul
 }
 
 /**
- * Per roadmap, the fresh evidence, or the last one when its numbers suddenly fell: the 90-day window
+ * Per roadmap, the fresh evidence, or the last one when its numbers suddenly fell: the window
  * moves slowly, so that is a data fault. One role is believed after KEEP_LAST_GOOD_DAYS. When over
  * half the roles fell it throws every time, until someone checks and runs it with `acceptDrop`.
  */
@@ -127,6 +127,7 @@ export function refreshBundle(
 ): { bundle: Bundle; kept: Map<string, string> } {
   const taxonomy = loadTaxonomy();
   const date = snapshotDate(db);
+  const days = coveredDays(db, date);
   const fresh = new Map<string, RoadmapEvidence>();
   const last = new Map<string, RoadmapEvidence>();
   for (const slug of writtenRoadmaps()) {
@@ -135,7 +136,7 @@ export function refreshBundle(
     const previous = lastEvidence(installed, slug, role.role_buckets);
     if (previous?.schema_version === SCHEMA_VERSION) last.set(slug, previous);
     const jobs = loadRoadmapJobs(db, role, abroad, date);
-    fresh.set(slug, roadmapEvidence(loadRoadmap(slug), jobs, taxonomy, date, previous, abroad?.collected_at));
+    fresh.set(slug, roadmapEvidence(loadRoadmap(slug), jobs, taxonomy, date, previous, abroad?.collected_at, days));
   }
   const { evidence, kept } = pickEvidence(fresh, last, { acceptDrop });
   const published = installed ? new Set(installed.roadmaps.map((r) => r.slug)) : undefined;

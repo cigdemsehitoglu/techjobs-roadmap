@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
   "roadmap": "pqa",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 78,
-  "open_jobs": 27,
-  "sample": "small",
-  "companies": 49,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 118,
+  "open_jobs": 28,
+  "sample": "one_employer",
+  "companies": 57,
   "jobs_by_seniority": {
-    "intern_fresher": 6,
+    "intern_fresher": 10,
     "junior": 16,
-    "mid": 15,
-    "senior": 16,
-    "lead_plus": 17,
-    "unknown": 8
+    "mid": 18,
+    "senior": 18,
+    "lead_plus": 30,
+    "unknown": 26
   },
   "ranked_levels": [],
   "jobs_by_role": {
-    "Process Quality Assurance (PQA)": 78
+    "Process Quality Assurance (PQA)": 118
   },
   "topics": {
     "iso-9001": {
@@ -27,46 +27,59 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 25,
+        "jobs_must": 42,
         "jobs_nice": 6,
-        "jobs_any": 31,
-        "pct_must": 0.321,
-        "pct_any": 0.397,
+        "jobs_any": 48,
+        "pct_must": 0.356,
+        "pct_any": 0.407,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 9,
-          "mid": 7,
+          "mid": 9,
           "senior": 5,
-          "lead_plus": 6,
-          "unknown": 4
+          "lead_plus": 11,
+          "unknown": 14
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 7,
-          "mid": 6,
+          "mid": 8,
           "senior": 3,
-          "lead_plus": 5,
-          "unknown": 4
+          "lead_plus": 10,
+          "unknown": 14
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 31
+          "Process Quality Assurance (PQA)": 48
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 23
+            "jobs": 32
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 5
+            "jobs": 8
           },
           {
-            "city": "da-nang",
-            "jobs": 1
+            "city": "hai-phong",
+            "jobs": 6
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4023908,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "pqa-manager",
+          "title": "PQA Manager (Thị trường Nhật)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/pqa-manager",
+          "apply_url": "https://career.ntq.com.vn/career/pqa-manager",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-22",
+          "quote": "Knowledge of ISO, CMMI and other quality frameworks"
+        },
         {
           "job_id": 4097583,
           "company_slug": "sapo",
@@ -92,19 +105,6 @@
           "seniority": "junior",
           "seen_at": "2026-10-13",
           "quote": "The Engineer translates the requirements of institutional standards, TCVN, the ISO 13485 quality management system and relevant ISO/ASTM standards into checklists, forms, QC records, technical files and auditable evidence."
-        },
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có kinh nghiệm xây dựng hoặc triển khai hệ thống quản lý chất lượng theo ISO 9001, CMMI, ITIL, Agile/Scrum, DevOps, ISO/IEC 27001 hoặc các mô hình/quy định quản trị tương tự."
         },
         {
           "job_id": 1186162,
@@ -172,19 +172,6 @@
           "quote": "Knowledge of quality management standards and frameworks, such as CMMI and ISO/IEC 27001, is preferred."
         },
         {
-          "job_id": 3943545,
-          "company_slug": "kaopiz",
-          "company_name": "Kaopiz",
-          "external_id": "526",
-          "title": "Process Quality Assurance (PQA)",
-          "url": "https://techjobs.vn/companies/kaopiz/jobs/526",
-          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/process-quality-assurance-pqa-ha-noi",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-10-10",
-          "quote": "Ưu tiên có kiến thức và các quy trình quản lý chất lượng CMMI;"
-        },
-        {
           "job_id": 3757597,
           "company_slug": "vnpt",
           "company_name": "VNPT",
@@ -196,6 +183,19 @@
           "seniority": "junior",
           "seen_at": "2026-10-27",
           "quote": "Có kinh nghiệm xây dựng quy trình chất lượng (CMMi, ISO, Agile QA…)."
+        },
+        {
+          "job_id": 3943545,
+          "company_slug": "kaopiz",
+          "company_name": "Kaopiz",
+          "external_id": "526",
+          "title": "Process Quality Assurance (PQA)",
+          "url": "https://techjobs.vn/companies/kaopiz/jobs/526",
+          "apply_url": "https://tuyendung.kaopiz.com/jobs/detail/process-quality-assurance-pqa-ha-noi",
+          "kind": "nice",
+          "seniority": "junior",
+          "seen_at": "2026-10-10",
+          "quote": "Ưu tiên có kiến thức và các quy trình quản lý chất lượng CMMI;"
         }
       ]
     },
@@ -206,34 +206,34 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 14,
+        "jobs_must": 16,
         "jobs_nice": 0,
-        "jobs_any": 14,
-        "pct_must": 0.179,
-        "pct_any": 0.179,
+        "jobs_any": 16,
+        "pct_must": 0.136,
+        "pct_any": 0.136,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 5,
           "mid": 4,
           "senior": 1,
-          "lead_plus": 3,
+          "lead_plus": 4,
           "unknown": 0
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 2,
           "junior": 5,
           "mid": 4,
           "senior": 1,
-          "lead_plus": 3,
+          "lead_plus": 4,
           "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 14
+          "Process Quality Assurance (PQA)": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
@@ -290,60 +290,46 @@
       "tier": "optional",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 4,
+        "jobs_must": 8,
         "jobs_nice": 0,
-        "jobs_any": 4,
-        "pct_must": 0.051,
-        "pct_any": 0.051,
+        "jobs_any": 8,
+        "pct_must": 0.068,
+        "pct_any": 0.068,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 0,
           "senior": 1,
-          "lead_plus": 0,
-          "unknown": 1
+          "lead_plus": 3,
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 0,
           "senior": 1,
-          "lead_plus": 0,
-          "unknown": 1
+          "lead_plus": 3,
+          "unknown": 2
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 4
+          "Process Quality Assurance (PQA)": 8
         },
         "top_cities": [
           {
             "city": "hanoi",
+            "jobs": 5
+          },
+          {
+            "city": "ho-chi-minh-city",
             "jobs": 2
           },
           {
             "city": "hai-phong",
             "jobs": 1
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 1
           }
         ]
       },
-      "citations": [
-        {
-          "job_id": 4011054,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41578",
-          "title": "Quản lý chất lượng CNTT - Kỹ sư Quản lý chất lượng CNTT",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41578",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41578",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-11-06",
-          "quote": "Xây dựng kế hoạch kiểm tra theo yêu cầu, đánh giá (audit) mức độ tuân thủ quy trình, quy định đã ban hành định kỳ."
-        }
-      ]
+      "citations": []
     },
     "capa": {
       "skills": [
@@ -352,42 +338,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 9,
+        "jobs_must": 16,
         "jobs_nice": 0,
-        "jobs_any": 9,
-        "pct_must": 0.115,
-        "pct_any": 0.115,
+        "jobs_any": 16,
+        "pct_must": 0.136,
+        "pct_any": 0.136,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 3,
+          "mid": 4,
           "senior": 4,
-          "lead_plus": 0,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 3,
+          "mid": 4,
           "senior": 4,
-          "lead_plus": 0,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 9
+          "Process Quality Assurance (PQA)": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 10
           },
           {
             "city": "hai-phong",
-            "jobs": 1
+            "jobs": 3
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -414,42 +400,42 @@
       "tier": "core",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 24,
+        "jobs_must": 35,
         "jobs_nice": 1,
-        "jobs_any": 25,
-        "pct_must": 0.308,
-        "pct_any": 0.321,
+        "jobs_any": 36,
+        "pct_must": 0.297,
+        "pct_any": 0.305,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
-          "mid": 4,
-          "senior": 9,
-          "lead_plus": 6,
-          "unknown": 0
+          "mid": 5,
+          "senior": 10,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
-          "mid": 4,
-          "senior": 9,
-          "lead_plus": 6,
-          "unknown": 0
+          "mid": 5,
+          "senior": 10,
+          "lead_plus": 10,
+          "unknown": 5
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 25
+          "Process Quality Assurance (PQA)": 36
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 23
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "hai-phong",
-            "jobs": 1
+            "jobs": 3
           }
         ]
       },
@@ -518,19 +504,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-05-26",
           "quote": "Advanced Materials Characterization: Hands-on experience with Failure Analysis (FA) and characterization tools including FTIR, SEM, and TEM. Ability to interpret data to diagnose material failures."
-        },
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có kinh nghiệm tổ chức RCA, retrospective, lessons learned, workshop cải tiến quy trình hoặc triển khai chương trình cải tiến chất lượng cấp đơn vị/trung tâm."
         }
       ]
     },
@@ -541,42 +514,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 18,
         "jobs_nice": 1,
-        "jobs_any": 9,
-        "pct_must": 0.103,
-        "pct_any": 0.115,
+        "jobs_any": 19,
+        "pct_must": 0.153,
+        "pct_any": 0.161,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 2,
-          "unknown": 0
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 6,
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 0,
-          "senior": 5,
-          "lead_plus": 1,
-          "unknown": 0
+          "mid": 1,
+          "senior": 6,
+          "lead_plus": 5,
+          "unknown": 4
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 9
+          "Process Quality Assurance (PQA)": 19
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 6
+            "jobs": 13
           },
           {
             "city": "hai-phong",
-            "jobs": 1
+            "jobs": 3
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -629,42 +602,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 16,
         "jobs_nice": 2,
-        "jobs_any": 10,
-        "pct_must": 0.103,
-        "pct_any": 0.128,
+        "jobs_any": 18,
+        "pct_must": 0.136,
+        "pct_any": 0.153,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 1,
+          "mid": 2,
           "senior": 6,
-          "lead_plus": 1,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 1,
+          "mid": 2,
           "senior": 5,
-          "lead_plus": 0,
-          "unknown": 0
+          "lead_plus": 1,
+          "unknown": 6
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 10
+          "Process Quality Assurance (PQA)": 18
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 9
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
           },
           {
-            "city": "dong-nai",
-            "jobs": 1
+            "city": "hai-phong",
+            "jobs": 3
           }
         ]
       },
@@ -730,18 +703,18 @@
       "tier": "optional",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 1,
+        "jobs_must": 4,
         "jobs_nice": 3,
-        "jobs_any": 4,
-        "pct_must": 0.013,
-        "pct_any": 0.051,
+        "jobs_any": 7,
+        "pct_must": 0.034,
+        "pct_any": 0.059,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 1,
           "senior": 2,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
@@ -749,15 +722,19 @@
           "mid": 0,
           "senior": 1,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 3
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 4
+          "Process Quality Assurance (PQA)": 7
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 5
+          },
+          {
+            "city": "hai-phong",
+            "jobs": 1
           },
           {
             "city": "long-thanh",
@@ -814,42 +791,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 18,
-        "jobs_nice": 4,
-        "jobs_any": 22,
-        "pct_must": 0.231,
-        "pct_any": 0.282,
+        "jobs_must": 26,
+        "jobs_nice": 5,
+        "jobs_any": 31,
+        "pct_must": 0.22,
+        "pct_any": 0.263,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
-          "mid": 7,
+          "mid": 8,
           "senior": 5,
-          "lead_plus": 3,
-          "unknown": 2
+          "lead_plus": 7,
+          "unknown": 6
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
-          "mid": 4,
+          "mid": 5,
           "senior": 5,
-          "lead_plus": 3,
-          "unknown": 2
+          "lead_plus": 7,
+          "unknown": 5
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 22
+          "Process Quality Assurance (PQA)": 31
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 16
+            "jobs": 20
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 7
           },
           {
-            "city": "can-tho",
-            "jobs": 1
+            "city": "hai-phong",
+            "jobs": 2
           }
         ]
       },
@@ -879,19 +856,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-11-17",
           "quote": "Having understanding, knowledge in working with quality standards such as TCVN, ISO, Lean Six Sigma,..."
-        },
-        {
-          "job_id": 4018950,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "155",
-          "title": "Process Quality Assurance",
-          "url": "https://techjobs.vn/companies/techvify/jobs/155",
-          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-09",
-          "quote": "Participate in the development, standardization, and continuous improvement of the Company’s processes and policies."
         },
         {
           "job_id": 3943545,
@@ -980,38 +944,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 12,
-        "jobs_nice": 1,
-        "jobs_any": 13,
-        "pct_must": 0.154,
-        "pct_any": 0.167,
+        "jobs_must": 18,
+        "jobs_nice": 5,
+        "jobs_any": 23,
+        "pct_must": 0.153,
+        "pct_any": 0.195,
         "by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 2,
-          "mid": 5,
-          "senior": 1,
+          "mid": 6,
+          "senior": 2,
           "lead_plus": 3,
-          "unknown": 2
+          "unknown": 9
         },
         "must_by_seniority": {
-          "intern_fresher": 0,
+          "intern_fresher": 1,
           "junior": 2,
           "mid": 5,
-          "senior": 1,
+          "senior": 2,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 6
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 13
+          "Process Quality Assurance (PQA)": 23
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 5
           },
           {
             "city": "da-nang",
@@ -1020,19 +984,6 @@
         ]
       },
       "citations": [
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có khả năng sử dụng AI/Generative AI ở mức cơ bản để hỗ trợ soạn thảo, rà soát tài liệu, tóm tắt nội dung, tạo checklist, phân loại vấn đề và hỗ trợ phân tích dữ liệu chất lượng; tuân thủ nguyên tắc bảo mật thông tin khi sử dụng AI."
-        },
         {
           "job_id": 2471264,
           "company_slug": "fpt-is",
@@ -1068,42 +1019,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 15,
-        "jobs_nice": 0,
-        "jobs_any": 15,
-        "pct_must": 0.192,
-        "pct_any": 0.192,
+        "jobs_must": 18,
+        "jobs_nice": 1,
+        "jobs_any": 19,
+        "pct_must": 0.153,
+        "pct_any": 0.161,
         "by_seniority": {
-          "intern_fresher": 2,
+          "intern_fresher": 3,
           "junior": 5,
           "mid": 4,
           "senior": 2,
-          "lead_plus": 1,
-          "unknown": 1
+          "lead_plus": 2,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 5,
           "mid": 4,
           "senior": 2,
-          "lead_plus": 1,
-          "unknown": 1
+          "lead_plus": 2,
+          "unknown": 3
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 15
+          "Process Quality Assurance (PQA)": 19
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 10
           },
           {
             "city": "ho-chi-minh-city",
             "jobs": 4
           },
           {
-            "city": "da-nang",
-            "jobs": 1
+            "city": "hai-phong",
+            "jobs": 2
           }
         ]
       },
@@ -1129,23 +1080,10 @@
           "title": "Intern PQA Automation",
           "url": "https://techjobs.vn/companies/techvify/jobs/162",
           "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
-          "kind": "must",
+          "kind": "nice",
           "seniority": "intern_fresher",
           "seen_at": "2026-12-07",
           "quote": "Automate repetitive PQA tasks, such as milestone reminders to PMs, checklist-based compliance checks, and data consolidation from project tools (e.g., Jira, Excel, SharePoint)."
-        },
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
         }
       ]
     },
@@ -1156,21 +1094,21 @@
       "tier": "optional",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 2,
-        "jobs_nice": 3,
-        "jobs_any": 5,
-        "pct_must": 0.026,
-        "pct_any": 0.064,
+        "jobs_must": 4,
+        "jobs_nice": 6,
+        "jobs_any": 10,
+        "pct_must": 0.034,
+        "pct_any": 0.085,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 1,
-          "mid": 1,
+          "mid": 2,
           "senior": 2,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 0,
           "mid": 0,
           "senior": 1,
@@ -1178,24 +1116,37 @@
           "unknown": 0
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 5
+          "Process Quality Assurance (PQA)": 10
         },
         "top_cities": [
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 5
+          },
           {
             "city": "hanoi",
             "jobs": 2
           },
           {
-            "city": "dong-nai",
-            "jobs": 1
-          },
-          {
-            "city": "ho-chi-minh-city",
+            "city": "an-phuoc-commune",
             "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136030,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000168963039",
+          "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168963039",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168963039",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-25",
+          "quote": "Proficient in MS Office and Power BI."
+        },
         {
           "job_id": 877208,
           "company_slug": "bosch",
@@ -1208,19 +1159,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-12",
           "quote": "Microsoft Power Bi"
-        },
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "nice",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Có khả năng sử dụng công cụ phân tích dữ liệu và trực quan hóa như Excel nâng cao, Power BI, SQL, Jira Dashboard hoặc công cụ BI tương đương."
         }
       ]
     },
@@ -1231,58 +1169,58 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 13,
+        "jobs_must": 20,
         "jobs_nice": 0,
-        "jobs_any": 13,
-        "pct_must": 0.167,
-        "pct_any": 0.167,
+        "jobs_any": 20,
+        "pct_must": 0.169,
+        "pct_any": 0.169,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 3,
           "mid": 3,
           "senior": 5,
-          "lead_plus": 1,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 3,
           "mid": 3,
           "senior": 5,
-          "lead_plus": 1,
-          "unknown": 0
+          "lead_plus": 2,
+          "unknown": 4
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 13
+          "Process Quality Assurance (PQA)": 20
         },
         "top_cities": [
           {
             "city": "hanoi",
+            "jobs": 6
+          },
+          {
+            "city": "hai-phong",
             "jobs": 5
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
-          },
-          {
-            "city": "hai-phong",
-            "jobs": 2
+            "jobs": 4
           }
         ]
       },
       "citations": [
         {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
+          "job_id": 4136030,
+          "company_slug": "bosch",
+          "company_name": "Bosch",
+          "external_id": "744000168963039",
+          "title": "[QMM] Quality Assurance Admin Intern (Power BI)",
+          "url": "https://techjobs.vn/companies/bosch/jobs/744000168963039",
+          "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168963039",
           "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-25",
+          "quote": "Proficient in MS Office and Power BI."
         },
         {
           "job_id": 2141252,
@@ -1319,38 +1257,42 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 7,
-        "jobs_nice": 3,
-        "jobs_any": 10,
-        "pct_must": 0.09,
-        "pct_any": 0.128,
+        "jobs_must": 11,
+        "jobs_nice": 5,
+        "jobs_any": 16,
+        "pct_must": 0.093,
+        "pct_any": 0.136,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 2,
           "senior": 2,
-          "lead_plus": 1,
-          "unknown": 1
+          "lead_plus": 5,
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
           "mid": 2,
           "senior": 2,
-          "lead_plus": 0,
-          "unknown": 0
+          "lead_plus": 3,
+          "unknown": 1
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 10
+          "Process Quality Assurance (PQA)": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 11
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
+          },
+          {
+            "city": "hai-phong",
+            "jobs": 1
           }
         ]
       },
@@ -1432,8 +1374,8 @@
         "jobs_must": 1,
         "jobs_nice": 1,
         "jobs_any": 2,
-        "pct_must": 0.013,
-        "pct_any": 0.026,
+        "pct_must": 0.008,
+        "pct_any": 0.017,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -1483,34 +1425,34 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 8,
-        "jobs_nice": 3,
-        "jobs_any": 11,
-        "pct_must": 0.103,
-        "pct_any": 0.141,
+        "jobs_must": 9,
+        "jobs_nice": 7,
+        "jobs_any": 16,
+        "pct_must": 0.076,
+        "pct_any": 0.136,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 3,
-          "mid": 4,
-          "senior": 2,
-          "lead_plus": 1,
-          "unknown": 0
+          "mid": 5,
+          "senior": 3,
+          "lead_plus": 3,
+          "unknown": 1
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 0,
           "junior": 3,
-          "mid": 3,
+          "mid": 4,
           "senior": 0,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 11
+          "Process Quality Assurance (PQA)": 16
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 10
+            "jobs": 15
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -1520,30 +1462,17 @@
       },
       "citations": [
         {
-          "job_id": 4089299,
-          "company_slug": "techvify",
-          "company_name": "Techvify Corporation",
-          "external_id": "162",
-          "title": "Intern PQA Automation",
-          "url": "https://techjobs.vn/companies/techvify/jobs/162",
-          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
+          "job_id": 4133668,
+          "company_slug": "cardoctor",
+          "company_name": "Cardoctor",
+          "external_id": "quality-control-engineer",
+          "title": "Quality Control Engineer",
+          "url": "https://techjobs.vn/companies/cardoctor/jobs/quality-control-engineer",
+          "apply_url": "https://cardoctor.com.vn/vi/co-hoi-nghe-nghiep/?job_title=Quality%20Control%20Engineer",
           "kind": "must",
-          "seniority": "intern_fresher",
-          "seen_at": "2026-12-07",
-          "quote": "Automate repetitive PQA tasks, such as milestone reminders to PMs, checklist-based compliance checks, and data consolidation from project tools (e.g., Jira, Excel, SharePoint)."
-        },
-        {
-          "job_id": 3757578,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5058",
-          "title": "Kỹ sư quản lý chất lượng sản phẩm (QA)",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5058",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/ky-su-quan-ly-chat-luong-san-pham-qa-jid5058.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Sử dụng thành thạo các công cụ văn phòng và công cụ hỗ trợ quản lý công việc/tài liệu như Word, Excel, PowerPoint, OneDrive/SharePoint, Jira/Confluence hoặc công cụ tương đương."
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Có kinh nghiệm sử dụng các công cụ quản lý kiểm thử và quản lý lỗi như Jira, TestRail, Zephyr hoặc các công cụ tương đương."
         },
         {
           "job_id": 1186162,
@@ -1557,6 +1486,19 @@
           "seniority": "lead_plus",
           "seen_at": "2026-08-17",
           "quote": "Experience with test case management and bug-tracking tools (JIRA, TestRail, or similar)."
+        },
+        {
+          "job_id": 4089299,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "162",
+          "title": "Intern PQA Automation",
+          "url": "https://techjobs.vn/companies/techvify/jobs/162",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
+          "kind": "nice",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-07",
+          "quote": "Automate repetitive PQA tasks, such as milestone reminders to PMs, checklist-based compliance checks, and data consolidation from project tools (e.g., Jira, Excel, SharePoint)."
         }
       ]
     },
@@ -1567,38 +1509,38 @@
       "tier": "recommended",
       "tier_by_level": {},
       "demand": {
-        "jobs_must": 16,
+        "jobs_must": 26,
         "jobs_nice": 0,
-        "jobs_any": 16,
-        "pct_must": 0.205,
-        "pct_any": 0.205,
+        "jobs_any": 26,
+        "pct_must": 0.22,
+        "pct_any": 0.22,
         "by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 5,
-          "mid": 1,
-          "senior": 2,
-          "lead_plus": 4,
-          "unknown": 3
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 5,
+          "unknown": 7
         },
         "must_by_seniority": {
-          "intern_fresher": 1,
+          "intern_fresher": 3,
           "junior": 5,
-          "mid": 1,
-          "senior": 2,
-          "lead_plus": 4,
-          "unknown": 3
+          "mid": 2,
+          "senior": 4,
+          "lead_plus": 5,
+          "unknown": 7
         },
         "by_role": {
-          "Process Quality Assurance (PQA)": 16
+          "Process Quality Assurance (PQA)": 26
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "da-nang",
@@ -1607,6 +1549,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4023908,
+          "company_slug": "ntq-solution",
+          "company_name": "NTQ Solution",
+          "external_id": "pqa-manager",
+          "title": "PQA Manager (Thị trường Nhật)",
+          "url": "https://techjobs.vn/companies/ntq-solution/jobs/pqa-manager",
+          "apply_url": "https://career.ntq.com.vn/career/pqa-manager",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-22",
+          "quote": "Problem-solving skill and Communication skill, team work, be able to communicate coherently and persuasively"
+        },
         {
           "job_id": 4126168,
           "company_slug": "sacombank",
@@ -1619,6 +1574,19 @@
           "seniority": "unknown",
           "seen_at": "2026-12-21",
           "quote": "Có kỹ năng giao tiếp, trình bày, thuyết phục; phân tích và tổng hợp số liệu; xử lý tình huống."
+        },
+        {
+          "job_id": 4089299,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "162",
+          "title": "Intern PQA Automation",
+          "url": "https://techjobs.vn/companies/techvify/jobs/162",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance-automation",
+          "kind": "must",
+          "seniority": "intern_fresher",
+          "seen_at": "2026-12-07",
+          "quote": "Clear communication skills and a collaborative attitude."
         },
         {
           "job_id": 4067826,
@@ -1671,6 +1639,19 @@
           "seniority": "junior",
           "seen_at": "2022-01-27",
           "quote": "Good communication skill and teamwork"
+        },
+        {
+          "job_id": 4018950,
+          "company_slug": "techvify",
+          "company_name": "Techvify Corporation",
+          "external_id": "155",
+          "title": "Process Quality Assurance",
+          "url": "https://techjobs.vn/companies/techvify/jobs/155",
+          "apply_url": "https://careers.techvify.com/jobs/process-quality-assurance",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2026-11-09",
+          "quote": "Strong communication skills; detail-oriented, responsible, and able to work effectively under pressure."
         }
       ]
     }

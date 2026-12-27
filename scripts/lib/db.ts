@@ -2,7 +2,7 @@
 
 import { DatabaseSync } from "node:sqlite";
 import { existsSync } from "node:fs";
-import { ABROAD_WARN_DAYS, DEMAND_WINDOW_DAYS, JOB_BOARD_HOSTS, STALE_AFTER_DAYS } from "./config.ts";
+import { ABROAD_WARN_DAYS, ABROAD_WINDOW_DAYS, DEMAND_WINDOW_DAYS, JOB_BOARD_HOSTS, STALE_AFTER_DAYS } from "./config.ts";
 import { cityKey, parseJsonArray, seniorityBand } from "./normalize.ts";
 import { termPattern } from "./quote.ts";
 import type { AbroadFile, RoleDef, SeniorityBand } from "./types.ts";
@@ -16,6 +16,7 @@ export interface JobRow {
   external_id: string;
   title: string;
   apply_url: string | null;
+  /** Empty for a closed job: only open ones are quoted, and the text of a year of jobs does not fit the daily job's memory. */
   description: string;
   seen_at: string | null;
   /** Still open and still listed; a closed job counts as demand but is never cited. */
@@ -87,7 +88,7 @@ export function loadTitleJobs(db: DatabaseSync, terms: string[], date: string, w
 }
 
 /** Jobs outside Vietnam while the day they were collected is in the window. Never `open`: nothing checks them daily. */
-export function abroadJobs(file: AbroadFile | null, date: string, windowDays: number = DEMAND_WINDOW_DAYS): JobRow[] {
+export function abroadJobs(file: AbroadFile | null, date: string, windowDays: number = ABROAD_WINDOW_DAYS): JobRow[] {
   if (!file || file.collected_at <= daysBefore(date, windowDays)) return [];
   return file.jobs.map((job, i) => ({
     ...job,
@@ -105,7 +106,7 @@ export function abroadJobs(file: AbroadFile | null, date: string, windowDays: nu
 /** Says when a roadmap is about to lose its jobs abroad, or has; null while there is time. */
 export function abroadExpiry(slug: string, file: AbroadFile | null, date: string): string | null {
   if (!file) return null;
-  const left = DEMAND_WINDOW_DAYS - (Date.parse(date) - Date.parse(file.collected_at)) / 86_400_000;
+  const left = ABROAD_WINDOW_DAYS - (Date.parse(date) - Date.parse(file.collected_at)) / 86_400_000;
   if (left > ABROAD_WARN_DAYS) return null;
   return left > 0
     ? `${slug}: its ${file.jobs.length} jobs abroad stop counting in ${left} days; collect abroad/${slug}.json again`
@@ -134,7 +135,7 @@ function loadJobs(
   const rows = db
     .prepare(
       `SELECT j.id, j.company_slug, c.name AS company_name, j.external_id, j.title, j.apply_url,
-              j.description, j.posted_at, j.first_seen_at, j.last_seen_at, j.closed_at, j.missing_since,
+              CASE WHEN j.closed_at IS NULL THEN j.description END AS description, j.posted_at, j.first_seen_at, j.last_seen_at, j.closed_at, j.missing_since,
               p.role_bucket, p.seniority, p.geo_city, p.skills_must_have, p.skills_nice_to_have
          FROM jobs j
          JOIN job_profiles p ON p.job_id = j.id
@@ -205,6 +206,14 @@ export function isEmployerPosting(applyUrl: string | null): boolean {
   if (url.protocol !== "https:" && url.protocol !== "http:") return false;
   const host = url.hostname.toLowerCase();
   return !JOB_BOARD_HOSTS.some((board) => host === board || host.endsWith(`.${board}`));
+}
+
+/** Days of the demand window the database really covers: fewer than the window until it is that old. */
+export function coveredDays(db: DatabaseSync, date: string): number {
+  const row = db.prepare(`SELECT MIN(first_seen_at) AS at FROM jobs`).get() as { at: string | null } | undefined;
+  if (!row?.at) return DEMAND_WINDOW_DAYS;
+  const days = Math.round((Date.parse(date) - Date.parse(row.at.slice(0, 10))) / 86_400_000);
+  return Math.min(DEMAND_WINDOW_DAYS, Math.max(1, days));
 }
 
 /** Date of the snapshot: the latest time any open job was seen. */

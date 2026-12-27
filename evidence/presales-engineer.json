@@ -1,25 +1,26 @@
 {
   "schema_version": 2,
   "roadmap": "presales-engineer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 102,
-  "open_jobs": 51,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 134,
+  "open_jobs": 53,
   "sample": "ok",
-  "companies": 54,
+  "companies": 67,
   "jobs_by_seniority": {
     "intern_fresher": 8,
-    "junior": 4,
-    "mid": 42,
-    "senior": 28,
-    "lead_plus": 7,
-    "unknown": 13
+    "junior": 8,
+    "mid": 46,
+    "senior": 34,
+    "lead_plus": 8,
+    "unknown": 30
   },
   "ranked_levels": [
-    "mid"
+    "mid",
+    "senior"
   ],
   "jobs_by_role": {
-    "Pre-sales Engineer": 102
+    "Pre-sales Engineer": 134
   },
   "topics": {
     "solution-consulting": {
@@ -28,49 +29,89 @@
       ],
       "tier": "core",
       "tier_by_level": {
-        "mid": "core"
+        "mid": "core",
+        "senior": "core"
       },
       "demand": {
-        "jobs_must": 45,
+        "jobs_must": 56,
         "jobs_nice": 2,
-        "jobs_any": 47,
-        "pct_must": 0.441,
-        "pct_any": 0.461,
+        "jobs_any": 58,
+        "pct_must": 0.418,
+        "pct_any": 0.433,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
-          "mid": 20,
-          "senior": 14,
+          "junior": 6,
+          "mid": 23,
+          "senior": 15,
           "lead_plus": 3,
-          "unknown": 6
+          "unknown": 11
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 4,
-          "mid": 18,
-          "senior": 14,
+          "junior": 6,
+          "mid": 21,
+          "senior": 15,
           "lead_plus": 3,
-          "unknown": 6
+          "unknown": 11
         },
         "by_role": {
-          "Pre-sales Engineer": 47
+          "Pre-sales Engineer": 58
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 28
+            "jobs": 35
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 13
+            "jobs": 14
           },
           {
-            "city": "ha-noi-or-ho-chi-minh-city",
-            "jobs": 1
+            "city": "hanoi;ho-chi-minh-city",
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4133411,
+          "company_slug": "bss-group",
+          "company_name": "Bss Group",
+          "external_id": "12164",
+          "title": "Business Consultant (Shopify Apps)",
+          "url": "https://techjobs.vn/companies/bss-group/jobs/12164",
+          "apply_url": "https://bssgroup.vn/job/business-consultant-division-sbc/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Experience in presales calls, objection handling, and long-term case follow-up"
+        },
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "3+ years of experience in Solution Consulting, Pre-sales Engineering, or Solution Architecture in AI, Conversational AI, or Cloud."
+        },
+        {
+          "job_id": 4131318,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "nhan-vien-tu-van-giai-phap-cntt-presales",
+          "title": "Nhân Viên Tư Vấn Giải Pháp CNTT (Presales)",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/nhan-vien-tu-van-giai-phap-cntt-presales",
+          "apply_url": "https://softdreams.vn/tuyen-dung/nhan-vien-tu-van-giai-phap-cntt-presales/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Tối thiểu 02 năm kinh nghiệm trong một hoặc nhiều lĩnh vực: tư vấn giải pháp CNTT (Presales), phân tích nghiệp vụ (BA), thiết kế giải pháp (Solution Design), tư vấn triển khai hoặc quản lý dự án CNTT."
+        },
         {
           "job_id": 3986481,
           "company_slug": "onpoint",
@@ -83,19 +124,6 @@
           "seniority": "mid",
           "seen_at": "2026-12-14",
           "quote": "2. Solution design and proposals (35%)"
-        },
-        {
-          "job_id": 4097912,
-          "company_slug": "fpt-ai",
-          "company_name": "FPT AI",
-          "external_id": "13546",
-          "title": "Field Application Engineer – AI Vision",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13546",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/field-application-engineer-ai-vision/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-10",
-          "quote": "2–3 years of experience in presales, solution engineering, or implementation roles in the camera, AI, IoT, or security systems domains."
         },
         {
           "job_id": 4092346,
@@ -111,19 +139,6 @@
           "quote": "On behalf of our client, we are seeking an experienced Senior Solution Engineer / Pre-sales Consultant to establish and lead our client's solution consulting presence in Vietnam while supporting our strategic growth across Southeast Asia."
         },
         {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Tối thiểu 5 năm kinh nghiệm trong lĩnh vực Presales, Solution Consultant, Solution Architect, Business Analysis hoặc tư vấn giải pháp CNTT."
-        },
-        {
           "job_id": 4049345,
           "company_slug": "topicus-vietnam",
           "company_name": "Topicus Vietnam",
@@ -135,32 +150,6 @@
           "seniority": "senior",
           "seen_at": "2026-11-21",
           "quote": "About the Role We are seeking an experienced Senior Solution Engineer / Pre-sales Consultant to establish and lead Akkuro’s solution consulting presence in Vietnam while supporting our strategic growth across Southeast Asia."
-        },
-        {
-          "job_id": 4011044,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41617",
-          "title": "Tư vấn giải pháp và dịch vụ CNTT - Kỹ sư Tư vấn giải pháp và dịch vụ CNTT",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41617",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41617",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Tối thiểu 2 năm kinh nghiệm tư vấn giải pháp CNTT hoặc triển khai sản phẩm/giải pháp CNTT"
-        },
-        {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "3. Pre-Sales Assets & Knowledge Development (20%)"
         },
         {
           "job_id": 3943602,
@@ -200,6 +189,19 @@
           "seniority": "junior",
           "seen_at": "2026-09-28",
           "quote": "Thực hiện công tác tư vấn giải pháp cho khách hàng trong quy trình làm việc với đơn vị bán hàng"
+        },
+        {
+          "job_id": 3504376,
+          "company_slug": "base",
+          "company_name": "Base.vn",
+          "external_id": "55988",
+          "title": "[HN] Solution Engineer - Tư vấn giải pháp (Business Solution Consultant) &#124; Flexible Onboarding",
+          "url": "https://techjobs.vn/companies/base/jobs/55988",
+          "apply_url": "https://careers.base.vn/job/hn-solution-engineer-tu-van-giai-phap-business-solution-consultant-flexible-onboarding-55988",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-09-24",
+          "quote": "2. Thiết kế giải pháp (Solution Design)"
         }
       ]
     },
@@ -209,57 +211,58 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 17,
+        "jobs_must": 20,
         "jobs_nice": 1,
-        "jobs_any": 18,
-        "pct_must": 0.167,
-        "pct_any": 0.176,
+        "jobs_any": 21,
+        "pct_must": 0.149,
+        "pct_any": 0.157,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 0,
+          "junior": 1,
           "mid": 10,
-          "senior": 6,
+          "senior": 8,
           "lead_plus": 0,
           "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 0,
+          "junior": 1,
           "mid": 9,
-          "senior": 6,
+          "senior": 8,
           "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 18
+          "Pre-sales Engineer": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 11
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 9
           }
         ]
       },
       "citations": [
         {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
+          "job_id": 4131340,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm",
+          "title": "Nhân Viên Triển Khai Phần Mềm – Từ 1 Năm Kinh Nghiệm",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm",
+          "apply_url": "https://softdreams.vn/tuyen-dung/nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm/",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Xây dựng và điều phối PoC khi khách hàng yêu cầu."
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Demo, Trình bày sản phẩm cho khách hàng"
         },
         {
           "job_id": 3849969,
@@ -288,17 +291,17 @@
           "quote": "Soạn thảo proposal, soạn thảo tài liệu presentation, demo sản phẩm."
         },
         {
-          "job_id": 944822,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "2005703001",
-          "title": "Alibaba Cloud Intelligence-Solution Architect-Ho Chi Minh City Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/2005703001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=2005703001&lang=en",
+          "job_id": 4131303,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "chuyen-vien-tu-van-giai-phap",
+          "title": "Chuyên Viên Tư Vấn Giải Pháp - Phòng Kinh Doanh",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-tu-van-giai-phap",
+          "apply_url": "https://etc.vn/jobs/chuyen-vien-tu-van-giai-phap",
           "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-07-24",
-          "quote": "Develop tailored solutions based on customer needs, including an effective strategy for product selection, POC (Proof of Concept) execution, bidding and proposal management, and product configuration."
+          "seen_at": "2025-05-30",
+          "quote": "Làm việc chung với các chuyên gia hãng; gặp gỡ, đào tạo, nói chuyện, chứng minh giải pháp (POC) với khách hàng."
         },
         {
           "job_id": 2471287,
@@ -321,41 +324,42 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "core"
       },
       "demand": {
-        "jobs_must": 17,
-        "jobs_nice": 1,
-        "jobs_any": 18,
-        "pct_must": 0.167,
-        "pct_any": 0.176,
+        "jobs_must": 25,
+        "jobs_nice": 2,
+        "jobs_any": 27,
+        "pct_must": 0.187,
+        "pct_any": 0.201,
         "by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 9,
-          "senior": 6,
+          "junior": 2,
+          "mid": 10,
+          "senior": 11,
           "lead_plus": 0,
-          "unknown": 2
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 1,
-          "mid": 9,
-          "senior": 6,
+          "junior": 2,
+          "mid": 10,
+          "senior": 11,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 18
+          "Pre-sales Engineer": 27
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -364,6 +368,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Experience preparing proposals, RFP/RFI responses, and customer presentations."
+        },
+        {
+          "job_id": 4131340,
+          "company_slug": "softdreams",
+          "company_name": "Softdreams",
+          "external_id": "nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm",
+          "title": "Nhân Viên Triển Khai Phần Mềm – Từ 1 Năm Kinh Nghiệm",
+          "url": "https://techjobs.vn/companies/softdreams/jobs/nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm",
+          "apply_url": "https://softdreams.vn/tuyen-dung/nhan-vien-trien-khai-phan-mem-phan-mem-quan-tri-nhan-su-hrm/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-23",
+          "quote": "Viết tài liệu giải pháp, hồ sơ đề xuất kỹ thuật (Proposal, RFP, RFI) đáp ứng theo yêu cầu Khách hàng"
+        },
         {
           "job_id": 4079100,
           "company_slug": "amaris",
@@ -391,32 +421,6 @@
           "quote": "Explain technical and functional trade-offs to C-level executives and support commercial negotiation, value articulation and proposal closure."
         },
         {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Chuẩn bị presentation, proposal, solution brief và tài liệu giới thiệu giải pháp."
-        },
-        {
-          "job_id": 4062965,
-          "company_slug": "fpt-ai",
-          "company_name": "FPT AI",
-          "external_id": "13448",
-          "title": "Presales / Solution Consultant (GenAI & AI Agents)",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13448",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/presales-solution-consultant-genai-ai-agents/",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-26",
-          "quote": "Proposal experience with GenAI, LLM, speech recognition, video analytics, contact center or L&D solutions"
-        },
-        {
           "job_id": 3925233,
           "company_slug": "fpt-is",
           "company_name": "FPT IS",
@@ -430,17 +434,30 @@
           "quote": "✓ So ạ n th ả o tài li ệ u đ ề xu ấ t gi ả i pháp (proposal), tài li ệ u so sánh tính năng, tài li ệ u tr ả l ờ i RFI/RFP."
         },
         {
-          "job_id": 2471261,
-          "company_slug": "fpt-is",
-          "company_name": "FPT IS",
-          "external_id": "01000000-7bf9-c620-fdde-08de73794a83",
-          "title": "Chuyên Viên Tư Vấn Giải Pháp Phần Mềm (Presales)",
-          "url": "https://techjobs.vn/companies/fpt-is/jobs/01000000-7bf9-c620-fdde-08de73794a83",
-          "apply_url": "https://careers.fptis.com/vi/jobs/qDpl1q",
+          "job_id": 4131299,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presale-tt-kd",
+          "title": "Presale - TT. KD",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presale-tt-kd",
+          "apply_url": "https://etc.vn/jobs/presale-tt-kd",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2025-11-10",
+          "quote": "Có kỹ năng viết proposal, kỹ năng presentation."
+        },
+        {
+          "job_id": 4062965,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13448",
+          "title": "Presales / Solution Consultant (GenAI & AI Agents)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13448",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/presales-solution-consultant-genai-ai-agents/",
           "kind": "must",
           "seniority": "mid",
-          "seen_at": "2026-09-09",
-          "quote": "Có kỹ năng viết proposal, kỹ năng presentation."
+          "seen_at": "2026-11-26",
+          "quote": "Proposal experience with GenAI, LLM, speech recognition, video analytics, contact center or L&D solutions"
         },
         {
           "job_id": 2471287,
@@ -463,62 +480,50 @@
       ],
       "tier": "core",
       "tier_by_level": {
-        "mid": "core"
+        "mid": "core",
+        "senior": "core"
       },
       "demand": {
-        "jobs_must": 31,
+        "jobs_must": 41,
         "jobs_nice": 1,
-        "jobs_any": 32,
-        "pct_must": 0.304,
-        "pct_any": 0.314,
+        "jobs_any": 42,
+        "pct_must": 0.306,
+        "pct_any": 0.313,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 2,
-          "mid": 15,
-          "senior": 10,
+          "junior": 3,
+          "mid": 17,
+          "senior": 14,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 2,
-          "mid": 15,
-          "senior": 9,
+          "junior": 3,
+          "mid": 17,
+          "senior": 13,
           "lead_plus": 0,
-          "unknown": 4
+          "unknown": 7
         },
         "by_role": {
-          "Pre-sales Engineer": 32
+          "Pre-sales Engineer": 42
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 22
+            "jobs": 27
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 8
           },
           {
-            "city": "ha-noi-or-ho-chi-minh-city",
-            "jobs": 1
+            "city": "hanoi;ho-chi-minh-city",
+            "jobs": 3
           }
         ]
       },
       "citations": [
-        {
-          "job_id": 4011088,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "37006",
-          "title": "Tư vấn giải pháp và dịch vụ CNTT - Chuyên viên Tư vấn giải pháp và dịch vụ CNTT",
-          "url": "https://techjobs.vn/companies/viettel/jobs/37006",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/37006",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "Chủ trì thực hiện thiết kế bản dùng thử sản phẩm, tổ chức thuyết trình, thiết kế cho khách hàng."
-        },
         {
           "job_id": 3960606,
           "company_slug": "techvify",
@@ -635,6 +640,19 @@
           "seniority": "senior",
           "seen_at": "2026-04-09",
           "quote": "Proficient in presentation with a client-oriented mindset."
+        },
+        {
+          "job_id": 4131302,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presale",
+          "title": "Presale",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presale",
+          "apply_url": "https://etc.vn/jobs/presale",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2025-06-10",
+          "quote": "Kỹ năng viết tài liệu kỹ thuật rõ ràng, có cấu trúc logic, phục vụ cho các mục đích đấu thầu, thuyết trình hoặc triển khai."
         }
       ]
     },
@@ -644,41 +662,42 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 20,
-        "jobs_nice": 1,
-        "jobs_any": 21,
-        "pct_must": 0.196,
-        "pct_any": 0.206,
+        "jobs_must": 23,
+        "jobs_nice": 2,
+        "jobs_any": 25,
+        "pct_must": 0.172,
+        "pct_any": 0.187,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 2,
           "mid": 8,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 2,
-          "unknown": 7
+          "unknown": 9
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 2,
           "mid": 7,
           "senior": 2,
           "lead_plus": 2,
-          "unknown": 7
+          "unknown": 9
         },
         "by_role": {
-          "Pre-sales Engineer": 21
+          "Pre-sales Engineer": 25
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 12
+            "jobs": 13
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 6
+            "jobs": 8
           },
           {
             "city": "ba-ria-vung-tau",
@@ -688,17 +707,17 @@
       },
       "citations": [
         {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
+          "job_id": 4133411,
+          "company_slug": "bss-group",
+          "company_name": "Bss Group",
+          "external_id": "12164",
+          "title": "Business Consultant (Shopify Apps)",
+          "url": "https://techjobs.vn/companies/bss-group/jobs/12164",
+          "apply_url": "https://bssgroup.vn/job/business-consultant-division-sbc/",
           "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Presentation và communication tốt."
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "Clear and structured communication with customers and internal teams"
         },
         {
           "job_id": 4010451,
@@ -712,19 +731,6 @@
           "seniority": "unknown",
           "seen_at": "2026-10-07",
           "quote": "Excellent communication and presentation skills."
-        },
-        {
-          "job_id": 3757568,
-          "company_slug": "vnpt",
-          "company_name": "VNPT",
-          "external_id": "5086",
-          "title": "Chuyên viên Tư vấn giải pháp phần mềm",
-          "url": "https://techjobs.vn/companies/vnpt/jobs/5086",
-          "apply_url": "https://tuyendung.vnpt.vn/tim-viec-lam/chuyen-vien-tu-van-giai-phap-phan-mem-jid5086.html",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-09-28",
-          "quote": "Kỹ năng giao tiếp, thân thiện, xử lý tình huống linh hoạt"
         },
         {
           "job_id": 3389301,
@@ -779,6 +785,19 @@
           "quote": "Kỹ năng giao tiếp, thuyết trình, đàm phán và thương lượng"
         },
         {
+          "job_id": 4131311,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presales-giai-phap",
+          "title": "Chuyên Viên Tư Vấn Giải Pháp",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presales-giai-phap",
+          "apply_url": "https://etc.vn/jobs/presales-giai-phap",
+          "kind": "nice",
+          "seniority": "senior",
+          "seen_at": "2024-05-07",
+          "quote": "Giao tiếp hiệu quả bằng tiếng Anh là lợi thế"
+        },
+        {
           "job_id": 289735,
           "company_slug": "fpt-ai",
           "company_name": "FPT AI",
@@ -812,41 +831,42 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 5,
+        "jobs_must": 10,
         "jobs_nice": 0,
-        "jobs_any": 5,
-        "pct_must": 0.049,
-        "pct_any": 0.049,
+        "jobs_any": 10,
+        "pct_must": 0.075,
+        "pct_any": 0.075,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 1,
+          "senior": 2,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 0,
-          "senior": 1,
+          "senior": 2,
           "lead_plus": 3,
-          "unknown": 0
+          "unknown": 4
         },
         "by_role": {
-          "Pre-sales Engineer": 5
+          "Pre-sales Engineer": 10
         },
         "top_cities": [
           {
-            "city": "hanoi",
-            "jobs": 2
+            "city": "ho-chi-minh-city",
+            "jobs": 5
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 2
+            "city": "hanoi",
+            "jobs": 4
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -880,19 +900,6 @@
           "seniority": "lead_plus",
           "seen_at": "2026-08-13",
           "quote": "Establish a strong pipeline for ByteDance's innovation technology solution suite"
-        },
-        {
-          "job_id": 944821,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "100016623001",
-          "title": "Alibaba Cloud Intelligence-Business Development Manager-Ho Chi Minh City, Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/100016623001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100016623001&lang=en",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-12",
-          "quote": "Over 5 year of experience in cloud computing industry, with proven track record in public cloud sales and B2B/B2G sales or pre-sales roles"
         }
       ]
     },
@@ -902,91 +909,42 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 3,
+        "jobs_must": 5,
         "jobs_nice": 2,
-        "jobs_any": 5,
-        "pct_must": 0.029,
-        "pct_any": 0.049,
+        "jobs_any": 7,
+        "pct_must": 0.037,
+        "pct_any": 0.052,
         "by_seniority": {
           "intern_fresher": 2,
-          "junior": 0,
+          "junior": 1,
           "mid": 1,
           "senior": 1,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
-          "junior": 0,
+          "junior": 1,
           "mid": 1,
           "senior": 1,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 5
+          "Pre-sales Engineer": 7
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
+            "jobs": 3
+          },
+          {
+            "city": "hanoi",
             "jobs": 2
-          },
-          {
-            "city": "hanoi",
-            "jobs": 1
-          },
-          {
-            "city": "hanoi-ho-chi-minh-city",
-            "jobs": 1
-          }
-        ]
-      },
-      "citations": []
-    },
-    "negotiation": {
-      "skills": [
-        "negotiation"
-      ],
-      "tier": "recommended",
-      "tier_by_level": {
-        "mid": "recommended"
-      },
-      "demand": {
-        "jobs_must": 13,
-        "jobs_nice": 0,
-        "jobs_any": 13,
-        "pct_must": 0.127,
-        "pct_any": 0.127,
-        "by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 5,
-          "senior": 5,
-          "lead_plus": 3,
-          "unknown": 0
-        },
-        "must_by_seniority": {
-          "intern_fresher": 0,
-          "junior": 0,
-          "mid": 5,
-          "senior": 5,
-          "lead_plus": 3,
-          "unknown": 0
-        },
-        "by_role": {
-          "Pre-sales Engineer": 13
-        },
-        "top_cities": [
-          {
-            "city": "hanoi",
-            "jobs": 7
-          },
-          {
-            "city": "ho-chi-minh-city",
-            "jobs": 4
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -996,18 +954,70 @@
       },
       "citations": [
         {
-          "job_id": 944821,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "100016623001",
-          "title": "Alibaba Cloud Intelligence-Business Development Manager-Ho Chi Minh City, Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/100016623001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100016623001&lang=en",
+          "job_id": 4133411,
+          "company_slug": "bss-group",
+          "company_name": "Bss Group",
+          "external_id": "12164",
+          "title": "Business Consultant (Shopify Apps)",
+          "url": "https://techjobs.vn/companies/bss-group/jobs/12164",
+          "apply_url": "https://bssgroup.vn/job/business-consultant-division-sbc/",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-12",
-          "quote": "Employ a full range of sales strategies — including persuasive communication, commercial negotiation, and tailored pricing proposals — to convert opportunities into closed deals, achieving performance targets while fostering mutually…"
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "At least 1 to 2 years of experience in Business Consulting, Customer Success, Account Management, Business Development, Consulting, or SaaS"
+        }
+      ]
+    },
+    "negotiation": {
+      "skills": [
+        "negotiation"
+      ],
+      "tier": "recommended",
+      "tier_by_level": {
+        "mid": "recommended",
+        "senior": "recommended"
+      },
+      "demand": {
+        "jobs_must": 17,
+        "jobs_nice": 0,
+        "jobs_any": 17,
+        "pct_must": 0.127,
+        "pct_any": 0.127,
+        "by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 6,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 1
         },
+        "must_by_seniority": {
+          "intern_fresher": 0,
+          "junior": 0,
+          "mid": 6,
+          "senior": 7,
+          "lead_plus": 3,
+          "unknown": 1
+        },
+        "by_role": {
+          "Pre-sales Engineer": 17
+        },
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 8
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 6
+          },
+          {
+            "city": "hanoi-ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
+      },
+      "citations": [
         {
           "job_id": 529633,
           "company_slug": "viettel-hightech",
@@ -1059,6 +1069,32 @@
           "seniority": "senior",
           "seen_at": "2026-04-09",
           "quote": "Collaborate with Partnership team to provide technical insights and effectively negotiate client requests."
+        },
+        {
+          "job_id": 4131302,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presale",
+          "title": "Presale",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presale",
+          "apply_url": "https://etc.vn/jobs/presale",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2025-06-10",
+          "quote": "Thành thạo kỹ năng trình bày, giao tiếp với khách hàng, khả năng thuyết phục và đàm phán tốt."
+        },
+        {
+          "job_id": 4131311,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presales-giai-phap",
+          "title": "Chuyên Viên Tư Vấn Giải Pháp",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presales-giai-phap",
+          "apply_url": "https://etc.vn/jobs/presales-giai-phap",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2024-05-07",
+          "quote": "Đàm phán và thuyết phục hiệu quả"
         }
       ]
     },
@@ -1068,41 +1104,42 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 1,
+        "jobs_must": 3,
         "jobs_nice": 5,
-        "jobs_any": 6,
-        "pct_must": 0.01,
-        "pct_any": 0.059,
+        "jobs_any": 8,
+        "pct_must": 0.022,
+        "pct_any": 0.06,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 1,
-          "senior": 3,
+          "senior": 4,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 0,
-          "senior": 0,
+          "senior": 1,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 6
+          "Pre-sales Engineer": 8
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "hanoi-ho-chi-minh-city",
@@ -1132,41 +1169,42 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 14,
-        "jobs_nice": 4,
-        "jobs_any": 18,
-        "pct_must": 0.137,
-        "pct_any": 0.176,
+        "jobs_must": 15,
+        "jobs_nice": 5,
+        "jobs_any": 20,
+        "pct_must": 0.112,
+        "pct_any": 0.149,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 0,
-          "mid": 7,
+          "mid": 8,
           "senior": 5,
           "lead_plus": 2,
-          "unknown": 2
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 0,
-          "mid": 6,
+          "mid": 7,
           "senior": 3,
           "lead_plus": 1,
           "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 18
+          "Pre-sales Engineer": 20
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 8
+            "jobs": 9
           },
           {
             "city": "hanoi",
-            "jobs": 7
+            "jobs": 8
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -1175,6 +1213,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "All-in-one Platform: Consolidating FPT Smart Cloud technology and diverse business solutions all in one platform. AI & Cloud services are a Unify eco-system."
+        },
         {
           "job_id": 3389301,
           "company_slug": "apple",
@@ -1187,19 +1238,6 @@
           "seniority": "unknown",
           "seen_at": "2026-09-23",
           "quote": "Strong technical depth across enterprise architecture, cloud and hybrid environments, identity and access management, cybersecurity, endpoint management, networking, application integration, and lifecycle operations."
-        },
-        {
-          "job_id": 944821,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "100016623001",
-          "title": "Alibaba Cloud Intelligence-Business Development Manager-Ho Chi Minh City, Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/100016623001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100016623001&lang=en",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-12",
-          "quote": "Drive upsell and cross-sell initiatives with existing customers, enhance their experience across service and business collaboration, accelerate cloud resource consumption."
         },
         {
           "job_id": 920312,
@@ -1248,41 +1286,42 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 8,
-        "jobs_nice": 6,
-        "jobs_any": 14,
-        "pct_must": 0.078,
-        "pct_any": 0.137,
+        "jobs_must": 11,
+        "jobs_nice": 7,
+        "jobs_any": 18,
+        "pct_must": 0.082,
+        "pct_any": 0.134,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 7,
-          "senior": 4,
+          "mid": 8,
+          "senior": 5,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 3,
-          "senior": 3,
+          "senior": 4,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Pre-sales Engineer": 14
+          "Pre-sales Engineer": 18
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 9
+            "jobs": 11
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 5
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -1318,17 +1357,17 @@
           "quote": "Knowledge of cloud computing concepts & leaders, such as Kubernetes, AWS, Azure, GCP"
         },
         {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
           "kind": "nice",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "Nice to have: Experience with Google Cloud partners, Retail/E-commerce or Financial Services, Google Cloud Marketplace, Cortex Framework, BQML, Document AI, and AWS/Azure."
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Knowledge of AWS, Microsoft Azure, Google Cloud, or NVIDIA AI ecosystem."
         },
         {
           "job_id": 3943602,
@@ -1342,19 +1381,6 @@
           "seniority": "senior",
           "seen_at": "2026-10-10",
           "quote": "Cơ hội được đào tạo để nâng cao nghiệp vụ chuyên môn. Cơ hội hỗ trợ thi các chứng chỉ về Cloud, AWS, PMF, PMP."
-        },
-        {
-          "job_id": 289729,
-          "company_slug": "fpt-ai",
-          "company_name": "FPT AI",
-          "external_id": "12314",
-          "title": "AI Solution Consultant (Japan Market)",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12314",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-japan-market/",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-08-05",
-          "quote": "Knowledge of AWS, Microsoft Azure, Google Cloud, or NVIDIA AI ecosystem."
         }
       ]
     },
@@ -1364,21 +1390,22 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 6,
-        "jobs_nice": 6,
-        "jobs_any": 12,
-        "pct_must": 0.059,
-        "pct_any": 0.118,
+        "jobs_must": 8,
+        "jobs_nice": 7,
+        "jobs_any": 15,
+        "pct_must": 0.06,
+        "pct_any": 0.112,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 6,
+          "mid": 7,
           "senior": 4,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 1,
@@ -1386,19 +1413,19 @@
           "mid": 2,
           "senior": 3,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 12
+          "Pre-sales Engineer": 15
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 8
+            "jobs": 10
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -1421,29 +1448,16 @@
           "quote": "Knowledge of cloud computing concepts & leaders, such as Kubernetes, AWS, Azure, GCP"
         },
         {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
-          "kind": "nice",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "Nice to have: Experience with Google Cloud partners, Retail/E-commerce or Financial Services, Google Cloud Marketplace, Cortex Framework, BQML, Document AI, and AWS/Azure."
-        },
-        {
-          "job_id": 289729,
+          "job_id": 4130823,
           "company_slug": "fpt-ai",
           "company_name": "FPT AI",
-          "external_id": "12314",
-          "title": "AI Solution Consultant (Japan Market)",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12314",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-japan-market/",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
           "kind": "nice",
           "seniority": "mid",
-          "seen_at": "2026-08-05",
+          "seen_at": "2026-12-23",
           "quote": "Knowledge of AWS, Microsoft Azure, Google Cloud, or NVIDIA AI ecosystem."
         }
       ]
@@ -1454,21 +1468,22 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 3,
-        "jobs_nice": 1,
-        "jobs_any": 4,
-        "pct_must": 0.029,
-        "pct_any": 0.039,
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.052,
+        "pct_any": 0.067,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
-          "mid": 1,
+          "mid": 2,
           "senior": 1,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 1,
@@ -1476,40 +1491,27 @@
           "mid": 0,
           "senior": 1,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 4
         },
         "by_role": {
-          "Pre-sales Engineer": 4
+          "Pre-sales Engineer": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
+            "jobs": 4
+          },
+          {
+            "city": "vietnam",
             "jobs": 2
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
             "jobs": 1
-          },
-          {
-            "city": "remote-worldwide",
-            "jobs": 1
           }
         ]
       },
       "citations": [
-        {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "Enable Sales and Business Analyst (BA) teams to effectively position GCP solutions through training and knowledge sharing."
-        },
         {
           "job_id": 920312,
           "company_slug": "canonical",
@@ -1524,16 +1526,16 @@
           "quote": "Knowledge of cloud computing concepts & leaders, such as Kubernetes, AWS, Azure, GCP"
         },
         {
-          "job_id": 289729,
+          "job_id": 4130823,
           "company_slug": "fpt-ai",
           "company_name": "FPT AI",
-          "external_id": "12314",
-          "title": "AI Solution Consultant (Japan Market)",
-          "url": "https://techjobs.vn/companies/fpt-ai/jobs/12314",
-          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-japan-market/",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
           "kind": "nice",
           "seniority": "mid",
-          "seen_at": "2026-08-05",
+          "seen_at": "2026-12-23",
           "quote": "Knowledge of AWS, Microsoft Azure, Google Cloud, or NVIDIA AI ecosystem."
         }
       ]
@@ -1544,21 +1546,22 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 2,
+        "jobs_must": 3,
         "jobs_nice": 0,
-        "jobs_any": 2,
-        "pct_must": 0.02,
-        "pct_any": 0.02,
+        "jobs_any": 3,
+        "pct_must": 0.022,
+        "pct_any": 0.022,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 1,
           "senior": 0,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 1,
@@ -1566,15 +1569,15 @@
           "mid": 1,
           "senior": 0,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 2
+          "Pre-sales Engineer": 3
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           },
           {
             "city": "remote-worldwide",
@@ -1604,19 +1607,20 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 6,
-        "jobs_nice": 1,
-        "jobs_any": 7,
-        "pct_must": 0.059,
-        "pct_any": 0.069,
+        "jobs_must": 7,
+        "jobs_nice": 2,
+        "jobs_any": 9,
+        "pct_must": 0.052,
+        "pct_any": 0.067,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 0,
+          "junior": 1,
           "mid": 2,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 0,
           "unknown": 2
         },
@@ -1624,17 +1628,17 @@
           "intern_fresher": 1,
           "junior": 0,
           "mid": 1,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 0,
           "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 7
+          "Pre-sales Engineer": 9
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 6
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -1672,19 +1676,6 @@
           "seniority": "intern_fresher",
           "seen_at": "2024-03-25",
           "quote": "Practical knowledge of Linux, virtualisation, containers and networking"
-        },
-        {
-          "job_id": 4011044,
-          "company_slug": "viettel",
-          "company_name": "Viettel Group",
-          "external_id": "41617",
-          "title": "Tư vấn giải pháp và dịch vụ CNTT - Kỹ sư Tư vấn giải pháp và dịch vụ CNTT",
-          "url": "https://techjobs.vn/companies/viettel/jobs/41617",
-          "apply_url": "https://tuyendung.viettel.vn/recruitment-information/detail/41617",
-          "kind": "nice",
-          "seniority": "mid",
-          "seen_at": "2026-11-06",
-          "quote": "…Relationships, Coaching, Customer Development, Decision Making, Influencing, Leadership, Marketing and Sales Strategies, Networking, Partnering, Planning, Project Management, Proposal Preparation, Working Across Organizational Lines"
         }
       ]
     },
@@ -1694,44 +1685,45 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 4,
+        "jobs_must": 9,
         "jobs_nice": 1,
-        "jobs_any": 5,
-        "pct_must": 0.039,
-        "pct_any": 0.049,
+        "jobs_any": 10,
+        "pct_must": 0.067,
+        "pct_any": 0.075,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 4,
-          "senior": 0,
+          "senior": 2,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 3,
-          "senior": 0,
+          "senior": 2,
           "lead_plus": 0,
-          "unknown": 0
+          "unknown": 3
         },
         "by_role": {
-          "Pre-sales Engineer": 5
+          "Pre-sales Engineer": 10
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 5
           },
           {
-            "city": "ho-chi-minh-city",
-            "jobs": 1
+            "city": "vietnam",
+            "jobs": 2
           },
           {
-            "city": "remote-worldwide",
+            "city": "hanoi;ho-chi-minh-city",
             "jobs": 1
           }
         ]
@@ -1764,6 +1756,19 @@
           "quote": "Có kiến thức chuyên sâu về Hệ thống hạ tầng CNTT, các dòng sản phẩm cao cấp trong mảng System của các hãng như: IBM, Dell, HPE, Commvault, Veeam, VMWare,…."
         },
         {
+          "job_id": 4131299,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "presale-tt-kd",
+          "title": "Presale - TT. KD",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/presale-tt-kd",
+          "apply_url": "https://etc.vn/jobs/presale-tt-kd",
+          "kind": "must",
+          "seniority": "senior",
+          "seen_at": "2025-11-10",
+          "quote": "Có kiến thức về các mảng hệ thống (Server, Storage, backup, Vmware, Hyper-V: Dell, HPE, Oracle, IBM….)"
+        },
+        {
           "job_id": 920312,
           "company_slug": "canonical",
           "company_name": "Canonical",
@@ -1784,18 +1789,19 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 9,
         "jobs_nice": 1,
-        "jobs_any": 9,
-        "pct_must": 0.078,
-        "pct_any": 0.088,
+        "jobs_any": 10,
+        "pct_must": 0.067,
+        "pct_any": 0.075,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 2,
+          "mid": 3,
           "senior": 5,
           "lead_plus": 0,
           "unknown": 2
@@ -1803,18 +1809,18 @@
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 2,
+          "mid": 3,
           "senior": 4,
           "lead_plus": 0,
           "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 9
+          "Pre-sales Engineer": 10
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "ho-chi-minh-city",
@@ -1827,6 +1833,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Ability to assess infrastructure needs: cloud/GPU, on-premise or hybrid deployment, capacity sizing by concurrency and SLA, security, and data residency."
+        },
         {
           "job_id": 4092354,
           "company_slug": "qode",
@@ -1880,17 +1899,17 @@
           "quote": "Ít nhất 04 năm kinh nghiệm tư vấn kiến trúc, sản phẩm, dịch vụ, giải pháp công nghệ trong lĩnh vực Mạng, Bảo mật mạng hoặc ở vị trí tương đương;"
         },
         {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
-          "kind": "nice",
+          "job_id": 4131303,
+          "company_slug": "etc-technology-systems",
+          "company_name": "Etc Technology Systems",
+          "external_id": "chuyen-vien-tu-van-giai-phap",
+          "title": "Chuyên Viên Tư Vấn Giải Pháp - Phòng Kinh Doanh",
+          "url": "https://techjobs.vn/companies/etc-technology-systems/jobs/chuyen-vien-tu-van-giai-phap",
+          "apply_url": "https://etc.vn/jobs/chuyen-vien-tu-van-giai-phap",
+          "kind": "must",
           "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Có khả năng phối hợp nhiều đơn vị: Sales, Product, Development, Infrastructure, Security, Partner."
+          "seen_at": "2025-05-30",
+          "quote": "Nghiên cứu tìm hiểu về thiết bị, giải pháp, sản phẩm bảo mật hệ thống CNTT."
         }
       ]
     },
@@ -1900,21 +1919,22 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "optional"
       },
       "demand": {
-        "jobs_must": 7,
-        "jobs_nice": 2,
-        "jobs_any": 9,
-        "pct_must": 0.069,
-        "pct_any": 0.088,
+        "jobs_must": 8,
+        "jobs_nice": 3,
+        "jobs_any": 11,
+        "pct_must": 0.06,
+        "pct_any": 0.082,
         "by_seniority": {
           "intern_fresher": 1,
           "junior": 0,
           "mid": 5,
-          "senior": 2,
+          "senior": 3,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "must_by_seniority": {
           "intern_fresher": 1,
@@ -1922,19 +1942,19 @@
           "mid": 3,
           "senior": 2,
           "lead_plus": 0,
-          "unknown": 1
+          "unknown": 2
         },
         "by_role": {
-          "Pre-sales Engineer": 9
+          "Pre-sales Engineer": 11
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -1977,41 +1997,42 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "core"
       },
       "demand": {
-        "jobs_must": 21,
-        "jobs_nice": 1,
-        "jobs_any": 22,
-        "pct_must": 0.206,
-        "pct_any": 0.216,
+        "jobs_must": 25,
+        "jobs_nice": 2,
+        "jobs_any": 27,
+        "pct_must": 0.187,
+        "pct_any": 0.201,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 9,
+          "mid": 11,
           "senior": 11,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 4
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 8,
+          "mid": 10,
           "senior": 11,
           "lead_plus": 1,
-          "unknown": 1
+          "unknown": 3
         },
         "by_role": {
-          "Pre-sales Engineer": 22
+          "Pre-sales Engineer": 27
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 14
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 10
+            "jobs": 11
           },
           {
             "city": "tokyo",
@@ -2020,6 +2041,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136457,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7584",
+          "title": "Presales/Solution Consultant Expert",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7584",
+          "apply_url": "https://mdpc.vn/jobs/presales-solution-consultant-expert",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Có ít nhất 2 năm kinh nghiệm ở vị trí Presales Engineer, Solution Architect, Technical Consultant hoặc các vai trò tương đương có làm việc trực tiếp với khách hàng doanh nghiệp lớn."
+        },
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "3+ years of experience in Solution Consulting, Pre-sales Engineering, or Solution Architecture in AI, Conversational AI, or Cloud."
+        },
         {
           "job_id": 4092354,
           "company_slug": "qode",
@@ -2032,32 +2079,6 @@
           "seniority": "senior",
           "seen_at": "2026-12-08",
           "quote": "Senior Solution Architect - Technical Sales"
-        },
-        {
-          "job_id": 2591948,
-          "company_slug": "cmcts",
-          "company_name": "CMC TS",
-          "external_id": "5559",
-          "title": "[HN] Product Solution Consultant (Government/B2G)",
-          "url": "https://techjobs.vn/companies/cmcts/jobs/5559",
-          "apply_url": "https://careers.cmcts.com.vn/job/hn-product-solution-consultant-governmentb2g-5559",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-26",
-          "quote": "Tối thiểu 5 năm kinh nghiệm trong lĩnh vực Presales, Solution Consultant, Solution Architect, Business Analysis hoặc tư vấn giải pháp CNTT."
-        },
-        {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "5+ years of experience in Pre-Sales, Solution Architecture, or Technical Consulting, including 2+ years designing GCP solutions and leading at least 3–5 cloud/data presales deals."
         },
         {
           "job_id": 951478,
@@ -2093,18 +2114,19 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 9,
+        "jobs_must": 10,
         "jobs_nice": 3,
-        "jobs_any": 12,
-        "pct_must": 0.088,
-        "pct_any": 0.118,
+        "jobs_any": 13,
+        "pct_must": 0.075,
+        "pct_any": 0.097,
         "by_seniority": {
           "intern_fresher": 2,
           "junior": 0,
-          "mid": 5,
+          "mid": 6,
           "senior": 3,
           "lead_plus": 1,
           "unknown": 1
@@ -2112,13 +2134,13 @@
         "must_by_seniority": {
           "intern_fresher": 2,
           "junior": 0,
-          "mid": 3,
+          "mid": 4,
           "senior": 3,
           "lead_plus": 0,
           "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 12
+          "Pre-sales Engineer": 13
         },
         "top_cities": [
           {
@@ -2127,7 +2149,7 @@
           },
           {
             "city": "hanoi",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "ha-noi-or-ho-chi-minh-city",
@@ -2136,6 +2158,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4130823,
+          "company_slug": "fpt-ai",
+          "company_name": "FPT AI",
+          "external_id": "13873",
+          "title": "AI Solution Consultant (SEA Market)",
+          "url": "https://techjobs.vn/companies/fpt-ai/jobs/13873",
+          "apply_url": "https://fptsmartcloud.com/job_opportunity/ai-solution-consultant-sea-market/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-12-23",
+          "quote": "Solid understanding of LLMs, RAG, AI Agents (tool/function calling, guardrails) and Conversational AI (NLU, STT/TTS/ASR); able to choose between a bot and an agent approach and explain the trade-offs."
+        },
         {
           "job_id": 4079100,
           "company_slug": "amaris",
@@ -2209,41 +2244,42 @@
       ],
       "tier": "optional",
       "tier_by_level": {
-        "mid": "optional"
+        "mid": "optional",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 8,
+        "jobs_must": 13,
         "jobs_nice": 0,
-        "jobs_any": 8,
-        "pct_must": 0.078,
-        "pct_any": 0.078,
+        "jobs_any": 13,
+        "pct_must": 0.097,
+        "pct_any": 0.097,
         "by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 2,
           "mid": 2,
-          "senior": 3,
+          "senior": 4,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 1,
-          "junior": 1,
+          "junior": 2,
           "mid": 2,
-          "senior": 3,
+          "senior": 4,
           "lead_plus": 1,
-          "unknown": 0
+          "unknown": 3
         },
         "by_role": {
-          "Pre-sales Engineer": 8
+          "Pre-sales Engineer": 13
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 5
+            "jobs": 7
           },
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 5
           },
           {
             "city": "vietnam",
@@ -2252,6 +2288,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4133411,
+          "company_slug": "bss-group",
+          "company_name": "Bss Group",
+          "external_id": "12164",
+          "title": "Business Consultant (Shopify Apps)",
+          "url": "https://techjobs.vn/companies/bss-group/jobs/12164",
+          "apply_url": "https://bssgroup.vn/job/business-consultant-division-sbc/",
+          "kind": "must",
+          "seniority": "junior",
+          "seen_at": "2026-12-24",
+          "quote": "At least 1 to 2 years of experience in Business Consulting, Customer Success, Account Management, Business Development, Consulting, or SaaS"
+        },
         {
           "job_id": 3504376,
           "company_slug": "base",
@@ -2264,19 +2313,6 @@
           "seniority": "junior",
           "seen_at": "2026-09-24",
           "quote": "Có ít nhất 1 năm kinh nghiệm Sales B2B, Consulting, Solution Sales, Customer Success trong ngành công nghệ, các công ty tăng trưởng,..."
-        },
-        {
-          "job_id": 944821,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "100016623001",
-          "title": "Alibaba Cloud Intelligence-Business Development Manager-Ho Chi Minh City, Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/100016623001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=100016623001&lang=en",
-          "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-08-12",
-          "quote": "Understand customer requirements and be familiar with Alibaba Cloud partner policies and the partner directory."
         }
       ]
     },
@@ -2286,18 +2322,19 @@
       ],
       "tier": "recommended",
       "tier_by_level": {
-        "mid": "recommended"
+        "mid": "recommended",
+        "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 18,
+        "jobs_must": 20,
         "jobs_nice": 0,
-        "jobs_any": 18,
-        "pct_must": 0.176,
-        "pct_any": 0.176,
+        "jobs_any": 20,
+        "pct_must": 0.149,
+        "pct_any": 0.149,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 6,
+          "mid": 8,
           "senior": 8,
           "lead_plus": 2,
           "unknown": 1
@@ -2305,38 +2342,42 @@
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 6,
+          "mid": 8,
           "senior": 8,
           "lead_plus": 2,
           "unknown": 1
         },
         "by_role": {
-          "Pre-sales Engineer": 18
+          "Pre-sales Engineer": 20
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 11
+            "jobs": 12
           },
           {
             "city": "ho-chi-minh-city",
             "jobs": 6
+          },
+          {
+            "city": "hanoi;ho-chi-minh-city",
+            "jobs": 1
           }
         ]
       },
       "citations": [
         {
-          "job_id": 3956069,
-          "company_slug": "smartosc",
-          "company_name": "SmartOSC",
-          "external_id": "33250",
-          "title": "GCP Presales Lead (Solutions Architect – Google Cloud)",
-          "url": "https://techjobs.vn/companies/smartosc/jobs/33250",
-          "apply_url": "https://careers.smartosc.com/job/gcp-presales-lead-solutions-architect-google-cloud/",
+          "job_id": 4136457,
+          "company_slug": "cong-ty-co-phan-thanh-toan-so-mobifone",
+          "company_name": "Cong Ty Co Phan Thanh Toan So Mobifone",
+          "external_id": "NX7584",
+          "title": "Presales/Solution Consultant Expert",
+          "url": "https://techjobs.vn/companies/cong-ty-co-phan-thanh-toan-so-mobifone/jobs/NX7584",
+          "apply_url": "https://mdpc.vn/jobs/presales-solution-consultant-expert",
           "kind": "must",
-          "seniority": "lead_plus",
-          "seen_at": "2026-10-13",
-          "quote": "Proven experience working with enterprise customers, managing stakeholders, and supporting complex sales cycles."
+          "seniority": "mid",
+          "seen_at": "2026-12-24",
+          "quote": "Tham gia các buổi làm việc với đối tác cần uy tín kỹ thuật cao; trình bày, giải thích và bảo vệ phương án giải pháp trước các stakeholder kỹ thuật và kinh doanh."
         },
         {
           "job_id": 289727,
@@ -2350,19 +2391,6 @@
           "seniority": "senior",
           "seen_at": "2026-08-05",
           "quote": "Building relationships and partnerships with key stakeholders, understand and negotiate needs and expectations of multiple stakeholders"
-        },
-        {
-          "job_id": 944822,
-          "company_slug": "alibabacloud",
-          "company_name": "Alibaba Cloud",
-          "external_id": "2005703001",
-          "title": "Alibaba Cloud Intelligence-Solution Architect-Ho Chi Minh City Vietnam",
-          "url": "https://techjobs.vn/companies/alibabacloud/jobs/2005703001",
-          "apply_url": "https://careers.alibabacloud.com/en/off-campus/position-detail?positionId=2005703001&lang=en",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-24",
-          "quote": "Create high-quality solution and project proposals, along with relevant documentation, and guide key customer stakeholders through specific business or technical scenarios to drive informed decision-making."
         }
       ]
     }

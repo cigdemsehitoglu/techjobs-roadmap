@@ -1,8 +1,9 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { abroadExpiry, abroadJobs, isEmployerPosting, loadRoadmapJobs, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
+import { abroadExpiry, abroadJobs, coveredDays, isEmployerPosting, loadRoadmapJobs, loadRoleJobs, mergeReposts, titleKey, type JobRow } from "../scripts/lib/db.ts";
 import { jobKind, previousTiers, rankedLevels, roadmapEvidence, sampleSize, tierFor } from "../scripts/lib/evidence.ts";
+import { DEMAND_WINDOW_DAYS } from "../scripts/lib/config.ts";
 import { Taxonomy } from "../scripts/lib/taxonomy.ts";
 import type { AbroadFile, RoadmapFile } from "../scripts/lib/types.ts";
 
@@ -251,7 +252,7 @@ describe("loadRoleJobs", () => {
   it("reads the jobs open at some point in the window", () => {
     const db = jobsDb();
     const add = (id: number, first: string, closed: string | null, missing: string | null = null, thin = "0", seen = "2026-12-22T01:00:00Z") => {
-      db.prepare("INSERT INTO jobs VALUES (?, ?, ?, ?, NULL, '', NULL, ?, ?, ?, ?)").run(id, `c${id}`, `e${id}`, "Dev", first, seen, closed, missing);
+      db.prepare("INSERT INTO jobs VALUES (?, ?, ?, ?, NULL, 'jd', NULL, ?, ?, ?, ?)").run(id, `c${id}`, `e${id}`, "Dev", first, seen, closed, missing);
       db.prepare("INSERT INTO job_profiles VALUES (?, 'Backend Developer', 'mid', NULL, '[]', '[]', ?)").run(id, thin);
     };
     add(1, "2026-10-01T00:00:00Z", null);
@@ -264,6 +265,19 @@ describe("loadRoleJobs", () => {
     add(8, "2026-06-01T00:00:00Z", null, null, "0", "2026-09-01T00:00:00Z"); // the same, before the window
     const jobs = loadRoleJobs(db, ["Backend Developer"], "2026-12-22", 90);
     assert.deepEqual(jobs.map((j) => [j.id, j.open]), [[1, true], [2, false], [6, false], [7, false]]);
+    assert.deepEqual(jobs.map((j) => j.description), ["jd", "", "jd", "jd"]);
+    db.close();
+  });
+});
+
+describe("coveredDays", () => {
+  it("is the age of the database until that reaches the window", () => {
+    const db = jobsDb();
+    assert.equal(coveredDays(db, "2026-12-27"), DEMAND_WINDOW_DAYS);
+    db.prepare("INSERT INTO jobs VALUES (1, 'c', 'e', 'Dev', NULL, '', NULL, '2026-07-29T14:02:17Z', '2026-12-27', NULL, NULL)").run();
+    assert.equal(coveredDays(db, "2026-12-27"), 151);
+    assert.equal(coveredDays(db, "2027-07-29"), 365);
+    assert.equal(coveredDays(db, "2028-01-01"), 365);
     db.close();
   });
 });

@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
   "roadmap": "forward-deployed-engineer",
-  "snapshot_date": "2026-12-22",
-  "window_days": 90,
-  "jobs": 136,
-  "open_jobs": 7,
+  "snapshot_date": "2026-12-27",
+  "window_days": 151,
+  "jobs": 139,
+  "open_jobs": 10,
   "abroad": {
     "jobs": 126,
     "companies": 74,
     "collected_at": "2026-12-24"
   },
   "sample": "ok",
-  "companies": 83,
+  "companies": 84,
   "jobs_by_seniority": {
     "intern_fresher": 0,
     "junior": 10,
-    "mid": 34,
+    "mid": 35,
     "senior": 57,
-    "lead_plus": 19,
+    "lead_plus": 21,
     "unknown": 16
   },
   "ranked_levels": [
@@ -25,11 +25,12 @@
     "senior"
   ],
   "jobs_by_role": {
+    "Fullstack Developer": 3,
     "Backend Developer": 1,
-    "AI / Machine Learning Engineer": 5,
+    "AI / Machine Learning Engineer": 6,
     "AI Agent Engineer": 1,
-    "Fullstack Developer": 2,
     "IT Consultant": 1,
+    "LLM / Generative AI Engineer": 1,
     "Abroad": 126
   },
   "topics": {
@@ -43,40 +44,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 89,
+        "jobs_must": 92,
         "jobs_nice": 4,
-        "jobs_any": 93,
-        "pct_must": 0.654,
-        "pct_any": 0.684,
+        "jobs_any": 96,
+        "pct_must": 0.662,
+        "pct_any": 0.691,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 8,
-          "mid": 21,
+          "mid": 22,
           "senior": 44,
-          "lead_plus": 13,
+          "lead_plus": 15,
           "unknown": 7
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 8,
-          "mid": 21,
+          "mid": 22,
           "senior": 42,
-          "lead_plus": 13,
+          "lead_plus": 15,
           "unknown": 5
         },
         "by_role": {
+          "Fullstack Developer": 1,
           "Backend Developer": 1,
-          "AI / Machine Learning Engineer": 3,
+          "AI / Machine Learning Engineer": 4,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 89
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
           },
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           },
           {
             "city": "tokyo",
@@ -85,6 +88,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Strong hands-on programming expertise in Python, APIs, microservices, and distributed systems."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -99,17 +115,17 @@
           "quote": "3+ years of software development in Python, TypeScript, Java or similar"
         },
         {
-          "job_id": 509050,
+          "job_id": 509047,
           "company_slug": "synergie-global",
           "company_name": "Synergie Global",
-          "external_id": "associate-forward-deployed-engineer",
-          "title": "Associate Forward Deployed Engineer",
-          "url": "https://techjobs.vn/companies/synergie-global/jobs/associate-forward-deployed-engineer",
-          "apply_url": "https://synergieglobal.com/job/associate-forward-deployed-engineer/",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
           "kind": "must",
-          "seniority": "junior",
+          "seniority": "mid",
           "seen_at": "2026-08-08",
-          "quote": "Experience in at least one backend stack: Python / .NET or Java (Spring Boot or similar) with the ability to learn new technologies quickly."
+          "quote": "Strong experience in at least one backend stack: Python / .NET or Java (Spring Boot or similar)"
         },
         {
           "job_id": -3,
@@ -208,20 +224,6 @@
           "seen_at": "2026-12-18",
           "quote": "Fluent in Python and modern engineering tools and coding co-pilots",
           "abroad": true
-        },
-        {
-          "job_id": -9,
-          "company_slug": "palantir",
-          "company_name": "Palantir",
-          "external_id": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-          "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "apply_url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-18",
-          "quote": "one or more programming languages, such as Python, Java, C++, TypeScript/JavaScript, or similar",
-          "abroad": true
         }
       ]
     },
@@ -238,8 +240,8 @@
         "jobs_must": 41,
         "jobs_nice": 6,
         "jobs_any": 47,
-        "pct_must": 0.301,
-        "pct_any": 0.346,
+        "pct_must": 0.295,
+        "pct_any": 0.338,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -431,8 +433,8 @@
         "jobs_must": 27,
         "jobs_nice": 1,
         "jobs_any": 28,
-        "pct_must": 0.199,
-        "pct_any": 0.206,
+        "pct_must": 0.194,
+        "pct_any": 0.201,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
@@ -617,15 +619,15 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 21,
         "jobs_nice": 5,
-        "jobs_any": 25,
-        "pct_must": 0.147,
-        "pct_any": 0.184,
+        "jobs_any": 26,
+        "pct_must": 0.151,
+        "pct_any": 0.187,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 6,
+          "mid": 7,
           "senior": 14,
           "lead_plus": 1,
           "unknown": 1
@@ -633,23 +635,40 @@
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 6,
+          "mid": 7,
           "senior": 11,
           "lead_plus": 1,
           "unknown": 0
         },
         "by_role": {
-          "Fullstack Developer": 1,
+          "Fullstack Developer": 2,
           "Abroad": 24
         },
         "top_cities": [
           {
             "city": "hanoi",
             "jobs": 1
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 509047,
+          "company_slug": "synergie-global",
+          "company_name": "Synergie Global",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-08",
+          "quote": "Solid frontend experience with React, Next.js, or equivalent frameworks"
+        },
         {
           "job_id": -24,
           "company_slug": "commure",
@@ -775,20 +794,6 @@
           "seen_at": "2026-09-15",
           "quote": "Python on the backend and React/TypeScript on the frontend at Zip",
           "abroad": true
-        },
-        {
-          "job_id": -102,
-          "company_slug": "gigaml",
-          "company_name": "Giga",
-          "external_id": "https://jobs.ashbyhq.com/GigaML/ea4abfde-77d8-4a80-878b-c5132163c7f0",
-          "title": "Forward Deployed Engineer I/II",
-          "url": "https://jobs.ashbyhq.com/GigaML/ea4abfde-77d8-4a80-878b-c5132163c7f0",
-          "apply_url": "https://jobs.ashbyhq.com/GigaML/ea4abfde-77d8-4a80-878b-c5132163c7f0",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-06-12",
-          "quote": "Understanding of React, Python, tool calls, APIs, etc.",
-          "abroad": true
         }
       ]
     },
@@ -805,8 +810,8 @@
         "jobs_must": 10,
         "jobs_nice": 2,
         "jobs_any": 12,
-        "pct_must": 0.074,
-        "pct_any": 0.088,
+        "pct_must": 0.072,
+        "pct_any": 0.086,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -992,15 +997,15 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 22,
+        "jobs_must": 23,
         "jobs_nice": 2,
-        "jobs_any": 24,
-        "pct_must": 0.162,
-        "pct_any": 0.176,
+        "jobs_any": 25,
+        "pct_must": 0.165,
+        "pct_any": 0.18,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 8,
+          "mid": 9,
           "senior": 7,
           "lead_plus": 4,
           "unknown": 2
@@ -1008,12 +1013,13 @@
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
-          "mid": 8,
+          "mid": 9,
           "senior": 7,
           "lead_plus": 3,
           "unknown": 1
         },
         "by_role": {
+          "Fullstack Developer": 1,
           "Backend Developer": 1,
           "AI / Machine Learning Engineer": 3,
           "Abroad": 20
@@ -1021,7 +1027,7 @@
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "hanoi",
@@ -1048,17 +1054,17 @@
           "quote": "3+ years of software development in Python, TypeScript, Java or similar"
         },
         {
-          "job_id": 509050,
+          "job_id": 509047,
           "company_slug": "synergie-global",
           "company_name": "Synergie Global",
-          "external_id": "associate-forward-deployed-engineer",
-          "title": "Associate Forward Deployed Engineer",
-          "url": "https://techjobs.vn/companies/synergie-global/jobs/associate-forward-deployed-engineer",
-          "apply_url": "https://synergieglobal.com/job/associate-forward-deployed-engineer/",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
           "kind": "must",
-          "seniority": "junior",
+          "seniority": "mid",
           "seen_at": "2026-08-08",
-          "quote": "Experience in at least one backend stack: Python / .NET or Java (Spring Boot or similar) with the ability to learn new technologies quickly."
+          "quote": "Strong experience in at least one backend stack: Python / .NET or Java (Spring Boot or similar)"
         },
         {
           "job_id": -13,
@@ -1187,8 +1193,8 @@
         "jobs_must": 17,
         "jobs_nice": 2,
         "jobs_any": 19,
-        "pct_must": 0.125,
-        "pct_any": 0.14,
+        "pct_must": 0.122,
+        "pct_any": 0.137,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -1372,8 +1378,8 @@
         "jobs_must": 11,
         "jobs_nice": 3,
         "jobs_any": 14,
-        "pct_must": 0.081,
-        "pct_any": 0.103,
+        "pct_must": 0.079,
+        "pct_any": 0.101,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -1556,8 +1562,8 @@
         "jobs_must": 18,
         "jobs_nice": 4,
         "jobs_any": 22,
-        "pct_must": 0.132,
-        "pct_any": 0.162,
+        "pct_must": 0.129,
+        "pct_any": 0.158,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -1739,40 +1745,41 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 23,
+        "jobs_must": 25,
         "jobs_nice": 3,
-        "jobs_any": 26,
-        "pct_must": 0.169,
-        "pct_any": 0.191,
+        "jobs_any": 28,
+        "pct_must": 0.18,
+        "pct_any": 0.201,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 10,
+          "mid": 11,
           "senior": 9,
-          "lead_plus": 2,
+          "lead_plus": 3,
           "unknown": 5
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 8,
+          "mid": 9,
           "senior": 8,
-          "lead_plus": 2,
+          "lead_plus": 3,
           "unknown": 5
         },
         "by_role": {
+          "Fullstack Developer": 2,
           "AI / Machine Learning Engineer": 3,
-          "Fullstack Developer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 22
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           },
           {
             "city": "tokyo",
@@ -1781,6 +1788,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Strong hands-on programming expertise in Python, APIs, microservices, and distributed systems."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -1793,6 +1813,19 @@
           "seniority": "mid",
           "seen_at": "2026-11-26",
           "quote": "Customers experience FPT Cloud in many places: our website, presale conversations, proofs of concept, the console, our APIs and documentation, their bills, and our support."
+        },
+        {
+          "job_id": 509047,
+          "company_slug": "synergie-global",
+          "company_name": "Synergie Global",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-08",
+          "quote": "Good understanding of distributed systems, APIs, and event-driven architecture"
         },
         {
           "job_id": -1,
@@ -1891,34 +1924,6 @@
           "seen_at": "2026-12-09",
           "quote": "Experience developing APIs and integrating model endpoints with production applications and customer data systems",
           "abroad": true
-        },
-        {
-          "job_id": -31,
-          "company_slug": "n8n",
-          "company_name": "n8n",
-          "external_id": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
-          "title": "Forward Deployed Engineer - US East Coast",
-          "url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
-          "apply_url": "https://jobs.ashbyhq.com/n8n/98dc8c86-b135-4803-8044-1d6f6a631aa8",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-09",
-          "quote": "have built integrations, APIs, or automation pipelines in production environments",
-          "abroad": true
-        },
-        {
-          "job_id": -43,
-          "company_slug": "parloa",
-          "company_name": "Parloa",
-          "external_id": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "title": "Forward Deployed Engineer",
-          "url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "apply_url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-30",
-          "quote": "Strong engineering in Python or TypeScript/Node, plus API and systems design (REST, webhooks, agent protocols)",
-          "abroad": true
         }
       ]
     },
@@ -1935,8 +1940,8 @@
         "jobs_must": 73,
         "jobs_nice": 3,
         "jobs_any": 76,
-        "pct_must": 0.537,
-        "pct_any": 0.559,
+        "pct_must": 0.525,
+        "pct_any": 0.547,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -2125,17 +2130,17 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 61,
+        "jobs_must": 62,
         "jobs_nice": 1,
-        "jobs_any": 62,
-        "pct_must": 0.449,
-        "pct_any": 0.456,
+        "jobs_any": 63,
+        "pct_must": 0.446,
+        "pct_any": 0.453,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
           "mid": 10,
           "senior": 27,
-          "lead_plus": 15,
+          "lead_plus": 16,
           "unknown": 4
         },
         "must_by_seniority": {
@@ -2143,17 +2148,17 @@
           "junior": 6,
           "mid": 9,
           "senior": 27,
-          "lead_plus": 15,
+          "lead_plus": 16,
           "unknown": 4
         },
         "by_role": {
-          "AI / Machine Learning Engineer": 1,
+          "AI / Machine Learning Engineer": 2,
           "Abroad": 61
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
@@ -2313,8 +2318,8 @@
         "jobs_must": 31,
         "jobs_nice": 1,
         "jobs_any": 32,
-        "pct_must": 0.228,
-        "pct_any": 0.235,
+        "pct_must": 0.223,
+        "pct_any": 0.23,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -2498,8 +2503,8 @@
         "jobs_must": 21,
         "jobs_nice": 4,
         "jobs_any": 25,
-        "pct_must": 0.154,
-        "pct_any": 0.184,
+        "pct_must": 0.151,
+        "pct_any": 0.18,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -2687,8 +2692,8 @@
         "jobs_must": 24,
         "jobs_nice": 7,
         "jobs_any": 31,
-        "pct_must": 0.176,
-        "pct_any": 0.228,
+        "pct_must": 0.173,
+        "pct_any": 0.223,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -2874,33 +2879,70 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 19,
+        "jobs_must": 21,
         "jobs_nice": 2,
-        "jobs_any": 21,
-        "pct_must": 0.14,
-        "pct_any": 0.154,
+        "jobs_any": 23,
+        "pct_must": 0.151,
+        "pct_any": 0.165,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 3,
+          "mid": 4,
           "senior": 11,
-          "lead_plus": 5,
+          "lead_plus": 6,
           "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
-          "mid": 2,
+          "mid": 3,
           "senior": 11,
-          "lead_plus": 5,
+          "lead_plus": 6,
           "unknown": 1
         },
         "by_role": {
+          "Fullstack Developer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 21
         },
-        "top_cities": []
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
+          {
+            "city": "ho-chi-minh-city",
+            "jobs": 1
+          }
+        ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Ensure AI solutions meet enterprise requirements for security, scalability, reliability, and performance."
+        },
+        {
+          "job_id": 509047,
+          "company_slug": "synergie-global",
+          "company_name": "Synergie Global",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-08",
+          "quote": "Good understanding of distributed systems, APIs, and event-driven architecture"
+        },
         {
           "job_id": -4,
           "company_slug": "cloudflare",
@@ -3012,34 +3054,6 @@
           "seen_at": "2026-10-06",
           "quote": "Strong architectural thinking and familiarity with distributed systems",
           "abroad": true
-        },
-        {
-          "job_id": -86,
-          "company_slug": "mongodb",
-          "company_name": "MongoDB",
-          "external_id": "https://www.mongodb.com/careers/job/?gh_jid=8153137",
-          "title": "Forward Deployed Engineer, Industry Solutions",
-          "url": "https://www.mongodb.com/careers/job/?gh_jid=8153137",
-          "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8153137",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-16",
-          "quote": "plus experience with APIs, distributed systems, containers, and cloud or self-managed deployment environments",
-          "abroad": true
-        },
-        {
-          "job_id": -98,
-          "company_slug": "gigaml",
-          "company_name": "Giga",
-          "external_id": "https://jobs.ashbyhq.com/GigaML/d9a89446-1f1a-49c1-8df4-ae67aafe39bb",
-          "title": "Senior Forward Deployed Engineer",
-          "url": "https://jobs.ashbyhq.com/GigaML/d9a89446-1f1a-49c1-8df4-ae67aafe39bb",
-          "apply_url": "https://jobs.ashbyhq.com/GigaML/d9a89446-1f1a-49c1-8df4-ae67aafe39bb",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-07-28",
-          "quote": "You debug distributed systems under pressure and learn new integration surfaces quickly",
-          "abroad": true
         }
       ]
     },
@@ -3053,17 +3067,17 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 64,
+        "jobs_must": 66,
         "jobs_nice": 12,
-        "jobs_any": 76,
-        "pct_must": 0.471,
-        "pct_any": 0.559,
+        "jobs_any": 78,
+        "pct_must": 0.475,
+        "pct_any": 0.561,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 20,
           "senior": 31,
-          "lead_plus": 12,
+          "lead_plus": 14,
           "unknown": 9
         },
         "must_by_seniority": {
@@ -3071,27 +3085,41 @@
           "junior": 3,
           "mid": 17,
           "senior": 26,
-          "lead_plus": 11,
+          "lead_plus": 13,
           "unknown": 7
         },
         "by_role": {
-          "AI / Machine Learning Engineer": 3,
+          "AI / Machine Learning Engineer": 4,
           "AI Agent Engineer": 1,
           "Fullstack Developer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 71
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 4
+            "jobs": 5
           },
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "This is a highly technical, hands-on role requiring deep software engineering expertise, strong AI/LLM capabilities, and the ability to influence engineering direction across multiple teams."
+        },
         {
           "job_id": 4097477,
           "company_slug": "zeya-labs-ai",
@@ -3216,20 +3244,6 @@
           "seen_at": "2026-12-16",
           "quote": "Deep understanding of LLM concepts, context engineering and conversational AI patterns",
           "abroad": true
-        },
-        {
-          "job_id": -22,
-          "company_slug": "openai",
-          "company_name": "OpenAI",
-          "external_id": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
-          "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
-          "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
-          "apply_url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-14",
-          "quote": "Have built or deployed systems powered by LLMs or generative models",
-          "abroad": true
         }
       ]
     },
@@ -3243,17 +3257,17 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 22,
+        "jobs_must": 24,
         "jobs_nice": 1,
-        "jobs_any": 23,
-        "pct_must": 0.162,
-        "pct_any": 0.169,
+        "jobs_any": 25,
+        "pct_must": 0.173,
+        "pct_any": 0.18,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
           "senior": 13,
-          "lead_plus": 1,
+          "lead_plus": 3,
           "unknown": 2
         },
         "must_by_seniority": {
@@ -3261,16 +3275,21 @@
           "junior": 1,
           "mid": 6,
           "senior": 12,
-          "lead_plus": 1,
+          "lead_plus": 3,
           "unknown": 2
         },
         "by_role": {
-          "AI / Machine Learning Engineer": 2,
+          "AI / Machine Learning Engineer": 3,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 21
         },
         "top_cities": [
           {
             "city": "hanoi",
+            "jobs": 2
+          },
+          {
+            "city": "ho-chi-minh-city",
             "jobs": 1
           },
           {
@@ -3280,6 +3299,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Solid understanding of vector databases, embeddings, prompt engineering, and AI agent orchestration."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -3404,20 +3436,6 @@
           "seen_at": "2026-12-11",
           "quote": "Has built with LLMs and AI agents, including tool use, MCP, and context or prompt design",
           "abroad": true
-        },
-        {
-          "job_id": -33,
-          "company_slug": "coreweave",
-          "company_name": "CoreWeave",
-          "external_id": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
-          "title": "Senior Software Engineer I, Inference – Support / FDE",
-          "url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
-          "apply_url": "https://coreweave.com/careers/job?4735211006&board=coreweave&gh_jid=4735211006",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-09",
-          "quote": "Improve results through prompt optimization, retrieval-augmented generation, and fine-tuning where appropriate",
-          "abroad": true
         }
       ]
     },
@@ -3431,17 +3449,17 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 35,
+        "jobs_must": 36,
         "jobs_nice": 6,
-        "jobs_any": 41,
-        "pct_must": 0.257,
-        "pct_any": 0.301,
+        "jobs_any": 42,
+        "pct_must": 0.259,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 13,
           "senior": 16,
-          "lead_plus": 7,
+          "lead_plus": 8,
           "unknown": 4
         },
         "must_by_seniority": {
@@ -3449,7 +3467,7 @@
           "junior": 1,
           "mid": 10,
           "senior": 13,
-          "lead_plus": 7,
+          "lead_plus": 8,
           "unknown": 4
         },
         "by_role": {
@@ -3457,6 +3475,7 @@
           "AI Agent Engineer": 1,
           "Fullstack Developer": 1,
           "IT Consultant": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 34
         },
         "top_cities": [
@@ -3466,7 +3485,7 @@
           },
           {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "tokyo",
@@ -3475,6 +3494,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Demonstrated experience building and deploying production-grade Generative AI, LLM, RAG, and agentic AI solutions."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -3598,20 +3630,6 @@
           "seen_at": "2026-12-04",
           "quote": "a working understanding of model routing, tool calling, retrieval, evaluation, and cost, latency and reliability trade-offs",
           "abroad": true
-        },
-        {
-          "job_id": -43,
-          "company_slug": "parloa",
-          "company_name": "Parloa",
-          "external_id": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "title": "Forward Deployed Engineer",
-          "url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "apply_url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-30",
-          "quote": "Hands-on LLM and agent engineering: tool calling, orchestration, retrieval, evaluations and guardrails",
-          "abroad": true
         }
       ]
     },
@@ -3625,17 +3643,17 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 50,
+        "jobs_must": 52,
         "jobs_nice": 5,
-        "jobs_any": 55,
-        "pct_must": 0.368,
-        "pct_any": 0.404,
+        "jobs_any": 57,
+        "pct_must": 0.374,
+        "pct_any": 0.41,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 15,
           "senior": 22,
-          "lead_plus": 11,
+          "lead_plus": 13,
           "unknown": 5
         },
         "must_by_seniority": {
@@ -3643,26 +3661,40 @@
           "junior": 2,
           "mid": 13,
           "senior": 20,
-          "lead_plus": 10,
+          "lead_plus": 12,
           "unknown": 5
         },
         "by_role": {
-          "AI / Machine Learning Engineer": 3,
+          "AI / Machine Learning Engineer": 4,
           "AI Agent Engineer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 51
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Demonstrated experience building and deploying production-grade Generative AI, LLM, RAG, and agentic AI solutions."
+        },
         {
           "job_id": 4097477,
           "company_slug": "zeya-labs-ai",
@@ -3787,20 +3819,6 @@
           "seen_at": "2026-12-11",
           "quote": "Has built with LLMs and AI agents, including tool use, MCP, and context or prompt design",
           "abroad": true
-        },
-        {
-          "job_id": -37,
-          "company_slug": "anthropic",
-          "company_name": "Anthropic",
-          "external_id": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
-          "title": "Forward Deployed Engineer",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
-          "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
-          "kind": "must",
-          "seniority": "unknown",
-          "seen_at": "2026-12-04",
-          "quote": "Deliver technical artifacts for customers, such as MCP servers, sub-agents, and agent skills",
-          "abroad": true
         }
       ]
     },
@@ -3817,8 +3835,8 @@
         "jobs_must": 41,
         "jobs_nice": 2,
         "jobs_any": 43,
-        "pct_must": 0.301,
-        "pct_any": 0.316,
+        "pct_must": 0.295,
+        "pct_any": 0.309,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
@@ -3999,17 +4017,17 @@
         "senior": "optional"
       },
       "demand": {
-        "jobs_must": 11,
+        "jobs_must": 12,
         "jobs_nice": 3,
-        "jobs_any": 14,
-        "pct_must": 0.081,
-        "pct_any": 0.103,
+        "jobs_any": 15,
+        "pct_must": 0.086,
+        "pct_any": 0.108,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 3,
           "senior": 5,
-          "lead_plus": 2,
+          "lead_plus": 3,
           "unknown": 4
         },
         "must_by_seniority": {
@@ -4017,22 +4035,40 @@
           "junior": 0,
           "mid": 2,
           "senior": 3,
-          "lead_plus": 2,
+          "lead_plus": 3,
           "unknown": 4
         },
         "by_role": {
           "Fullstack Developer": 1,
           "AI / Machine Learning Engineer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 12
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
             "jobs": 2
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Hands-on experience with AI frameworks such as LangChain, LangGraph, Semantic Kernel, or equivalent."
+        },
         {
           "job_id": -23,
           "company_slug": "databricks",
@@ -4174,8 +4210,8 @@
         "jobs_must": 29,
         "jobs_nice": 4,
         "jobs_any": 33,
-        "pct_must": 0.213,
-        "pct_any": 0.243,
+        "pct_must": 0.209,
+        "pct_any": 0.237,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
@@ -4359,8 +4395,8 @@
         "jobs_must": 11,
         "jobs_nice": 2,
         "jobs_any": 13,
-        "pct_must": 0.081,
-        "pct_any": 0.096,
+        "pct_must": 0.079,
+        "pct_any": 0.094,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -4524,8 +4560,8 @@
         "jobs_must": 109,
         "jobs_nice": 1,
         "jobs_any": 110,
-        "pct_must": 0.801,
-        "pct_any": 0.809,
+        "pct_must": 0.784,
+        "pct_any": 0.791,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 6,
@@ -4709,41 +4745,42 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 41,
-        "jobs_nice": 8,
-        "jobs_any": 49,
-        "pct_must": 0.301,
-        "pct_any": 0.36,
+        "jobs_must": 42,
+        "jobs_nice": 9,
+        "jobs_any": 51,
+        "pct_must": 0.302,
+        "pct_any": 0.367,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 16,
+          "mid": 17,
           "senior": 21,
-          "lead_plus": 8,
+          "lead_plus": 9,
           "unknown": 3
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
-          "mid": 11,
+          "mid": 12,
           "senior": 19,
           "lead_plus": 7,
           "unknown": 3
         },
         "by_role": {
+          "Fullstack Developer": 2,
           "AI Agent Engineer": 1,
           "AI / Machine Learning Engineer": 4,
-          "Fullstack Developer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 43
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 3
+            "jobs": 4
           },
           {
             "city": "hanoi",
-            "jobs": 2
+            "jobs": 3
           },
           {
             "city": "tokyo",
@@ -4777,6 +4814,32 @@
           "seniority": "mid",
           "seen_at": "2026-11-26",
           "quote": "Hands-on system integration with REST APIs, databases and a major cloud (AWS, Azure or GCP)"
+        },
+        {
+          "job_id": 509047,
+          "company_slug": "synergie-global",
+          "company_name": "Synergie Global",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-08",
+          "quote": "Experience working with cloud environments (preferably AWS)"
+        },
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "nice",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Experience with cloud platforms, preferably AWS, along with CI/CD, Docker, Kubernetes, and DevOps/MLOps practices."
         },
         {
           "job_id": 4097477,
@@ -4860,34 +4923,6 @@
           "seen_at": "2026-12-11",
           "quote": "Familiarity with cloud infrastructure (AWS, GCP) and deployment pipelines.",
           "abroad": true
-        },
-        {
-          "job_id": -26,
-          "company_slug": "honeycomb",
-          "company_name": "Honeycomb",
-          "external_id": "https://job-boards.greenhouse.io/honeycomb/jobs/5494206008",
-          "title": "Forward Deployed Engineer",
-          "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5494206008",
-          "apply_url": "https://job-boards.greenhouse.io/honeycomb/jobs/5494206008",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-12-11",
-          "quote": "Hands-on experience deploying and operating on AWS, GCP, or Azure, with Kubernetes, Terraform, Helm",
-          "abroad": true
-        },
-        {
-          "job_id": -34,
-          "company_slug": "clickhouse",
-          "company_name": "ClickHouse",
-          "external_id": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9",
-          "title": "Senior Forward Deployed Engineer - Japan",
-          "url": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9",
-          "apply_url": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-12-09",
-          "quote": "Hands-on cloud experience (AWS, GCP and/or Azure)",
-          "abroad": true
         }
       ]
     },
@@ -4904,8 +4939,8 @@
         "jobs_must": 31,
         "jobs_nice": 8,
         "jobs_any": 39,
-        "pct_must": 0.228,
-        "pct_any": 0.287,
+        "pct_must": 0.223,
+        "pct_any": 0.281,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -5092,8 +5127,8 @@
         "jobs_must": 36,
         "jobs_nice": 6,
         "jobs_any": 42,
-        "pct_must": 0.265,
-        "pct_any": 0.309,
+        "pct_must": 0.259,
+        "pct_any": 0.302,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -5277,17 +5312,17 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 20,
+        "jobs_must": 21,
         "jobs_nice": 6,
-        "jobs_any": 26,
-        "pct_must": 0.147,
-        "pct_any": 0.191,
+        "jobs_any": 27,
+        "pct_must": 0.151,
+        "pct_any": 0.194,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
           "mid": 8,
           "senior": 12,
-          "lead_plus": 3,
+          "lead_plus": 4,
           "unknown": 3
         },
         "must_by_seniority": {
@@ -5295,22 +5330,23 @@
           "junior": 0,
           "mid": 5,
           "senior": 10,
-          "lead_plus": 3,
+          "lead_plus": 4,
           "unknown": 2
         },
         "by_role": {
           "AI / Machine Learning Engineer": 3,
           "Fullstack Developer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 22
         },
         "top_cities": [
           {
-            "city": "ho-chi-minh-city",
+            "city": "hanoi",
             "jobs": 2
           },
           {
-            "city": "hanoi",
-            "jobs": 1
+            "city": "ho-chi-minh-city",
+            "jobs": 2
           },
           {
             "city": "tokyo",
@@ -5319,6 +5355,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Experience with cloud platforms, preferably AWS, along with CI/CD, Docker, Kubernetes, and DevOps/MLOps practices."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -5443,20 +5492,6 @@
           "seen_at": "2026-09-16",
           "quote": "plus experience with APIs, distributed systems, containers, and cloud or self-managed deployment environments",
           "abroad": true
-        },
-        {
-          "job_id": -91,
-          "company_slug": "snorkelai",
-          "company_name": "Snorkel AI",
-          "external_id": "https://job-boards.greenhouse.io/snorkelai/jobs/6167063004?gh_jid=6167063004",
-          "title": "Senior/Staff FDE - Synthetic Data Generation",
-          "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6167063004?gh_jid=6167063004",
-          "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6167063004?gh_jid=6167063004",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-08-27",
-          "quote": "reliable production data or ML systems, including containerizing with Docker and deploying on cloud platforms (e.g., AWS, GCP, or Azure)",
-          "abroad": true
         }
       ]
     },
@@ -5470,17 +5505,17 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 14,
+        "jobs_must": 15,
         "jobs_nice": 9,
-        "jobs_any": 23,
-        "pct_must": 0.103,
-        "pct_any": 0.169,
+        "jobs_any": 24,
+        "pct_must": 0.108,
+        "pct_any": 0.173,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
           "mid": 6,
           "senior": 12,
-          "lead_plus": 4,
+          "lead_plus": 5,
           "unknown": 0
         },
         "must_by_seniority": {
@@ -5488,14 +5523,19 @@
           "junior": 0,
           "mid": 2,
           "senior": 8,
-          "lead_plus": 4,
+          "lead_plus": 5,
           "unknown": 0
         },
         "by_role": {
           "AI / Machine Learning Engineer": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 22
         },
         "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 1
+          },
           {
             "city": "tokyo",
             "jobs": 1
@@ -5503,6 +5543,19 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Experience with cloud platforms, preferably AWS, along with CI/CD, Docker, Kubernetes, and DevOps/MLOps practices."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -5627,20 +5680,6 @@
           "seen_at": "2026-11-03",
           "quote": "you’ve deployed multi-node GPU clusters (Kubernetes or Slurm)",
           "abroad": true
-        },
-        {
-          "job_id": -84,
-          "company_slug": "invisibletech",
-          "company_name": "Invisible Technologies",
-          "external_id": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
-          "title": "Senior Software Engineer (Forward Deployed)",
-          "url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
-          "apply_url": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4984239101",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-09-23",
-          "quote": "API-based deployment patterns, including Docker, FastAPI, Kubernetes, and cloud environments (GCP, AWS)",
-          "abroad": true
         }
       ]
     },
@@ -5654,36 +5693,41 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 24,
+        "jobs_must": 27,
         "jobs_nice": 6,
-        "jobs_any": 30,
-        "pct_must": 0.176,
-        "pct_any": 0.221,
+        "jobs_any": 33,
+        "pct_must": 0.194,
+        "pct_any": 0.237,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 10,
+          "mid": 11,
           "senior": 15,
-          "lead_plus": 2,
+          "lead_plus": 4,
           "unknown": 1
         },
         "must_by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
-          "mid": 6,
+          "mid": 7,
           "senior": 13,
-          "lead_plus": 2,
+          "lead_plus": 4,
           "unknown": 1
         },
         "by_role": {
-          "Fullstack Developer": 1,
-          "AI / Machine Learning Engineer": 2,
+          "Fullstack Developer": 2,
+          "AI / Machine Learning Engineer": 3,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 27
         },
         "top_cities": [
           {
             "city": "ho-chi-minh-city",
-            "jobs": 2
+            "jobs": 4
+          },
+          {
+            "city": "hanoi",
+            "jobs": 1
           },
           {
             "city": "tokyo",
@@ -5692,6 +5736,32 @@
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Experience with cloud platforms, preferably AWS, along with CI/CD, Docker, Kubernetes, and DevOps/MLOps practices."
+        },
+        {
+          "job_id": 509047,
+          "company_slug": "synergie-global",
+          "company_name": "Synergie Global",
+          "external_id": "senior-forward-deployed-engineer-vn",
+          "title": "Forward Deployed Engineer",
+          "url": "https://techjobs.vn/companies/synergie-global/jobs/senior-forward-deployed-engineer-vn",
+          "apply_url": "https://synergieglobal.com/job/senior-forward-deployed-engineer-vn/",
+          "kind": "must",
+          "seniority": "mid",
+          "seen_at": "2026-08-08",
+          "quote": "Maintain CI/CD pipelines and support infrastructure automation on AWS."
+        },
         {
           "job_id": 4062964,
           "company_slug": "fpt-ai",
@@ -5802,34 +5872,6 @@
           "seen_at": "2026-11-30",
           "quote": "Experience with production readiness, including CI/CD, monitoring, performance tuning, and security",
           "abroad": true
-        },
-        {
-          "job_id": -43,
-          "company_slug": "parloa",
-          "company_name": "Parloa",
-          "external_id": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "title": "Forward Deployed Engineer",
-          "url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "apply_url": "https://jobs.ashbyhq.com/parloa/73ec6a00-b521-475b-a58b-c55fa23dbd31",
-          "kind": "must",
-          "seniority": "mid",
-          "seen_at": "2026-11-30",
-          "quote": "Docker, cloud (Azure or similar), CI/CD, observability, databases and security basics",
-          "abroad": true
-        },
-        {
-          "job_id": -58,
-          "company_slug": "datadog",
-          "company_name": "Datadog",
-          "external_id": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224",
-          "title": "Senior Forward Deployed Engineer",
-          "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224",
-          "apply_url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224",
-          "kind": "must",
-          "seniority": "senior",
-          "seen_at": "2026-11-16",
-          "quote": "Deploy and configure Datadog across cloud environments, Kubernetes clusters, and on-prem infrastructure, using Terraform, Ansible, and CI/CD pipelines",
-          "abroad": true
         }
       ]
     },
@@ -5843,17 +5885,17 @@
         "senior": "recommended"
       },
       "demand": {
-        "jobs_must": 17,
+        "jobs_must": 18,
         "jobs_nice": 3,
-        "jobs_any": 20,
-        "pct_must": 0.125,
-        "pct_any": 0.147,
+        "jobs_any": 21,
+        "pct_must": 0.129,
+        "pct_any": 0.151,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 2,
           "mid": 5,
           "senior": 7,
-          "lead_plus": 4,
+          "lead_plus": 5,
           "unknown": 2
         },
         "must_by_seniority": {
@@ -5861,15 +5903,34 @@
           "junior": 2,
           "mid": 3,
           "senior": 6,
-          "lead_plus": 4,
+          "lead_plus": 5,
           "unknown": 2
         },
         "by_role": {
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 20
         },
-        "top_cities": []
+        "top_cities": [
+          {
+            "city": "hanoi",
+            "jobs": 1
+          }
+        ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Experience with cloud platforms, preferably AWS, along with CI/CD, Docker, Kubernetes, and DevOps/MLOps practices."
+        },
         {
           "job_id": -23,
           "company_slug": "databricks",
@@ -5995,20 +6056,6 @@
           "seen_at": "2026-11-30",
           "quote": "inference optimization, model training, GPU programming, or ML infrastructure",
           "abroad": true
-        },
-        {
-          "job_id": -40,
-          "company_slug": "databricks",
-          "company_name": "Databricks",
-          "external_id": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
-          "title": "Associate Forward Deployed Engineer",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
-          "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-03",
-          "quote": "Familiarity with CI/CD, and an interest in production data architectures and MLOps, ML/AI models and AI APIs.",
-          "abroad": true
         }
       ]
     },
@@ -6026,8 +6073,8 @@
         "jobs_must": 36,
         "jobs_nice": 2,
         "jobs_any": 38,
-        "pct_must": 0.265,
-        "pct_any": 0.279,
+        "pct_must": 0.259,
+        "pct_any": 0.273,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -6206,8 +6253,8 @@
         "jobs_must": 52,
         "jobs_nice": 1,
         "jobs_any": 53,
-        "pct_must": 0.382,
-        "pct_any": 0.39,
+        "pct_must": 0.374,
+        "pct_any": 0.381,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,
@@ -6385,8 +6432,8 @@
         "jobs_must": 12,
         "jobs_nice": 2,
         "jobs_any": 14,
-        "pct_must": 0.088,
-        "pct_any": 0.103,
+        "pct_must": 0.086,
+        "pct_any": 0.101,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -6570,8 +6617,8 @@
         "jobs_must": 9,
         "jobs_nice": 5,
         "jobs_any": 14,
-        "pct_must": 0.066,
-        "pct_any": 0.103,
+        "pct_must": 0.065,
+        "pct_any": 0.101,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 0,
@@ -6759,8 +6806,8 @@
         "jobs_must": 78,
         "jobs_nice": 1,
         "jobs_any": 79,
-        "pct_must": 0.574,
-        "pct_any": 0.581,
+        "pct_must": 0.561,
+        "pct_any": 0.568,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -6943,8 +6990,8 @@
         "jobs_must": 70,
         "jobs_nice": 0,
         "jobs_any": 70,
-        "pct_must": 0.515,
-        "pct_any": 0.515,
+        "pct_must": 0.504,
+        "pct_any": 0.504,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -7122,8 +7169,8 @@
         "jobs_must": 48,
         "jobs_nice": 3,
         "jobs_any": 51,
-        "pct_must": 0.353,
-        "pct_any": 0.375,
+        "pct_must": 0.345,
+        "pct_any": 0.367,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 3,
@@ -7311,8 +7358,8 @@
         "jobs_must": 23,
         "jobs_nice": 0,
         "jobs_any": 23,
-        "pct_must": 0.169,
-        "pct_any": 0.169,
+        "pct_must": 0.165,
+        "pct_any": 0.165,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
@@ -7487,17 +7534,17 @@
         "senior": "core"
       },
       "demand": {
-        "jobs_must": 95,
+        "jobs_must": 96,
         "jobs_nice": 0,
-        "jobs_any": 95,
-        "pct_must": 0.699,
-        "pct_any": 0.699,
+        "jobs_any": 96,
+        "pct_must": 0.691,
+        "pct_any": 0.691,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
           "mid": 17,
           "senior": 47,
-          "lead_plus": 17,
+          "lead_plus": 18,
           "unknown": 10
         },
         "must_by_seniority": {
@@ -7505,21 +7552,35 @@
           "junior": 4,
           "mid": 17,
           "senior": 47,
-          "lead_plus": 17,
+          "lead_plus": 18,
           "unknown": 10
         },
         "by_role": {
           "IT Consultant": 1,
+          "LLM / Generative AI Engineer": 1,
           "Abroad": 94
         },
         "top_cities": [
           {
             "city": "hanoi",
-            "jobs": 1
+            "jobs": 2
           }
         ]
       },
       "citations": [
+        {
+          "job_id": 4136460,
+          "company_slug": "nab-vietnam",
+          "company_name": "NAB Innovation Centre Vietnam",
+          "external_id": "JR122016",
+          "title": "Senior Consultant, Forward Deployed Engineer - AI Platforms",
+          "url": "https://techjobs.vn/companies/nab-vietnam/jobs/JR122016",
+          "apply_url": "https://nab.wd3.myworkdayjobs.com/en-US/NAB_Careers/job/Hanoi-Vietnam/Senior-Consultant--Forward-Deployed-Engineer---AI-Platforms_JR122016",
+          "kind": "must",
+          "seniority": "lead_plus",
+          "seen_at": "2026-12-25",
+          "quote": "Proven ability to engage business stakeholders, navigate ambiguity, and deliver AI solutions with measurable business impact."
+        },
         {
           "job_id": 4065602,
           "company_slug": "savvycom",
@@ -7644,20 +7705,6 @@
           "seen_at": "2026-12-18",
           "quote": "Communicate clearly across technical and non-technical stakeholders to align expectations",
           "abroad": true
-        },
-        {
-          "job_id": -9,
-          "company_slug": "palantir",
-          "company_name": "Palantir",
-          "external_id": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-          "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "apply_url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
-          "kind": "must",
-          "seniority": "junior",
-          "seen_at": "2026-12-18",
-          "quote": "Own relationships with stakeholders from the users in the weeds to the executives making the calls",
-          "abroad": true
         }
       ]
     },
@@ -7674,8 +7721,8 @@
         "jobs_must": 102,
         "jobs_nice": 0,
         "jobs_any": 102,
-        "pct_must": 0.75,
-        "pct_any": 0.75,
+        "pct_must": 0.734,
+        "pct_any": 0.734,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 8,
@@ -7853,8 +7900,8 @@
         "jobs_must": 49,
         "jobs_nice": 0,
         "jobs_any": 49,
-        "pct_must": 0.36,
-        "pct_any": 0.36,
+        "pct_must": 0.353,
+        "pct_any": 0.353,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 4,
@@ -8038,8 +8085,8 @@
         "jobs_must": 28,
         "jobs_nice": 1,
         "jobs_any": 29,
-        "pct_must": 0.206,
-        "pct_any": 0.213,
+        "pct_must": 0.201,
+        "pct_any": 0.209,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 1,
@@ -8217,8 +8264,8 @@
         "jobs_must": 88,
         "jobs_nice": 0,
         "jobs_any": 88,
-        "pct_must": 0.647,
-        "pct_any": 0.647,
+        "pct_must": 0.633,
+        "pct_any": 0.633,
         "by_seniority": {
           "intern_fresher": 0,
           "junior": 5,

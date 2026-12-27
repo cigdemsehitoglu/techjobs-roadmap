@@ -123,7 +123,7 @@ export interface AbroadJob {
 }
 
 export interface AbroadFile {
-  /** The day every job in the file was open. They leave the demand window like any other job. */
+  /** The day every job in the file was open. They count for ABROAD_WINDOW_DAYS from then. */
   collected_at: string;
   jobs: AbroadJob[];
 }

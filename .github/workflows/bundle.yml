@@ -1,0 +1,31 @@
+name: Bundle
+
+# Rebuilds dist/roadmaps.json after a merge, so contributors never have to commit it.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bundle
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run bundle
+      - name: Commit dist when it changed
+        run: |
+          if git diff --quiet -- dist; then echo "dist is up to date"; exit 0; fi
+          git fetch -q origin main
+          if [ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]; then echo "main moved on; its own run rebuilds dist"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "build: update dist/roadmaps.json" -- dist
+          git push origin HEAD:main

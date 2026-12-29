@@ -1,0 +1,22 @@
+name: Yêu cầu gỡ câu trích / Ask us to remove a quote
+description: Dành cho công ty có tin tuyển dụng được trích ở đây. For employers whose job ad is quoted here.
+title: "remove quote: "
+labels: ["remove-quote"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Không muốn viết công khai thì gửi email tới support@techjobs.vn nha.
+        Issues are public. To ask in private, email support@techjobs.vn.
+  - type: input
+    id: company
+    attributes:
+      label: Công ty / Company
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Link tin tuyển dụng, hoặc "tất cả" / Links to the job ads, or "all"
+    validations:
+      required: true

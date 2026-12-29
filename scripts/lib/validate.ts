@@ -178,7 +178,8 @@ export function validateRepository(options: { checkBundle?: boolean } = {}): Rep
   if (options.checkBundle !== false && errors.length === 0) {
     if (!existsSync(paths.bundle)) errors.push("dist/roadmaps.json: missing; run npm run bundle");
     else if (readFileSync(paths.bundle, "utf8") !== serializeBundle(buildBundle())) {
-      errors.push("dist/roadmaps.json: out of date; run npm run bundle");
+      // Not an error: a pull request leaves dist/ alone, and .github/workflows/bundle.yml rebuilds it on main.
+      warnings.push("dist/roadmaps.json: out of date; run npm run bundle to preview (main rebuilds it after a merge)");
     }
   }
   return { errors, warnings };

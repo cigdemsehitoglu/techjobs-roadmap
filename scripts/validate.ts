@@ -1,4 +1,4 @@
-// Fails when a roadmap topic lacks content, citations, or the bundle is stale.
+// Fails when a roadmap topic lacks content or citations. A stale bundle is a warning.
 //   node scripts/validate.ts
 
 import { validateRepository } from "./lib/validate.ts";

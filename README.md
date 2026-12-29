@@ -1,59 +1,86 @@
 # TechJobs Roadmap
 
-Career roadmaps for tech jobs in Vietnam, built from real job descriptions.
+**Career roadmaps for 31 tech roles in Vietnam, built from what real job ads ask for.**
 
-Lộ trình nghề IT tại Việt Nam, dựng từ mô tả công việc thật: mỗi chủ đề ghi rõ bao nhiêu job yêu cầu nó và trích nguyên văn câu trong JD.
+Lộ trình 31 nghề IT tại Việt Nam, dựng từ yêu cầu trong tin tuyển dụng thật.
 
-Each roadmap is a set of topics, like [roadmap.sh](https://roadmap.sh). Unlike roadmap.sh, every topic carries evidence from job postings on [techjobs.vn](https://techjobs.vn), which collects jobs from Vietnamese companies' own career pages:
+[Tiếng Việt](README.vi.md) · [Open the roadmaps](https://techjobs.vn/roadmaps) · [Get the data](dist/roadmaps.json) · [Contribute](CONTRIBUTING.md)
 
-- **Demand:** how many jobs open at some point in the last year (since July 2026, when techjobs.vn started collecting) list the topic as a requirement or a plus, split by seniority.
-- **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier. A level with at least 30 jobs at 15 companies, none above 20%, also has tiers of its own (`tier_by_level`).
-- **Citations:** postings on the employers' own career pages, each with the company, the job title, the JD line that asks for the skill and a link. Open jobs come first; closed ones fill up a topic that has few and are marked `closed`.
-- **Jobs abroad:** a role still rare in Vietnam (Forward Deployed Engineer) also counts jobs from companies abroad, read once from their public job boards. The roadmap says how many, and they stop counting 90 days after they were read, since nothing checks them again.
-- **Choices:** topics that stand in for each other (Java or Go, AWS or Azure). Knowing one is enough; techjobs.vn counts them as one when it compares a CV.
+[![Backend Developer roadmap, with the share of job ads that mention each skill](docs/images/backend.svg)](https://techjobs.vn/roadmaps/backend)
 
-Signed-in users on techjobs.vn can compare their CV with a roadmap and see which topics they still lack, ranked by how many jobs ask for them.
+Most roadmaps are built on opinion. Here you can see how many employers ask for each skill, and read the line in the ad that says so.
 
-## Layout
+## What the job ads ask for
 
-| Path | What it holds |
-|---|---|
-| `roles.json` | One entry per roadmap: titles, family and the job roles it is built from |
-| `taxonomy/skills.json` | Skill slugs with labels, aliases (spellings searched in JDs and CVs), category and parents |
-| `topics/<topic>/{vi,en}.md` | Topic text, shared by every roadmap that uses the topic |
-| `roadmaps/<slug>/roadmap.json` | Sections and topics of one roadmap, with the skill slugs each topic stands for |
-| `roadmaps/<slug>/{vi,en}.md` | Roadmap intro |
-| `abroad/<slug>.json` | Jobs outside Vietnam a roadmap also counts: skills per job, the JD line for each, and the link |
-| `evidence/<slug>.json` | Generated: demand, tier and citations per topic |
-| `dist/roadmaps.json` | Generated: one bundle with content, evidence and taxonomy, read by the site and by techjobs.vn |
-| `scripts/` | Generators and checks (Node, no dependencies) |
-| `deploy/` | Daily job on the techjobs.vn cluster that rebuilds the bundle from the live jobs |
-| `src/` | The static website (Next.js App Router and Tailwind CSS, exported as plain HTML) |
+| Role | Job ads read | Mentioned most |
+|---|---:|---|
+| [Backend Developer](https://techjobs.vn/roadmaps/backend) | 966 | REST APIs 55% · Java 53% · Docker and containers 43% |
+| [AI / Machine Learning Engineer](https://techjobs.vn/roadmaps/ai-ml-engineer) | 659 | Python 77% · Large language models 45% · RAG and vector databases 40% |
+| [DevOps Engineer](https://techjobs.vn/roadmaps/devops) | 493 | Kubernetes 69% · Terraform and Infrastructure as Code 65% · AWS 57% |
+| [Data Analyst / BI](https://techjobs.vn/roadmaps/data-analyst) | 476 | SQL 66% · Python 49% · Power BI 48% |
+| [Manual Tester](https://techjobs.vn/roadmaps/manual-tester) | 454 | Manual testing 69% · Test case design 53% · API testing 44% |
+| [Frontend Developer](https://techjobs.vn/roadmaps/frontend) | 215 | React 69% · JavaScript 66% · CSS 60% |
 
-## Commands
+Share of job ads that mention the skill. Snapshot of 2026-12-27; the live site updates every day.
 
-Node 22.23 or later. The scripts need no `npm install`; the website does.
+## All 31 roadmaps
 
-```bash
-npm run propose -- --db path/to/job-hub.db --role backend   # skill demand for a role, to draft a roadmap
-npm run evidence -- --db path/to/job-hub.db                 # regenerate evidence/*.json from a jobs snapshot
-npm run bundle                                              # write dist/roadmaps.json
-npm run validate                                            # every topic has content and evidence
-npm run check-links                                         # every resource link answers
-npm test
+The live site is in Vietnamese. English text for every topic is in [`topics/`](topics).
 
-npm install
-npm run dev                                                 # website on http://localhost:3001
-npm run build                                               # static site in site-dist/
-npm run lint
+- **Software development:** [Backend Developer](https://techjobs.vn/roadmaps/backend) · [Frontend Developer](https://techjobs.vn/roadmaps/frontend) · [Fullstack Developer](https://techjobs.vn/roadmaps/fullstack) · [Forward Deployed Engineer](https://techjobs.vn/roadmaps/forward-deployed-engineer) · [Mobile Developer](https://techjobs.vn/roadmaps/mobile) · [Embedded Engineer](https://techjobs.vn/roadmaps/embedded) · [Robotics Software Engineer](https://techjobs.vn/roadmaps/robotics) · [ERP / CRM Consultant & Developer](https://techjobs.vn/roadmaps/erp-crm-developer) · [Bridge System Engineer (BrSE)](https://techjobs.vn/roadmaps/brse)
+- **Infrastructure and operations:** [DevOps Engineer](https://techjobs.vn/roadmaps/devops) · [Site Reliability Engineer (SRE)](https://techjobs.vn/roadmaps/sre) · [System Administrator](https://techjobs.vn/roadmaps/sysadmin) · [Network Engineer](https://techjobs.vn/roadmaps/network-engineer) · [Database Administrator (DBA)](https://techjobs.vn/roadmaps/database-administrator) · [IT Support](https://techjobs.vn/roadmaps/it-support)
+- **Data and AI:** [AI / Machine Learning Engineer](https://techjobs.vn/roadmaps/ai-ml-engineer) · [Data Engineer](https://techjobs.vn/roadmaps/data-engineer) · [Data Scientist](https://techjobs.vn/roadmaps/data-scientist) · [Data Analyst / BI](https://techjobs.vn/roadmaps/data-analyst)
+- **Testing and quality:** [Automation Tester / SDET](https://techjobs.vn/roadmaps/automation-tester) · [Manual Tester](https://techjobs.vn/roadmaps/manual-tester) · [Process Quality Assurance (PQA)](https://techjobs.vn/roadmaps/pqa)
+- **Security:** [Security Engineer](https://techjobs.vn/roadmaps/security-engineer) · [GRC, Compliance and IT Audit](https://techjobs.vn/roadmaps/grc-compliance)
+- **Architecture:** [Solution Architect](https://techjobs.vn/roadmaps/solution-architect)
+- **Product and delivery:** [Business Analyst](https://techjobs.vn/roadmaps/business-analyst) · [Product Manager](https://techjobs.vn/roadmaps/product-manager) · [Product Owner](https://techjobs.vn/roadmaps/product-owner) · [Project Manager](https://techjobs.vn/roadmaps/project-manager)
+- **Customer-facing technical roles:** [Pre-sales Engineer](https://techjobs.vn/roadmaps/presales-engineer)
+- **Design:** [UX/UI Designer](https://techjobs.vn/roadmaps/ux-ui-designer)
+
+## One skill, with its evidence
+
+Docker is mentioned in 411 of the 966 backend job ads. It comes up in 53% of senior ads and 14% of intern and fresher ads (6 of 42, a small sample), so it can probably wait if you are just starting.
+
+> "Experience with Docker and containerized deployments"
+> — Eastgate Software, [Senior C#/.Net Developer](https://careers.eastgate-software.com/job/senior-c.net-developer-5380)
+
+> "Thành thạo Linux, biết sử dụng Docker."
+> — VNPAY, [Lập trình viên Backend (Golang)](https://tuyendung.vnpay.vn/tuyen-dung/%5Bhcm%5D-lap-trinh-vien-backend.html)
+
+## How the numbers are made
+
+- Jobs come from companies' own career pages, collected by [techjobs.vn](https://techjobs.vn) since July 2026. A job counts for a year, also after it closes.
+- A skill is `core`, `recommended` or `optional` depending on its share of the ads, not on our taste.
+- Every quote names the company and the job, and links to the ad.
+
+The rules and thresholds are in [docs/method.md](docs/method.md).
+
+**What the numbers cannot tell you:** an ad that does not mention a skill may still need it. Few backend ads mention HTTP, but you will not get far without it. Some roles also have a small sample, and the roadmap says so.
+
+## Use the data
+
+[`dist/roadmaps.json`](dist/roadmaps.json) holds every roadmap, topic, share and quote. This lists the ten skills backend ads mention most:
+
+```js
+const url = "https://raw.githubusercontent.com/techjobs-vn/techjobs-roadmap/main/dist/roadmaps.json";
+const { roadmaps } = await (await fetch(url)).json();
+const topics = roadmaps.find((r) => r.slug === "backend").sections.flatMap((s) => s.topics);
+topics.sort((a, b) => b.demand.pct_any - a.demand.pct_any);
+console.table(topics.slice(0, 10).map((t) => ({ skill: t.id, share: t.demand.pct_any })));
 ```
 
-The jobs database is a SQLite snapshot of techjobs.vn (tables `jobs`, `job_profiles`, `companies`). It is opened read-only and is not part of this repository. Generated evidence is committed, so the site builds without it.
+## Contribute
 
-## Contributing
+Three things you can do in ten minutes, with nothing to install:
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Topic text is welcome in pull requests; evidence files are regenerated, not edited by hand.
+- [Suggest a free learning resource](https://github.com/techjobs-vn/techjobs-roadmap/issues/new?template=suggest-resource.yml), above all one in Vietnamese.
+- [Report something wrong](https://github.com/techjobs-vn/techjobs-roadmap/issues/new?template=fix-content.yml).
+- Edit a topic in [`topics/`](topics) from your browser and open a pull request.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) has the format, the layout of the repository and the commands.
+
+If a roadmap helped you decide what to learn next, a star helps other people find it.
 
 ## License
 
-Code and topic text: [MIT](LICENSE). Quoted lines belong to the job postings they come from and are cited with a link to the posting.
+Code and topic text: [MIT](LICENSE). Quoted lines belong to the job ads they come from. If you are the employer and want a quote removed, [open a request](https://github.com/techjobs-vn/techjobs-roadmap/issues/new?template=remove-quote.yml) or email support@techjobs.vn.

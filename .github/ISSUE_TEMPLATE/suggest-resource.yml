@@ -1,0 +1,46 @@
+name: Gợi ý tài liệu học / Suggest a learning resource
+description: Một link hay cho một chủ đề. A good link for a topic.
+title: "resource: "
+labels: ["resource"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Chủ đề / Topic
+      description: Tên thư mục trong topics/, ví dụ docker. The folder name in topics/, e.g. docker.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Loại / Type
+      options: [official, opensource, article, course, video, book]
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Ngôn ngữ / Language
+      options: [Tiếng Việt, English, Khác / Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: price
+    attributes:
+      label: Miễn phí không? / Is it free?
+      options: [Miễn phí / Free, Trả phí / Paid]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Vì sao nên thêm? / Why is it good?
+      description: Nếu bạn là tác giả hoặc có liên quan thì ghi rõ nha. Say so if you wrote it or have a tie to it.
+    validations:
+      required: true

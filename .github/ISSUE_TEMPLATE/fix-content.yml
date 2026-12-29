@@ -1,0 +1,23 @@
+name: Báo nội dung sai / Report wrong content
+description: Sai kiến thức, link hỏng, mức quan trọng thấy không đúng. Wrong text, broken link, or a tier that looks off.
+title: "fix: "
+labels: ["content"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Roadmap hoặc chủ đề / Roadmap or topic
+      placeholder: backend, topics/docker
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Sai ở đâu? / What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Nên sửa thế nào? / How should it read?
+      description: Số liệu tính từ tin tuyển dụng nên không sửa tay được, nhưng cách đọc JD có thể sai. The numbers come from job ads and are not edited by hand, but the way we read an ad can be wrong.

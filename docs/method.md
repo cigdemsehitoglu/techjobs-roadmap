@@ -1,6 +1,6 @@
 # How the numbers are made
 
-Each roadmap is a set of topics. Every topic carries evidence from job postings on [techjobs.vn](https://techjobs.vn), which collects jobs from companies' own career pages:
+Each roadmap is a set of topics. Every topic carries evidence from job postings on [techjobs.vn](https://techjobs.vn), which collects jobs mostly from companies' own career pages. Jobs found on a job board (LinkedIn, ITviec and others, listed in `JOB_BOARD_HOSTS`) count as demand but are never quoted or linked:
 
 - **Demand:** how many jobs open at some point in the last year (since July 2026, when techjobs.vn started collecting) list the topic as a requirement or a plus, split by seniority.
 - **Tier:** `core`, `recommended` or `optional`, computed from that demand rather than chosen by hand. A topic changes tier only when its share crosses a threshold by a margin, so tiers do not flip between updates. Roles with a small sample (under 100 jobs or 30 companies, or one employer above 15%) show shares without a tier. A level with at least 30 jobs at 15 companies, none above 20%, also has tiers of its own (`tier_by_level`).

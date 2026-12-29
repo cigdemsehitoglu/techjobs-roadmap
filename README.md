@@ -49,7 +49,7 @@ Docker is mentioned in 411 of the 966 backend job ads. It comes up in 53% of sen
 
 ## How the numbers are made
 
-- Jobs come from companies' own career pages, collected by [techjobs.vn](https://techjobs.vn) since July 2026. A job counts for a year, also after it closes.
+- Jobs come mostly from companies' own career pages, collected by [techjobs.vn](https://techjobs.vn) since July 2026. Some come from job boards: they count in the numbers but are never quoted. A job counts for a year, also after it closes.
 - A skill is `core`, `recommended` or `optional` depending on its share of the ads, not on our taste.
 - Every quote names the company and the job, and links to the ad.
 

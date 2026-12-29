@@ -45,7 +45,7 @@ Docker có trong 411 trên 966 JD Backend. JD senior nhắc tới Docker 53%, c�
 
 ## Số liệu từ đâu ra
 
-- Job lấy từ trang tuyển dụng của chính các công ty, do [techjobs.vn](https://techjobs.vn) thu thập từ tháng 7/2026. Mỗi job được tính trong một năm, kể cả khi đã đóng.
+- Job chủ yếu lấy từ trang tuyển dụng của chính các công ty, do [techjobs.vn](https://techjobs.vn) thu thập từ tháng 7/2026. Một phần lấy từ job board: có tính vào số liệu nhưng không được trích dẫn. Mỗi job được tính trong một năm, kể cả khi đã đóng.
 - Kỹ năng được xếp `core`, `recommended` hay `optional` theo tỉ lệ JD cần nó, không theo sở thích của tụi mình.
 - Câu trích nào cũng ghi tên công ty, tên job và link tới tin gốc.
 
